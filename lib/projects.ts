@@ -1,0 +1,56 @@
+import data from "@/data/projects.json";
+
+export type LocalizedText = { vi: string; en: string };
+
+export type ProjectLink = {
+  label: LocalizedText;
+  href: string;
+  placeholder?: boolean;
+};
+
+export type Project = {
+  slug: string;
+  index: string;
+  year: number;
+  category: string;
+  plate: "grid" | "nodes" | "bars" | "rules" | "arcs";
+  title: LocalizedText;
+  summary: LocalizedText;
+  description: LocalizedText;
+  role: LocalizedText;
+  timeline: LocalizedText;
+  stack: string[];
+  outcomes: LocalizedText[];
+  links: ProjectLink[];
+};
+
+export type Category = { id: string; label: LocalizedText };
+
+export type ProjectData = {
+  updated: string;
+  notice: LocalizedText;
+  categories: Category[];
+  projects: Project[];
+};
+
+export const projectData = data as ProjectData;
+
+export function getCategories(): Category[] {
+  return projectData.categories;
+}
+
+export function getProjects(): Project[] {
+  return projectData.projects;
+}
+
+export function getFeatured(): Project[] {
+  return projectData.projects.slice(0, 3);
+}
+
+export function getProject(slug: string): Project | undefined {
+  return projectData.projects.find((project) => project.slug === slug);
+}
+
+export function categoryLabel(categories: Category[], id: string, locale: "vi" | "en"): string {
+  return categories.find((category) => category.id === id)?.label[locale] ?? id;
+}

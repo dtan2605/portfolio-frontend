@@ -1,0 +1,12 @@
+node_modules/
+.next/
+out/
+.vercel/
+server/data/*.jsonl
+test-results/
+playwright-report/
+*.log
+.env
+.env.*
+!.env.example
+*.tsbuildinfo

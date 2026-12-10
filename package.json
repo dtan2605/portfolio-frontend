@@ -1,0 +1,31 @@
+{
+  "name": "dev-portfolio-web",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently -n api,web -c magenta,cyan \"node server/index.mjs\" \"next dev -p 3000\"",
+    "dev:api": "node server/index.mjs",
+    "build": "next build",
+    "start": "concurrently -n api,web -c magenta,cyan \"node server/index.mjs\" \"next start -p 3000\"",
+    "typecheck": "tsc --noEmit",
+    "capture": "node scripts/capture.mjs"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "next": "^16.5.1",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.3",
+    "@types/node": "^24.5.2",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "axe-core": "^4.14.1",
+    "concurrently": "^9.2.1",
+    "playwright": "^1.56.0",
+    "sharp": "^0.34.4",
+    "typescript": "^5.9.2"
+  }
+}

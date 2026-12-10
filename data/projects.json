@@ -1,0 +1,91 @@
+{
+  "updated": "2026-12-09",
+  "notice": {
+    "vi": "Bốn dự án dưới đây lấy từ các workspace dự án thực tế. Một số số liệu và liên kết công khai đang chờ được bổ sung.",
+    "en": "These four projects come from real project workspaces. Some public metrics and links are still to be added."
+  },
+  "categories": [
+    { "id": "ai", "label": { "vi": "AI / ML", "en": "AI / ML" } },
+    { "id": "platform", "label": { "vi": "Nền tảng", "en": "Platforms" } },
+    { "id": "image", "label": { "vi": "Xử lý ảnh", "en": "Imaging" } },
+    { "id": "ecommerce", "label": { "vi": "Thương mại điện tử", "en": "E-commerce" } }
+  ],
+  "projects": [
+    {
+      "slug": "voc",
+      "index": "01",
+      "year": 2026,
+      "category": "ai",
+      "plate": "nodes",
+      "title": { "vi": "VOC — nền tảng học tiếng Anh có AI", "en": "VOC — AI-assisted English learning" },
+      "summary": { "vi": "Nền tảng học tiếng Anh bao phủ từ vựng, viết, phát âm, dịch và các dịch vụ AI hỗ trợ người học.", "en": "An English-learning platform spanning vocabulary, writing, pronunciation, translation and AI-assisted learning services." },
+      "description": { "vi": "Dự án tổ chức frontend, backend, AI services, dữ liệu và hạ tầng thành các phần có ranh giới rõ ràng. Nội dung kỹ thuật và số liệu công khai đang được bổ sung.", "en": "The project separates frontend, backend, AI services, data and infrastructure into clear boundaries. Public technical details and metrics are being added." },
+      "role": { "vi": "Phát triển hệ thống và tích hợp AI", "en": "Systems development and AI integration" },
+      "timeline": { "vi": "Tháng 04–06/2026", "en": "Apr–Jun 2026" },
+      "stack": ["C#", "Python", "ASP.NET Core", "FastAPI", "React", "SQL Server", "Docker", "Redis"],
+      "outcomes": [
+        { "vi": "Xây dựng nền tảng học tiếng Anh với xác thực JWT, quản lý từ vựng, luyện tập ngữ pháp và nội dung AI.", "en": "Built an English-learning platform with JWT authentication, vocabulary management, grammar practice and AI-powered content." },
+        { "vi": "Tích hợp ASP.NET Core và FastAPI qua RESTful Web API, WebSocket streaming và Docker Compose.", "en": "Integrated ASP.NET Core and FastAPI through RESTful Web APIs, WebSocket streaming and Docker Compose." },
+        { "vi": "Phát triển AI Speaking Partner với speech-to-text, LLM và text-to-speech, có Ollama, Whisper và Kokoro fallback.", "en": "Developed an AI Speaking Partner with speech-to-text, LLM and text-to-speech, with Ollama, Whisper and Kokoro fallbacks." }
+      ],
+      "links": [{ "label": { "vi": "GitHub", "en": "GitHub" }, "href": "https://github.com/dtan2605/VOC" }]
+    },
+    {
+      "slug": "fjob",
+      "index": "02",
+      "year": 2026,
+      "category": "platform",
+      "plate": "rules",
+      "title": { "vi": "FJob — nền tảng dữ liệu việc làm", "en": "FJob — a job data platform" },
+      "summary": { "vi": "Nền tảng microservices cho danh mục việc làm, tìm kiếm, thu thập dữ liệu và vận hành quản trị.", "en": "A microservices platform for job catalogues, search, crawling and operational administration." },
+      "description": { "vi": "Hệ thống tách API Gateway, Identity, Job Catalog, Job Search, Crawl Orchestration, Crawl Execution và Admin Operations; các service có thể triển khai và mở rộng độc lập.", "en": "The system separates API Gateway, Identity, Job Catalog, Job Search, Crawl Orchestration, Crawl Execution and Admin Operations so services can deploy and scale independently." },
+      "role": { "vi": "Thiết kế kiến trúc và phát triển backend", "en": "Architecture and backend development" },
+      "timeline": { "vi": "Tháng 01–03/2026", "en": "Jan–Mar 2026" },
+      "stack": ["C#", "Python", "ASP.NET Core", "React", "TypeScript", "MySQL", "Redis", "Docker"],
+      "outcomes": [
+        { "vi": "Xây dựng nền tảng tìm kiếm việc làm microservices với API Gateway, MySQL và Redis cache.", "en": "Built a microservices job-search platform with an API Gateway, MySQL and Redis caching." },
+        { "vi": "Triển khai pipeline thu thập dữ liệu với queue, retry handling và API tìm kiếm toàn văn.", "en": "Implemented a crawling pipeline with queues, retry handling and full-text search APIs." },
+        { "vi": "Tích hợp AI resume advice với fallback logic và triển khai Docker Compose kèm health probes.", "en": "Integrated AI resume advice with fallback logic and shipped a Docker Compose deployment with health probes." }
+      ],
+      "links": [{ "label": { "vi": "GitHub", "en": "GitHub" }, "href": "https://github.com/dtan2605/FJob" }]
+    },
+    {
+      "slug": "edp",
+      "index": "03",
+      "year": 2026,
+      "category": "image",
+      "plate": "arcs",
+      "title": { "vi": "EDP — chỉnh sửa ảnh RAW trên web", "en": "EDP — RAW image editing on the web" },
+      "summary": { "vi": "Nền tảng xử lý ảnh RAW với preview, auto-edit, editor và xuất file, xây dựng bằng Rust và WebAssembly.", "en": "A RAW image workflow with preview, auto-edit, editing and export, built with Rust and WebAssembly." },
+      "description": { "vi": "EDP gồm API, hàng đợi job, engine render CPU/GPU, web editor và các lớp xử lý ảnh. Hệ thống hỗ trợ preview trước/sau, theme, mask và lưu revision công thức chỉnh sửa.", "en": "EDP combines an API, job queues, CPU/GPU rendering, a web editor and image-processing layers. It supports before/after previews, themes, masks and recipe revisions." },
+      "role": { "vi": "Phát triển engine, API và web editor", "en": "Engine, API and web editor development" },
+      "timeline": { "vi": "Tháng 10/2026–nay", "en": "Oct 2026–present" },
+      "stack": ["Rust", "WebAssembly", "WebGPU", "Axum", "SQLite", "React", "TypeScript"],
+      "outcomes": [
+        { "vi": "Xây dựng engine Rust/wgpu dùng chung giữa server và browser, giữ preview realtime lệch tối đa một mức 8-bit so với CPU reference.", "en": "Built a shared Rust/wgpu engine for server and browser, keeping realtime preview within one 8-bit level of the CPU reference." },
+        { "vi": "Xử lý ảnh RAW tối đa 51MP trên GPU 4GB, có queue job, giới hạn tài nguyên và ZIP batch export.", "en": "Processes RAW photos up to 51MP on a 4GB GPU with job queues, resource limits and ZIP batch export." },
+        { "vi": "Có hơn 400 Rust tests và 26 Playwright end-to-end tests trên Chrome và Edge.", "en": "Includes 400+ Rust tests and 26 Playwright end-to-end tests across Chrome and Edge." }
+      ],
+      "links": [{ "label": { "vi": "GitHub", "en": "GitHub" }, "href": "https://github.com/dtan2605/EDP" }]
+    },
+    {
+      "slug": "e-commerce",
+      "index": "04",
+      "year": 2026,
+      "category": "ecommerce",
+      "plate": "grid",
+      "title": { "vi": "E-Commerce — nền tảng thương mại điện tử", "en": "E-Commerce — an enterprise commerce platform" },
+      "summary": { "vi": "Nền tảng thương mại điện tử gồm sản phẩm, tồn kho, giỏ hàng, đơn hàng, thanh toán, đánh giá và gợi ý AI.", "en": "An e-commerce platform spanning products, inventory, cart, orders, payments, reviews and AI recommendations." },
+      "description": { "vi": "Dự án tổ chức theo Clean Architecture với các service cho identity, product, inventory, order, payment, cart và review; yêu cầu nghiệp vụ được ghi trong BRD, SRS và BusinessRules.", "en": "The project follows Clean Architecture with identity, product, inventory, order, payment, cart and review services; business requirements are documented in the BRD, SRS and BusinessRules." },
+      "role": { "vi": "Phát triển nền tảng và tích hợp nghiệp vụ", "en": "Platform development and business integration" },
+      "timeline": { "vi": "Đang cập nhật", "en": "To be updated" },
+      "stack": ["ASP.NET Core", "Clean Architecture", "Redis", "RabbitMQ"],
+      "outcomes": [
+        { "vi": "Bao phủ các luồng chính từ catalog đến thanh toán và giao hàng.", "en": "Covers core flows from catalogue through payment and fulfilment." },
+        { "vi": "Phân quyền theo vai trò và kiểm duyệt sản phẩm trước khi hiển thị.", "en": "Uses role-based access and product approval before public display." },
+        { "vi": "Có tìm kiếm, phân khúc giá và gợi ý sản phẩm bằng AI.", "en": "Includes search, price segments and AI-assisted product recommendations." }
+      ],
+      "links": [{ "label": { "vi": "Mã nguồn", "en": "Source" }, "href": "#", "placeholder": true }]
+    }
+  ]
+}
