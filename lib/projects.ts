@@ -5,6 +5,7 @@ export type LocalizedText = { vi: string; en: string };
 export type ProjectLink = {
   label: LocalizedText;
   href: string;
+  kind?: "live" | "repo" | "other";
   placeholder?: boolean;
 };
 
@@ -14,6 +15,7 @@ export type Project = {
   year: number;
   category: string;
   plate: "grid" | "nodes" | "bars" | "rules" | "arcs";
+  thumb?: string;
   title: LocalizedText;
   summary: LocalizedText;
   description: LocalizedText;
@@ -44,7 +46,7 @@ export function getProjects(): Project[] {
 }
 
 export function getFeatured(): Project[] {
-  return projectData.projects.slice(0, 3);
+  return projectData.projects;
 }
 
 export function getProject(slug: string): Project | undefined {

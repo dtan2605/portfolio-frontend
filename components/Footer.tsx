@@ -10,15 +10,28 @@ type Props = {
 export function Footer({ locale, dict }: Props) {
   return (
     <footer className="site-footer">
-      <div className="container site-footer__grid">
+      <div className="container site-footer__top">
         <p className="site-footer__note">{dict.footer.note}</p>
-        <p className="site-footer__meta">
-          © 2026 Trần Duy Tân · {dict.footer.source}
-        </p>
-        <Link href={`/${locale}#top`} className="arrow-link" style={{ fontSize: "0.8125rem" }}>
-          {dict.footer.top}
-          <ArrowUp />
-        </Link>
+        <div className="site-footer__links">
+          <a href="mailto:trandtan2604@gmail.com">Email</a>
+          <a href="https://github.com/dtan2605" target="_blank" rel="noreferrer">
+            GitHub
+          </a>
+          <Link href={`/${locale}#top`} className="site-footer__top-link">
+            {dict.footer.top}
+            <ArrowUp />
+          </Link>
+        </div>
+      </div>
+
+      <div className="container site-footer__meta-row">
+        <p>© 2026 Trần Duy Tân</p>
+        <p>{dict.footer.source}</p>
+        <p>Ho Chi Minh City, VN</p>
+      </div>
+
+      <div className="site-footer__mark" aria-hidden="true">
+        TÂN<span>®</span>
       </div>
     </footer>
   );

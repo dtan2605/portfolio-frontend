@@ -160,7 +160,7 @@ async function main() {
   record(
     "Q6",
     "EN switch keeps /projects and translates the page",
-    enLang === "en" && /projects/i.test(enHeading),
+    enLang === "en" && /work/i.test(enHeading),
     `lang=${enLang} h1=${enHeading.slice(0, 40)}`,
   );
 
@@ -253,7 +253,7 @@ async function main() {
   /* Q8 — API failure state and retry ------------------------------------- */
   await page.goto(`${base}/vi/projects`, { waitUntil: "networkidle" });
   await page.route("**/api/projects*", (route) => route.abort());
-  await page.getByRole("button", { name: "Di động", exact: true }).click();
+  await page.getByRole("button", { name: "AI / ML", exact: true }).click();
   await page.waitForTimeout(600);
   const errorVisible = await page.locator('.state[role="alert"]').count();
   record("Q8", "Server failure shows an error state with retry", errorVisible === 1, `states=${errorVisible}`);

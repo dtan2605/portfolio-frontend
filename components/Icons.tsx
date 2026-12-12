@@ -1,5 +1,21 @@
 type IconProps = { size?: number; className?: string };
 
+export function ArrowUpRight({ size = 16, className }: IconProps) {
+  return (
+    <svg
+      width={size}
+      height={size}
+      viewBox="0 0 16 16"
+      fill="none"
+      aria-hidden="true"
+      focusable="false"
+      className={className}
+    >
+      <path d="M4 12L12 4M5 4h7v7" stroke="currentColor" strokeWidth="1.5" />
+    </svg>
+  );
+}
+
 export function ArrowRight({ size = 16, className }: IconProps) {
   return (
     <svg

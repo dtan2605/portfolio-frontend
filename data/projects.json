@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-11",
   "notice": {
-    "vi": "Bốn dự án dưới đây lấy từ các workspace dự án thực tế. Một số số liệu và liên kết công khai đang chờ được bổ sung.",
-    "en": "These four projects come from real project workspaces. Some public metrics and links are still to be added."
+    "vi": "Bốn dự án dưới đây lấy từ các workspace thực tế. Liên kết Vercel và GitHub đã được gắn trực tiếp vào từng dự án.",
+    "en": "These four projects come from real project workspaces. Vercel and GitHub links are wired directly into each project."
   },
   "categories": [
     { "id": "ai", "label": { "vi": "AI / ML", "en": "AI / ML" } },
@@ -17,6 +17,7 @@
       "year": 2026,
       "category": "ai",
       "plate": "nodes",
+      "thumb": "/thumbs/voc.jpg",
       "title": { "vi": "VOC — nền tảng học tiếng Anh có AI", "en": "VOC — AI-assisted English learning" },
       "summary": { "vi": "Nền tảng học tiếng Anh bao phủ từ vựng, viết, phát âm, dịch và các dịch vụ AI hỗ trợ người học.", "en": "An English-learning platform spanning vocabulary, writing, pronunciation, translation and AI-assisted learning services." },
       "description": { "vi": "Dự án tổ chức frontend, backend, AI services, dữ liệu và hạ tầng thành các phần có ranh giới rõ ràng. Nội dung kỹ thuật và số liệu công khai đang được bổ sung.", "en": "The project separates frontend, backend, AI services, data and infrastructure into clear boundaries. Public technical details and metrics are being added." },
@@ -28,7 +29,10 @@
         { "vi": "Tích hợp ASP.NET Core và FastAPI qua RESTful Web API, WebSocket streaming và Docker Compose.", "en": "Integrated ASP.NET Core and FastAPI through RESTful Web APIs, WebSocket streaming and Docker Compose." },
         { "vi": "Phát triển AI Speaking Partner với speech-to-text, LLM và text-to-speech, có Ollama, Whisper và Kokoro fallback.", "en": "Developed an AI Speaking Partner with speech-to-text, LLM and text-to-speech, with Ollama, Whisper and Kokoro fallbacks." }
       ],
-      "links": [{ "label": { "vi": "GitHub", "en": "GitHub" }, "href": "https://github.com/dtan2605/VOC" }]
+      "links": [
+        { "label": { "vi": "Xem trực tiếp", "en": "Live site" }, "href": "https://voc-frontend.vercel.app/auth", "kind": "live" },
+        { "label": { "vi": "GitHub", "en": "GitHub" }, "href": "https://github.com/dtan2605/voc-frontend", "kind": "repo" }
+      ]
     },
     {
       "slug": "fjob",
@@ -36,6 +40,7 @@
       "year": 2026,
       "category": "platform",
       "plate": "rules",
+      "thumb": "/thumbs/fjob.jpg",
       "title": { "vi": "FJob — nền tảng dữ liệu việc làm", "en": "FJob — a job data platform" },
       "summary": { "vi": "Nền tảng microservices cho danh mục việc làm, tìm kiếm, thu thập dữ liệu và vận hành quản trị.", "en": "A microservices platform for job catalogues, search, crawling and operational administration." },
       "description": { "vi": "Hệ thống tách API Gateway, Identity, Job Catalog, Job Search, Crawl Orchestration, Crawl Execution và Admin Operations; các service có thể triển khai và mở rộng độc lập.", "en": "The system separates API Gateway, Identity, Job Catalog, Job Search, Crawl Orchestration, Crawl Execution and Admin Operations so services can deploy and scale independently." },
@@ -47,7 +52,10 @@
         { "vi": "Triển khai pipeline thu thập dữ liệu với queue, retry handling và API tìm kiếm toàn văn.", "en": "Implemented a crawling pipeline with queues, retry handling and full-text search APIs." },
         { "vi": "Tích hợp AI resume advice với fallback logic và triển khai Docker Compose kèm health probes.", "en": "Integrated AI resume advice with fallback logic and shipped a Docker Compose deployment with health probes." }
       ],
-      "links": [{ "label": { "vi": "GitHub", "en": "GitHub" }, "href": "https://github.com/dtan2605/FJob" }]
+      "links": [
+        { "label": { "vi": "Xem trực tiếp", "en": "Live site" }, "href": "https://fjob-frontend.vercel.app", "kind": "live" },
+        { "label": { "vi": "GitHub", "en": "GitHub" }, "href": "https://github.com/dtan2605/fjob-frontend", "kind": "repo" }
+      ]
     },
     {
       "slug": "edp",
@@ -55,6 +63,7 @@
       "year": 2026,
       "category": "image",
       "plate": "arcs",
+      "thumb": "/thumbs/edp.jpg",
       "title": { "vi": "EDP — chỉnh sửa ảnh RAW trên web", "en": "EDP — RAW image editing on the web" },
       "summary": { "vi": "Nền tảng xử lý ảnh RAW với preview, auto-edit, editor và xuất file, xây dựng bằng Rust và WebAssembly.", "en": "A RAW image workflow with preview, auto-edit, editing and export, built with Rust and WebAssembly." },
       "description": { "vi": "EDP gồm API, hàng đợi job, engine render CPU/GPU, web editor và các lớp xử lý ảnh. Hệ thống hỗ trợ preview trước/sau, theme, mask và lưu revision công thức chỉnh sửa.", "en": "EDP combines an API, job queues, CPU/GPU rendering, a web editor and image-processing layers. It supports before/after previews, themes, masks and recipe revisions." },
@@ -66,7 +75,10 @@
         { "vi": "Xử lý ảnh RAW tối đa 51MP trên GPU 4GB, có queue job, giới hạn tài nguyên và ZIP batch export.", "en": "Processes RAW photos up to 51MP on a 4GB GPU with job queues, resource limits and ZIP batch export." },
         { "vi": "Có hơn 400 Rust tests và 26 Playwright end-to-end tests trên Chrome và Edge.", "en": "Includes 400+ Rust tests and 26 Playwright end-to-end tests across Chrome and Edge." }
       ],
-      "links": [{ "label": { "vi": "GitHub", "en": "GitHub" }, "href": "https://github.com/dtan2605/EDP" }]
+      "links": [
+        { "label": { "vi": "Xem trực tiếp", "en": "Live site" }, "href": "https://edp-frontend-ten.vercel.app/login", "kind": "live" },
+        { "label": { "vi": "GitHub", "en": "GitHub" }, "href": "https://github.com/dtan2605/edp-frontend", "kind": "repo" }
+      ]
     },
     {
       "slug": "e-commerce",
@@ -74,6 +86,7 @@
       "year": 2026,
       "category": "ecommerce",
       "plate": "grid",
+      "thumb": "/thumbs/ecommerce.jpg",
       "title": { "vi": "E-Commerce — nền tảng thương mại điện tử", "en": "E-Commerce — an enterprise commerce platform" },
       "summary": { "vi": "Nền tảng thương mại điện tử gồm sản phẩm, tồn kho, giỏ hàng, đơn hàng, thanh toán, đánh giá và gợi ý AI.", "en": "An e-commerce platform spanning products, inventory, cart, orders, payments, reviews and AI recommendations." },
       "description": { "vi": "Dự án tổ chức theo Clean Architecture với các service cho identity, product, inventory, order, payment, cart và review; yêu cầu nghiệp vụ được ghi trong BRD, SRS và BusinessRules.", "en": "The project follows Clean Architecture with identity, product, inventory, order, payment, cart and review services; business requirements are documented in the BRD, SRS and BusinessRules." },
@@ -85,7 +98,10 @@
         { "vi": "Phân quyền theo vai trò và kiểm duyệt sản phẩm trước khi hiển thị.", "en": "Uses role-based access and product approval before public display." },
         { "vi": "Có tìm kiếm, phân khúc giá và gợi ý sản phẩm bằng AI.", "en": "Includes search, price segments and AI-assisted product recommendations." }
       ],
-      "links": [{ "label": { "vi": "Mã nguồn", "en": "Source" }, "href": "#", "placeholder": true }]
+      "links": [
+        { "label": { "vi": "Xem trực tiếp", "en": "Live site" }, "href": "https://ecommerce-frontend-sage-xi.vercel.app/", "kind": "live" },
+        { "label": { "vi": "GitHub", "en": "GitHub" }, "href": "https://github.com/dtan2605/ecommerce-frontend", "kind": "repo" }
+      ]
     }
   ]
 }

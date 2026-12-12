@@ -25,7 +25,25 @@ const HIDE_CHROME = `
   html { scrollbar-width: none; }
   html::-webkit-scrollbar { display: none; }
   * { animation: none !important; transition: none !important; caret-color: transparent !important; }
+  .reveal { opacity: 1 !important; transform: none !important; }
 `;
+
+async function settleImages(page) {
+  await page.evaluate(async () => {
+    const step = Math.round(window.innerHeight * 0.8);
+    for (let y = 0; y < document.body.scrollHeight; y += step) {
+      window.scrollTo(0, y);
+      await new Promise((resolve) => setTimeout(resolve, 80));
+    }
+    window.scrollTo(0, 0);
+    await Promise.all(
+      Array.from(document.images).map((img) =>
+        img.complete ? null : img.decode().catch(() => null),
+      ),
+    );
+  });
+  await page.waitForTimeout(350);
+}
 
 const shots = [
   {
@@ -76,6 +94,7 @@ async function main() {
     await page.goto(shot.url, { waitUntil: "networkidle" });
     await page.addStyleTag({ content: HIDE_CHROME });
     await page.waitForTimeout(250);
+    await settleImages(page);
     if (shot.prepare) await shot.prepare(page);
 
     const buffer = await page.screenshot({ fullPage: shot.fullPage, type: "png" });

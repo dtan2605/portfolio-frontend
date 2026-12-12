@@ -1,11 +1,16 @@
 import type { Metadata } from "next";
-import { Be_Vietnam_Pro, JetBrains_Mono } from "next/font/google";
+import { Archivo, Be_Vietnam_Pro, JetBrains_Mono } from "next/font/google";
 import { notFound } from "next/navigation";
 import "../globals.css";
-import "../signal.css";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import { dictionaries, isLocale, locales } from "@/lib/i18n";
+
+const display = Archivo({
+  subsets: ["latin", "latin-ext", "vietnamese"],
+  variable: "--font-display",
+  display: "swap",
+});
 
 const sans = Be_Vietnam_Pro({
   subsets: ["latin", "vietnamese"],
@@ -69,7 +74,11 @@ export default async function LocaleLayout({
   const dict = dictionaries[locale];
 
   return (
-    <html lang={locale} className={`${sans.variable} ${mono.variable}`}>
+    <html
+      lang={locale}
+      data-scroll-behavior="smooth"
+      className={`${display.variable} ${sans.variable} ${mono.variable}`}
+    >
       <body id="top">
         <a className="skip-link" href="#main">
           {dict.a11y.skip}

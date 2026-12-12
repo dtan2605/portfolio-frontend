@@ -119,9 +119,9 @@ export const dictionaries: Record<Locale, Dictionary> = {
     },
     selected: {
       label: "Dự án chọn lọc",
-      title: "Ba dự án tôi muốn kể trước",
-      lede: "Mỗi dự án dưới đây ghi rõ tôi làm gì, đo bằng con số nào và phần nào là bài học.",
-      viewAll: "Xem cả bốn dự án",
+      title: "Bốn dự án, một cách làm.",
+      lede: "Mỗi dự án ghi rõ tôi làm gì, đo bằng con số nào và phần nào là bài học.",
+      viewAll: "Xem tất cả dự án",
       details: "Chi tiết",
     },
     capabilities: {
@@ -231,9 +231,9 @@ export const dictionaries: Record<Locale, Dictionary> = {
     },
     selected: {
       label: "Selected work",
-      title: "Three projects I would mention first",
+      title: "Four projects, one way of working.",
       lede: "Each project states what I did, the number used to judge it, and what I learned.",
-      viewAll: "View all four projects",
+      viewAll: "View all projects",
       details: "Details",
     },
     capabilities: {

@@ -3,9 +3,9 @@
 import { useEffect, useRef, useState } from "react";
 import type { Dictionary, Locale } from "@/lib/i18n";
 import type { Category, Project } from "@/lib/projects";
-import { ProjectPlate } from "./ProjectPlate";
+import { ProjectThumb } from "./ProjectThumb";
 import { ProjectDialog } from "./ProjectDialog";
-import { ArrowRight, SearchIcon } from "./Icons";
+import { ArrowRight, ArrowUpRight, SearchIcon } from "./Icons";
 
 type Props = {
   locale: Locale;
@@ -70,7 +70,7 @@ export function WorkExplorer({ locale, dict, initialProjects, categories }: Prop
 
   return (
     <>
-      <div className="toolbar">
+      <div className="container toolbar">
         <div className="chips" role="group" aria-label={dict.work.filterLabel}>
           <button
             type="button"
@@ -109,7 +109,7 @@ export function WorkExplorer({ locale, dict, initialProjects, categories }: Prop
         </div>
       </div>
 
-      <div className="result-bar">
+      <div className="container result-bar">
         <p aria-live="polite" aria-atomic="true" className="mono">
           {loading ? dict.work.loading : countLabel}
         </p>
@@ -121,34 +121,38 @@ export function WorkExplorer({ locale, dict, initialProjects, categories }: Prop
       </div>
 
       {error && (
-        <div className="state" role="alert">
-          <p className="state__title">{dict.work.error}</p>
-          <p>{locale === "vi" ? "Máy chủ API có thể chưa chạy." : "The API server may not be running."}</p>
-          <div className="state__actions">
-            <button
-              type="button"
-              className="button button--ghost"
-              onClick={() => setAttempt((value) => value + 1)}
-            >
-              {dict.work.retry}
-            </button>
+        <div className="container">
+          <div className="state" role="alert">
+            <p className="state__title">{dict.work.error}</p>
+            <p>{locale === "vi" ? "Máy chủ API có thể chưa chạy." : "The API server may not be running."}</p>
+            <div className="state__actions">
+              <button
+                type="button"
+                className="button button--ghost"
+                onClick={() => setAttempt((value) => value + 1)}
+              >
+                {dict.work.retry}
+              </button>
+            </div>
           </div>
         </div>
       )}
 
       {loading && projects.length === 0 ? (
-        <div className="skeleton-grid" aria-hidden="true">
+        <div className="container skeleton-grid" aria-hidden="true">
           <div className="skeleton" />
           <div className="skeleton" />
           <div className="skeleton" />
         </div>
       ) : projects.length === 0 ? (
-        <div className="state">
-          <p className="state__title">{dict.work.empty}</p>
-          <div className="state__actions">
-            <button type="button" className="button button--ghost" onClick={reset}>
-              {dict.work.reset}
-            </button>
+        <div className="container">
+          <div className="state">
+            <p className="state__title">{dict.work.empty}</p>
+            <div className="state__actions">
+              <button type="button" className="button button--ghost" onClick={reset}>
+                {dict.work.reset}
+              </button>
+            </div>
           </div>
         </div>
       ) : (
@@ -158,15 +162,26 @@ export function WorkExplorer({ locale, dict, initialProjects, categories }: Prop
               categories.find((item) => item.id === project.category)?.label[locale] ?? project.category;
             return (
               <article className="project-card" key={project.slug} id={project.slug}>
-                <div className="project-card__plate">
-                  <ProjectPlate kind={project.plate} index={project.index} />
-                </div>
+                <button
+                  type="button"
+                  className="project-card__media"
+                  onClick={() => setSelected(project)}
+                >
+                  <ProjectThumb project={project} locale={locale} className="project-card__image" />
+                  <span className="project-card__index mono">{project.index}</span>
+                  <span className="project-card__badge">
+                    {label} · {project.year}
+                  </span>
+                  <span className="project-card__open">
+                    {dict.work.open}
+                    <ArrowUpRight size={14} />
+                  </span>
+                </button>
+
                 <div className="project-card__body">
                   <div className="project-card__top">
-                    <span className="project-card__num">{project.index}</span>
-                    <span>
-                      {label} · {project.year}
-                    </span>
+                    <span className="project-card__num mono">{project.index}</span>
+                    <span className="mono">{project.year}</span>
                   </div>
                   <h2 className="project-card__title">{project.title[locale]}</h2>
                   <p className="project-card__summary">{project.summary[locale]}</p>
@@ -175,15 +190,31 @@ export function WorkExplorer({ locale, dict, initialProjects, categories }: Prop
                       <li key={item}>{item}</li>
                     ))}
                   </ul>
-                  <button
-                    type="button"
-                    className="project-card__cta"
-                    onClick={() => setSelected(project)}
-                    aria-label={`${dict.work.open}: ${project.title[locale]}`}
-                  >
-                    {dict.selected.details}
-                    <ArrowRight size={14} />
-                  </button>
+                  <div className="project-card__actions">
+                    <button
+                      type="button"
+                      className="project-card__cta"
+                      onClick={() => setSelected(project)}
+                      aria-label={`${dict.work.open}: ${project.title[locale]}`}
+                    >
+                      {dict.selected.details}
+                      <ArrowRight size={14} />
+                    </button>
+                    <div className="project-card__links">
+                      {project.links.map((link) => (
+                        <a
+                          key={link.href}
+                          href={link.href}
+                          target="_blank"
+                          rel="noreferrer"
+                          className={`project-card__link project-card__link--${link.kind ?? "other"}`}
+                        >
+                          {link.label[locale]}
+                          <ArrowUpRight size={13} />
+                        </a>
+                      ))}
+                    </div>
+                  </div>
                 </div>
               </article>
             );

@@ -32,6 +32,7 @@ export function Header({ locale, dict }: Props) {
   const other: Locale = locale === "vi" ? "en" : "vi";
   const rest = pathname.replace(/^\/(vi|en)/, "") || "";
   const otherHref = `/${other}${rest}`;
+  const availability = locale === "vi" ? "Sẵn sàng nhận việc" : "Available for work";
 
   const rememberLocale = (value: Locale) => {
     document.cookie = `portfolio_locale=${value}; path=/; max-age=31536000; samesite=lax`;
@@ -46,12 +47,22 @@ export function Header({ locale, dict }: Props) {
   return (
     <header className="site-header">
       <div className="container site-header__inner">
-        <Link href={`/${locale}`} className="brand">
-          <span className="brand__mark">NA</span>
-          <span>Trần Duy Tân</span>
+        <Link
+          href={`/${locale}`}
+          className="brand"
+          aria-label="TÂN® Full-stack developer — Trần Duy Tân"
+        >
+          <span className="brand__mark">
+            TÂN<span>®</span>
+          </span>
+          <span className="brand__role">Full-stack developer</span>
         </Link>
 
         <nav className="site-nav" aria-label={locale === "vi" ? "Điều hướng chính" : "Main navigation"}>
+          <span className="site-nav__status">
+            <span className="status-dot" aria-hidden="true" />
+            {availability}
+          </span>
           {nav.map((item) => (
             <Link
               key={item.href}
@@ -99,6 +110,10 @@ export function Header({ locale, dict }: Props) {
       {open && (
         <div className="mobile-menu" id="mobile-menu">
           <div className="container mobile-menu__inner">
+            <span className="mobile-menu__status">
+              <span className="status-dot" aria-hidden="true" />
+              {availability}
+            </span>
             {nav.map((item) => (
               <Link key={item.href} href={item.href} className="mobile-menu__link">
                 {item.label}

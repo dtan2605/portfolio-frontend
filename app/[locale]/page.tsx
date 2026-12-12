@@ -2,11 +2,11 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ContactForm } from "@/components/ContactForm";
-import { ArrowRight } from "@/components/Icons";
-import { ProjectPlate } from "@/components/ProjectPlate";
+import { ArrowRight, ArrowUpRight } from "@/components/Icons";
+import { ProjectThumb } from "@/components/ProjectThumb";
 import { Reveal } from "@/components/Reveal";
 import { dictionaries, isLocale, type Locale } from "@/lib/i18n";
-import { categoryLabel, getCategories, getFeatured, getProjects } from "@/lib/projects";
+import { categoryLabel, getCategories, getFeatured } from "@/lib/projects";
 
 export async function generateMetadata({
   params,
@@ -30,7 +30,41 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
   const dict = dictionaries[locale];
   const featured = getFeatured();
   const categories = getCategories();
-  const total = getProjects().length;
+
+  const t = {
+    portfolio: locale === "vi" ? "Hồ sơ / 2026" : "Portfolio / 2026",
+    location: "Ho Chi Minh City, VN",
+    available: locale === "vi" ? "Sẵn sàng nhận việc" : "Available for work",
+    scroll: locale === "vi" ? "Cuộn xuống" : "Scroll to explore",
+    ticker: [
+      locale === "vi" ? "SẴN SÀNG NHẬN VIỆC" : "AVAILABLE FOR WORK",
+      "C# / .NET",
+      "REACT",
+      "RUST / WASM",
+      "PYTHON",
+      "POSTGRESQL",
+      "DOCKER",
+      "HO CHI MINH CITY",
+    ],
+    capabilitiesLede:
+      locale === "vi"
+        ? "Tôi làm việc xuyên suốt từ API, cơ sở dữ liệu đến giao diện và hạ tầng triển khai — đủ gần để hiểu sản phẩm, đủ sâu để giữ nó chạy ổn."
+        : "I work across the API, the database, the interface and the deployment layer — close enough to understand the product, deep enough to keep it running.",
+    principles:
+      locale === "vi"
+        ? [
+            { title: "Đo trước", body: "Viết rõ trạng thái lỗi và cách đo thành công trước khi viết dòng đầu tiên." },
+            { title: "Ship từng lát", body: "Chia việc thành những phần chạy được, kiểm tra bằng số đo thay vì cảm giác." },
+            { title: "Để lại dấu vết", body: "Tài liệu đủ để người sau tiếp tục mà không phải hỏi lại." },
+          ]
+        : [
+            { title: "Measure first", body: "Write down error states and how success will be measured before the first line ships." },
+            { title: "Ship in slices", body: "Break work into running pieces and check with measurements rather than intuition." },
+            { title: "Leave a trail", body: "Document enough for the next person to continue without asking me." },
+          ],
+    contactTitleA: locale === "vi" ? "CÙNG NHAU" : "LET'S BUILD",
+    contactTitleB: locale === "vi" ? "XÂY DỰNG." : "SOMETHING.",
+  };
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -49,17 +83,27 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
       />
 
       <section className="hero">
-        <div className="hero__signal" aria-hidden="true">
-          <span />
-          <span />
-          <span />
+        <div className="container hero__top">
+          <p>{t.portfolio}</p>
+          <p>{t.location}</p>
+          <p className="hero__status">
+            <span className="status-dot" aria-hidden="true" />
+            {t.available}
+          </p>
         </div>
-        <Reveal className="container hero__grid">
-          <div>
+
+        <div className="container hero__display">
+          <h1 className="hero__title">
+            <span>FULL-STACK</span>
+            <span className="hero__title-accent">
+              DEVELOPER<span className="hero__dot">.</span>
+            </span>
+          </h1>
+        </div>
+
+        <div className="container hero__foot">
+          <div className="hero__intro">
             <p className="label hero__eyebrow">{dict.hero.eyebrow}</p>
-            <h1 className="hero__title">
-              {dict.hero.title} <span>{dict.hero.titleAccent}</span>
-            </h1>
             <p className="hero__lede">{dict.hero.lede}</p>
             <div className="hero__actions">
               <Link className="button" href={`/${locale}/projects`}>
@@ -68,6 +112,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
               </Link>
               <a className="arrow-link" href="#contact">
                 {dict.hero.secondaryCta}
+                <ArrowUpRight />
               </a>
             </div>
           </div>
@@ -85,146 +130,188 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
               ))}
             </dl>
           </aside>
-        </Reveal>
+        </div>
+
+        <div className="container hero__scroll">
+          <span className="mono">01</span>
+          <span>{t.scroll}</span>
+          <span className="hero__scroll-line" aria-hidden="true" />
+        </div>
       </section>
 
-      <section className="section" aria-labelledby="selected-title">
-        <Reveal className="container">
-          <div className="section__head">
-            <div>
-              <p className="label">{dict.selected.label}</p>
-              <h2 className="section__title" id="selected-title">
-                {dict.selected.title}
-              </h2>
+      <div className="ticker" aria-hidden="true">
+        <div className="ticker__track">
+          {[0, 1].map((copy) => (
+            <div className="ticker__group" key={copy}>
+              {t.ticker.map((item) => (
+                <span className="ticker__item" key={`${copy}-${item}`}>
+                  {item}
+                  <span className="ticker__sep">✦</span>
+                </span>
+              ))}
             </div>
-            <p className="section__lede">{dict.selected.lede}</p>
-          </div>
+          ))}
+        </div>
+      </div>
 
-          <div className="work-index">
-            {featured.map((project) => (
-              <Link
-                key={project.slug}
-                href={`/${locale}/projects#${project.slug}`}
-                className="work-row"
-              >
-                <span className="work-row__num mono">{project.index}</span>
-                <span>
-                  <span className="work-row__title">{project.title[locale]}</span>
-                  <span className="work-row__summary">{project.summary[locale]}</span>
-                </span>
-                <span className="work-row__meta">
-                  {categoryLabel(categories, project.category, locale)} · {project.year}
-                </span>
-                <span className="work-row__arrow" aria-hidden="true">
-                  <ArrowRight size={18} />
-                </span>
-              </Link>
-            ))}
+      <section className="section work-section" aria-labelledby="selected-title">
+        <div className="container section__head">
+          <div className="section__head-main">
+            <p className="label">{dict.selected.label}</p>
+            <h2 className="section__title" id="selected-title">
+              {dict.selected.title}
+            </h2>
           </div>
+          <p className="section__lede">{dict.selected.lede}</p>
+          <Link className="section__more" href={`/${locale}/projects`}>
+            {dict.selected.viewAll}
+            <ArrowUpRight />
+          </Link>
+        </div>
 
-          <div className="section__foot">
-            <p className="section__note">
-              {locale === "vi"
-                ? `Còn ${total - featured.length} dự án khác trong danh mục, gồm di động, AI, hạ tầng và dữ liệu.`
-                : `${total - featured.length} more projects in the index: mobile, AI, infrastructure and data.`}
-            </p>
-            <Link className="arrow-link" href={`/${locale}/projects`}>
-              {dict.selected.viewAll}
-              <ArrowRight />
-            </Link>
-          </div>
-        </Reveal>
+        <div className="container work-grid">
+          {featured.map((project, position) => {
+            const live = project.links.find((link) => link.kind === "live");
+            const repo = project.links.find((link) => link.kind === "repo");
+            return (
+              <Reveal key={project.slug} className={`work-card work-card--${position + 1}`} delay={position * 60}>
+                <Link
+                  href={`/${locale}/projects#${project.slug}`}
+                  className="work-card__media"
+                >
+                  <ProjectThumb project={project} locale={locale} className="work-card__image" eager={position === 0} />
+                  <span className="work-card__index mono">{project.index}</span>
+                  <span className="work-card__badge">
+                    {categoryLabel(categories, project.category, locale)} · {project.year}
+                  </span>
+                  <span className="work-card__open">
+                    {dict.selected.details}
+                    <ArrowUpRight size={14} />
+                  </span>
+                </Link>
+
+                <div className="work-card__body">
+                  <div className="work-card__title-row">
+                    <h3 className="work-card__title">
+                      <Link href={`/${locale}/projects#${project.slug}`}>{project.title[locale]}</Link>
+                    </h3>
+                    <span className="work-card__year mono">{project.year}</span>
+                  </div>
+                  <p className="work-card__summary">{project.summary[locale]}</p>
+                  <div className="work-card__foot">
+                    <ul className="work-card__stack">
+                      {project.stack.slice(0, 5).map((item) => (
+                        <li key={item}>{item}</li>
+                      ))}
+                    </ul>
+                    <div className="work-card__links">
+                      {live && (
+                        <a href={live.href} target="_blank" rel="noreferrer">
+                          {live.label[locale]}
+                          <ArrowUpRight size={13} />
+                        </a>
+                      )}
+                      {repo && (
+                        <a href={repo.href} target="_blank" rel="noreferrer">
+                          {repo.label[locale]}
+                          <ArrowUpRight size={13} />
+                        </a>
+                      )}
+                    </div>
+                  </div>
+                </div>
+              </Reveal>
+            );
+          })}
+        </div>
+
+        <div className="container section__foot">
+          <p className="section__note">
+            {locale === "vi"
+              ? "Bốn dự án trong danh mục, từ AI và nền tảng đến xử lý ảnh và thương mại điện tử."
+              : "Four projects in the index: AI, platforms, imaging and commerce."}
+          </p>
+          <Link className="arrow-link" href={`/${locale}/projects`}>
+            {dict.selected.viewAll}
+            <ArrowRight />
+          </Link>
+        </div>
       </section>
 
-      <section className="section" id="about" aria-labelledby="capabilities-title">
-        <Reveal className="container">
-          <div className="section__head">
-            <div>
-              <p className="label">{dict.capabilities.label}</p>
-              <h2 className="section__title" id="capabilities-title">
-                {dict.capabilities.title}
-              </h2>
-            </div>
+      <section className="section capabilities" id="about" aria-labelledby="capabilities-title">
+        <div className="container capabilities__head">
+          <div>
+            <p className="label">{dict.capabilities.label}</p>
+            <h2 className="capabilities__title" id="capabilities-title">
+              {dict.capabilities.title}
+            </h2>
           </div>
+          <p className="capabilities__lede">{t.capabilitiesLede}</p>
+        </div>
 
-          <div className="spec-list">
-            {dict.capabilities.rows.map((row) => (
-              <div className="spec-list__row" key={row.title}>
-                <h3 className="spec-list__title">{row.title}</h3>
-                <p className="spec-list__items">{row.items}</p>
+        <div className="container capabilities__grid">
+          {dict.capabilities.rows.map((row, index) => (
+            <div className="capability" key={row.title}>
+              <span className="capability__index mono">{String(index + 1).padStart(2, "0")}</span>
+              <h3 className="capability__title">{row.title}</h3>
+              <p className="capability__items">{row.items}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <section className="section approach" aria-labelledby="approach-title">
+        <div className="container approach__head">
+          <p className="label">{dict.approach.label}</p>
+          <p className="approach__index mono">/ 03</p>
+        </div>
+        <blockquote className="container approach__quote" id="approach-title">
+          {dict.approach.quote}
+        </blockquote>
+        <div className="container approach__body">
+          <p className="approach__text">{dict.approach.body}</p>
+          <div className="approach__principles">
+            {t.principles.map((item, index) => (
+              <div className="principle" key={item.title}>
+                <span className="principle__index mono">{String(index + 1).padStart(2, "0")}</span>
+                <h3 className="principle__title">{item.title}</h3>
+                <p className="principle__body">{item.body}</p>
               </div>
             ))}
           </div>
-        </Reveal>
+        </div>
       </section>
 
-      <section className="section" aria-labelledby="approach-title">
-        <Reveal className="container">
-          <div className="section__head">
-            <div>
-              <p className="label">{dict.approach.label}</p>
-              <h2 className="section__title" id="approach-title">
-                {locale === "vi" ? "Đo trước, rồi mới tin." : "Measure first, then trust."}
-              </h2>
-            </div>
-          </div>
-          <div className="approach">
-            <blockquote className="approach__quote">{dict.approach.quote}</blockquote>
-            <p className="approach__body">{dict.approach.body}</p>
-          </div>
-        </Reveal>
-      </section>
+      <section className="contact" id="contact" aria-labelledby="contact-title">
+        <div className="container contact__head">
+          <p className="label">{dict.contact.label}</p>
+          <h2 className="contact__title" id="contact-title">
+            <span>{t.contactTitleA}</span>
+            <span>{t.contactTitleB}</span>
+          </h2>
+        </div>
 
-      <section className="section contact" id="contact" aria-labelledby="contact-title">
-        <Reveal className="container contact__grid">
-          <div>
-            <p className="label">{dict.contact.label}</p>
-            <h2 className="contact__title" id="contact-title">
-              {dict.contact.title}
-            </h2>
+        <div className="container contact__grid">
+          <div className="contact__direct">
             <p className="contact__lede">{dict.contact.lede}</p>
-            <div className="contact__direct">
-              <p className="contact__direct-label">{dict.contact.direct}</p>
-              <a className="contact__email" href="mailto:trandtan2604@gmail.com">
-                trandtan2604@gmail.com
-              </a>
-              <a className="contact__email" href="tel:+84901024786">
-                0901 024 786
-              </a>
-              <a className="contact__email" href="https://github.com/dtan2605" target="_blank" rel="noreferrer">
-                github.com/dtan2605
-              </a>
-            </div>
+            <p className="contact__direct-label">{dict.contact.direct}</p>
+            <a className="contact__email" href="mailto:trandtan2604@gmail.com">
+              trandtan2604@gmail.com
+            </a>
+            <a className="contact__email" href="tel:+84901024786">
+              0901 024 786
+            </a>
+            <a
+              className="contact__email"
+              href="https://github.com/dtan2605"
+              target="_blank"
+              rel="noreferrer"
+            >
+              github.com/dtan2605
+            </a>
           </div>
           <ContactForm locale={locale} dict={dict} />
-        </Reveal>
-      </section>
-
-      <section className="section" aria-labelledby="work-plate-title">
-        <Reveal className="container">
-          <div className="section__head">
-            <div>
-              <p className="label">{locale === "vi" ? "Một dự án" : "One project"}</p>
-              <h2 className="section__title" id="work-plate-title">
-                {locale === "vi"
-                  ? "Mỗi dự án có một dấu hiệu riêng, vẽ bằng hình học."
-                  : "Every project gets its own mark, drawn from geometry."}
-              </h2>
-            </div>
-            <p className="section__lede">
-              {locale === "vi"
-                ? "Không dùng ảnh stock hay ảnh chụp màn hình giả. Các mảng hình dưới đây là hình tự vẽ, mỗi loại ứng với một nhóm công việc."
-                : "No stock photos and no fake screenshots. These plates are self-drawn, one per kind of work."}
-            </p>
-          </div>
-          <div className="plate-strip" aria-hidden="true">
-            {(["grid", "nodes", "bars", "rules", "arcs"] as const).map((kind, index) => (
-              <div className="plate-strip__item" key={kind}>
-                <ProjectPlate kind={kind} index={String(index + 1)} />
-              </div>
-            ))}
-          </div>
-        </Reveal>
+        </div>
       </section>
     </main>
   );

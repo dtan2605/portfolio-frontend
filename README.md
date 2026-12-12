@@ -19,6 +19,7 @@ Kiểm tra và chụp ảnh (cần Chrome cài sẵn; Playwright dùng `channel:
 npm run typecheck
 node scripts/qa.mjs        # 35 kiểm tra; khởi động lại API trước mỗi lượt vì giới hạn gửi thư nằm trong bộ nhớ
 node scripts/capture.mjs   # ghi ảnh vào assets/img
+npm run thumbs             # chụp lại thumbnail dự án từ các deployment Vercel
 ```
 
 ## Cấu trúc
@@ -26,11 +27,12 @@ node scripts/capture.mjs   # ghi ảnh vào assets/img
 | Đường dẫn | Nội dung |
 |---|---|
 | `app/[locale]/` | Hai trang: trang chủ và danh mục dự án; `vi` mặc định |
-| `components/` | Header, Footer, WorkExplorer (lọc/tìm), ProjectDialog, ContactForm, ProjectPlate |
+| `components/` | Header, Footer, WorkExplorer (lọc/tìm), ProjectDialog, ContactForm, ProjectThumb |
 | `lib/` | Từ điển song ngữ `i18n.ts`, đọc dữ liệu `projects.ts` |
 | `data/projects.json` | Nguồn dữ liệu duy nhất, dùng chung cho giao diện và API |
 | `server/` | Express API: `/api/projects`, `/api/catalogue`, `/api/contact`, `/api/health` |
-| `scripts/` | `qa.mjs` (kiểm thử chạy thật), `capture.mjs` (ảnh trình bày) |
+| `scripts/` | `qa.mjs` (kiểm thử chạy thật), `capture.mjs` (ảnh trình bày), `grab-thumbs.mjs` (thumbnail dự án từ Vercel) |
+| `public/thumbs/` | Ảnh thumbnail 16:10 của bốn dự án, chụp từ deployment Vercel |
 | `assets/img/` | `thumb.jpg` và ảnh trong `screens/` |
 
 ## Biến môi trường

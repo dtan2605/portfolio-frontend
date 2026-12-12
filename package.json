@@ -9,7 +9,8 @@
     "build": "next build",
     "start": "concurrently -n api,web -c magenta,cyan \"node server/index.mjs\" \"next start -p 3000\"",
     "typecheck": "tsc --noEmit",
-    "capture": "node scripts/capture.mjs"
+    "capture": "node scripts/capture.mjs",
+    "thumbs": "node scripts/grab-thumbs.mjs"
   },
   "dependencies": {
     "express": "^5.1.0",

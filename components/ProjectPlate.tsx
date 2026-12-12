@@ -6,9 +6,9 @@ type Props = {
   className?: string;
 };
 
-const INK = "#f4f1eb";
-const PINK = "#ff5c9a";
-const PINK_DEEP = "#ff8db7";
+const INK = "#101010";
+const PINK = "#f04400";
+const PINK_DEEP = "#b83400";
 
 function seeded(index: string, offset: number): number {
   const n = Number(index) * 37 + offset * 11;

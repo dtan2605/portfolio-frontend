@@ -30,24 +30,32 @@ export default async function ProjectsPage({ params }: { params: Promise<{ local
   return (
     <main id="main">
       <header className="page-head">
-        <div className="container">
+        <div className="container page-head__top">
           <p className="label">{dict.work.label}</p>
-          <h1 className="page-head__title">{dict.work.title}</h1>
-          <p className="page-head__lede">{dict.work.lede}</p>
-          <p className="page-head__notice">{dict.work.notice}</p>
+          <p className="mono page-head__count">
+            {String(projects.length).padStart(2, "0")} / 2026
+          </p>
+        </div>
+        <div className="container page-head__display">
+          <h1 className="page-head__title">
+            {locale === "vi" ? "DỰ ÁN" : "WORK"}
+            <span>.</span>
+          </h1>
+          <div className="page-head__aside">
+            <p className="page-head__lede">{dict.work.lede}</p>
+            <p className="page-head__notice">{dict.work.notice}</p>
+          </div>
         </div>
       </header>
 
-      <div className="container">
-        <WorkExplorer
-          locale={locale}
-          dict={dict}
-          initialProjects={projects}
-          categories={categories}
-        />
-      </div>
+      <WorkExplorer
+        locale={locale}
+        dict={dict}
+        initialProjects={projects}
+        categories={categories}
+      />
 
-      <div className="container" style={{ paddingBottom: 64 }}>
+      <div className="container page-note">
         <p className="section__note">{projectData.notice[locale]}</p>
       </div>
     </main>
