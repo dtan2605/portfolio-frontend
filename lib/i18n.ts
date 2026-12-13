@@ -23,16 +23,14 @@ export type Dictionary = {
     spec: { label: string; value: string }[];
   };
   selected: {
-    label: string;
     title: string;
     lede: string;
     viewAll: string;
     details: string;
   };
-  capabilities: { label: string; title: string; rows: { title: string; items: string }[] };
-  approach: { label: string; quote: string; body: string };
+  capabilities: { title: string; rows: { title: string; items: string }[] };
+  approach: { quote: string; body: string };
   contact: {
-    label: string;
     title: string;
     lede: string;
     name: string;
@@ -51,7 +49,6 @@ export type Dictionary = {
     company: string;
   };
   work: {
-    label: string;
     title: string;
     lede: string;
     filterLabel: string;
@@ -118,7 +115,6 @@ export const dictionaries: Record<Locale, Dictionary> = {
       ],
     },
     selected: {
-      label: "Dự án chọn lọc",
       title: "Bốn dự án, một cách làm.",
       lede:
         "Cùng một quy trình cho cả bốn dự án: hiểu bài toán → chốt API và dữ liệu → chia lát chạy được → đo bằng con số → bàn giao kèm tài liệu.",
@@ -126,7 +122,6 @@ export const dictionaries: Record<Locale, Dictionary> = {
       details: "Chi tiết",
     },
     capabilities: {
-      label: "Năng lực",
       title: "Tôi giải quyết gì",
       rows: [
         { title: "Backend & API", items: "Thiết kế REST API, xác thực và phân quyền, job queue, tích hợp dịch vụ và AI (LLM, ONNX). C# · ASP.NET Core · Python · FastAPI · Node.js" },
@@ -136,13 +131,11 @@ export const dictionaries: Record<Locale, Dictionary> = {
       ],
     },
     approach: {
-      label: "Cách làm",
       quote: "Tôi làm tốt nhất khi bài toán chưa rõ và hệ thống đang lỗi.",
       body:
         "Tôi bắt đầu bằng việc viết lại yêu cầu thành ba thứ: người dùng cần làm gì, dữ liệu vào ra trông thế nào và lỗi nào phải xử lý. Từ đó tôi chốt hợp đồng API và mô hình dữ liệu trước khi dựng giao diện, chia việc thành từng lát chạy được và gắn mỗi lát với một con số. Ví dụ: preview EDP lệch không quá một mức 8-bit, pipeline FJob phải retry được khi nguồn lỗi, hay plugin CRM rút thời gian soạn hợp đồng từ 1–2 giờ xuống khoảng 30 phút. Xong một lát, tôi deploy, đọc log và ghi lại những gì người sau cần biết.",
     },
     contact: {
-      label: "Liên hệ",
       title: "Có vị trí phù hợp? Gửi một dòng.",
       lede:
         "Tôi đọc mọi tin nhắn trong ngày làm việc. Nếu phù hợp, tôi trả lời kèm một vài câu hỏi cụ thể về vai trò và sản phẩm.",
@@ -162,7 +155,6 @@ export const dictionaries: Record<Locale, Dictionary> = {
       company: "Công ty",
     },
     work: {
-      label: "Danh mục",
       title: "Bốn dự án, sắp theo thứ tự tôi muốn kể.",
       lede:
         "Lọc theo loại công việc hoặc tìm theo tên và công nghệ. Mỗi dự án ghi bài toán, vai trò của tôi, công nghệ, kết quả đo được và bài học sau khi ship.",
@@ -230,7 +222,6 @@ export const dictionaries: Record<Locale, Dictionary> = {
       ],
     },
     selected: {
-      label: "Selected work",
       title: "Four projects, one way of working.",
       lede:
         "The same process on all four projects: understand the problem → fix the API and data → ship running slices → measure with numbers → hand over with documentation.",
@@ -238,7 +229,6 @@ export const dictionaries: Record<Locale, Dictionary> = {
       details: "Details",
     },
     capabilities: {
-      label: "Capabilities",
       title: "What I solve",
       rows: [
         { title: "Backend & APIs", items: "REST API design, authentication and roles, job queues, service and AI integration (LLM, ONNX). C# · ASP.NET Core · Python · FastAPI · Node.js" },
@@ -248,13 +238,11 @@ export const dictionaries: Record<Locale, Dictionary> = {
       ],
     },
     approach: {
-      label: "How I work",
       quote: "I do my best work when the problem is vague and the system is failing.",
       body:
         "I start by rewriting the requirement into three things: what the user needs to do, what the data looks like going in and out, and which failures must be handled. Then I fix the API contract and data model before building the interface, split the work into running slices, and tie each slice to a number. For example: EDP previews stay within one 8-bit level, the FJob pipeline must retry when a source fails, and a CRM plugin cut contract drafting from 1–2 hours to about 30 minutes. After each slice I deploy it, read the logs and write down what the next person needs to know.",
     },
     contact: {
-      label: "Contact",
       title: "Hiring for a role that fits? Send one line.",
       lede:
         "I read every message during the working day. If there is a fit, I reply with a few specific questions about the role and product.",
@@ -274,7 +262,6 @@ export const dictionaries: Record<Locale, Dictionary> = {
       company: "Company",
     },
     work: {
-      label: "Index",
       title: "Four projects, in the order I like to tell them.",
       lede:
         "Filter by the kind of work or search by name and technology. Every project lists the problem, my role, the stack, the measured result and the lesson from shipping it.",
