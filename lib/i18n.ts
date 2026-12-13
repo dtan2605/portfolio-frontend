@@ -121,25 +121,26 @@ export const dictionaries: Record<Locale, Dictionary> = {
     selected: {
       label: "Dự án chọn lọc",
       title: "Bốn dự án, một cách làm.",
-      lede: "Mỗi dự án ghi rõ tôi làm gì, đo bằng con số nào và phần nào là bài học.",
+      lede:
+        "Một cách làm nghĩa là cùng một quy trình cho cả bốn dự án: hiểu bài toán → chốt API và dữ liệu → chia lát chạy được → đo bằng con số → bàn giao kèm tài liệu. Khác nhau ở quy mô, không khác ở tiêu chuẩn.",
       viewAll: "Xem tất cả dự án",
       details: "Chi tiết",
     },
     capabilities: {
       label: "Năng lực",
-      title: "Việc tôi nhận làm",
+      title: "Tôi giải quyết gì",
       rows: [
-        { title: "Ngôn ngữ", items: "C# · Rust · Python · TypeScript · JavaScript · HTML · CSS" },
-        { title: "Framework", items: "ASP.NET Core · Django · FastAPI · Node.js · React · Axum" },
-        { title: "Dữ liệu", items: "SQL Server · PostgreSQL · MySQL · MongoDB · Redis" },
-        { title: "Công cụ", items: "Visual Studio Code · Docker · Git · Postman · Claude Code · OpenCode CLI" },
+        { title: "Backend & API", items: "Thiết kế REST API, xác thực và phân quyền, job queue, tích hợp dịch vụ và AI (LLM, ONNX). C# · ASP.NET Core · Python · FastAPI · Node.js" },
+        { title: "Giao diện & luồng dùng", items: "React/TypeScript, form và validation, trạng thái lỗi, khả năng truy cập. Biến yêu cầu mơ hồ thành luồng cụ thể." },
+        { title: "Dữ liệu & hiệu năng", items: "SQL Server · PostgreSQL · MySQL · MongoDB · Redis. Thiết kế schema, full-text search, cache, phân trang, migration." },
+        { title: "Triển khai & vận hành", items: "Docker Compose, health check, log, kiểm thử unit/E2E, xử lý sự cố production và khôi phục dữ liệu. Git · Postman · Claude Code · OpenCode CLI." },
       ],
     },
     approach: {
       label: "Cách làm",
-      quote: "Phần khó nhất của một sản phẩm không phải lúc nó chạy đúng, mà là lúc nó sai.",
+      quote: "Tôi làm tốt nhất khi bài toán chưa rõ và hệ thống đang lỗi.",
       body:
-        "Tôi dành thời gian đầu để viết rõ trạng thái lỗi, dữ liệu vào ra và cách đo. Khi làm, tôi chia việc thành các lát nhỏ chạy được, kiểm tra bằng số đo thay vì cảm giác, và để lại tài liệu đủ để người sau tiếp tục mà không phải hỏi tôi.",
+        "Tôi bắt đầu bằng việc viết lại yêu cầu thành ba thứ: người dùng cần làm gì, dữ liệu vào ra trông thế nào và lỗi nào phải xử lý. Từ đó tôi chốt hợp đồng API và mô hình dữ liệu trước khi dựng giao diện, chia việc thành từng lát chạy được và gắn mỗi lát với một con số. Ví dụ: preview EDP lệch không quá một mức 8-bit, pipeline FJob phải retry được khi nguồn lỗi, hay plugin CRM rút thời gian soạn hợp đồng từ 1–2 giờ xuống khoảng 30 phút. Xong một lát, tôi deploy, đọc log và ghi lại những gì người sau cần biết.",
     },
     contact: {
       label: "Liên hệ",
@@ -165,7 +166,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
       label: "Danh mục",
       title: "Bốn dự án, sắp theo thứ tự tôi muốn kể.",
       lede:
-        "Lọc theo loại công việc hoặc tìm theo tên và công nghệ. Mỗi dự án ghi vai trò của tôi, thời gian, công nghệ và kết quả đo được.",
+        "Lọc theo loại công việc hoặc tìm theo tên và công nghệ. Mỗi dự án ghi bài toán, vai trò của tôi, công nghệ, kết quả đo được và bài học sau khi ship.",
       filterLabel: "Lọc theo loại",
       all: "Tất cả",
       search: "Tìm dự án",
@@ -234,25 +235,26 @@ export const dictionaries: Record<Locale, Dictionary> = {
     selected: {
       label: "Selected work",
       title: "Four projects, one way of working.",
-      lede: "Each project states what I did, the number used to judge it, and what I learned.",
+      lede:
+        "One way of working means the same process on all four projects: understand the problem → fix the API and data → ship running slices → measure with numbers → hand over with documentation. The scale changes; the bar does not.",
       viewAll: "View all projects",
       details: "Details",
     },
     capabilities: {
       label: "Capabilities",
-      title: "What I take on",
+      title: "What I solve",
       rows: [
-        { title: "Languages", items: "C# · Rust · Python · TypeScript · JavaScript · HTML · CSS" },
-        { title: "Frameworks", items: "ASP.NET Core · Django · FastAPI · Node.js · React · Axum" },
-        { title: "Data", items: "SQL Server · PostgreSQL · MySQL · MongoDB · Redis" },
-        { title: "Tools", items: "Visual Studio Code · Docker · Git · Postman · Claude Code · OpenCode CLI" },
+        { title: "Backend & APIs", items: "REST API design, authentication and roles, job queues, service and AI integration (LLM, ONNX). C# · ASP.NET Core · Python · FastAPI · Node.js" },
+        { title: "Interface & flows", items: "React/TypeScript, forms and validation, error states, accessibility. Turns vague requirements into a concrete flow." },
+        { title: "Data & performance", items: "SQL Server · PostgreSQL · MySQL · MongoDB · Redis. Schema design, full-text search, caching, pagination, migrations." },
+        { title: "Deploy & operate", items: "Docker Compose, health checks, logs, unit/E2E tests, production incident fixes and data recovery. Git · Postman · Claude Code · OpenCode CLI." },
       ],
     },
     approach: {
       label: "How I work",
-      quote: "The hard part of a product is not when it works. It is when it fails.",
+      quote: "I do my best work when the problem is vague and the system is failing.",
       body:
-        "I spend the first part of a project writing down error states, data contracts and how success will be measured. Then I ship in small working slices, check with measurements rather than intuition, and leave enough documentation for the next person to continue without asking me.",
+        "I start by rewriting the requirement into three things: what the user needs to do, what the data looks like going in and out, and which failures must be handled. Then I fix the API contract and data model before building the interface, split the work into running slices, and tie each slice to a number. For example: EDP previews stay within one 8-bit level, the FJob pipeline must retry when a source fails, and a CRM plugin cut contract drafting from 1–2 hours to about 30 minutes. After each slice I deploy it, read the logs and write down what the next person needs to know.",
     },
     contact: {
       label: "Contact",
@@ -278,7 +280,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
       label: "Index",
       title: "Four projects, in the order I like to tell them.",
       lede:
-        "Filter by the kind of work or search by name and technology. Every project lists my role, timeline, stack and measured outcomes.",
+        "Filter by the kind of work or search by name and technology. Every project lists the problem, my role, the stack, the measured result and the lesson from shipping it.",
       filterLabel: "Filter by type",
       all: "All",
       search: "Search projects",

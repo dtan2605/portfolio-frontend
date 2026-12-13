@@ -48,19 +48,19 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
     ],
     capabilitiesLede:
       locale === "vi"
-        ? "Tôi làm việc xuyên suốt từ API, cơ sở dữ liệu đến giao diện và hạ tầng triển khai — đủ gần để hiểu sản phẩm, đủ sâu để giữ nó chạy ổn."
-        : "I work across the API, the database, the interface and the deployment layer — close enough to understand the product, deep enough to keep it running.",
+        ? "Từ một yêu cầu còn mơ hồ đến bản chạy được: chốt API và dữ liệu, dựng giao diện, xử lý lỗi, đóng gói Docker và theo dõi sau khi deploy."
+        : "From a vague requirement to something running: fix the API and data, build the interface, handle failure, package it with Docker and watch it after deploy.",
     principles:
       locale === "vi"
         ? [
-            { title: "Đo trước", body: "Viết rõ trạng thái lỗi và cách đo thành công trước khi viết dòng đầu tiên." },
-            { title: "Ship từng lát", body: "Chia việc thành những phần chạy được, kiểm tra bằng số đo thay vì cảm giác." },
-            { title: "Để lại dấu vết", body: "Tài liệu đủ để người sau tiếp tục mà không phải hỏi lại." },
+            { title: "Chốt hợp đồng trước", body: "Viết rõ API, dữ liệu vào ra và các trạng thái lỗi trước khi code. Sửa ở bước này rẻ hơn sửa trong production." },
+            { title: "Chia lát chạy được", body: "Mỗi lát là một luồng end-to-end có thể demo, không phải nhiều màn hình dở dang. Tiến độ nhìn thấy bằng sản phẩm chạy được." },
+            { title: "Đo rồi bàn giao", body: "Mỗi kết quả gắn với một con số — độ lệch preview, thời gian xử lý, số test — kèm tài liệu để người sau tự chạy và kiểm tra." },
           ]
         : [
-            { title: "Measure first", body: "Write down error states and how success will be measured before the first line ships." },
-            { title: "Ship in slices", body: "Break work into running pieces and check with measurements rather than intuition." },
-            { title: "Leave a trail", body: "Document enough for the next person to continue without asking me." },
+            { title: "Fix the contract first", body: "Write down the API, the data in and out, and the error states before coding. Changing them here is cheaper than changing them in production." },
+            { title: "Ship running slices", body: "Each slice is an end-to-end flow you can demo, not a pile of half-finished screens. Progress is visible as working product." },
+            { title: "Measure, then hand over", body: "Every result carries a number — preview deviation, processing time, test count — plus documentation so the next person can run and check it." },
           ],
     contactTitleA: locale === "vi" ? "CÙNG NHAU" : "LET'S BUILD",
     contactTitleB: locale === "vi" ? "XÂY DỰNG." : "SOMETHING.",
