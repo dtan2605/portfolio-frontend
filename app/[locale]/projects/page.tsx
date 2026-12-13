@@ -31,7 +31,6 @@ export default async function ProjectsPage({ params }: { params: Promise<{ local
     <main id="main">
       <header className="page-head">
         <div className="container page-head__top">
-          <p className="label">{dict.work.label}</p>
           <p className="mono page-head__count">
             {String(projects.length).padStart(2, "0")} / 2026
           </p>

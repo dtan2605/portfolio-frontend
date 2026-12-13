@@ -157,7 +157,6 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
       <section className="section work-section" aria-labelledby="selected-title">
         <div className="container section__head">
           <div className="section__head-main">
-            <p className="label">{dict.selected.label}</p>
             <h2 className="section__title" id="selected-title">
               {dict.selected.title}
             </h2>
@@ -236,7 +235,6 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
       <section className="section capabilities" id="about" aria-labelledby="capabilities-title">
         <div className="container capabilities__head">
           <div>
-            <p className="label">{dict.capabilities.label}</p>
             <h2 className="capabilities__title" id="capabilities-title">
               {dict.capabilities.title}
             </h2>
@@ -257,7 +255,6 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
 
       <section className="section approach" aria-labelledby="approach-title">
         <div className="container approach__head">
-          <p className="label">{dict.approach.label}</p>
           <p className="approach__index mono">/ 03</p>
         </div>
         <blockquote className="container approach__quote" id="approach-title">
@@ -279,7 +276,6 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
 
       <section className="contact" id="contact" aria-labelledby="contact-title">
         <div className="container contact__head">
-          <p className="label">{dict.contact.label}</p>
           <h2 className="contact__title" id="contact-title">
             <span>{t.contactTitleA}</span>
             <span>{t.contactTitleB}</span>

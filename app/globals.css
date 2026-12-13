@@ -696,7 +696,6 @@ button {
 
 .section__title {
   max-width: 18ch;
-  margin-top: var(--space-4);
   font-family: var(--font-display);
   font-size: clamp(2.1rem, 4.4vw, 4.4rem);
   font-weight: 600;
@@ -984,7 +983,6 @@ button {
 }
 
 .capabilities__title {
-  margin-top: var(--space-3);
   font-family: var(--font-display);
   font-size: clamp(2.4rem, 5.6vw, 5.6rem);
   font-weight: 600;
@@ -1093,6 +1091,7 @@ button {
 }
 
 .approach__index {
+  margin-left: auto;
   font-size: 0.62rem;
   color: var(--ink-3);
 }
@@ -1471,7 +1470,7 @@ button {
 
 .page-head__top {
   display: flex;
-  justify-content: space-between;
+  justify-content: flex-end;
   align-items: center;
   gap: var(--space-4);
 }
