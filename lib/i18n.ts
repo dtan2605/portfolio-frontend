@@ -65,7 +65,6 @@ export type Dictionary = {
     loading: string;
     error: string;
     retry: string;
-    notice: string;
     open: string;
     year: string;
     category: string;
@@ -80,7 +79,7 @@ export type Dictionary = {
     placeholder: string;
     label: string;
   };
-  footer: { note: string; source: string; top: string };
+  footer: { source: string; top: string };
 };
 
 export const dictionaries: Record<Locale, Dictionary> = {
@@ -122,7 +121,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
       label: "Dự án chọn lọc",
       title: "Bốn dự án, một cách làm.",
       lede:
-        "Một cách làm nghĩa là cùng một quy trình cho cả bốn dự án: hiểu bài toán → chốt API và dữ liệu → chia lát chạy được → đo bằng con số → bàn giao kèm tài liệu. Khác nhau ở quy mô, không khác ở tiêu chuẩn.",
+        "Cùng một quy trình cho cả bốn dự án: hiểu bài toán → chốt API và dữ liệu → chia lát chạy được → đo bằng con số → bàn giao kèm tài liệu.",
       viewAll: "Xem tất cả dự án",
       details: "Chi tiết",
     },
@@ -178,7 +177,6 @@ export const dictionaries: Record<Locale, Dictionary> = {
       loading: "Đang tải danh mục…",
       error: "Không tải được danh mục từ máy chủ.",
       retry: "Thử lại",
-      notice: "Bốn dự án dưới đây lấy từ workspace thật; số liệu và liên kết công khai đang được bổ sung.",
       open: "Mở chi tiết",
       year: "Năm",
       category: "Loại",
@@ -193,8 +191,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
       placeholder: "Liên kết mẫu",
       label: "Chi tiết dự án",
     },
-      footer: {
-      note: "Portfolio được cập nhật từ CV mới nhất; số liệu hoặc liên kết chưa công khai được đánh dấu rõ.",
+    footer: {
       source: "Next.js · Node.js · dữ liệu JSON",
       top: "Lên đầu trang",
     },
@@ -236,7 +233,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
       label: "Selected work",
       title: "Four projects, one way of working.",
       lede:
-        "One way of working means the same process on all four projects: understand the problem → fix the API and data → ship running slices → measure with numbers → hand over with documentation. The scale changes; the bar does not.",
+        "The same process on all four projects: understand the problem → fix the API and data → ship running slices → measure with numbers → hand over with documentation.",
       viewAll: "View all projects",
       details: "Details",
     },
@@ -292,7 +289,6 @@ export const dictionaries: Record<Locale, Dictionary> = {
       loading: "Loading the index…",
       error: "Could not load the index from the server.",
       retry: "Retry",
-      notice: "These four projects come from real workspaces; public metrics and links are still being added.",
       open: "Open details",
       year: "Year",
       category: "Type",
@@ -308,7 +304,6 @@ export const dictionaries: Record<Locale, Dictionary> = {
       label: "Project details",
     },
     footer: {
-      note: "Updated from the latest CV; unavailable public metrics or links are clearly marked.",
       source: "Next.js · Node.js · JSON data",
       top: "Back to top",
     },

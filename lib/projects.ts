@@ -30,7 +30,6 @@ export type Category = { id: string; label: LocalizedText };
 
 export type ProjectData = {
   updated: string;
-  notice: LocalizedText;
   categories: Category[];
   projects: Project[];
 };

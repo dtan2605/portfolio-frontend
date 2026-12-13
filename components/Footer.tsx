@@ -11,7 +11,6 @@ export function Footer({ locale, dict }: Props) {
   return (
     <footer className="site-footer">
       <div className="container site-footer__top">
-        <p className="site-footer__note">{dict.footer.note}</p>
         <div className="site-footer__links">
           <a href="mailto:trandtan2604@gmail.com">Email</a>
           <a href="https://github.com/dtan2605" target="_blank" rel="noreferrer">

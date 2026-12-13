@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { WorkExplorer } from "@/components/WorkExplorer";
 import { dictionaries, isLocale, type Locale } from "@/lib/i18n";
-import { getCategories, getProjects, projectData } from "@/lib/projects";
+import { getCategories, getProjects } from "@/lib/projects";
 
 export async function generateMetadata({
   params,
@@ -43,7 +43,6 @@ export default async function ProjectsPage({ params }: { params: Promise<{ local
           </h1>
           <div className="page-head__aside">
             <p className="page-head__lede">{dict.work.lede}</p>
-            <p className="page-head__notice">{dict.work.notice}</p>
           </div>
         </div>
       </header>
@@ -54,10 +53,6 @@ export default async function ProjectsPage({ params }: { params: Promise<{ local
         initialProjects={projects}
         categories={categories}
       />
-
-      <div className="container page-note">
-        <p className="section__note">{projectData.notice[locale]}</p>
-      </div>
     </main>
   );
 }

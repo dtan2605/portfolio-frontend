@@ -1,9 +1,5 @@
 {
   "updated": "2026-12-12",
-  "notice": {
-    "vi": "Bốn dự án dưới đây lấy từ các workspace thực tế. Liên kết Vercel và GitHub đã được gắn trực tiếp vào từng dự án.",
-    "en": "These four projects come from real project workspaces. Vercel and GitHub links are wired directly into each project."
-  },
   "categories": [
     { "id": "ai", "label": { "vi": "AI / ML", "en": "AI / ML" } },
     { "id": "platform", "label": { "vi": "Nền tảng", "en": "Platforms" } },

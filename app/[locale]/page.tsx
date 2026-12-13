@@ -226,11 +226,6 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
         </div>
 
         <div className="container section__foot">
-          <p className="section__note">
-            {locale === "vi"
-              ? "Bốn dự án trong danh mục, từ AI và nền tảng đến xử lý ảnh và thương mại điện tử."
-              : "Four projects in the index: AI, platforms, imaging and commerce."}
-          </p>
           <Link className="arrow-link" href={`/${locale}/projects`}>
             {dict.selected.viewAll}
             <ArrowRight />
