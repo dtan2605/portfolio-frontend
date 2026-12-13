@@ -477,15 +477,16 @@ button {
 .hero__title {
   width: 100%;
   font-family: var(--font-display);
-  font-size: clamp(3rem, 15.2vw, 15.5rem);
+  font-size: clamp(2.9rem, 14.4vw, 14.5rem);
   font-weight: 700;
-  line-height: 0.8;
-  letter-spacing: -0.065em;
+  line-height: 0.9;
+  letter-spacing: -0.045em;
   text-transform: uppercase;
 }
 
 .hero__title > span {
   display: block;
+  padding-block: 0.02em;
 }
 
 .hero__title-accent {
@@ -1190,15 +1191,17 @@ button {
 
 .contact__title {
   font-family: var(--font-display);
-  font-size: clamp(3rem, 10vw, 10rem);
+  font-size: clamp(2.7rem, 9.4vw, 9.5rem);
   font-weight: 700;
-  line-height: 0.8;
-  letter-spacing: -0.06em;
+  line-height: 1;
+  letter-spacing: -0.035em;
   text-transform: uppercase;
+  text-wrap: balance;
 }
 
 .contact__title > span {
   display: block;
+  padding-block: 0.03em;
 }
 
 .contact__grid {
@@ -1371,7 +1374,8 @@ button {
   }
 
   .contact__title {
-    font-size: min(11.5vw, 54px);
+    font-size: min(12.2vw, 62px);
+    line-height: 1.04;
   }
 }
 

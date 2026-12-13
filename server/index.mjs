@@ -3,14 +3,24 @@ import { appendFile, mkdir, readFile } from "node:fs/promises";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import express from "express";
+import nodemailer from "nodemailer";
 
 const here = dirname(fileURLToPath(import.meta.url));
 const dataDir = join(here, "data");
 const messagesFile = join(dataDir, "messages.jsonl");
 const projectsFile = join(here, "..", "data", "projects.json");
 
+try {
+  // Load server-side secrets from web/.env when present (Node >= 20.12).
+  process.loadEnvFile(join(here, "..", ".env"));
+} catch {
+  // No .env file: rely on real environment variables.
+}
+
 const PORT = Number(process.env.PORT ?? 4100);
 const HOST = process.env.HOST ?? "127.0.0.1";
+const CONTACT_TO = process.env.CONTACT_TO ?? "trandtan2604@gmail.com";
+const CONTACT_FROM = process.env.CONTACT_FROM ?? process.env.SMTP_USER ?? CONTACT_TO;
 
 const app = express();
 app.disable("x-powered-by");
@@ -92,7 +102,7 @@ app.get("/api/catalogue", async (_req, res) => {
 });
 
 /* --------------------------------------------------------------------------
-   Contact form (demo: messages are appended to a local JSONL file)
+   Contact form: validated server-side, emailed, then archived to JSONL
    -------------------------------------------------------------------------- */
 
 const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
@@ -110,6 +120,108 @@ function throttled(ip) {
 
 function text(value, max) {
   return typeof value === "string" ? value.trim().slice(0, max) : "";
+}
+
+function escapeHtml(value) {
+  return value
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;");
+}
+
+const smtpConfig = {
+  host: process.env.SMTP_HOST,
+  port: Number(process.env.SMTP_PORT ?? 587),
+  secure: process.env.SMTP_SECURE === "true" || Number(process.env.SMTP_PORT) === 465,
+  user: process.env.SMTP_USER,
+  pass: process.env.SMTP_PASS,
+};
+
+const hasSmtp = Boolean(smtpConfig.host && smtpConfig.user && smtpConfig.pass);
+const hasResend = Boolean(process.env.RESEND_API_KEY);
+
+let transporter = null;
+
+function getTransporter() {
+  if (!hasSmtp) return null;
+  if (!transporter) {
+    transporter = nodemailer.createTransport({
+      host: smtpConfig.host,
+      port: smtpConfig.port,
+      secure: smtpConfig.secure,
+      auth: { user: smtpConfig.user, pass: smtpConfig.pass },
+    });
+  }
+  return transporter;
+}
+
+function composeMessage(entry) {
+  const subject = `Portfolio contact — ${entry.name}${entry.company ? ` (${entry.company})` : ""}`;
+  const lines = [
+    `Name:    ${entry.name}`,
+    `Email:   ${entry.email}`,
+    `Company: ${entry.company || "—"}`,
+    `Locale:  ${entry.locale}`,
+    `Sent:    ${entry.receivedAt}`,
+    "",
+    entry.message,
+  ];
+  const html = `
+    <div style="font-family:ui-sans-serif,system-ui,sans-serif;font-size:15px;line-height:1.6;color:#101010">
+      <p style="margin:0 0 16px"><strong>New message from the portfolio contact form</strong></p>
+      <table style="border-collapse:collapse;margin:0 0 20px">
+        <tr><td style="padding:2px 16px 2px 0;color:#555">Name</td><td>${escapeHtml(entry.name)}</td></tr>
+        <tr><td style="padding:2px 16px 2px 0;color:#555">Email</td><td>${escapeHtml(entry.email)}</td></tr>
+        <tr><td style="padding:2px 16px 2px 0;color:#555">Company</td><td>${escapeHtml(entry.company || "—")}</td></tr>
+        <tr><td style="padding:2px 16px 2px 0;color:#555">Locale</td><td>${entry.locale}</td></tr>
+        <tr><td style="padding:2px 16px 2px 0;color:#555">Sent</td><td>${entry.receivedAt}</td></tr>
+      </table>
+      <div style="white-space:pre-wrap;border-left:3px solid #f04400;padding-left:14px">${escapeHtml(entry.message)}</div>
+    </div>`;
+  return { subject, text: lines.join("\n"), html };
+}
+
+async function sendContactEmail(entry) {
+  const { subject, text: body, html } = composeMessage(entry);
+
+  if (hasResend) {
+    const response = await fetch("https://api.resend.com/emails", {
+      method: "POST",
+      headers: {
+        authorization: `Bearer ${process.env.RESEND_API_KEY}`,
+        "content-type": "application/json",
+      },
+      body: JSON.stringify({
+        from: process.env.CONTACT_FROM ?? "Portfolio <onboarding@resend.dev>",
+        to: [CONTACT_TO],
+        reply_to: entry.email,
+        subject,
+        text: body,
+        html,
+      }),
+    });
+    if (!response.ok) {
+      const detail = await response.text().catch(() => "");
+      throw new Error(`resend ${response.status}: ${detail.slice(0, 300)}`);
+    }
+    return "resend";
+  }
+
+  const mailer = getTransporter();
+  if (!mailer) {
+    throw new Error("no email provider configured (set SMTP_HOST/SMTP_USER/SMTP_PASS or RESEND_API_KEY)");
+  }
+
+  await mailer.sendMail({
+    from: CONTACT_FROM,
+    to: CONTACT_TO,
+    replyTo: entry.email,
+    subject,
+    text: body,
+    html,
+  });
+  return "smtp";
 }
 
 app.post("/api/contact", async (req, res) => {
@@ -137,7 +249,7 @@ app.post("/api/contact", async (req, res) => {
   }
 
   if (honeypot) {
-    // Pretend success for bots without writing anything.
+    // Pretend success for bots without sending anything.
     res.status(201).json({ ok: true, id: "ignored" });
     return;
   }
@@ -153,14 +265,24 @@ app.post("/api/contact", async (req, res) => {
     userAgent: text(req.get("user-agent"), 400),
   };
 
+  let transport;
+  try {
+    transport = await sendContactEmail(entry);
+  } catch (cause) {
+    console.error("[api] contact email failed:", cause.message);
+    res.status(502).json({ error: "EMAIL_NOT_SENT" });
+    return;
+  }
+
   try {
     await mkdir(dataDir, { recursive: true });
-    await appendFile(messagesFile, `${JSON.stringify(entry)}\n`, "utf8");
-    res.status(201).json({ ok: true, id: entry.id });
+    await appendFile(messagesFile, `${JSON.stringify({ ...entry, transport })}\n`, "utf8");
   } catch (cause) {
-    console.error("[api] contact write failed:", cause.message);
-    res.status(500).json({ error: "MESSAGE_NOT_SAVED" });
+    // The email is already delivered; the local archive is best-effort.
+    console.warn("[api] contact archive failed:", cause.message);
   }
+
+  res.status(201).json({ ok: true, id: entry.id, transport });
 });
 
 /* --------------------------------------------------------------------------
@@ -170,7 +292,12 @@ app.post("/api/contact", async (req, res) => {
 app.get("/api/health", async (_req, res) => {
   try {
     const data = await loadCatalogue();
-    res.json({ ok: true, projects: data.projects.length, updated: data.updated });
+    res.json({
+      ok: true,
+      projects: data.projects.length,
+      updated: data.updated,
+      email: hasResend ? "resend" : hasSmtp ? "smtp" : "unconfigured",
+    });
   } catch {
     res.status(500).json({ ok: false });
   }

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "notice": {
     "vi": "Bốn dự án dưới đây lấy từ các workspace thực tế. Liên kết Vercel và GitHub đã được gắn trực tiếp vào từng dự án.",
     "en": "These four projects come from real project workspaces. Vercel and GitHub links are wired directly into each project."
@@ -19,15 +19,15 @@
       "plate": "nodes",
       "thumb": "/thumbs/voc.jpg",
       "title": { "vi": "VOC — nền tảng học tiếng Anh có AI", "en": "VOC — AI-assisted English learning" },
-      "summary": { "vi": "Nền tảng học tiếng Anh bao phủ từ vựng, viết, phát âm, dịch và các dịch vụ AI hỗ trợ người học.", "en": "An English-learning platform spanning vocabulary, writing, pronunciation, translation and AI-assisted learning services." },
-      "description": { "vi": "Dự án tổ chức frontend, backend, AI services, dữ liệu và hạ tầng thành các phần có ranh giới rõ ràng. Nội dung kỹ thuật và số liệu công khai đang được bổ sung.", "en": "The project separates frontend, backend, AI services, data and infrastructure into clear boundaries. Public technical details and metrics are being added." },
-      "role": { "vi": "Phát triển hệ thống và tích hợp AI", "en": "Systems development and AI integration" },
+      "summary": { "vi": "Nền tảng học tiếng Anh phát triển độc lập: từ vựng, ngữ pháp trên 1 triệu câu hỏi, luyện nói với AI và dịch vụ bổ sung nội dung.", "en": "A solo-built English-learning platform: vocabulary, grammar practice on a 1M+ question set, an AI speaking partner and content enrichment." },
+      "description": { "vi": "Frontend React/TypeScript, backend ASP.NET Core và FastAPI, dữ liệu SQL Server và các AI service local dự phòng. Hệ thống có xác thực JWT, quản lý từ vựng, luyện ngữ pháp, WebSocket streaming và AI Speaking Partner tích hợp speech-to-text, LLM và text-to-speech.", "en": "React/TypeScript frontend, ASP.NET Core and FastAPI backends, SQL Server data and local AI fallbacks. The platform includes JWT authentication, vocabulary management, grammar practice, WebSocket streaming and an AI Speaking Partner combining speech-to-text, LLM and text-to-speech." },
+      "role": { "vi": "Thiết kế và phát triển độc lập toàn hệ thống", "en": "Solo design and development across the stack" },
       "timeline": { "vi": "Tháng 04–06/2026", "en": "Apr–Jun 2026" },
-      "stack": ["C#", "Python", "ASP.NET Core", "FastAPI", "React", "SQL Server", "Docker", "Redis"],
+      "stack": ["C#", "Python", "ASP.NET Core", "FastAPI", "React", "TypeScript", "SQL Server", "Docker", "Redis"],
       "outcomes": [
-        { "vi": "Xây dựng nền tảng học tiếng Anh với xác thực JWT, quản lý từ vựng, luyện tập ngữ pháp và nội dung AI.", "en": "Built an English-learning platform with JWT authentication, vocabulary management, grammar practice and AI-powered content." },
-        { "vi": "Tích hợp ASP.NET Core và FastAPI qua RESTful Web API, WebSocket streaming và Docker Compose.", "en": "Integrated ASP.NET Core and FastAPI through RESTful Web APIs, WebSocket streaming and Docker Compose." },
-        { "vi": "Phát triển AI Speaking Partner với speech-to-text, LLM và text-to-speech, có Ollama, Whisper và Kokoro fallback.", "en": "Developed an AI Speaking Partner with speech-to-text, LLM and text-to-speech, with Ollama, Whisper and Kokoro fallbacks." }
+        { "vi": "Xây dựng nền tảng với xác thực JWT, quản lý từ vựng, luyện ngữ pháp và nội dung bổ sung bằng AI.", "en": "Built the platform with JWT authentication, vocabulary management, grammar practice and AI-powered content enrichment." },
+        { "vi": "Tích hợp ASP.NET Core và FastAPI qua RESTful Web API, WebSocket streaming, SQL Server, EF Core và Docker Compose.", "en": "Integrated ASP.NET Core and FastAPI through RESTful Web APIs, WebSocket streaming, SQL Server, EF Core and Docker Compose." },
+        { "vi": "Dựng engine luyện ngữ pháp trên bộ hơn 1 triệu câu hỏi và AI Speaking Partner với speech-to-text, LLM, text-to-speech, có Ollama, Whisper và Kokoro fallback.", "en": "Built a grammar engine on a 1M+ question dataset and an AI Speaking Partner with speech-to-text, LLM and text-to-speech, with Ollama, Whisper and Kokoro fallbacks." }
       ],
       "links": [
         { "label": { "vi": "Xem trực tiếp", "en": "Live site" }, "href": "https://voc-frontend.vercel.app/auth", "kind": "live" },
@@ -43,14 +43,15 @@
       "thumb": "/thumbs/fjob.jpg",
       "title": { "vi": "FJob — nền tảng dữ liệu việc làm", "en": "FJob — a job data platform" },
       "summary": { "vi": "Nền tảng microservices cho danh mục việc làm, tìm kiếm, thu thập dữ liệu và vận hành quản trị.", "en": "A microservices platform for job catalogues, search, crawling and operational administration." },
-      "description": { "vi": "Hệ thống tách API Gateway, Identity, Job Catalog, Job Search, Crawl Orchestration, Crawl Execution và Admin Operations; các service có thể triển khai và mở rộng độc lập.", "en": "The system separates API Gateway, Identity, Job Catalog, Job Search, Crawl Orchestration, Crawl Execution and Admin Operations so services can deploy and scale independently." },
+      "description": { "vi": "Hệ thống tách API Gateway, Identity, Job Catalog, Job Search, Crawl Orchestration, Crawl Execution và Admin Operations; các service triển khai và mở rộng độc lập. Toàn bộ backend viết theo hướng OOP với Service/Repository, interface, dependency injection và module theo miền nghiệp vụ.", "en": "The system separates API Gateway, Identity, Job Catalog, Job Search, Crawl Orchestration, Crawl Execution and Admin Operations so services deploy and scale independently. The backend follows OOP with service/repository classes, interfaces, dependency injection and domain-separated modules." },
       "role": { "vi": "Thiết kế kiến trúc và phát triển backend", "en": "Architecture and backend development" },
       "timeline": { "vi": "Tháng 01–03/2026", "en": "Jan–Mar 2026" },
       "stack": ["C#", "Python", "ASP.NET Core", "React", "TypeScript", "MySQL", "Redis", "Docker"],
       "outcomes": [
-        { "vi": "Xây dựng nền tảng tìm kiếm việc làm microservices với API Gateway, MySQL và Redis cache.", "en": "Built a microservices job-search platform with an API Gateway, MySQL and Redis caching." },
-        { "vi": "Triển khai pipeline thu thập dữ liệu với queue, retry handling và API tìm kiếm toàn văn.", "en": "Implemented a crawling pipeline with queues, retry handling and full-text search APIs." },
-        { "vi": "Tích hợp AI resume advice với fallback logic và triển khai Docker Compose kèm health probes.", "en": "Integrated AI resume advice with fallback logic and shipped a Docker Compose deployment with health probes." }
+        { "vi": "Xây dựng nền tảng tìm kiếm việc làm microservices với API Gateway tập trung, MySQL và Redis cache.", "en": "Built a microservices job-search platform with a central API Gateway, MySQL and Redis caching." },
+        { "vi": "Triển khai pipeline thu thập dữ liệu với queue, retry handling và API tìm kiếm toàn văn có lọc, sắp xếp, phân trang.", "en": "Implemented a crawling pipeline with queues, retry handling and full-text search APIs with filters, sorting and pagination." },
+        { "vi": "Tích hợp AI tư vấn CV với fallback logic và triển khai Docker Compose kèm health probes.", "en": "Integrated AI resume advice with fallback logic and shipped a Docker Compose deployment with health probes." },
+        { "vi": "Tổ chức backend theo OOP: Service/Repository, interface, dependency injection và module tách biệt cho tìm kiếm, thu thập dữ liệu, định danh và quản trị.", "en": "Structured the backend with OOP: service/repository classes, interfaces, dependency injection and separate modules for search, crawling, identity and administration." }
       ],
       "links": [
         { "label": { "vi": "Xem trực tiếp", "en": "Live site" }, "href": "https://fjob-frontend.vercel.app", "kind": "live" },
@@ -65,19 +66,21 @@
       "plate": "arcs",
       "thumb": "/thumbs/edp.jpg",
       "title": { "vi": "EDP — chỉnh sửa ảnh RAW trên web", "en": "EDP — RAW image editing on the web" },
-      "summary": { "vi": "Nền tảng xử lý ảnh RAW với preview, auto-edit, editor và xuất file, xây dựng bằng Rust và WebAssembly.", "en": "A RAW image workflow with preview, auto-edit, editing and export, built with Rust and WebAssembly." },
-      "description": { "vi": "EDP gồm API, hàng đợi job, engine render CPU/GPU, web editor và các lớp xử lý ảnh. Hệ thống hỗ trợ preview trước/sau, theme, mask và lưu revision công thức chỉnh sửa.", "en": "EDP combines an API, job queues, CPU/GPU rendering, a web editor and image-processing layers. It supports before/after previews, themes, masks and recipe revisions." },
-      "role": { "vi": "Phát triển engine, API và web editor", "en": "Engine, API and web editor development" },
+      "summary": { "vi": "Nền tảng web tự động chỉnh sửa ảnh RAW cho Canon, Nikon, Sony: đăng nhập bảo mật, preview realtime, auto-edit, chỉnh bằng ngôn ngữ tự nhiên và xuất đa định dạng.", "en": "A web tool for auto-editing Canon, Nikon and Sony RAW files: secure login, realtime preview, auto-edit, natural-language editing and multi-format export." },
+      "description": { "vi": "EDP gồm API Axum/SQLite, hàng đợi job, engine render Rust/wgpu dùng chung giữa server và browser (WebAssembly/WebGPU), web editor và các lớp xử lý ảnh. Hệ thống có đăng nhập theo phiên (Argon2, khoá tài khoản), upload và xử lý job, phiên bản công thức chỉnh sửa, mask theo vùng và xuất JPEG, PNG, WebP, TIFF 16-bit cùng .cube LUT ở sRGB, Display P3, Adobe RGB, ProPhoto và Rec.2020.", "en": "EDP combines an Axum/SQLite API, job queues, a Rust/wgpu engine shared by server and browser (WebAssembly/WebGPU), a web editor and image-processing layers. It has session-based login (Argon2, account lockout), upload and processing jobs, versioned edit recipes, per-region masks, and export to JPEG, PNG, WebP, 16-bit TIFF and .cube LUT in sRGB, Display P3, Adobe RGB, ProPhoto and Rec.2020." },
+      "role": { "vi": "Product Owner & Lead Developer", "en": "Product owner & lead developer" },
       "timeline": { "vi": "Tháng 10/2026–nay", "en": "Oct 2026–present" },
       "stack": ["Rust", "WebAssembly", "WebGPU", "Axum", "SQLite", "React", "TypeScript"],
       "outcomes": [
         { "vi": "Xây dựng engine Rust/wgpu dùng chung giữa server và browser, giữ preview realtime lệch tối đa một mức 8-bit so với CPU reference.", "en": "Built a shared Rust/wgpu engine for server and browser, keeping realtime preview within one 8-bit level of the CPU reference." },
-        { "vi": "Xử lý ảnh RAW tối đa 51MP trên GPU 4GB, có queue job, giới hạn tài nguyên và ZIP batch export.", "en": "Processes RAW photos up to 51MP on a 4GB GPU with job queues, resource limits and ZIP batch export." },
-        { "vi": "Có hơn 400 Rust tests và 26 Playwright end-to-end tests trên Chrome và Edge.", "en": "Includes 400+ Rust tests and 26 Playwright end-to-end tests across Chrome and Edge." }
+        { "vi": "Xử lý ảnh RAW tối đa 51MP trên GPU 4GB với queue job, giới hạn tài nguyên, giải mã LibRaw qua FFI trong subprocess và ZIP batch export.", "en": "Processes RAW photos up to 51MP on a 4GB GPU with job queues, resource limits, LibRaw decoding via FFI in a subprocess and ZIP batch export." },
+        { "vi": "Pipeline phân tích tự động phơi sáng, cân bằng trắng và phân vùng da/nền bằng MediaPipe ONNX, kiểm chứng trên 42 ảnh RAW thật.", "en": "An analysis pipeline for auto exposure, white balance and skin/background segmentation with MediaPipe ONNX, validated on 42 real RAW photos." },
+        { "vi": "Tích hợp AI chỉnh ảnh bằng ngôn ngữ tự nhiên: nhận diện đối tượng, tái dùng hoặc tạo mask và áp điều chỉnh vào đúng lớp chỉnh sửa.", "en": "Added natural-language AI editing: identify the object, reuse or generate masks, and apply adjustments to the right editing layer." },
+        { "vi": "Hơn 400 Rust tests và 26 Playwright end-to-end tests trên Chrome và Edge.", "en": "Covered by 400+ Rust tests and 26 Playwright end-to-end tests across Chrome and Edge." }
       ],
       "links": [
         { "label": { "vi": "Xem trực tiếp", "en": "Live site" }, "href": "https://edp-frontend-ten.vercel.app/login", "kind": "live" },
-        { "label": { "vi": "GitHub", "en": "GitHub" }, "href": "https://github.com/dtan2605/edp-frontend", "kind": "repo" }
+        { "label": { "vi": "GitHub", "en": "GitHub" }, "href": "https://github.com/dtan2605/EDP", "kind": "repo" }
       ]
     },
     {
@@ -91,7 +94,7 @@
       "summary": { "vi": "Nền tảng thương mại điện tử gồm sản phẩm, tồn kho, giỏ hàng, đơn hàng, thanh toán, đánh giá và gợi ý AI.", "en": "An e-commerce platform spanning products, inventory, cart, orders, payments, reviews and AI recommendations." },
       "description": { "vi": "Dự án tổ chức theo Clean Architecture với các service cho identity, product, inventory, order, payment, cart và review; yêu cầu nghiệp vụ được ghi trong BRD, SRS và BusinessRules.", "en": "The project follows Clean Architecture with identity, product, inventory, order, payment, cart and review services; business requirements are documented in the BRD, SRS and BusinessRules." },
       "role": { "vi": "Phát triển nền tảng và tích hợp nghiệp vụ", "en": "Platform development and business integration" },
-      "timeline": { "vi": "Đang cập nhật", "en": "To be updated" },
+      "timeline": { "vi": "Năm 2026", "en": "2026" },
       "stack": ["ASP.NET Core", "Clean Architecture", "Redis", "RabbitMQ"],
       "outcomes": [
         { "vi": "Bao phủ các luồng chính từ catalog đến thanh toán và giao hàng.", "en": "Covers core flows from catalogue through payment and fulfilment." },
