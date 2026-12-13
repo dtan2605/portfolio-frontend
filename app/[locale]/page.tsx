@@ -96,7 +96,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
           <h1 className="hero__title">
             <span>FULL-STACK</span>
             <span className="hero__title-accent">
-              DEVELOPER<span className="hero__dot">.</span>
+              DEVELOPER
             </span>
           </h1>
         </div>
@@ -132,11 +132,6 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
           </aside>
         </div>
 
-        <div className="container hero__scroll">
-          <span className="mono">01</span>
-          <span>{t.scroll}</span>
-          <span className="hero__scroll-line" aria-hidden="true" />
-        </div>
       </section>
 
       <div className="ticker" aria-hidden="true">
