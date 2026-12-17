@@ -3,6 +3,7 @@ node_modules/
 out/
 .vercel/
 server/data/*.jsonl
+server/data/traffic/
 test-results/
 playwright-report/
 *.log

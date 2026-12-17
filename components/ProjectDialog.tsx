@@ -3,6 +3,7 @@
 import { useCallback, useEffect, useRef } from "react";
 import type { Dictionary, Locale } from "@/lib/i18n";
 import type { Category, Project } from "@/lib/projects";
+import { track } from "@/lib/traffic/client";
 import { ProjectThumb } from "./ProjectThumb";
 import { ArrowUpRight, CloseIcon } from "./Icons";
 
@@ -30,6 +31,10 @@ export function ProjectDialog({ project, locale, dict, categories, onClose }: Pr
   }, []);
 
   useEffect(() => {
+    track("project_open", { slug: project.slug });
+  }, [project.slug]);
+
+  useEffect(() => {
     const dialog = ref.current;
     if (!dialog) return;
     if (!dialog.open) dialog.showModal();
@@ -53,6 +58,7 @@ export function ProjectDialog({ project, locale, dict, categories, onClose }: Pr
     <dialog
       ref={ref}
       className="project-dialog"
+      data-project-slug={project.slug}
       aria-labelledby="project-dialog-title"
       onClick={(event) => {
         if (event.target === ref.current) dismiss();
@@ -94,6 +100,7 @@ export function ProjectDialog({ project, locale, dict, categories, onClose }: Pr
                   href={link.href}
                   target="_blank"
                   rel="noreferrer"
+                  data-link-kind={link.kind ?? "other"}
                 >
                   {link.label[locale]}
                   <ArrowUpRight size={14} />

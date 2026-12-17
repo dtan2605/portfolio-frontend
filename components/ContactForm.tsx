@@ -2,6 +2,7 @@
 
 import { useId, useState } from "react";
 import type { Dictionary, Locale } from "@/lib/i18n";
+import { track } from "@/lib/traffic/client";
 import { ArrowRight } from "./Icons";
 
 type Props = {
@@ -56,6 +57,7 @@ export function ContactForm({ locale, dict }: Props) {
       });
       if (!response.ok) throw new Error(String(response.status));
       setStatus("success");
+      track("contact_submit");
       setValues({ name: "", email: "", company: "", message: "", website: "" });
     } catch {
       setStatus("error");

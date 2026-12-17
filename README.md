@@ -27,10 +27,14 @@ npm run thumbs             # chụp lại thumbnail dự án từ các deploymen
 | Đường dẫn | Nội dung |
 |---|---|
 | `app/[locale]/` | Hai trang: trang chủ và danh mục dự án; `vi` mặc định |
-| `components/` | Header, Footer, WorkExplorer (lọc/tìm), ProjectDialog, ContactForm, ProjectThumb |
-| `lib/` | Từ điển song ngữ `i18n.ts`, đọc dữ liệu `projects.ts` |
+| `app/traffic/` | Bảng điều khiển traffic riêng tư `/traffic` (không index, tự phong cách editorial) |
+| `app/api/traffic/` | Route handlers: đăng nhập, ghi beacon, tổng hợp số liệu, loại trừ thiết bị/mạng |
+| `components/` | Header, Footer, WorkExplorer (lọc/tìm), ProjectDialog, ContactForm, ProjectThumb, TrafficTracker |
+| `components/traffic/` | Dashboard, biểu đồ, định dạng số liệu của `/traffic` |
+| `lib/` | Từ điển song ngữ `i18n.ts`, đọc dữ liệu `projects.ts`, `lib/traffic/` (kho, xác thực, tổng hợp, client tracker) |
 | `data/projects.json` | Nguồn dữ liệu duy nhất, dùng chung cho giao diện và API |
-| `server/` | Express API: `/api/projects`, `/api/catalogue`, `/api/contact`, `/api/health` |
+| `server/` | Express API: `/api/projects`, `/api/catalogue`, `/api/contact`, `/api/health`, `/api/traffic/store/*` (nội bộ) |
+| `docs/traffic.md` | Hướng dẫn bật, lưu trữ, loại trừ máy của bạn và quyền riêng tư cho `/traffic` |
 | `scripts/` | `qa.mjs` (kiểm thử chạy thật), `capture.mjs` (ảnh trình bày), `grab-thumbs.mjs` (thumbnail dự án từ Vercel) |
 | `public/thumbs/` | Ảnh thumbnail 16:10 của bốn dự án, chụp từ deployment Vercel |
 | `assets/img/` | `thumb.jpg` và ảnh trong `screens/` |
@@ -38,5 +42,13 @@ npm run thumbs             # chụp lại thumbnail dự án từ các deploymen
 ## Biến môi trường
 
 Xem `.env.example`. API mặc định `127.0.0.1:4100` (`PORT`, `HOST`); `API_ORIGIN` chỉ đổi khi tách API sang máy khác (rewrite cùng nguồn gốc dùng biến này), `NEXT_PUBLIC_SITE_URL` dùng cho metadata.
+
+## Quan sát traffic (`/traffic`)
+
+Trang riêng tư cho biết ngoài bạn ra đã có ai ghé portfolio chưa, kèm số người/lượt xem theo ngày, dự án được mở, liên kết được bấm và nguồn truy cập. Mở `/traffic` và nhập `TRAFFIC_ADMIN_KEY` (trong `web/.env` khi chạy local; trên Vercel cần đặt cùng giá trị).
+
+- Chưa cấu hình kho trên Vercel: `/traffic` hiện hướng dẫn. Khuyến nghị nối **Upstash Redis / Vercel KV** (`KV_REST_API_URL` + `KV_REST_API_TOKEN`, hoặc cặp `UPSTASH_REDIS_REST_*`) để luôn ghi được kể cả khi tắt máy; hoặc dùng chế độ dự phòng qua API local (`API_ORIGIN`) khi máy bật tunnel.
+- Lượt ghé localhost, bot và trình duyệt sau khi đăng nhập `/traffic` được tự động bỏ qua; có thêm nút loại trừ thiết bị / mạng để ẩn cả lượt ghé cũ của chính bạn.
+- Chi tiết cài đặt, biến môi trường, quyền riêng tư và cách kiểm tra: [`docs/traffic.md`](docs/traffic.md).
 
 Liên hệ ghi vào `server/data/messages.jsonl` (đã gitignore), không gửi email thật. Toàn bộ dự án và thông tin cá nhân là dữ liệu mẫu — thay trước khi gửi nhà tuyển dụng; xem `../docs/request.md`.

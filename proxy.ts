@@ -18,7 +18,10 @@ export function proxy(request: NextRequest) {
   if (
     pathname.startsWith("/_next") ||
     pathname.startsWith("/api") ||
+    pathname === "/traffic" ||
+    pathname.startsWith("/traffic/") ||
     pathname === "/favicon.ico" ||
+    pathname === "/robots.txt" ||
     PUBLIC_FILE.test(pathname)
   ) {
     return NextResponse.next();

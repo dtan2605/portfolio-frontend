@@ -208,6 +208,8 @@ export function WorkExplorer({ locale, dict, initialProjects, categories }: Prop
                           target="_blank"
                           rel="noreferrer"
                           className={`project-card__link project-card__link--${link.kind ?? "other"}`}
+                          data-project-slug={project.slug}
+                          data-link-kind={link.kind ?? "other"}
                         >
                           {link.label[locale]}
                           <ArrowUpRight size={13} />

@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import "../globals.css";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
+import { TrafficTracker } from "@/components/TrafficTracker";
 import { dictionaries, isLocale, locales } from "@/lib/i18n";
 
 const display = Archivo({
@@ -86,6 +87,7 @@ export default async function LocaleLayout({
         <Header locale={locale} dict={dict} />
         {children}
         <Footer locale={locale} dict={dict} />
+        <TrafficTracker />
       </body>
     </html>
   );

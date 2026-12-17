@@ -1,5 +1,6 @@
 import { createServer } from "node:http";
-import { appendFile, mkdir, readFile } from "node:fs/promises";
+import { createHmac, timingSafeEqual } from "node:crypto";
+import { appendFile, mkdir, readFile, rename, writeFile } from "node:fs/promises";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import express from "express";
@@ -283,6 +284,143 @@ app.post("/api/contact", async (req, res) => {
   }
 
   res.status(201).json({ ok: true, id: entry.id, transport });
+});
+
+/* --------------------------------------------------------------------------
+   Traffic store (internal): used by the Vercel deployment through API_ORIGIN
+   when no Upstash Redis is connected. Callers must present the HMAC token
+   derived from TRAFFIC_ADMIN_KEY, so these routes are inert without the key.
+   -------------------------------------------------------------------------- */
+
+const TRAFFIC_RETENTION = 10_000;
+const trafficDir = join(dataDir, "traffic");
+const trafficEventsFile = join(trafficDir, "events.jsonl");
+const trafficExclusionsFile = join(trafficDir, "exclusions.json");
+
+function trafficStoreToken() {
+  const key = (process.env.TRAFFIC_ADMIN_KEY ?? "").trim();
+  if (!key) return null;
+  return createHmac("sha256", key).update("portfolio-traffic-store").digest("hex");
+}
+
+function trafficStoreAuthorized(req) {
+  const expected = trafficStoreToken();
+  if (!expected) return false;
+  const given = req.get("x-traffic-token");
+  if (typeof given !== "string") return false;
+  const a = Buffer.from(expected, "utf8");
+  const b = Buffer.from(given, "utf8");
+  return a.length === b.length && timingSafeEqual(a, b);
+}
+
+function cleanExclusions(raw) {
+  const value = raw && typeof raw === "object" ? raw : {};
+  const clean = (record) => {
+    const out = {};
+    if (!record || typeof record !== "object") return out;
+    for (const [key, at] of Object.entries(record)) {
+      if (typeof key === "string" && key.length > 0 && key.length <= 80) out[key] = Number(at) || 0;
+    }
+    return out;
+  };
+  return { vids: clean(value.vids), ips: clean(value.ips) };
+}
+
+async function readTrafficEvents() {
+  let raw;
+  try {
+    raw = await readFile(trafficEventsFile, "utf8");
+  } catch (cause) {
+    if (cause.code === "ENOENT") return [];
+    throw cause;
+  }
+  const lines = raw.split("\n").filter(Boolean);
+  const events = [];
+  for (let index = lines.length - 1; index >= 0 && events.length < TRAFFIC_RETENTION; index -= 1) {
+    try {
+      const event = JSON.parse(lines[index]);
+      if (event && typeof event === "object") events.push(event);
+    } catch {
+      // Skip corrupted lines instead of failing the whole dashboard.
+    }
+  }
+  return events;
+}
+
+async function readTrafficExclusions() {
+  try {
+    const raw = await readFile(trafficExclusionsFile, "utf8");
+    return cleanExclusions(JSON.parse(raw));
+  } catch {
+    return { vids: {}, ips: {} };
+  }
+}
+
+app.post("/api/traffic/store/events", async (req, res) => {
+  if (!trafficStoreAuthorized(req)) {
+    res.status(401).json({ error: "UNAUTHORIZED" });
+    return;
+  }
+  const event = req.body;
+  if (!event || typeof event !== "object" || typeof event.ts !== "number" || typeof event.type !== "string") {
+    res.status(400).json({ error: "BAD_EVENT" });
+    return;
+  }
+  try {
+    await mkdir(trafficDir, { recursive: true });
+    await appendFile(trafficEventsFile, `${JSON.stringify(event)}\n`, "utf8");
+    res.status(202).json({ ok: true });
+  } catch (cause) {
+    console.error("[traffic-store] append failed:", cause.message);
+    res.status(503).json({ error: "STORE_UNAVAILABLE" });
+  }
+});
+
+app.get("/api/traffic/store/snapshot", async (req, res) => {
+  if (!trafficStoreAuthorized(req)) {
+    res.status(401).json({ error: "UNAUTHORIZED" });
+    return;
+  }
+  try {
+    const [events, exclusions] = await Promise.all([readTrafficEvents(), readTrafficExclusions()]);
+    res.set("cache-control", "no-store");
+    res.json({ events, exclusions });
+  } catch (cause) {
+    console.error("[traffic-store] snapshot failed:", cause.message);
+    res.status(503).json({ error: "STORE_UNAVAILABLE" });
+  }
+});
+
+app.get("/api/traffic/store/exclusions", async (req, res) => {
+  if (!trafficStoreAuthorized(req)) {
+    res.status(401).json({ error: "UNAUTHORIZED" });
+    return;
+  }
+  try {
+    res.set("cache-control", "no-store");
+    res.json({ exclusions: await readTrafficExclusions() });
+  } catch (cause) {
+    console.error("[traffic-store] exclusions read failed:", cause.message);
+    res.status(503).json({ error: "STORE_UNAVAILABLE" });
+  }
+});
+
+app.put("/api/traffic/store/exclusions", async (req, res) => {
+  if (!trafficStoreAuthorized(req)) {
+    res.status(401).json({ error: "UNAUTHORIZED" });
+    return;
+  }
+  try {
+    const next = cleanExclusions(req.body?.exclusions);
+    await mkdir(trafficDir, { recursive: true });
+    const temp = `${trafficExclusionsFile}.tmp`;
+    await writeFile(temp, JSON.stringify(next, null, 2), "utf8");
+    await rename(temp, trafficExclusionsFile);
+    res.json({ ok: true });
+  } catch (cause) {
+    console.error("[traffic-store] exclusions write failed:", cause.message);
+    res.status(503).json({ error: "STORE_UNAVAILABLE" });
+  }
 });
 
 /* --------------------------------------------------------------------------

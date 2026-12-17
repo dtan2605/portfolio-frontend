@@ -200,13 +200,25 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
                     </ul>
                     <div className="work-card__links">
                       {live && (
-                        <a href={live.href} target="_blank" rel="noreferrer">
+                        <a
+                          href={live.href}
+                          target="_blank"
+                          rel="noreferrer"
+                          data-project-slug={project.slug}
+                          data-link-kind="live"
+                        >
                           {live.label[locale]}
                           <ArrowUpRight size={13} />
                         </a>
                       )}
                       {repo && (
-                        <a href={repo.href} target="_blank" rel="noreferrer">
+                        <a
+                          href={repo.href}
+                          target="_blank"
+                          rel="noreferrer"
+                          data-project-slug={project.slug}
+                          data-link-kind="repo"
+                        >
                           {repo.label[locale]}
                           <ArrowUpRight size={13} />
                         </a>
