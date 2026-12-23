@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import themeData from "@/data/themes.json";
+import { ThemesExplorer } from "@/components/ThemesExplorer";
 import "./themes.css";
 
 export const metadata: Metadata = {
@@ -25,10 +26,10 @@ export default function ThemesPage() {
     <main className="theme-gallery">
       <header className="theme-gallery__header">
         <div>
-          <p className="theme-gallery__eyebrow">THEME REPOSITORY / {themes.length}</p>
-          <h1>Website themes</h1>
+          <p className="theme-gallery__eyebrow">FRONTEND THEMES / {themes.length}</p>
+          <h1>Frontend themes</h1>
           <p className="theme-gallery__lede">
-            Một nơi để xem nhanh toàn bộ các giao diện đã thiết kế. Chọn một theme để mở bản live.
+            Quản lý và xem nhanh toàn bộ giao diện frontend đã thiết kế. Chọn một theme để mở bản live.
           </p>
         </div>
         <Link className="theme-gallery__back" href="/vi">
@@ -36,21 +37,7 @@ export default function ThemesPage() {
         </Link>
       </header>
 
-      <section className="theme-grid" aria-label="Danh sách theme">
-        {themes.map((theme, index) => (
-          <article className="theme-card" key={theme.slug}>
-            <Link className="theme-card__preview" href={`/themes/${theme.slug}`}>
-              <img src={theme.thumbnailUrl} alt={`Preview ${theme.name}`} loading={index < 4 ? "eager" : "lazy"} />
-              <span className="theme-card__open">Xem live →</span>
-            </Link>
-            <div className="theme-card__body">
-              <p className="theme-card__category">{theme.category}</p>
-              <h2>{theme.name}</h2>
-              <p>{theme.description}</p>
-            </div>
-          </article>
-        ))}
-      </section>
+      <ThemesExplorer themes={themes} />
     </main>
   );
 }

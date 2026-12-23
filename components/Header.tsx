@@ -14,7 +14,11 @@ type Props = {
 export function Header({ locale, dict }: Props) {
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
-  const active = pathname.startsWith(`/${locale}/projects`) ? "work" : "home";
+  const active = pathname.startsWith(`/${locale}/projects`)
+    ? "work"
+    : pathname.startsWith("/themes")
+      ? "themes"
+      : "home";
 
   useEffect(() => {
     setOpen(false);
@@ -40,6 +44,7 @@ export function Header({ locale, dict }: Props) {
 
   const nav = [
     { href: `/${locale}/projects`, label: dict.nav.work, current: active === "work" },
+    { href: "/themes", label: "Frontend themes", current: active === "themes" },
     { href: `/${locale}#about`, label: dict.nav.about, current: false },
     { href: `/${locale}#contact`, label: dict.nav.contact, current: false },
   ];
