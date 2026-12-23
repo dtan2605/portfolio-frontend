@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Giỏ hàng & báo giá – Thành Đạt Home</title>
+<meta name="description" content="Giỏ hàng, đặt hàng và gửi yêu cầu báo giá cho nhà thầu, đại lý.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%23f05a28'/%3E%3Ctext x='16' y='22' font-family='Arial' font-weight='700' font-size='15' fill='white' text-anchor='middle'%3ET%C4%90%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,500;0,700;0,900;1,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body data-page="cart" data-base="../">
+<a class="skip" href="#main" data-en="Skip to content">Bỏ qua đến nội dung</a>
+<header class="site-header" id="site-header"></header>
+<main id="main">
+<div class="wrap">
+  <nav class="crumb" aria-label="Breadcrumb"><a href="../index.html" data-en="Home">Trang chủ</a><span aria-current="page" data-en="Cart & quote">Giỏ hàng & báo giá</span></nav>
+  <h1 class="page-title" data-en="Cart & quote request">Giỏ hàng & yêu cầu báo giá</h1>
+  <div class="cart-grid">
+    <div>
+      <div id="cart-items"></div>
+      <section class="box form-box">
+        <h2 class="btitle"><span data-en="Order or quote details">Thông tin đặt hàng / báo giá</span></h2>
+        <form id="order-form" novalidate>
+          <fieldset class="radios"><legend class="field" data-en="You are">Bạn là</legend>
+            <label><input type="radio" name="who" checked> <span data-en="Homeowner">Chủ nhà</span></label>
+            <label><input type="radio" name="who"> <span data-en="Contractor / architect">Nhà thầu / kiến trúc sư</span></label>
+            <label><input type="radio" name="who"> <span data-en="Dealer / project">Đại lý / dự án</span></label>
+          </fieldset>
+          <div class="two">
+            <div class="field"><label for="f-name"><span data-en="Full name">Họ tên</span> <span class="req">*</span></label><input id="f-name" required autocomplete="name" aria-describedby="f-name-err"><p class="err" id="f-name-err" hidden data-en="Please enter your name.">Vui lòng nhập họ tên.</p></div>
+            <div class="field"><label for="f-phone"><span data-en="Phone">Số điện thoại</span> <span class="req">*</span></label><input id="f-phone" type="tel" required pattern="0[0-9]{9,10}" autocomplete="tel" aria-describedby="f-phone-err"><p class="err" id="f-phone-err" hidden data-en="Enter a 10–11 digit number starting with 0.">Nhập số 10–11 chữ số, bắt đầu bằng 0.</p></div>
+            <div class="field"><label for="f-email">Email</label><input id="f-email" type="email" autocomplete="email"></div>
+            <div class="field"><label for="f-company" data-en="Company / project">Công ty / công trình</label><input id="f-company" autocomplete="organization"></div>
+            <div class="field"><label for="f-city" data-en="Province / city">Tỉnh / thành</label><select id="f-city"><option>TP. Hồ Chí Minh</option><option>Hà Nội</option><option>Bình Dương</option><option>Đà Nẵng</option><option data-en="Other">Tỉnh khác</option></select></div>
+            <div class="field"><label for="f-ship" data-en="Delivery">Nhận hàng</label><select id="f-ship"><option data-en="Deliver and install">Giao và lắp đặt</option><option data-en="Deliver only">Chỉ giao hàng</option><option data-en="Pick up at showroom">Nhận tại showroom</option></select></div>
+          </div>
+          <div class="field"><label for="f-addr" data-en="Delivery address">Địa chỉ giao hàng</label><input id="f-addr" autocomplete="street-address"></div>
+          <div class="field"><label for="f-note" data-en="Materials list or notes">Danh sách vật tư / ghi chú</label><textarea id="f-note" rows="4" data-en-ph="E.g. 20 × AC-919VRN, 20 × LFV-1112S; delivery by 15/12" placeholder="Vd. 20 × AC-919VRN, 20 × LFV-1112S; giao trước 15/12"></textarea></div>
+          <div class="pd-actions2">
+            <button class="btn btn-orange btn-lg" type="submit" data-en="Place order">Đặt hàng</button>
+            <button class="btn btn-line btn-lg" type="submit" data-en="Send quote request">Gửi yêu cầu báo giá</button>
+          </div>
+          <p class="demo-note" data-en="Demo form: checks fields in the browser, sends nothing.">Form mẫu: chỉ kiểm tra dữ liệu trên trình duyệt, không gửi đi đâu.</p>
+          <p class="form-ok" id="form-ok" tabindex="-1" hidden data-en="Thanks! On a live site, staff would call you back within 15 minutes during opening hours.">Cảm ơn bạn! Ở bản thật, nhân viên sẽ gọi lại trong 15 phút (giờ mở cửa).</p>
+        </form>
+      </section>
+    </div>
+    <aside>
+      <section class="box sumbox"><h2 class="btitle"><span data-en="Summary">Tổng đơn</span></h2><div id="cart-sum"></div></section>
+      <section class="box"><h2 class="btitle"><span data-en="What happens next">Quy trình</span></h2>
+        <ol class="steps"><li data-en="Staff call to confirm models and rough-in sizes">Nhân viên gọi xác nhận model và kích thước lắp</li><li data-en="You receive a written quote with delivery fee">Nhận báo giá kèm phí giao, lắp</li><li data-en="Delivery within 3 hours in the city">Giao nội thành trong 3 giờ</li><li data-en="Installation and handover with warranty card">Lắp đặt, bàn giao kèm phiếu bảo hành</li></ol></section>
+    </aside>
+  </div>
+</div>
+</main>
+<footer class="site-footer" id="site-footer"></footer>
+<script src="../assets/js/data.js"></script>
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

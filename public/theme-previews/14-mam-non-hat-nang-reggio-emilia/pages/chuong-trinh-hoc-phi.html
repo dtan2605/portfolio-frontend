@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chương Trình & Học Phí — Hạt Nắng Reggio Emilia Preschool</title>
+  <meta name="description" content="Chương trình đào tạo mầm non song ngữ Reggio Emilia và biểu phí minh bạch. Công cụ tính học phí thông minh giúp phụ huynh dự tính chi phí theo tháng, kỳ và dịch vụ bán trú.">
+  <link rel="icon" type="image/svg+xml" href="../assets/img/favicon.svg?v=2">
+  <link rel="stylesheet" href="../assets/css/style.css?v=5">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-container">
+      <a href="../index.html" class="brand-logo" aria-label="Hạt Nắng Preschool Trang chủ">
+        <div class="brand-text">
+          <span class="brand-name" data-vi="Hạt Nắng" data-en="Sunbeam">Hạt Nắng</span>
+          <span class="brand-desc" data-vi="Reggio Emilia Preschool" data-en="Reggio Emilia Preschool">Reggio Emilia Preschool</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation Menu -->
+      <nav aria-label="Menu chính">
+        <ul class="nav-menu">
+          <li><a href="../index.html" class="nav-link" data-vi="Trang chủ" data-en="Home">Trang chủ</a></li>
+          <li><a href="chuong-trinh-hoc-phi.html" class="nav-link active" data-vi="Chương trình & Học phí" data-en="Programs & Tuition">Chương trình & Học phí</a></li>
+          <li><a href="moi-truong-hoc-tap.html" class="nav-link" data-vi="Môi trường học tập" data-en="Our Campus">Môi trường học tập</a></li>
+          <li><a href="lien-he-tham-quan.html" class="nav-link" data-vi="Liên hệ & Tuyển sinh" data-en="Contact & Admissions">Liên hệ & Tuyển sinh</a></li>
+        </ul>
+      </nav>
+
+      <!-- Header Actions: Language Switcher & Book Tour CTA -->
+      <div class="header-actions">
+        <div class="lang-switcher" role="group" aria-label="Ngôn ngữ / Language">
+          <button type="button" class="lang-btn active" data-lang="vi" aria-pressed="true">VI</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <button type="button" class="btn btn-primary btn-header-cta btn-book-tour" data-open-modal="tour" data-vi="Đăng ký tham quan" data-en="Book a Tour">
+          Đăng ký tham quan
+        </button>
+        <button type="button" class="mobile-toggle" aria-label="Mở menu điện thoại" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer">
+      <a href="../index.html" class="nav-link" data-vi="Trang chủ" data-en="Home">Trang chủ</a>
+      <a href="chuong-trinh-hoc-phi.html" class="nav-link active" data-vi="Chương trình & Học phí" data-en="Programs & Tuition">Chương trình & Học phí</a>
+      <a href="moi-truong-hoc-tap.html" class="nav-link" data-vi="Môi trường học tập" data-en="Our Campus">Môi trường học tập</a>
+      <a href="lien-he-tham-quan.html" class="nav-link" data-vi="Liên hệ & Tuyển sinh" data-en="Contact & Admissions">Liên hệ & Tuyển sinh</a>
+      <div class="lang-switcher" style="margin-top: 16px;">
+        <button type="button" class="lang-btn active" data-lang="vi">Tiếng Việt</button>
+        <button type="button" class="lang-btn" data-lang="en">English</button>
+      </div>
+      <button type="button" class="btn btn-primary btn-book-tour" data-open-modal="tour" style="margin-top: 12px; width: 100%;" data-vi="Đăng ký tham quan trường" data-en="Book a Campus Tour">
+        Đăng ký tham quan trường
+      </button>
+    </div>
+  </header>
+
+  <!-- Page Header Banner -->
+  <section class="section page-head">
+    <div class="container">
+      <h1 class="section-title" data-vi="Chương trình đào tạo & biểu phí minh bạch" data-en="Curriculum & transparent tuition">Chương trình đào tạo & biểu phí minh bạch</h1>
+      <p class="section-subtitle" data-vi="Học phí trọn gói, không phụ phí ẩn. Tự tính chi phí ngay bên dưới." data-en="All-inclusive fees, no hidden costs. Work out your total below.">Học phí trọn gói, không phụ phí ẩn. Tự tính chi phí ngay bên dưới.</p>
+    </div>
+  </section>
+
+  <!-- Interactive Tuition Calculator Section -->
+  <section class="section" id="calculator-section" style="padding-top: 0;">
+    <div class="container">
+      <div class="section-header" style="margin-bottom: 32px;">
+        <h2 style="font-size: 2rem;" data-vi="Bảng tính học phí thông minh" data-en="Smart tuition calculator">Bảng tính học phí thông minh</h2>
+      </div>
+
+      <div class="calc-wrapper">
+        <!-- Form Controls Side -->
+        <div class="calc-form-side">
+          <form id="tuitionCalculator">
+            <!-- Step 1: Select Studio -->
+            <div class="calc-group">
+              <div class="calc-group-label">
+                <span class="calc-step-num">1</span>
+                <span data-vi="Chọn Lớp Học Theo Lứa Tuổi Của Bé" data-en="Select Your Child's Studio Class">Chọn Lớp Học Theo Lứa Tuổi Của Bé</span>
+              </div>
+              <div class="radio-pill-group">
+                <label class="calc-option-card selected">
+                  <input type="radio" name="studio" value="nido" checked>
+                  <span class="opt-title" data-vi="Nido Studio (12–24 tháng)" data-en="Nido (12–24 months)">Nido Studio (12–24 tháng)</span>
+                  <span class="opt-fee">13.500.000₫ / <span data-vi="tháng" data-en="mo">tháng</span></span>
+                </label>
+
+                <label class="calc-option-card">
+                  <input type="radio" name="studio" value="discovery">
+                  <span class="opt-title" data-vi="Discovery (24–36 tháng)" data-en="Discovery (24–36 months)">Discovery (24–36 tháng)</span>
+                  <span class="opt-fee">14.800.000₫ / <span data-vi="tháng" data-en="mo">tháng</span></span>
+                </label>
+
+                <label class="calc-option-card">
+                  <input type="radio" name="studio" value="connection">
+                  <span class="opt-title" data-vi="Connection (3–4 tuổi)" data-en="Connection (3–4 years)">Connection (3–4 tuổi)</span>
+                  <span class="opt-fee">16.200.000₫ / <span data-vi="tháng" data-en="mo">tháng</span></span>
+                </label>
+
+                <label class="calc-option-card">
+                  <input type="radio" name="studio" value="innovation">
+                  <span class="opt-title" data-vi="Innovation & Forest (4–6 tuổi)" data-en="Innovation & Forest (4–6 yrs)">Innovation & Forest (4–6 tuổi)</span>
+                  <span class="opt-fee">17.500.000₫ / <span data-vi="tháng" data-en="mo">tháng</span></span>
+                </label>
+              </div>
+            </div>
+
+            <!-- Step 2: Organic Meals -->
+            <div class="calc-group">
+              <div class="calc-group-label">
+                <span class="calc-step-num">2</span>
+                <span data-vi="Chế Độ Dinh Dưỡng Bán Trú Hữu Cơ Organic" data-en="Organic Full-Day Meal Plan">Chế Độ Dinh Dưỡng Bán Trú Hữu Cơ Organic</span>
+              </div>
+              <label class="calc-checkbox-card selected">
+                <div class="check-label-left">
+                  <input type="checkbox" name="meal" checked>
+                  <div>
+                    <strong style="font-size: 0.95rem;" data-vi="Bán trú 3 bữa hữu cơ (Sáng, Trưa, Xế + Hoa quả sạch)" data-en="Full 3 Organic Meals (Breakfast, Lunch, Afternoon Snack)">Bán trú 3 bữa hữu cơ (Sáng, Trưa, Xế + Hoa quả sạch)</strong>
+                    <div style="font-size: 0.8rem; color: var(--text-muted);" data-vi="Thực phẩm chứng nhận VietGAP/USDA từ nông trại liên kết" data-en="VietGAP/USDA certified farm-to-table organic produce">Thực phẩm chứng nhận VietGAP/USDA từ nông trại liên kết</div>
+                  </div>
+                </div>
+                <div style="font-weight: 700; color: var(--primary);">+3.200.000₫ / <span data-vi="tháng" data-en="mo">tháng</span></div>
+              </label>
+            </div>
+
+            <!-- Step 3: School Bus -->
+            <div class="calc-group">
+              <div class="calc-group-label">
+                <span class="calc-step-num">3</span>
+                <span data-vi="Dịch Vụ Xe Buýt Trường Đưa Đón Tận Nơi" data-en="School Bus Transportation">Dịch Vụ Xe Buýt Trường Đưa Đón Tận Nơi</span>
+              </div>
+              <div class="radio-pill-group">
+                <label class="calc-option-card selected">
+                  <input type="radio" name="bus" value="none" checked>
+                  <span class="opt-title" data-vi="Gia đình tự đưa đón" data-en="Self Drop-off / Pickup">Gia đình tự đưa đón</span>
+                  <span class="opt-fee">0₫</span>
+                </label>
+
+                <label class="calc-option-card">
+                  <input type="radio" name="bus" value="under5km">
+                  <span class="opt-title" data-vi="Tuyến dưới 5 km" data-en="Route under 5 km">Tuyến dưới 5 km</span>
+                  <span class="opt-fee">+2.200.000₫ / <span data-vi="tháng" data-en="mo">tháng</span></span>
+                </label>
+
+                <label class="calc-option-card">
+                  <input type="radio" name="bus" value="from5to10km">
+                  <span class="opt-title" data-vi="Tuyến từ 5 – 10 km" data-en="Route 5 – 10 km">Tuyến từ 5 – 10 km</span>
+                  <span class="opt-fee">+3.500.000₫ / <span data-vi="tháng" data-en="mo">tháng</span></span>
+                </label>
+              </div>
+            </div>
+
+            <!-- Step 4: After School Clubs -->
+            <div class="calc-group">
+              <div class="calc-group-label">
+                <span class="calc-step-num">4</span>
+                <span data-vi="Câu Lạc Bộ Năng Khiếu Sau Giờ Học" data-en="After-School Extracurricular Club">Câu Lạc Bộ Năng Khiếu Sau Giờ Học</span>
+              </div>
+              <label class="calc-checkbox-card">
+                <div class="check-label-left">
+                  <input type="checkbox" name="club">
+                  <div>
+                    <strong style="font-size: 0.95rem;" data-vi="CLB Atelier Sáng Tạo / Cảm Thụ Âm Nhạc / Bơi Sinh Tồn" data-en="Creative Atelier / Music & Rhythm / Survival Swimming Club">CLB Atelier Sáng Tạo / Cảm Thụ Âm Nhạc / Bơi Sinh Tồn</strong>
+                    <div style="font-size: 0.8rem; color: var(--text-muted);" data-vi="Khung giờ 16:30 – 17:30 các ngày trong tuần (2 buổi/tuần)" data-en="16:30 – 17:30 weekdays (2 sessions per week)">Khung giờ 16:30 – 17:30 các ngày trong tuần (2 buổi/tuần)</div>
+                  </div>
+                </div>
+                <div style="font-weight: 700; color: var(--primary);">+1.500.000₫ / <span data-vi="tháng" data-en="mo">tháng</span></div>
+              </label>
+            </div>
+
+            <!-- Step 5: Payment Term & Discounts -->
+            <div class="calc-group" style="margin-bottom: 0;">
+              <div class="calc-group-label">
+                <span class="calc-step-num">5</span>
+                <span data-vi="Kỳ Đóng Học Phí & Chính Sách Ưu Đãi" data-en="Payment Term & Discount Opportunities">Kỳ Đóng Học Phí & Chính Sách Ưu Đãi</span>
+              </div>
+              <div class="radio-pill-group" style="margin-bottom: 12px;">
+                <label class="calc-option-card selected">
+                  <input type="radio" name="term" value="monthly" checked>
+                  <span class="opt-title" data-vi="Đóng theo tháng" data-en="Monthly Payment">Đóng theo tháng</span>
+                  <span style="font-size: 0.85rem; color: var(--text-muted);" data-vi="Tiêu chuẩn" data-en="Standard">Tiêu chuẩn</span>
+                </label>
+
+                <label class="calc-option-card">
+                  <input type="radio" name="term" value="term">
+                  <span class="opt-title" data-vi="Đóng theo Học kỳ (5 tháng)" data-en="Semester (5 months)">Đóng theo Học kỳ (5 tháng)</span>
+                  <span style="font-size: 0.85rem; color: var(--accent-peach); font-weight: 700;" data-vi="Ưu đãi −5% học phí" data-en="Save 5% on tuition">Ưu đãi −5% học phí</span>
+                </label>
+
+                <label class="calc-option-card">
+                  <input type="radio" name="term" value="year">
+                  <span class="opt-title" data-vi="Đóng Trọn năm (10 tháng)" data-en="Full Year (10 months)">Đóng Trọn năm (10 tháng)</span>
+                  <span style="font-size: 0.85rem; color: var(--accent-peach); font-weight: 700;" data-vi="Ưu đãi −10% học phí" data-en="Save 10% on tuition">Ưu đãi −10% học phí</span>
+                </label>
+              </div>
+
+              <label class="calc-checkbox-card" style="margin-bottom: 0;">
+                <div class="check-label-left">
+                  <input type="checkbox" name="sibling">
+                  <span style="font-size: 0.95rem; font-weight: 600;" data-vi="Ưu đãi gia đình: Bé là con thứ hai trở đi cùng học tại trường (−10% học phí)" data-en="Sibling discount: Second child currently enrolled (−10% tuition)">Ưu đãi gia đình: Bé là con thứ hai trở đi cùng học tại trường (−10% học phí)</span>
+                </div>
+                <span class="badge-pill" style="font-size: 0.95rem; color: var(--accent-peach); font-weight: 700;">−10%</span>
+              </label>
+            </div>
+          </form>
+        </div>
+
+        <!-- Real-time Summary Output Side -->
+        <div class="calc-summary-side">
+          <div>
+            <h3 class="calc-summary-title" data-vi="Dự tính chi phí đầu tư" data-en="Estimated investment summary">Dự tính chi phí đầu tư</h3>
+
+            <div class="summary-rows">
+              <div class="summary-row">
+                <span data-vi="Học phí chính khóa:" data-en="Core Tuition:">Học phí chính khóa:</span>
+                <strong id="sumStudioFee">13.500.000₫</strong>
+              </div>
+
+              <div class="summary-row">
+                <span data-vi="Bán trú dinh dưỡng hữu cơ:" data-en="Organic Meal Plan:">Bán trú dinh dưỡng hữu cơ:</span>
+                <strong id="sumMealFee">3.200.000₫</strong>
+              </div>
+
+              <div class="summary-row">
+                <span data-vi="Xe buýt trường học:" data-en="School Bus Service:">Xe buýt trường học:</span>
+                <strong id="sumBusFee">0₫</strong>
+              </div>
+
+              <div class="summary-row">
+                <span data-vi="CLB năng khiếu sau giờ:" data-en="After-School Clubs:">CLB năng khiếu sau giờ:</span>
+                <strong id="sumClubFee">0₫</strong>
+              </div>
+
+              <div class="summary-row discount" id="sumDiscountRow" style="display: none;">
+                <span data-vi="Tổng mức ưu đãi miễn giảm:" data-en="Total Discounts Applied:">Tổng mức ưu đãi miễn giảm:</span>
+                <strong id="sumDiscount">-0₫</strong>
+              </div>
+
+              <div class="summary-row total">
+                <span id="sumPeriodLabel" data-vi="Tổng chi phí dự kiến / tháng" data-en="Estimated Total / Month">Tổng chi phí dự kiến / tháng</span>
+                <span class="total-amount" id="sumTotalFee">16.700.000₫</span>
+              </div>
+            </div>
+
+            <p class="summary-note" data-vi="* Số liệu tham khảo; trường xác nhận khi tham quan." data-en="* Estimate only; confirmed at your visit.">* Số liệu tham khảo; trường xác nhận khi tham quan.</p>
+          </div>
+
+          <button type="button" class="btn btn-primary btn-lg" id="calcBookBtn" style="width: 100%;" data-vi="Đăng ký tham quan với gói này" data-en="Book Tour with this Package">
+            Đăng ký tham quan với gói này
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Detailed Fee Table & Policies -->
+  <section class="section tint-mint">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title" data-vi="Các khoản phí đầu năm & quy định nhập học" data-en="Annual enrollment & admission fees">Các khoản phí đầu năm & quy định nhập học</h2>
+      </div>
+
+      <div class="ruled-panel" style="overflow-x: auto;">
+        <table style="width: 100%; border-collapse: collapse; min-width: 600px;">
+          <thead>
+            <tr style="border-bottom: 2px solid var(--border-color); text-align: left;">
+              <th style="padding: 16px; font-family: var(--font-heading); font-size: 1.05rem;" data-vi="Khoản phí" data-en="Fee Item">Khoản phí</th>
+              <th style="padding: 16px; font-family: var(--font-heading); font-size: 1.05rem;" data-vi="Mức phí (VND)" data-en="Amount (VND)">Mức phí (VND)</th>
+              <th style="padding: 16px; font-family: var(--font-heading); font-size: 1.05rem;" data-vi="Tần suất đóng" data-en="Frequency">Tần suất đóng</th>
+              <th style="padding: 16px; font-family: var(--font-heading); font-size: 1.05rem;" data-vi="Quy định & Ghi chú" data-en="Notes & Policy">Quy định & Ghi chú</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr style="border-bottom: 1px solid var(--border-color);">
+              <td style="padding: 16px; font-weight: 600;" data-vi="Phí đăng ký hồ sơ & Đánh giá ban đầu" data-en="Application & Readiness Assessment Fee">Phí đăng ký hồ sơ & Đánh giá ban đầu</td>
+              <td style="padding: 16px; color: var(--primary); font-weight: 700;">2.000.000₫</td>
+              <td style="padding: 16px;" data-vi="1 lần duy nhất" data-en="One-time only">1 lần duy nhất</td>
+              <td style="padding: 16px; font-size: 0.9rem; color: var(--text-muted);" data-vi="Thu khi nộp hồ sơ, không hoàn lại; bao gồm buổi tương tác cùng chuyên gia tâm lý giáo dục." data-en="Non-refundable; includes experiential play assessment with child developmental specialist.">Thu khi nộp hồ sơ, không hoàn lại; bao gồm buổi tương tác cùng chuyên gia tâm lý giáo dục.</td>
+            </tr>
+
+            <tr style="border-bottom: 1px solid var(--border-color);">
+              <td style="padding: 16px; font-weight: 600;" data-vi="Phí nhập học & Giữ chỗ (Deposit)" data-en="Registration & Enrollment Deposit">Phí nhập học & Giữ chỗ (Deposit)</td>
+              <td style="padding: 16px; color: var(--primary); font-weight: 700;">10.000.000₫</td>
+              <td style="padding: 16px;" data-vi="1 lần duy nhất" data-en="One-time only">1 lần duy nhất</td>
+              <td style="padding: 16px; font-size: 0.9rem; color: var(--text-muted);" data-vi="Giữ chỗ; hoàn 100% khi tốt nghiệp hoặc báo chuyển trước 60 ngày." data-en="Holds the place; fully refunded at graduation or with 60 days’ notice.">Giữ chỗ; hoàn 100% khi tốt nghiệp hoặc báo chuyển trước 60 ngày.</td>
+            </tr>
+
+            <tr style="border-bottom: 1px solid var(--border-color);">
+              <td style="padding: 16px; font-weight: 600;" data-vi="Phí phát triển cơ sở vật chất & Học cụ Atelier" data-en="Campus Facility & Atelier Materials Fee">Phí phát triển cơ sở vật chất & Học cụ Atelier</td>
+              <td style="padding: 16px; color: var(--primary); font-weight: 700;">6.000.000₫</td>
+              <td style="padding: 16px;" data-vi="Hàng năm" data-en="Annual">Hàng năm</td>
+              <td style="padding: 16px; font-size: 0.9rem; color: var(--text-muted);" data-vi="Gồm đất sét, màu vẽ, vật liệu mở và sách cả năm." data-en="Clay, paints, loose parts and books for the year.">Gồm đất sét, màu vẽ, vật liệu mở và sách cả năm.</td>
+            </tr>
+
+            <tr>
+              <td style="padding: 16px; font-weight: 600;" data-vi="Đồng phục & Ba lô sinh thái Organic" data-en="Organic Uniform & Canvas Backpack Set">Đồng phục & Ba lô sinh thái Organic</td>
+              <td style="padding: 16px; color: var(--primary); font-weight: 700;">1.500.000₫</td>
+              <td style="padding: 16px;" data-vi="Khi nhập học" data-en="Upon entry">Khi nhập học</td>
+              <td style="padding: 16px; font-size: 0.9rem; color: var(--text-muted);" data-vi="3 bộ đồng phục, áo khoác, ba lô và nón." data-en="Three uniforms, a jacket, a backpack and a sun hat.">3 bộ đồng phục, áo khoác, ba lô và nón.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Banner -->
+  <section class="section">
+    <div class="container">
+      <div class="cta-banner">
+        <h2 class="cta-banner-title" data-vi="Hẹn gặp quý phụ huynh tại Hạt Nắng" data-en="We look forward to welcoming you">Hẹn gặp quý phụ huynh tại Hạt Nắng</h2>
+        <p class="cta-banner-desc" data-vi="Hẹn ba mẹ một buổi sáng ở trường." data-en="Come and spend a morning with us.">Hẹn ba mẹ một buổi sáng ở trường.</p>
+        <button type="button" class="btn btn-primary btn-lg btn-book-tour" data-open-modal="tour" data-vi="Đăng ký tham quan trường ngay" data-en="Book a Campus Tour Now">
+          Đăng ký tham quan trường ngay
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="brand-logo" style="margin-bottom: 16px;">
+            <div class="brand-text">
+              <span class="brand-name" data-vi="Hạt Nắng" data-en="Sunbeam">Hạt Nắng</span>
+              <span class="brand-desc" data-vi="Reggio Emilia Preschool" data-en="Reggio Emilia Preschool">Reggio Emilia Preschool</span>
+            </div>
+          </div>
+          <p class="footer-intro" data-vi="Ngôi trường mầm non song ngữ truyền cảm hứng Reggio Emilia chính thống, nơi trao cho trẻ không gian, thời gian và sự tôn trọng để lớn lên hạnh phúc và độc bản." data-en="An authentic Reggio Emilia inspired preschool honoring children with space, time, and deep respect to blossom into joyful, unique individuals.">
+            Ngôi trường mầm non song ngữ truyền cảm hứng Reggio Emilia chính thống, nơi trao cho trẻ không gian, thời gian và sự tôn trọng để lớn lên hạnh phúc và độc bản.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="footer-title" data-vi="Chương trình học" data-en="Our Studios">Chương trình học</h4>
+          <ul class="footer-links">
+            <li><a href="chuong-trinh-hoc-phi.html" data-vi="Nido Studio (12–24 tháng)" data-en="Nido Studio (12–24 mo)">Nido Studio (12–24 tháng)</a></li>
+            <li><a href="chuong-trinh-hoc-phi.html" data-vi="Discovery Studio (24–36 tháng)" data-en="Discovery Studio (24–36 mo)">Discovery Studio (24–36 tháng)</a></li>
+            <li><a href="chuong-trinh-hoc-phi.html" data-vi="Connection Studio (3–4 tuổi)" data-en="Connection Studio (3–4 yrs)">Connection Studio (3–4 tuổi)</a></li>
+            <li><a href="chuong-trinh-hoc-phi.html" data-vi="Innovation & Forest (4–6 tuổi)" data-en="Innovation & Forest (4–6 yrs)">Innovation & Forest (4–6 tuổi)</a></li>
+            <li><a href="#calculator-section" data-vi="Bảng tính học phí thông minh" data-en="Tuition Calculator">Bảng tính học phí thông minh</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-title" data-vi="Về nhà trường" data-en="About school">Về nhà trường</h4>
+          <ul class="footer-links">
+            <li><a href="moi-truong-hoc-tap.html" data-vi="Triết lý Reggio Emilia" data-en="Reggio Emilia Philosophy">Triết lý Reggio Emilia</a></li>
+            <li><a href="moi-truong-hoc-tap.html" data-vi="Xưởng sáng tạo Atelier" data-en="Atelier Studios">Xưởng sáng tạo Atelier</a></li>
+            <li><a href="moi-truong-hoc-tap.html" data-vi="Dinh dưỡng & An toàn hữu cơ" data-en="Nutrition & Safety">Dinh dưỡng & An toàn hữu cơ</a></li>
+            <li><a href="lien-he-tham-quan.html" data-vi="Quy trình tuyển sinh" data-en="Admissions Process">Quy trình tuyển sinh</a></li>
+            <li><a href="lien-he-tham-quan.html" data-vi="Liên hệ & Cơ sở" data-en="Contact & Locations">Liên hệ & Cơ sở</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-title" data-vi="Hệ thống cơ sở" data-en="Campus locations">Hệ thống cơ sở</h4>
+          <div class="campus-contact-card">
+            <div class="campus-title" data-vi="Cơ sở 1: Thảo Điền, TP. Thủ Đức" data-en="Campus 1: Thao Dien, Thu Duc City">Cơ sở 1: Thảo Điền, TP. Thủ Đức</div>
+            <div class="campus-detail">42 Quốc Hương, P. Thảo Điền, TP. Thủ Đức, TP.HCM</div>
+          </div>
+          <div class="campus-contact-card">
+            <div class="campus-title" data-vi="Cơ sở 2: Phú Mỹ Hưng, Quận 7" data-en="Campus 2: Phu My Hung, District 7">Cơ sở 2: Phú Mỹ Hưng, Quận 7</div>
+            <div class="campus-detail">86 Nguyễn Đức Cảnh, P. Tân Phong, Quận 7, TP.HCM</div>
+          </div>
+          <div style="margin-top: 16px;">
+            <div style="font-size: 0.95rem; color: #FFFFFF;">Hotline: <strong>0988 123 456</strong></div>
+            <div style="font-size: 0.95rem; color: #BFE3D1; margin-top: 4px;">Email: admissions@hatnang.edu.vn</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div data-vi="© 2026 Hạt Nắng Reggio Emilia Preschool · Ngành: Giáo dục – khoá học. Tất cả quyền được bảo lưu. (Dữ liệu mẫu demo giao diện)" data-en="© 2026 Sunbeam Reggio Emilia Preschool · Field: Education & Courses. All rights reserved. (Demo layout sample)">
+          © 2026 Hạt Nắng Reggio Emilia Preschool · Ngành: Giáo dục – khoá học. Tất cả quyền được bảo lưu. (Dữ liệu mẫu demo giao diện)
+        </div>
+        <div data-vi="Thiết kế theo chuẩn theme repository v6.5.0 · Tác giả: Duy Tân" data-en="Designed according to Theme Repository standard v6.5.0 · Author: Duy Tan">
+          Thiết kế theo chuẩn theme repository v6.5.0 · Tác giả: Duy Tân
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Floating Bottom Bar -->
+  <div class="mobile-floating-bar" aria-label="Thanh tác vụ nhanh trên điện thoại">
+    <a href="tel:0988123456" class="floating-call-btn" aria-label="Gọi hotline tuyển sinh">
+      </a>
+    <button type="button" class="btn btn-primary floating-tour-btn btn-book-tour" data-open-modal="tour" data-vi="Đăng ký tham quan" data-en="Book a Tour">
+      Đăng ký tham quan
+    </button>
+  </div>
+
+  <!-- Unified Tour Booking Modal Popup -->
+  <div class="modal-overlay" id="tourBookingModal" role="dialog" aria-modal="true" aria-labelledby="tourModalTitle" aria-hidden="true">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <h3 class="modal-title" id="tourModalTitle" data-vi="Đăng ký tham quan trường" data-en="Book a campus tour">Đăng ký tham quan trường</h3>
+          <p class="modal-subtitle" data-vi="Trải nghiệm trực tiếp không gian xưởng sáng tạo Atelier cùng bé" data-en="Experience our sunlit campus and atelier studios firsthand">Trải nghiệm trực tiếp không gian xưởng sáng tạo Atelier cùng bé</p>
+        </div>
+        <button type="button" class="modal-close-btn" id="closeTourModal" aria-label="Đóng popup"></button>
+      </div>
+
+      <div class="modal-body">
+        <form id="tourForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label"><span data-vi="Họ tên phụ huynh" data-en="Parent's Full Name">Họ tên phụ huynh</span> <span class="req">*</span></label>
+              <input type="text" name="parent_name" class="form-input" required data-vi-placeholder="Ví dụ: Nguyễn Minh Anh" data-en-placeholder="e.g. John Smith" placeholder="Ví dụ: Nguyễn Minh Anh">
+            </div>
+            <div class="form-group">
+              <label class="form-label"><span data-vi="Số điện thoại" data-en="Phone Number">Số điện thoại</span> <span class="req">*</span></label>
+              <input type="tel" name="phone" class="form-input" required data-vi-placeholder="Ví dụ: 0912 345 678" data-en-placeholder="e.g. +84 912 345 678" placeholder="Ví dụ: 0912 345 678">
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label"><span data-vi="Email liên hệ" data-en="Email Address">Email liên hệ</span> <span class="req">*</span></label>
+              <input type="email" name="email" class="form-input" required data-vi-placeholder="email@example.com" data-en-placeholder="email@example.com" placeholder="email@example.com">
+            </div>
+            <div class="form-group">
+              <label class="form-label"><span data-vi="Độ tuổi của bé" data-en="Child's Age">Độ tuổi của bé</span> <span class="req">*</span></label>
+              <select name="child_age" class="form-select">
+                <option value="12-24m" data-vi="12 – 24 tháng tuổi" data-en="12 – 24 months">12 – 24 tháng tuổi</option>
+                <option value="2-3y" data-vi="2 – 3 tuổi" data-en="2 – 3 years">2 – 3 tuổi</option>
+                <option value="3-4y" data-vi="3 – 4 tuổi" data-en="3 – 4 years">3 – 4 tuổi</option>
+                <option value="4-6y" data-vi="4 – 6 tuổi" data-en="4 – 6 years">4 – 6 tuổi</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" data-vi="Lớp học quan tâm" data-en="Interested Studio">Lớp học quan tâm</label>
+              <select name="studio" class="form-select">
+                <option value="nido" data-vi="Nido Studio (12–24 tháng)" data-en="Nido Studio (12–24 months)">Nido Studio (12–24 tháng)</option>
+                <option value="discovery" data-vi="Discovery Studio (24–36 tháng)" data-en="Discovery Studio (24–36 months)">Discovery Studio (24–36 tháng)</option>
+                <option value="connection" data-vi="Connection Studio (3–4 tuổi)" data-en="Connection Studio (3–4 years)">Connection Studio (3–4 tuổi)</option>
+                <option value="innovation" data-vi="Innovation & Forest (4–6 tuổi)" data-en="Innovation & Forest (4–6 years)">Innovation & Forest (4–6 tuổi)</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label"><span data-vi="Cơ sở muốn tham quan" data-en="Preferred Campus">Cơ sở muốn tham quan</span> <span class="req">*</span></label>
+              <select name="campus" class="form-select">
+                <option value="Thảo Điền" data-vi="Cơ sở Thảo Điền (Quận 2, TP. Thủ Đức)" data-en="Thao Dien Campus (District 2, Thu Duc City)">Cơ sở Thảo Điền (Quận 2, TP. Thủ Đức)</option>
+                <option value="Phú Mỹ Hưng" data-vi="Cơ sở Phú Mỹ Hưng (Quận 7, TP.HCM)" data-en="Phu My Hung Campus (District 7, HCMC)">Cơ sở Phú Mỹ Hưng (Quận 7, TP.HCM)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label"><span data-vi="Ngày mong muốn" data-en="Preferred Date">Ngày mong muốn</span> <span class="req">*</span></label>
+              <input type="date" name="tour_date" class="form-input" required value="2026-10-30">
+            </div>
+            <div class="form-group">
+              <label class="form-label" data-vi="Khung giờ thuận tiện" data-en="Preferred Time Slot">Khung giờ thuận tiện</label>
+              <select name="tour_time" class="form-select">
+                <option value="09:00 - 10:30 (Sáng)" data-vi="Buổi sáng: 09:00 – 10:30 (Xem giờ xưởng Atelier)" data-en="Morning: 09:00 – 10:30 (Atelier In Action)">Buổi sáng: 09:00 – 10:30 (Xem giờ xưởng Atelier)</option>
+                <option value="15:00 - 16:30 (Chiều)" data-vi="Buổi chiều: 15:00 – 16:30 (Xem giờ vận động & CLB)" data-en="Afternoon: 15:00 – 16:30 (Outdoor & Clubs)">Buổi chiều: 15:00 – 16:30 (Xem giờ vận động & CLB)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" data-vi="Ghi chú thêm về bé (thói quen, dị ứng...)" data-en="Additional Notes (Allergies, preferences...)">Ghi chú thêm về bé (thói quen, dị ứng...)</label>
+            <textarea name="note" class="form-textarea" data-vi-placeholder="Nhập bất kỳ điều gì ba mẹ muốn nhà trường lưu ý trước buổi đón tiếp..." data-en-placeholder="Share any special routines, dietary needs, or questions for our admissions team..." placeholder="Nhập bất kỳ điều gì ba mẹ muốn nhà trường lưu ý trước buổi đón tiếp..."></textarea>
+          </div>
+
+          <p class="form-disclaimer" data-vi="* Lưu ý: Đây là bản mẫu giao diện (layout demo). Thông tin gửi đi sẽ được hiển thị bản tóm tắt xác nhận mô phỏng, không gửi dữ liệu thật ra ngoài máy chủ." data-en="* Note: This is an interface demo. Form submission displays a mock appointment confirmation summary without sending data to external servers.">
+            * Lưu ý: Đây là bản mẫu giao diện (layout demo). Thông tin gửi đi sẽ được hiển thị bản tóm tắt xác nhận mô phỏng, không gửi dữ liệu thật ra ngoài máy chủ.
+          </p>
+
+          <button type="submit" class="btn btn-primary btn-lg" style="width: 100%;" data-vi="Xác nhận gửi thông tin đăng ký" data-en="Confirm & Submit Tour Request">
+            Xác nhận gửi thông tin đăng ký
+          </button>
+        </form>
+
+        <div class="modal-confirm-alert" id="tourConfirmAlert">
+          <h4 class="confirm-title" data-vi="Đăng ký tham quan thành công!" data-en="Tour request registered!">Đăng ký tham quan thành công!</h4>
+          <p class="confirm-desc" data-vi="Cảm ơn Quý phụ huynh. Ban tuyển sinh Hạt Nắng đã nhận được lịch hẹn tham quan mẫu với các thông tin sau:" data-en="Thank you. Sunbeam Admissions has recorded your mock tour request with the details below:">
+            Cảm ơn Quý phụ huynh. Ban tuyển sinh Hạt Nắng đã nhận được lịch hẹn tham quan mẫu với các thông tin sau:
+          </p>
+          <div class="confirm-summary" id="tourSummaryBox"></div>
+          <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 20px;" data-vi="Chuyên viên tuyển sinh sẽ gọi điện thoại xác nhận lịch hẹn chính thức trong vòng 24 giờ làm việc." data-en="Our admissions counselor will place a confirmation call within 24 business hours.">
+            Chuyên viên tuyển sinh sẽ gọi điện thoại xác nhận lịch hẹn chính thức trong vòng 24 giờ làm việc.
+          </p>
+          <button type="button" class="btn btn-secondary" onclick="document.getElementById('tourBookingModal').classList.remove('open'); document.body.style.overflow='';" data-vi="Đóng cửa sổ" data-en="Close Window">
+            Đóng cửa sổ
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

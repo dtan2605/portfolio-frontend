@@ -1,0 +1,21 @@
+ATTRIBUTIONS — nha-go-montessori (web/assets/img)
+Nguồn: Unsplash (Unsplash License, lọc license=free), tải 2026-10-27, nén ≤1800px. Ảnh minh hoạ, không phải trường thật.
+thumb.jpg và screens/*.webp là ảnh chụp chính giao diện này.
+
+file	ảnh gốc	mô tả
+cat.jpg	https://images.unsplash.com/photo-1761208663281-619e6532aff3	các bé chơi hố cát
+co-ban.jpg	https://images.unsplash.com/photo-1589206946274-929e4da3996b	cô và các bé quanh bàn
+co-doc.jpg	https://images.unsplash.com/photo-1583468991267-3f068b607ae1	cô đọc sách cùng bé
+giac-quan.jpg	https://images.unsplash.com/photo-1769783664941-635bc57fe507	giáo cụ xâu dây
+hero.jpg	https://images.unsplash.com/photo-1596066190600-3af9aadaaea1	bé chọn giáo cụ trên kệ gỗ
+hoc-thu.jpg	https://images.unsplash.com/photo-1626187429639-7a77bfad0523	bé cắm que màu
+ke.jpg	https://images.unsplash.com/photo-1642379831546-67d5e2bf8bcc	kệ giáo cụ gọn gàng
+lop-hoc.jpg	https://images.unsplash.com/photo-1591391258564-be184031cb21	lớp Montessori với kệ thấp
+nau-an.jpg	https://images.unsplash.com/photo-1704727852899-4114d5ccbf56	bé phụ nấu ăn
+ngon-ngu.jpg	https://images.unsplash.com/photo-1759678444821-565ff103465c	bé ghép chữ gỗ
+ngu-trua.jpg	https://images.unsplash.com/photo-1589197029916-237ad3a39cb0	bé ngủ trưa
+rua-tay.jpg	https://images.unsplash.com/photo-1580377968109-634820edeb84	bé tự rửa tay
+san-choi.jpg	https://images.unsplash.com/photo-1533222481259-ce20eda1e20b	các bé chạy ngoài sân
+thuc-hanh.jpg	https://images.unsplash.com/photo-1606818266942-7c5769aacdd5	bé tự lau dọn
+toan.jpg	https://images.unsplash.com/photo-1611957082175-f86766b052ba	bé đếm bàn tính
+van-hoa.jpg	https://images.unsplash.com/photo-1566935843973-aed0ddcb0ecc	bản đồ thế giới bằng gỗ

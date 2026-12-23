@@ -1,0 +1,18 @@
+ATTRIBUTIONS — com-nha-song (web/assets/img)
+Nguồn: bộ ảnh mẫu Bếp Xanh Catering (Unsplash License, tải 2026-10-22), cắt/t chỉnh lại cho #05.
+Ảnh minh hoạ, không phải bếp/khách hàng thật.
+
+file	unsplash page	alt
+anh-com-suon.webp	https://unsplash.com/photos/a-plate-of-rice-with-grilled-chicken-and-fried-egg-g0Xbz3bVrSA	A plate of rice with grilled chicken and fried egg
+anh-mam-com.webp	https://unsplash.com/photos/a-table-topped-with-lots-of-bowls-of-food-JtbOHAEz-_o	a table topped with lots of bowls of food
+hop-khay.webp	https://unsplash.com/photos/a-partitioned-lunchbox-filled-with-rice-chicken-curry-and-fruit-FttWZx9-wCk	A partitioned lunchbox filled with rice, chicken, curry, and fruitcom-trung.webp	https://unsplash.com/photos/a-plate-of-rice-eggs-tomatoes-and-meat-DQ8PdUBVMuQ	A plate of rice, eggs, tomatoes, and meat
+thit-kho.webp	https://unsplash.com/photos/a-small-bowl-of-food-on-a-wooden-table-A8Umlowm_UI	A small bowl of food on a wooden table
+ca-kho.webp	https://unsplash.com/photos/red-and-black-ceramic-bowl-on-brown-wooden-table-LZif8aD_7x4	red and black ceramic bowl on brown wooden table
+canh-chua.webp	https://unsplash.com/photos/hearty-stew-with-meat-and-vegetables-in-a-ceramic-pot-icRCFbPR0_0	Hearty stew with meat and vegetables in a ceramic pot
+rau-xao.webp	https://unsplash.com/photos/green-and-orange-vegetable-salad-in-white-ceramic-bowl-XBWjfCsQP4c	green and orange vegetable salad in white ceramic bowl
+bun-thit-nuong.webp	https://unsplash.com/photos/a-white-plate-topped-with-meat-and-veggies-eOT9da81D_U	a white plate topped with meat and veggies
+com-bowl.webp	https://unsplash.com/photos/white-and-blue-ceramic-bowl-with-rice-dBO0Crt4qC8	white and blue ceramic bowl with rice
+bep-quan.webp	https://unsplash.com/photos/kitchen-utensils-hang-in-a-professional-kitchen-moN8l2jGBhc	Kitchen utensils hang in a professional kitchen
+mon-cho.webp	https://unsplash.com/photos/a-table-is-filled-with-food-6dPXcMvniHU	a table is filled with food
+mam-tet.webp	https://unsplash.com/photos/a-spread-of-vietnamese-food-with-stuffed-bitter-melon-tlhWfPVzIQY	A spread of vietnamese food with stuffed bitter melon
+xe-giao.webp	https://unsplash.com/photos/opened-white-van-h60tsArJPH4	opened white van

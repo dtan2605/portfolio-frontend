@@ -1,0 +1,26 @@
+ATTRIBUTIONS — cham-dalat (web/assets/img)
+Nguồn: Unsplash (Unsplash License, lọc license=free), tải 2026-10-24, nén ≤1800px. Ảnh minh hoạ, không phải khách sạn thật.
+thumb.jpg và screens/*.webp là ảnh chụp chính giao diện này.
+
+file	size	unsplash page	alt
+suong-thong.jpg	1800x1200	https://unsplash.com/photos/green-trees-covered-by-fog-yIWXizbj7dM	green trees covered by fog
+doi-thong.jpg	1800x1200	https://unsplash.com/photos/a-grassy-field-with-trees-and-mountains-in-the-background-Fl3bY0hWXv4	a grassy field with trees and mountains in the background
+loi-thong.jpg	1350x1800	https://unsplash.com/photos/green-trees-near-body-of-water-during-daytime-USwTMfDTrtQ	green trees near body of water during daytime
+phong-thong.jpg	1229x1800	https://unsplash.com/photos/modern-bedroom-with-wooden-accents-and-natural-light-CMHgRFDANH8	Modern bedroom with wooden accents and natural light
+phong-gac.jpg	1800x1200	https://unsplash.com/photos/a-bedroom-with-two-beds-and-a-desk-rP0OTFdVaak	A bedroom with two beds and a desk
+bon-go.jpg	1800x1200	https://unsplash.com/photos/a-wooden-room-with-a-tiled-hot-tub-and-windows-xa2Q7-KkRjY	A wooden room with a tiled hot tub and windows
+studio.jpg	1219x1800	https://unsplash.com/photos/modern-kitchen-with-curved-wooden-cabinets-and-marble-backsplash-ag7FMjaVxC8	Modern kitchen with curved wooden cabinets and marble backsplash
+nha-vuon.jpg	1800x1200	https://unsplash.com/photos/an-empty-room-with-sliding-doors-and-windows-_bpLpkLWVxU	an empty room with sliding doors and windows
+phong-sang.jpg	1350x1800	https://unsplash.com/photos/modern-bedroom-with-a-large-bed-and-garden-view-0ppqZpWTkXE	Modern bedroom with a large bed and garden view
+yoga.jpg	1800x1096	https://unsplash.com/photos/woman-in-black-tank-top-and-pink-leggings-doing-yoga-on-green-grass-field-during-daytime-KC2ZSFSfEmA	woman in black tank top and pink leggings doing yoga on green grass fi
+xong-hoi.jpg	1800x1200	https://unsplash.com/photos/a-wooden-sauna-with-a-black-bucket-and-two-wooden-spoons-oqDNoKPf4YM	a wooden sauna with a black bucket and two wooden spoons
+gom.jpg	1800x1776	https://unsplash.com/photos/person-in-blue-denim-jeans-making-clay-pot-7ZK_CuHroq4	person in blue denim jeans making clay pot
+tra.jpg	1800x1200	https://unsplash.com/photos/tea-set-on-wooden-table-dPUWgZLsOk8	A tea set with small white cups and a teapot on a wooden table
+an-sang.jpg	1200x1800	https://unsplash.com/photos/salad-on-bowl-SH6vc3VOOwE	salad on bowl
+ban-lam-viec.jpg	1800x1200	https://unsplash.com/photos/a-living-room-filled-with-furniture-and-a-large-window-2pia6OAe5rA	a living room filled with furniture and a large window
+goc-lam-viec.jpg	1800x1200	https://unsplash.com/photos/a-room-filled-with-furniture-and-vase-of-flowers-on-a-table-gdi9fJboJQU	a room filled with furniture and vase of flowers on a table
+ho-suong.jpg	1800x1200	https://unsplash.com/photos/body-of-water-and-mountains-during-daytime-IDoRX4K_tkU	body of water and mountains during daytime
+duong-rung.jpg	1200x1800	https://unsplash.com/photos/brown-wooden-bench-in-forest-during-daytime-2nvJu_GXmO0	brown wooden bench in forest during daytime
+nha-nhat.jpg	1800x1201	https://unsplash.com/photos/brown-wooden-framed-glass-door-MrXbVczGSGc	brown wooden framed glass door
+thao-moc.jpg	1192x1800	https://unsplash.com/photos/yellow-and-white-flower-petals-on-white-ceramic-container-C1dunESLYBQ	yellow and white flower petals on white ceramic container
+cho.jpg	1800x1200	https://unsplash.com/photos/a-woman-standing-in-front-of-a-fruit-and-vegetable-stand-kCvNnn0us_Q	a woman standing in front of a fruit and vegetable stand

@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Đội ngũ — Nha Khoa Bình Minh</title>
+<meta name="description" data-vi="Đội ngũ nha sĩ của phòng khám: chuyên môn, năm kinh nghiệm và phong cách làm việc cùng gia đình bạn." data-en="Meet our dentists: expertise, years of experience and how they work with your family.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=Lexend:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="container topbar__inner">
+    <a class="brand" href="../index.html" aria-label="Nha Khoa Bình Minh">
+      <span class="brand__name">Bình Minh Dental</span>
+      <span class="brand__tag" data-vi="Nha khoa gia đình" data-en="Family dentistry">Nha khoa gia đình</span>
+    </a>
+    <nav class="nav" aria-label="Điều hướng chính">
+      <a href="../index.html" data-vi="Trang chủ" data-en="Home">Trang chủ</a>
+      <a href="dich-vu-bang-gia.html" data-vi="Dịch vụ và bảng giá" data-en="Services and pricing">Dịch vụ và bảng giá</a>
+      <a href="doi-ngu.html" aria-current="page" data-vi="Đội ngũ" data-en="Our team">Đội ngũ</a>
+      <a href="lien-he.html" data-vi="Liên hệ" data-en="Contact">Liên hệ</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Ngôn ngữ">
+      <button type="button" data-lang="vi" aria-pressed="true">VI</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+    <button class="btn btn-accent btn-sm topbar__cta" type="button" data-open-booking>
+      <span data-vi="Đặt lịch hẹn" data-en="Book appointment">Đặt lịch hẹn</span>
+    </button>
+    <button class="burger" type="button" aria-label="Mở menu">
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 4h12M2 8h12M2 12h12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      <span data-vi="Menu" data-en="Menu">Menu</span>
+    </button>
+  </div>
+</header>
+
+<dialog class="drawer" id="drawer" aria-label="Menu di động">
+  <div class="drawer__panel">
+    <div class="drawer__head">
+      <span class="brand__name">Bình Minh Dental</span>
+      <button class="drawer__close" type="button" aria-label="Đóng menu">✕</button>
+    </div>
+    <nav aria-label="Điều hướng di động">
+      <a href="../index.html" data-vi="Trang chủ" data-en="Home">Trang chủ</a>
+      <a href="dich-vu-bang-gia.html" data-vi="Dịch vụ và bảng giá" data-en="Services and pricing">Dịch vụ và bảng giá</a>
+      <a href="doi-ngu.html" aria-current="page" data-vi="Đội ngũ" data-en="Our team">Đội ngũ</a>
+      <a href="lien-he.html" data-vi="Liên hệ" data-en="Contact">Liên hệ</a>
+    </nav>
+    <div class="drawer__cta">
+      <button class="btn btn-accent" type="button" data-open-booking>
+        <span data-vi="Đặt lịch hẹn" data-en="Book appointment">Đặt lịch hẹn</span>
+      </button>
+    </div>
+  </div>
+</dialog>
+
+<main>
+  <!-- Page head -->
+  <section class="pagehead">
+    <div class="container">
+      <p class="pagehead__crumb"><a href="../index.html" data-vi="Trang chủ" data-en="Home">Trang chủ</a> — <span data-vi="Đội ngũ" data-en="Our team">Đội ngũ</span></p>
+      <span class="label" data-vi="Thông tin demo minh hoạ" data-en="Demo information">Thông tin demo minh hoạ</span>
+      <h1 data-vi="Nha sĩ của bạn — và của cả nhà bạn" data-en="Your dentists — and your whole family's">Nha sĩ của bạn — và của cả nhà bạn</h1>
+      <p data-vi="Cùng một nha sĩ theo bạn qua nhiều năm. Ai khám cho bạn, học gì, làm bao lâu — đều ghi rõ tại đây." data-en="The same dentist follows you for years. Who treats you, what they studied, how long they have practiced — all written here.">Cùng một nha sĩ theo bạn qua nhiều năm. Ai khám cho bạn, học gì, làm bao lâu — đều ghi rõ tại đây.</p>
+    </div>
+  </section>
+
+  <!-- Team cards -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <span class="label">01 — <span data-vi="Nha sĩ" data-en="Dentists">Nha sĩ</span></span>
+        <h2 data-vi="Chuyên môn từng người" data-en="Who does what">Chuyên môn từng người</h2>
+        <p><span class="demo-tag" data-vi="thông tin demo minh hoạ" data-en="demo information">thông tin demo minh hoạ</span></p>
+      </div>
+      <div class="doc-board">
+        <article class="doc-card">
+          <div class="doc-card__top">
+            <span class="doc-card__ava" aria-hidden="true">BH</span>
+            <div class="doc-card__meta">
+              <h3 data-vi="BS. Nguyễn Thị Bích Hằng" data-en="Dr. Nguyen Thi Bich Hang">BS. Nguyễn Thị Bích Hằng</h3>
+              <p data-vi="Chỉ đạo chuyên môn — implant và phục hình" data-en="Clinical lead — implants and restorative">Chỉ đạo chuyên môn — implant và phục hình</p>
+            </div>
+          </div>
+          <p class="doc-card__exp" data-vi="Tốt nghiệp Đại học Y Dược TP.HCM; 18 năm hành nghề; đào tạo bổ sung về implant tại Singapore (2019)." data-en="HCMC University of Medicine and Pharmacy; 18 years in practice; advanced implant training in Singapore (2019).">Tốt nghiệp Đại học Y Dược TP.HCM; 18 năm hành nghề; đào tạo bổ sung về implant tại Singapore (2019).</p>
+          <div class="doc-card__chips">
+            <span class="chip-pine" data-vi="Trồng implant" data-en="Implants">Trồng implant</span>
+            <span data-vi="Phục hình" data-en="Restorative">Phục hình</span>
+            <span data-vi="Chẩn đoán X-quang" data-en="X-ray diagnosis">Chẩn đoán X-quang</span>
+          </div>
+        </article>
+
+        <article class="doc-card">
+          <div class="doc-card__top">
+            <span class="doc-card__ava" aria-hidden="true">QB</span>
+            <div class="doc-card__meta">
+              <h3 data-vi="BS. Trần Quốc Bảo" data-en="Dr. Tran Quoc Bao">BS. Trần Quốc Bảo</h3>
+              <p data-vi="Nha khoa trẻ em và ngăn ngừa" data-en="Children's and preventive dentistry">Nha khoa trẻ em và ngăn ngừa</p>
+            </div>
+          </div>
+          <p class="doc-card__exp" data-vi="Tốt nghiệp Đại học Y Hà Nội; 12 năm hành nghề; được đào tạo về tâm lý hành vi khi làm việc với trẻ nhỏ." data-en="Hanoi Medical University; 12 years in practice; behavioural training for young children.">Tốt nghiệp Đại học Y Hà Nội; 12 năm hành nghề; được đào tạo về tâm lý hành vi khi làm việc với trẻ nhỏ.</p>
+          <div class="doc-card__chips">
+            <span class="chip-pine" data-vi="Trẻ em" data-en="Kids">Trẻ em</span>
+            <span data-vi="Fluoride" data-en="Fluoride">Fluoride</span>
+            <span data-vi="Phủ fissure" data-en="Sealants">Phủ fissure</span>
+          </div>
+        </article>
+
+        <article class="doc-card">
+          <div class="doc-card__top">
+            <span class="doc-card__ava" aria-hidden="true">AN</span>
+            <div class="doc-card__meta">
+              <h3 data-vi="BS. Lê Anh Nhân" data-en="Dr. Le Anh Nhan">BS. Lê Anh Nhân</h3>
+              <p data-vi="Nắn chỉnh — niềng trong suốt và mắc cài" data-en="Orthodontics — aligners and braces">Nắn chỉnh — niềng trong suốt và mắc cài</p>
+            </div>
+          </div>
+          <p class="doc-card__exp" data-vi="Tốt nghiệp Đại học Y Dược TP.HCM; 10 năm hành nghề; hoàn tất hơn 300 ca niềng (số liệu demo)." data-en="HCMC University of Medicine and Pharmacy; 10 years in practice; over 300 completed ortho cases (demo figure).">Tốt nghiệp Đại học Y Dược TP.HCM; 10 năm hành nghề; hoàn tất hơn 300 ca niềng (số liệu demo).</p>
+          <div class="doc-card__chips">
+            <span class="chip-pine" data-vi="Niềng trong suốt" data-en="Clear aligners">Niềng trong suốt</span>
+            <span data-vi="Mắc cài" data-en="Braces">Mắc cài</span>
+            <span data-vi="Khớp nhai" data-en="Bite">Khớp nhai</span>
+          </div>
+        </article>
+
+        <article class="doc-card">
+          <div class="doc-card__top">
+            <span class="doc-card__ava" aria-hidden="true">TT</span>
+            <div class="doc-card__meta">
+              <h3 data-vi="BS. Phạm Thu Trang" data-en="Dr. Pham Thu Trang">BS. Phạm Thu Trang</h3>
+              <p data-vi="Bảo tồn răng và nội nha" data-en="Tooth preservation and endodontics">Bảo tồn răng và nội nha</p>
+            </div>
+          </div>
+          <p class="doc-card__exp" data-vi="Tốt nghiệp Đại học Y Hà Nội; 9 năm hành nghề; luôn ưu tiên giữ răng thật trong mọi phương án điều trị." data-en="Hanoi Medical University; 9 years in practice; always keeps natural teeth first in every plan.">Tốt nghiệp Đại học Y Hà Nội; 9 năm hành nghề; luôn ưu tiên giữ răng thật trong mọi phương án điều trị.</p>
+          <div class="doc-card__chips">
+            <span class="chip-pine" data-vi="Chữa tủy" data-en="Root canal">Chữa tủy</span>
+            <span data-vi="Trám thẩm mỹ" data-en="Aesthetic fillings">Trám thẩm mỹ</span>
+            <span data-vi="Tái khoáng răng" data-en="Remineralization">Tái khoáng răng</span>
+          </div>
+        </article>
+
+        <article class="doc-card">
+          <div class="doc-card__top">
+            <span class="doc-card__ava" aria-hidden="true">CC</span>
+            <div class="doc-card__meta">
+              <h3 data-vi="BS. Hoàng Chí Cường" data-en="Dr. Hoang Chi Cuong">BS. Hoàng Chí Cường</h3>
+              <p data-vi="Phẫu thuật răng miệng" data-en="Oral surgery">Phẫu thuật răng miệng</p>
+            </div>
+          </div>
+          <p class="doc-card__exp" data-vi="Tốt nghiệp Đại học Y Dược Huế; 8 năm hành nghề; chuyên nhổ răng khôn mọc lệch, gây tê nhẹ nhàng." data-en="Hue University of Medicine and Pharmacy; 8 years in practice; gentle anesthesia wisdom-tooth care.">Tốt nghiệp Đại học Y Dược Huế; 8 năm hành nghề; chuyên nhổ răng khôn mọc lệch, gây tê nhẹ nhàng.</p>
+          <div class="doc-card__chips">
+            <span class="chip-pine" data-vi="Răng khôn" data-en="Wisdom teeth">Răng khôn</span>
+            <span data-vi="Phẫu thuật nhẹ" data-en="Gentle surgery">Phẫu thuật nhẹ</span>
+            <span data-vi="Siêu âm chẩn đoán" data-en="Ultrasound diagnosis">Siêu âm chẩn đoán</span>
+          </div>
+        </article>
+
+        <article class="doc-card">
+          <div class="doc-card__top">
+            <span class="doc-card__ava" aria-hidden="true">TN</span>
+            <div class="doc-card__meta">
+              <h3 data-vi="CN. Đỗ Trọng Nghĩa" data-en="Mr. Do Trong Nghia">CN. Đỗ Trọng Nghĩa</h3>
+              <p data-vi="Trưởng phòng khám — thiết bị và vô trùng" data-en="Clinic manager — equipment and sterilization">Trưởng phòng khám — thiết bị và vô trùng</p>
+            </div>
+          </div>
+          <p class="doc-card__exp" data-vi="Cử nhân nha khoa; quản lý chu trình vô trùng hằng ngày theo tiêu chuẩn kiểm soát." data-en="Bachelor of dental science; daily sterilization cycles per control checklist.">Cử nhân nha khoa; quản lý chu trình vô trùng hằng ngày theo tiêu chuẩn kiểm soát.</p>
+          <div class="doc-card__chips">
+            <span class="chip-pine" data-vi="Vô trùng" data-en="Sterilization">Vô trùng</span>
+            <span data-vi="Thiết bị" data-en="Equipment">Thiết bị</span>
+            <span data-vi="X-quang số" data-en="Digital X-ray">X-quang số</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sterilization split -->
+  <section class="section" style="background:var(--color-surface);border-block:1px solid var(--color-border)">
+    <div class="container split">
+      <div class="split__media">
+        <img src="../assets/img/detail-tray.webp" alt="Khay dụng cụ nha khoa đã vô trùng gọn gàng trên khay đỡ thép" width="1160" height="560">
+      </div>
+      <div class="split__body">
+        <span class="label">02 — <span data-vi="Vô trùng" data-en="Sterilization">Vô trùng</span></span>
+        <h2 data-vi="Mỗi ca khám là một khay dụng cụ mới" data-en="Every visit gets a fresh, sterile tray">Mỗi ca khám là một khay dụng cụ mới</h2>
+        <p data-vi="Dụng cụ được hấp autoclave từng lô, ghi mã lô và ngày. Giấy kiểm tra nằm ngay phòng điều trị — ai cần xem đều được mời xem." data-en="Instruments are autoclaved in recorded batches. The report is kept in the operatory — you are welcome to look.">Dụng cụ được hấp autoclave từng lô, ghi mã lô và ngày. Giấy kiểm tra nằm ngay phòng điều trị — ai cần xem đều được mời xem.</p>
+        <ul class="split__list">
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4 10-11" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-vi="Lô hấp mới mỗi sáng, kiểm tra chấm thử hằng tuần" data-en="New autoclave batch each morning; spore tests weekly">Lô hấp mới mỗi sáng, kiểm tra chấm thử hằng tuần</span></li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4 10-11" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-vi="Kim và găng tay dùng một lần — mở ngay trước mặt bạn" data-en="Single-use needles and gloves opened in front of you">Kim và găng tay dùng một lần — mở ngay trước mặt bạn</span></li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4 10-11" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-vi="Bề mặt ghế khử khuẩn giữa hai ca" data-en="Chair surfaces disinfected between visits">Bề mặt ghế khử khuẩn giữa hai ca</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pledge band -->
+  <section class="section pledge">
+    <div class="container">
+      <div class="section-head">
+        <span class="label">03 — <span data-vi="Cam kết" data-en="Pledge">Cam kết</span></span>
+        <h2 data-vi="Lời hứa với mỗi bệnh nhân" data-en="Our promise to every patient">Lời hứa với mỗi bệnh nhân</h2>
+        <p data-vi="Viết ra để bạn có cớ nhắc lại chúng tôi khi chúng tôi sai." data-en="Written down so you can quote it back to us if we slip.">Viết ra để bạn có cớ nhắc lại chúng tôi khi chúng tôi sai.</p>
+      </div>
+      <div class="pledge__grid">
+        <div class="pledge__item">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3l7 3v5c0 4.4-2.8 7.6-7 10-4.2-2.4-7-5.6-7-10V6l7-3Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M9 12l2 2 4-4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <h3 data-vi="Giữ răng thật là ưu tiên số 1" data-en="Natural teeth come first">Giữ răng thật là ưu tiên số 1</h3>
+          <p data-vi="Không đề xuất mão, trụ hay nhổ răng khi còn cách bảo tồn được." data-en="No crowns, implants or extractions when saving the tooth is still possible.">Không đề xuất mão, trụ hay nhổ răng khi còn cách bảo tồn được.</p>
+        </div>
+        <div class="pledge__item">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12h16M12 4v16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" opacity=".35"/><circle cx="12" cy="12" r="5" stroke="currentColor" stroke-width="1.5"/><path d="M9.8 12l1.5 1.5 3-3.4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <h3 data-vi="Nói rõ mức đau và cách giảm đau" data-en="Honest pain talk, real relief">Nói rõ mức đau và cách giảm đau</h3>
+          <p data-vi="Gây tê được nói rõ trước; tạm dừng ca bất cứ lúc nào chỉ cần giơ tay." data-en="Anesthesia options discussed first; raise your hand and we pause.">Gây tê được nói rõ trước; tạm dừng ca bất cứ lúc nào chỉ cần giơ tay.</p>
+        </div>
+        <div class="pledge__item">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 3h9l4 4v14H6V3Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M9.5 11.5h5M9.5 15h5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          <h3 data-vi="Bảo hành điều trị bằng văn bản" data-en="Written treatment warranty">Bảo hành điều trị bằng văn bản</h3>
+          <p data-vi="Mão, implant, niềng đều có thời hạn bảo hành và cách khiếu nại rõ ràng." data-en="Crowns, implants and ortho all carry a written warranty term.">Mão, implant, niềng đều có thời hạn bảo hành và cách khiếu nại rõ ràng.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA band -->
+  <section class="cta-band" style="border-radius:0">
+    <div class="container" style="padding-block:56px">
+      <div>
+        <h2 data-vi="Muốn gặp đúng nha sĩ nào?" data-en="Want to meet a specific dentist?">Muốn gặp đúng nha sĩ nào?</h2>
+        <p data-vi="Đặt lịch và ghi chuyên môn cần gặp — chúng tôi xếp giờ tương ứng." data-en="Book and note the specialty — we match the schedule.">Đặt lịch và ghi chuyên môn cần gặp — chúng tôi xếp giờ tương ứng.</p>
+      </div>
+      <div class="cta-band__actions">
+        <button class="btn btn-accent" type="button" data-open-booking><span data-vi="Đặt lịch hẹn" data-en="Book appointment">Đặt lịch hẹn</span></button>
+        <a class="btn btn-ghost-pine" href="dich-vu-bang-gia.html"><span data-vi="Xem dịch vụ" data-en="See services">Xem dịch vụ</span></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div>
+        <a class="brand" href="../index.html">
+          <span class="brand__name">Bình Minh Dental</span>
+          <span class="brand__tag">NHA KHOA GIA ĐÌNH</span>
+        </a>
+        <p data-vi="Phòng khám nha khoa gia đình — chăm sóc từ nhỏ đến lớn. Website demo minh hoạ." data-en="A family dental clinic — care from little ones to grown-ups. Demo website.">Phòng khám nha khoa gia đình — chăm sóc từ nhỏ đến lớn. Website demo minh hoạ.</p>
+      </div>
+      <div>
+        <h3 data-vi="Trang" data-en="Pages">Trang</h3>
+        <ul>
+          <li><a href="../index.html" data-vi="Trang chủ" data-en="Home">Trang chủ</a></li>
+          <li><a href="dich-vu-bang-gia.html" data-vi="Dịch vụ và bảng giá" data-en="Services and pricing">Dịch vụ và bảng giá</a></li>
+          <li><a href="doi-ngu.html" data-vi="Đội ngũ" data-en="Our team">Đội ngũ</a></li>
+          <li><a href="lien-he.html" data-vi="Liên hệ" data-en="Contact">Liên hệ</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 data-vi="Giờ mở cửa" data-en="Hours">Giờ mở cửa</h3>
+        <ul>
+          <li data-vi="Thứ 2 – 6: 08:00 – 20:00" data-en="Mon – Fri: 08:00 – 20:00">Thứ 2 – 6: 08:00 – 20:00</li>
+          <li data-vi="Thứ 7 – CN: 08:00 – 16:00" data-en="Sat – Sun: 08:00 – 16:00">Thứ 7 – CN: 08:00 – 16:00</li>
+        </ul>
+      </div>
+      <div>
+        <h3 data-vi="Liên hệ" data-en="Contact">Liên hệ</h3>
+        <ul>
+          <li>(028) 3822 1234</li>
+          <li>hello@binhminhdental.vn</li>
+          <li data-vi="123 Lê Lợi, Q.1, TP.HCM" data-en="123 Le Loi, Dist. 1, HCMC">123 Lê Lợi, Q.1, TP.HCM</li>
+        </ul>
+      </div>
+    </div>
+    <p class="footer__note">© 2026 Nha Khoa Bình Minh — <span data-vi="website demo, thông tin và giá minh hoạ." data-en="demo website, sample info and indicative prices.">website demo, thông tin và giá minh hoạ.</span></p>
+  </div>
+</footer>
+
+<div class="sticky-cta">
+  <button class="btn btn-accent" type="button" data-open-booking>
+    <span data-vi="Đặt lịch nhanh" data-en="Quick booking">Đặt lịch nhanh</span>
+  </button>
+</div>
+
+<!-- Booking modal -->
+<dialog class="modal" id="booking" aria-labelledby="booking-title">
+  <div class="modal__head">
+    <h2 class="modal__title" id="booking-title" data-vi="Đặt lịch hẹn" data-en="Book an appointment">Đặt lịch hẹn</h2>
+    <button class="modal__close" type="button" aria-label="Đóng">✕</button>
+  </div>
+  <div class="modal__body">
+    <p class="modal__sub" data-vi="Điền 30 giây — chúng tôi gọi lại xác nhận trong giờ hành chính. (demo)" data-en="Takes 30 seconds — we call back within office hours. (demo)">Điền 30 giây — chúng tôi gọi lại xác nhận trong giờ hành chính. (demo)</p>
+    <form id="booking-form" novalidate>
+      <div class="form-grid">
+        <div class="field" data-required="true">
+          <label for="bk-name" data-vi="Họ và tên" data-en="Full name">Họ và tên</label>
+          <input id="bk-name" name="name" type="text" autocomplete="name" placeholder="Nguyễn Văn A">
+          <span class="err" data-vi="Vui lòng nhập họ tên" data-en="Please enter your name">Vui lòng nhập họ tên</span>
+        </div>
+        <div class="field" data-required="true">
+          <label for="bk-phone" data-vi="Số điện thoại" data-en="Phone number">Số điện thoại</label>
+          <input id="bk-phone" name="phone" type="tel" autocomplete="tel" placeholder="090 123 4567">
+          <span class="err" data-vi="Vui lòng nhập số điện thoại" data-en="Please enter your phone number">Vui lòng nhập số điện thoại</span>
+        </div>
+        <div class="field" data-required="true">
+          <label for="bk-service" data-vi="Dịch vụ" data-en="Service">Dịch vụ</label>
+          <select id="bk-service" name="service">
+            <option value="" disabled selected data-vi="Chọn dịch vụ" data-en="Select a service">Chọn dịch vụ</option>
+            <option data-vi="Khám và cạo vôi" data-en="Checkup and cleaning">Khám và cạo vôi</option>
+            <option data-vi="Hàn răng" data-en="Fillings">Hàn răng</option>
+            <option data-vi="Nha khoa trẻ em" data-en="Children's dentistry">Nha khoa trẻ em</option>
+            <option data-vi="Niềng răng" data-en="Orthodontics">Niềng răng</option>
+            <option data-vi="Trồng răng implant" data-en="Dental implants">Trồng răng implant</option>
+            <option data-vi="Khác" data-en="Other">Khác</option>
+          </select>
+          <span class="err" data-vi="Vui lòng chọn dịch vụ" data-en="Please choose a service">Vui lòng chọn dịch vụ</span>
+        </div>
+        <div class="field">
+          <label for="bk-time" data-vi="Khung giờ mong muốn" data-en="Preferred time">Khung giờ mong muốn</label>
+          <select id="bk-time" name="time">
+            <option value="" disabled selected data-vi="Chọn khung giờ" data-en="Select a time">Chọn khung giờ</option>
+            <option data-vi="Buổi sáng (8:00 – 11:30)" data-en="Morning (8:00 – 11:30)">Buổi sáng (8:00 – 11:30)</option>
+            <option data-vi="Buổi chiều (14:00 – 17:30)" data-en="Afternoon (14:00 – 17:30)">Buổi chiều (14:00 – 17:30)</option>
+            <option data-vi="Buổi tối (17:30 – 20:00)" data-en="Evening (17:30 – 20:00)">Buổi tối (17:30 – 20:00)</option>
+          </select>
+        </div>
+        <div class="field field--full">
+          <label for="bk-note" data-vi="Ghi chú" data-en="Notes">Ghi chú</label>
+          <textarea id="bk-note" name="note" placeholder="Ví dụ: em bé 5 tuổi, lần đầu đi khám."></textarea>
+        </div>
+      </div>
+      <button class="btn btn-accent" type="submit" style="width:100%;margin-top:18px">
+        <span data-vi="Gửi yêu cầu đặt lịch" data-en="Send booking request">Gửi yêu cầu đặt lịch</span>
+      </button>
+      <p class="form-success" data-vi="Đã nhận yêu cầu (demo) — chúng tôi sẽ gọi lại xác nhận." data-en="Request received (demo) — we will call to confirm.">Đã nhận yêu cầu (demo) — chúng tôi sẽ gọi lại xác nhận.</p>
+      <p class="form-note" data-vi="Form demo — không gửi dữ liệu đi đâu." data-en="Demo form — no data is sent anywhere.">Form demo — không gửi dữ liệu đi đâu.</p>
+    </form>
+  </div>
+</dialog>
+
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

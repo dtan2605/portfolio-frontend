@@ -64,6 +64,18 @@
       "title": { "vi": "EDP — chỉnh sửa ảnh RAW trên web", "en": "EDP — RAW image editing on the web" },
       "summary": { "vi": "Nền tảng web tự động chỉnh sửa ảnh RAW cho Canon, Nikon, Sony: đăng nhập bảo mật, preview realtime, auto-edit, chỉnh bằng ngôn ngữ tự nhiên và xuất đa định dạng.", "en": "A web tool for auto-editing Canon, Nikon and Sony RAW files: secure login, realtime preview, auto-edit, natural-language editing and multi-format export." },
       "description": { "vi": "EDP gồm API Axum/SQLite, hàng đợi job, engine render Rust/wgpu dùng chung giữa server và browser (WebAssembly/WebGPU), web editor và các lớp xử lý ảnh. Hệ thống có đăng nhập theo phiên (Argon2, khoá tài khoản), upload và xử lý job, phiên bản công thức chỉnh sửa, mask theo vùng và xuất JPEG, PNG, WebP, TIFF 16-bit cùng .cube LUT ở sRGB, Display P3, Adobe RGB, ProPhoto và Rec.2020.", "en": "EDP combines an Axum/SQLite API, job queues, a Rust/wgpu engine shared by server and browser (WebAssembly/WebGPU), a web editor and image-processing layers. It has session-based login (Argon2, account lockout), upload and processing jobs, versioned edit recipes, per-region masks, and export to JPEG, PNG, WebP, 16-bit TIFF and .cube LUT in sRGB, Display P3, Adobe RGB, ProPhoto and Rec.2020." },
+      "notice": {
+        "title": { "vi": "Cần lời mời dùng thử", "en": "Invitation required to try" },
+        "body": {
+          "vi": "EDP hiện chỉ dùng bằng lời mời. Nếu bạn muốn dùng thử, vui lòng liên hệ qua email, số điện thoại hoặc Zalo để được gửi lời mời sử dụng qua email.",
+          "en": "EDP is currently invite-only. If you would like to try it, please get in touch by email, phone or Zalo and I will send an invitation to your email address."
+        },
+        "contacts": [
+          { "label": "trandtan2604@gmail.com", "href": "mailto:trandtan2604@gmail.com" },
+          { "label": "0901 024 786", "href": "tel:+84901024786" },
+          { "label": "Zalo", "href": "https://zalo.me/84901024786" }
+        ]
+      },
       "role": { "vi": "Product Owner & Lead Developer", "en": "Product owner & lead developer" },
       "timeline": { "vi": "Tháng 10/2026–nay", "en": "Oct 2026–present" },
       "stack": ["Rust", "WebAssembly", "WebGPU", "Axum", "SQLite", "React", "TypeScript"],

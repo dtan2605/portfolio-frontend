@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bài viết — Nháp Studio</title>
+  <meta name="description" content="Sổ nháp: mẹo chụp kỷ yếu, cặp đôi và màu phim.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Sriracha&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <script>if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('js-motion');</script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js" defer></script>
+  <script src="motion.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Bỏ qua đến nội dung chính</a>
+<header class="site-header">
+  <a class="wordmark" href="index.html" aria-label="Nháp Studio — Trang chủ">nháp<span>.</span></a>
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+  <nav class="nav" id="site-nav" aria-label="Menu chính">
+    <a href="index.html"><span class="roll"><span>Trang chủ</span><span aria-hidden="true">Trang chủ</span></span></a>
+    <a href="about.html"><span class="roll"><span>Giới thiệu</span><span aria-hidden="true">Giới thiệu</span></span></a>
+    <a href="blog.html" aria-current="page"><span class="roll"><span>Bài viết</span><span aria-hidden="true">Bài viết</span></span></a>
+  </nav>
+  <a class="btn btn--accent" href="index.html#dat-lich"><span class="roll"><span>Đặt lịch chụp</span><span aria-hidden="true">Đặt lịch chụp</span></span></a>
+</header>
+<main id="main">
+  <section class="page-head" aria-labelledby="blog-title">
+    <div class="container">
+      <span class="eyebrow">Bài viết</span>
+      <h1 id="blog-title" style="margin-top:1rem" data-fade>Sổ <span class="hand">nháp</span></h1>
+      <p class="lead" data-fade>Ghi chép trước và sau mỗi buổi chụp: trang phục, tạo dáng, ánh sáng và màu phim.</p>
+      <span class="draft-note">Bài mẫu: tiêu đề và tóm tắt là nội dung minh họa</span>
+    </div>
+  </section>
+  <section class="section" aria-label="Danh sách bài viết" style="padding-top:0">
+    <div class="container">
+      <div class="filters" role="group" aria-label="Lọc theo chủ đề">
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">Tất cả</button>
+        <button class="chip" type="button" data-filter="ky-yeu" aria-pressed="false">Kỷ yếu</button>
+        <button class="chip" type="button" data-filter="cap-doi" aria-pressed="false">Cặp đôi</button>
+        <button class="chip" type="button" data-filter="mau-phim" aria-pressed="false">Màu phim</button>
+      </div>
+      <ul class="posts">
+        <li class="post post--wide" data-topic="ky-yeu" data-fade><a href="#"><div class="photo"><div class="sketch" aria-hidden="true"><img crossorigin="anonymous" src="https://images.unsplash.com/photo-1743327608361-698da1c56900?w=1200&q=72&auto=format&fit=crop" alt="" loading="lazy"><img crossorigin="anonymous" src="https://images.unsplash.com/photo-1743327608361-698da1c56900?w=1200&q=72&auto=format&fit=crop" alt="" loading="lazy"></div><img class="real" src="https://images.unsplash.com/photo-1743327608361-698da1c56900?w=1200&q=72&auto=format&fit=crop" alt="" loading="lazy"></div><span class="eyebrow">Kỷ yếu</span><h3>Chọn trang phục kỷ yếu: áo dài, đồng phục hay concept riêng?</h3><p>Ưu nhược điểm từng lựa chọn và cách phối màu cho cả lớp.</p></a></li>
+<li class="post" data-topic="ky-yeu" data-fade><a href="#"><div class="photo"><div class="sketch" aria-hidden="true"><img crossorigin="anonymous" src="https://images.unsplash.com/photo-1743329557386-d761e3134d91?w=800&q=72&auto=format&fit=crop" alt="" loading="lazy"><img crossorigin="anonymous" src="https://images.unsplash.com/photo-1743329557386-d761e3134d91?w=800&q=72&auto=format&fit=crop" alt="" loading="lazy"></div><img class="real" src="https://images.unsplash.com/photo-1743329557386-d761e3134d91?w=800&q=72&auto=format&fit=crop" alt="" loading="lazy"></div><span class="eyebrow">Kỷ yếu</span><h3>Sơ đồ chỗ đứng cho ảnh tập thể 40 người</h3><p>Một bản nháp đơn giản giúp ai cũng thấy mặt trong ảnh.</p></a></li>
+<li class="post" data-topic="cap-doi" data-fade><a href="#"><div class="photo"><div class="sketch" aria-hidden="true"><img crossorigin="anonymous" src="https://images.unsplash.com/photo-1763739906424-757c3635e3e9?w=800&q=72&auto=format&fit=crop" alt="" loading="lazy"><img crossorigin="anonymous" src="https://images.unsplash.com/photo-1763739906424-757c3635e3e9?w=800&q=72&auto=format&fit=crop" alt="" loading="lazy"></div><img class="real" src="https://images.unsplash.com/photo-1763739906424-757c3635e3e9?w=800&q=72&auto=format&fit=crop" alt="" loading="lazy"></div><span class="eyebrow">Cặp đôi</span><h3>Không biết tạo dáng? Năm gợi ý cho cặp đôi lần đầu chụp</h3><p>Đi, nói chuyện, cười — máy ảnh sẽ lo phần còn lại.</p></a></li>
+<li class="post" data-topic="cap-doi" data-fade><a href="#"><div class="photo"><div class="sketch" aria-hidden="true"><img crossorigin="anonymous" src="https://images.unsplash.com/photo-1638632675309-eb183635f496?w=800&q=72&auto=format&fit=crop" alt="" loading="lazy"><img crossorigin="anonymous" src="https://images.unsplash.com/photo-1638632675309-eb183635f496?w=800&q=72&auto=format&fit=crop" alt="" loading="lazy"></div><img class="real" src="https://images.unsplash.com/photo-1638632675309-eb183635f496?w=800&q=72&auto=format&fit=crop" alt="" loading="lazy"></div><span class="eyebrow">Cặp đôi</span><h3>Chụp biển lúc mấy giờ là đẹp nhất?</h3><p>Giờ vàng, gió và cách giữ tóc không bay vào mặt.</p></a></li>
+<li class="post" data-topic="mau-phim" data-fade><a href="#"><div class="photo"><div class="sketch" aria-hidden="true"><img crossorigin="anonymous" src="https://images.unsplash.com/photo-1693129551108-c1e0ab10f10e?w=800&q=72&auto=format&fit=crop" alt="" loading="lazy"><img crossorigin="anonymous" src="https://images.unsplash.com/photo-1693129551108-c1e0ab10f10e?w=800&q=72&auto=format&fit=crop" alt="" loading="lazy"></div><img class="real" src="https://images.unsplash.com/photo-1693129551108-c1e0ab10f10e?w=800&q=72&auto=format&fit=crop" alt="" loading="lazy"></div><span class="eyebrow">Màu phim</span><h3>Đen trắng hay màu phim ấm: chọn thế nào cho bộ ảnh của bạn</h3><p>Câu chuyện bạn muốn kể quyết định màu ảnh.</p></a></li>
+<li class="post" data-topic="ky-yeu" data-fade><a href="#"><div class="photo"><div class="sketch" aria-hidden="true"><img crossorigin="anonymous" src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?w=800&q=72&auto=format&fit=crop" alt="" loading="lazy"><img crossorigin="anonymous" src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?w=800&q=72&auto=format&fit=crop" alt="" loading="lazy"></div><img class="real" src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?w=800&q=72&auto=format&fit=crop" alt="" loading="lazy"></div><span class="eyebrow">Kỷ yếu</span><h3>Tung mũ tốt nghiệp: mẹo để ảnh không bị nhòe</h3><p>Tốc độ, thời điểm và một người đếm nhịp.</p></a></li>
+      </ul>
+      <p id="empty-state" hidden>Chưa có bài viết trong chủ đề này.</p>
+      <p class="credit">Ảnh minh họa (Unsplash). Rê chuột lên ảnh để xem bản nháp.</p>
+    </div>
+  </section>
+  <section class="section dark cta" aria-labelledby="cta-title">
+    <div class="container">
+      <h2 id="cta-title" data-fade>Đọc xong rồi? <span class="hand">Hẹn chụp</span> thôi.</h2>
+      <a class="btn btn--accent" href="index.html#dat-lich"><span class="roll"><span>Đặt lịch chụp</span><span aria-hidden="true">Đặt lịch chụp</span></span></a>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <p class="footer__mark" aria-hidden="true">nháp<span>.</span></p>
+    <div class="footer__row">
+      <span>© 2026 Nháp Studio (tên tạm) · Chụp kỷ yếu &amp; cặp đôi</span>
+      <span><a href="index.html">Trang chủ</a> · <a href="about.html">Giới thiệu</a> · <a href="blog.html">Bài viết</a></span>
+      <span>Ảnh minh họa: Unsplash · Bản thiết kế nháp — chờ duyệt</span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,20 @@
+ATTRIBUTIONS — can-tin-ke-toan (web/assets/img)
+Nguồn: Unsplash (Unsplash License), tải 2026-10-30, nén ≤1800px. Ảnh minh hoạ; người trong ảnh không phải nhân viên thật.
+thumb.jpg và screens/*.webp là ảnh chụp chính giao diện này.
+
+file	ảnh gốc	mô tả
+cau-the-huc.jpg	https://images.unsplash.com/photo-1611195328596-d8dcf57f5cea	cầu Thê Húc trong sương
+ho-guom.jpg	https://images.unsplash.com/photo-1619149822710-bbdc838f2b3f	hồ Hoàn Kiếm buổi chiều
+kt-1.jpg	https://images.unsplash.com/photo-1758691737605-69a0e78bd193	kế toán trưởng
+kt-2.jpg	https://images.unsplash.com/photo-1720501828093-c792c10e3f0b	kế toán viên nam
+kt-3.jpg	https://images.unsplash.com/photo-1713947506170-f9c01bcf7be7	kế toán viên nữ
+kt-4.jpg	https://images.unsplash.com/photo-1610389531548-f4702c52f422	chuyên viên thuế
+kt-5.jpg	https://images.unsplash.com/photo-1758600587839-56ba05596c69	chuyên viên lương
+lam-viec-1.jpg	https://images.unsplash.com/photo-1785902082866-384f1df89285	hai kế toán xem chứng từ
+lam-viec-2.jpg	https://images.unsplash.com/photo-1790597037959-1fc103a18ab3	kế toán làm việc trên máy tính
+lam-viec-3.jpg	https://images.unsplash.com/photo-1783538771515-78a987fcdbbf	nhân viên văn phòng tại bàn
+ke-ho-so.jpg	https://images.unsplash.com/photo-1768158989131-64cbff67f292	kệ hồ sơ kế toán
+tu-ho-so.jpg	https://images.unsplash.com/photo-1569235186275-626cb53b83ce	ngăn tủ hồ sơ
+so-but.jpg	https://images.unsplash.com/photo-1471107340929-a87cd0f5b5f3	bút trên sổ kẻ dòng
+chu-cua-hang.jpg	https://images.unsplash.com/photo-1788995860031-1e22a61c9a46	hai chủ cửa hàng
+bat-tay.jpg	https://images.unsplash.com/photo-1758520144427-ddb02ac74e9d	bắt tay sau buổi tư vấn

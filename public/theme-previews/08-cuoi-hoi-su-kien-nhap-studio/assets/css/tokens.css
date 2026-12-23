@@ -1,0 +1,40 @@
+/* Nháp Studio — design tokens (DRAFT, awaiting approval).
+   Structure learned from vizcom.com (visual + motion only, Q20): warm paper surface alternating with near-black,
+   one hand-drawn display face against a clean sans. Contrast in design/color-typography-spec.md. */
+:root {
+  /* Color */
+  --color-paper: #EFEBE6;          /* sketch paper — light surface (vizcom-like) */
+  --color-ink: #191919;            /* text on paper; dark surface (vizcom bg) */
+  --color-muted: #5E5A55;          /* 5.76 on paper */
+  --color-on-dark: #F8F4F1;        /* 16.08 on ink */
+  --color-on-dark-muted: #A8A29B;  /* 6.95 on ink */
+  --color-safelight: #C7361E;      /* darkroom safelight red — CTA fill (white text 5.28); NOT small text on paper (4.45) */
+  --color-safelight-on-dark: #FF6A4D; /* accents on ink (6.21) */
+  --color-grid: rgba(25, 25, 25, .08);/* graph-paper lines — decorative */
+  --color-white: #FFFFFF;
+  --color-error: #B3261E;
+  --color-error-on-dark: #FF8A80;
+
+  /* Typography */
+  --font-sans: "Be Vietnam Pro", Arial, sans-serif;     /* stands in for vizcom's Matter (licensed); Vietnamese-native */
+  --font-hand: "Sriracha", "Be Vietnam Pro", cursive;   /* stands in for Tomboy LP (hand-drawn marker); Vietnamese verified */
+  --text-xs: .75rem; --text-sm: .875rem; --text-base: 1.0625rem; --text-lg: 1.25rem;
+  --heading-3: clamp(1.25rem, 1.6vw, 1.5rem);
+  --heading-2: clamp(2.1rem, 3.9vw, 3.5rem);            /* vizcom H2 measured 56px at 1440 */
+  --display: clamp(3.4rem, 11vw, 13rem);                 /* vizcom "Make it real" 265px at 1440; our line is longer → scaled to fit one line */
+  --leading-tight: 1.02; --leading-body: 1.6;
+
+  /* Layout */
+  --container-max: 85rem;
+  --gutter: clamp(1rem, 3vw, 2.5rem);
+  --space-section: clamp(4.5rem, 10vw, 8.5rem);
+  --nav-h: 56px;
+
+  /* Shape — stance: MIXED (skill v3.7): photos & full-width sections square;
+     controls 6px; nav bar / app panels 12px (vizcom editor chrome); pill only for chips */
+  --radius-0: 0; --radius-control: 6px; --radius-panel: 12px; --radius-pill: 999px;
+
+  /* Motion — measured on vizcom.com app.js (GSAP ScrollTrigger, scrub, ease none; power2/3 for UI) */
+  --ease-ui: cubic-bezier(.33, 1, .68, 1);   /* ≈ power2.out */
+  --dur-ui: 300ms;
+}

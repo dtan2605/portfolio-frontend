@@ -1,0 +1,28 @@
+ATTRIBUTIONS — lam-hai-nha-trang (web/assets/img)
+Nguồn: Unsplash (Unsplash License, lọc license=free), tải 2026-10-26, nén ≤1800px. Ảnh minh hoạ, không phải khách sạn thật.
+thumb.jpg và screens/*.webp là ảnh chụp chính giao diện này.
+
+file	ảnh gốc	mô tả
+ballroom.jpg	https://images.unsplash.com/photo-1780542900375-0cf459e38fbb	phòng tiệc bày bàn
+beach-club.jpg	https://images.unsplash.com/photo-1791608341392-26e879160922	ghế nằm cạnh hồ bơi và biển
+buffet.jpg	https://images.unsplash.com/photo-1662982696492-057328dce48b	quầy buffet
+cocktail.jpg	https://images.unsplash.com/photo-1641924672191-3527599c4bd9	cocktail lúc hoàng hôn
+cuoi-bien.jpg	https://images.unsplash.com/photo-1689172420392-baf318178cf3	cặp cưới trên bãi biển Nha Trang
+dao.jpg	https://images.unsplash.com/photo-1687025846473-9bd391575faa	biển và các đảo ngoài vịnh
+gym.jpg	https://images.unsplash.com/photo-1716367840407-f9414a84b325	phòng gym kính nhìn hoàng hôn
+hai-san.jpg	https://images.unsplash.com/photo-1590759668642-c596ae357a42	tôm hùm nướng
+hero-vinh.jpg	https://images.unsplash.com/photo-1533002832-1721d16b4bb9	vịnh Nha Trang nhìn từ trên cao
+ho-boi-2.jpg	https://images.unsplash.com/photo-1550504969-937eb02c18b3	hồ bơi tầng thượng sát biển
+ho-boi.jpg	https://images.unsplash.com/photo-1766214573274-f31f935eda13	mép hồ bơi vô cực nhìn ra đảo
+kids.jpg	https://images.unsplash.com/photo-1537655780520-1e392ead81f2	trẻ em chơi xếp hình
+r-balcony.jpg	https://images.unsplash.com/photo-1726732238608-6e341cbb9cc9	ban công có bàn nhìn biển
+r-bath.jpg	https://images.unsplash.com/photo-1671497601148-bc2375e45a74	bồn tắm cạnh cửa sổ biển
+r-city.jpg	https://images.unsplash.com/photo-1655265173567-b58b3a59240f	phòng sáng hiện đại
+r-family.jpg	https://images.unsplash.com/photo-1595576508898-0ad5c879a061	phòng hai giường
+r-pres-2.jpg	https://images.unsplash.com/photo-1759299983523-d883f6ecf097	ban công hai ghế nhìn biển
+r-pres.jpg	https://images.unsplash.com/photo-1646974400439-8472d58bb19e	phòng tắm bồn lớn nhìn biển
+r-sea.jpg	https://images.unsplash.com/photo-1776761603930-e4509e386fbf	giường và bàn cạnh cửa kính biển
+r-suite.jpg	https://images.unsplash.com/photo-1609602126247-4ab7188b4aa1	suite cửa kính mở ra biển
+sky-bar.jpg	https://images.unsplash.com/photo-1621275471769-e6aa344546d5	sky bar tầng thượng về đêm
+spa-phong.jpg	https://images.unsplash.com/photo-1732162933717-e87940716e10	phòng spa nhìn ra biển
+toa-thap.jpg	https://images.unsplash.com/photo-1772860812099-30373d1f3045	tòa tháp trắng bên hàng dừa

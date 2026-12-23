@@ -1,0 +1,45 @@
+ATTRIBUTIONS — bep-xanh-catering (web/assets/img)
+Nguồn: Unsplash (Unsplash License), tải 2026-10-22, nén ≤230 KB. Ảnh minh hoạ, không phải bếp/khách hàng thật.
+
+file	unsplash page	alt
+kitchen-steel.jpg	https://unsplash.com/photos/commercial-kitchen-with-stainless-steel-appliances-TSvGSPO_Kqk	A commercial kitchen with stainless steel appliances and a large ventilation hood
+kitchen-line.jpg	https://unsplash.com/photos/commercial-oven-in-professional-kitchen-Zo3MQl138Fw	A stainless steel commercial oven in a professional kitchen with a large ventilation hood
+kitchen-warm.jpg	https://unsplash.com/photos/kitchen-utensils-hang-in-a-professional-kitchen-moN8l2jGBhc	Kitchen utensils hang in a professional kitchen
+canteen-hall.jpg	https://unsplash.com/photos/group-of-person-eating-on-restaurant-v8ViDmlOI9Q	group of person eating on restaurant
+canteen-tables.jpg	https://unsplash.com/photos/office-workspace-with-yellow-chairs-J1P17d-yQ1M	Tables and chairs with yellow cushions in a modern open plan office workspace
+eating-team.jpg	https://unsplash.com/photos/people-eating-at-the-table-eHoCOI9mbNc	people eating at the table
+serving-trays.jpg	https://unsplash.com/photos/cooked-food-on-table-uWqpihhWwDI	cooked food on table
+tray-black.jpg	https://unsplash.com/photos/rice-with-meat-and-vegetable-dish-zxPLJJz2o_c	rice with meat and vegetable dish
+tray-chicken.jpg	https://unsplash.com/photos/rice-and-rice-on-black-plastic-container-kiZKA2rZ8Y0	rice and rice on black plastic container
+tray-natural.jpg	https://unsplash.com/photos/a-plate-of-food-NoXMMZmXsnk	a plate of food
+buffet-tongs.jpg	https://unsplash.com/photos/person-holding-stainless-steel-fork-a-8LxEvb4kU	person holding stainless steel fork
+buffet-dishes.jpg	https://unsplash.com/photos/a-table-is-filled-with-food-6dPXcMvniHU	a table is filled with food
+buffet-line.jpg	https://unsplash.com/photos/cook-meat-on-pan-a5Cobl3QB5A	cook meat on pan
+wash-peppers.jpg	https://unsplash.com/photos/a-bunch-of-vegetables-are-being-washed-in-a-sink-dC5hB1ASHC4	a bunch of vegetables are being washed in a sink
+wash-veg.jpg	https://unsplash.com/photos/a-sink-filled-with-lots-of-different-types-of-vegetables-zfhmYU3NtUg	a sink filled with lots of different types of vegetables
+food-plant.jpg	https://unsplash.com/photos/a-group-of-men-in-a-factory-oLS6IxceVNs	a group of men in a factory
+staff-hairnet.jpg	https://unsplash.com/photos/three-people-inside-factory-wearing-masks-and-coats-PT70CT6mATQ	three people inside factory wearing masks and coats
+tray-conveyor.jpg	https://unsplash.com/photos/a-couple-of-trays-of-food-on-a-stove-5aZ80momNb4	a couple of trays of food on a stove
+packing-line.jpg	https://unsplash.com/photos/worker-filling-food-trays-on-a-conveyor-belt-69xMOSSOgLI	Worker filling food trays on a conveyor belt
+staff-prep.jpg	https://unsplash.com/photos/man-in-white-chef-uniform-holding-knife-HNhQFrfcP3Q	man in white chef uniform holding knife
+meal-spread.jpg	https://unsplash.com/photos/a-spread-of-vietnamese-food-with-stuffed-bitter-melon-tlhWfPVzIQY	A spread of vietnamese food with stuffed bitter melon
+office-lunch.jpg	https://unsplash.com/photos/talking-people-sitting-beside-table-PTRzqc_h1r4	talking people sitting beside table
+office-dining.jpg	https://unsplash.com/photos/people-sitting-on-chair-5U_28ojjgms	people sitting on chair
+cowork-lunch.jpg	https://unsplash.com/photos/a-group-of-people-sitting-around-a-wooden-table-ZKHksse8tUU	a group of people sitting around a wooden table
+big-pot.jpg	https://unsplash.com/photos/whole-chicken-being-lowered-into-a-large-pot-Sf6Su48X4k4	Whole chicken being lowered into a large pot
+van-loading.jpg	https://unsplash.com/photos/opened-white-van-h60tsArJPH4	opened white van
+break-workers.jpg	https://unsplash.com/photos/group-of-people-sitting-outside-a-building-at-night-bhsWEc-5Hkk	Group of people sitting outside a building at night
+com-suon.jpg	https://unsplash.com/photos/a-plate-of-rice-with-grilled-chicken-and-fried-egg-g0Xbz3bVrSA	A plate of rice with grilled chicken and fried egg
+thit-kho-trung.jpg	https://unsplash.com/photos/a-small-bowl-of-food-on-a-wooden-table-A8Umlowm_UI	A small bowl of food on a wooden table
+ca-kho.jpg	https://unsplash.com/photos/red-and-black-ceramic-bowl-on-brown-wooden-table-LZif8aD_7x4	red and black ceramic bowl on brown wooden table
+canh-chua.jpg	https://unsplash.com/photos/hearty-stew-with-meat-and-vegetables-in-a-ceramic-pot-icRCFbPR0_0	Hearty stew with meat and vegetables in a ceramic pot
+rau-xao.jpg	https://unsplash.com/photos/green-and-orange-vegetable-salad-in-white-ceramic-bowl-XBWjfCsQP4c	green and orange vegetable salad in white ceramic bowl
+dau-xao.jpg	https://unsplash.com/photos/stir-fried-winged-beans-in-wok-vvB3IQMGNyM	Sliced winged beans stir-fried with chili in a metal wok with a spoon
+hop-ga.jpg	https://unsplash.com/photos/a-person-holding-a-box-of-food-with-a-chicken-in-it-bzrFfX0UFfs	a person holding a box of food with a chicken in it
+khay-com.jpg	https://unsplash.com/photos/a-partitioned-lunchbox-filled-with-rice-chicken-curry-and-fruit-FttWZx9-wCk	A partitioned lunchbox filled with rice, chicken, curry, and fruit
+kho-to.jpg	https://unsplash.com/photos/a-bowl-of-food-with-a-spoon-in-it-DboPxDBeKBc	a bowl of food with a spoon in it
+com-trung.jpg	https://unsplash.com/photos/a-plate-of-rice-eggs-tomatoes-and-meat-DQ8PdUBVMuQ	A plate of rice, eggs, tomatoes, and meat
+mam-com.jpg	https://unsplash.com/photos/a-table-topped-with-lots-of-bowls-of-food-JtbOHAEz-_o	a table topped with lots of bowls of food
+cho-rau.jpg	https://unsplash.com/photos/people-sitting-on-brown-wooden-chair-surrounded-by-green-vegetables-during-daytime-0tLquA5qMrw	people sitting on brown wooden chair surrounded by green vegetables during daytime
+bun-thit-nuong.jpg	https://unsplash.com/photos/a-white-plate-topped-with-meat-and-veggies-eOT9da81D_U	a white plate topped with meat and veggies
+com-bowls.jpg	https://unsplash.com/photos/white-and-blue-ceramic-bowl-with-rice-dBO0Crt4qC8	white and blue ceramic bowl with rice

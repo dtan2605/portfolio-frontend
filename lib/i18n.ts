@@ -75,6 +75,7 @@ export type Dictionary = {
     close: string;
     placeholder: string;
     label: string;
+    notice: string;
   };
   footer: { source: string; top: string };
 };
@@ -182,6 +183,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
       close: "Đóng chi tiết",
       placeholder: "Liên kết mẫu",
       label: "Chi tiết dự án",
+      notice: "Lưu ý",
     },
     footer: {
       source: "Next.js · Node.js · dữ liệu JSON",
@@ -289,6 +291,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
       close: "Close details",
       placeholder: "Sample link",
       label: "Project details",
+      notice: "Notice",
     },
     footer: {
       source: "Next.js · Node.js · JSON data",

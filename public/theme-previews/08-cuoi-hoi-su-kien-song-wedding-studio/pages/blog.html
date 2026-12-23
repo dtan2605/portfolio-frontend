@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bài viết — SONG Wedding Studio</title>
+  <meta name="description" content="Tạp chí cưới của SONG: kế hoạch, phong cách và câu chuyện cưới.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..700;1,400..700&family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="../styles.css">
+  <script src="../scripts.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Bỏ qua đến nội dung chính</a>
+
+<header class="site-header">
+  <div class="container site-header__inner">
+    <a class="issue" href="home.html" aria-label="SONG Wedding Studio — Trang chủ"><b>SONG</b>Số 01 · 2026/27</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="nav" id="site-nav" aria-label="Menu chính">
+      <ul class="nav__list">
+        <li><a href="home.html">Trang chủ</a></li>
+        <li><a href="about.html">Giới thiệu</a></li>
+        <li><a href="blog.html" aria-current="page">Bài viết</a></li>
+      </ul>
+      <a class="btn" href="home.html#dat-lich">Đặt lịch tư vấn</a>
+    </nav>
+    <a class="btn header-cta" href="home.html#dat-lich">Đặt lịch tư vấn</a>
+  </div>
+</header>
+
+<main id="main">
+  <!-- INTRO — REQ-BLOG-001 -->
+  <section class="page-intro" aria-labelledby="blog-title">
+    <div class="container">
+      <span class="kicker">Bài viết</span>
+      <h1 id="blog-title" style="margin-top:1rem">Tạp chí <em>SONG</em></h1>
+      <p class="lead">Kế hoạch, phong cách và những câu chuyện cưới — viết cho những cặp đôi muốn hiểu rõ trước khi quyết định.</p>
+      <span class="draft-note">Bài mẫu: tiêu đề và tóm tắt là nội dung minh họa</span>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:clamp(2.5rem,5vw,3.5rem)" aria-label="Danh sách bài viết">
+    <div class="container">
+      <!-- FILTER — REQ-BLOG-002 -->
+      <div class="filters" role="group" aria-label="Lọc theo chuyên mục">
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">Tất cả</button>
+        <button class="chip" type="button" data-filter="ke-hoach" aria-pressed="false">Kế hoạch</button>
+        <button class="chip" type="button" data-filter="phong-cach" aria-pressed="false">Phong cách</button>
+        <button class="chip" type="button" data-filter="cau-chuyen" aria-pressed="false">Câu chuyện</button>
+      </div>
+
+      <!-- COVER STORY — REQ-BLOG-003 -->
+      <a class="cover-story" href="#">
+        <figure><img class="bw" src="https://images.unsplash.com/photo-1514451858099-83d802598681?w=1200&q=75&auto=format&fit=crop" width="1200" height="900" alt="Cô dâu bước đi giữa vườn hoa, nhìn từ phía sau"></figure>
+        <div>
+          <p class="meta"><span class="pink">Bài trang bìa</span>Kế hoạch</p>
+          <h2>Ngân sách cưới: biên tập trước khi chi tiêu</h2>
+          <p class="muted">Chia ngân sách theo điều hai bạn quan tâm nhất, không theo danh sách mặc định của ai khác.</p>
+          <p class="meta muted">[Ngày] · 8 phút đọc</p>
+        </div>
+      </a>
+
+      <!-- ARTICLE INDEX — REQ-BLOG-004 -->
+      <ul class="articles">
+        <li class="article" data-topic="phong-cach"><a href="#">
+          <figure><img class="bw" src="https://images.unsplash.com/photo-1523263653976-003efe7f25cf?w=700&q=75&auto=format&fit=crop" width="560" height="700" alt="Cô dâu cầm bó hoa dại" loading="lazy"></figure>
+          <p class="meta"><span class="pink">Phong cách</span>[Ngày]</p><h3>Bó hoa cưới không cần “đúng mùa” — chỉ cần đúng người</h3><p>Chọn hoa theo câu chuyện thay vì theo xu hướng.</p></a></li>
+        <li class="article" data-topic="ke-hoach"><a href="#">
+          <figure><img class="bw" src="https://images.unsplash.com/photo-1680695779444-24fc71296e66?w=1000&q=75&auto=format&fit=crop" width="900" height="600" alt="Bàn tiệc cưới ngoài trời" loading="lazy"></figure>
+          <p class="meta"><span class="pink">Kế hoạch</span>[Ngày]</p><h3>Sơ đồ chỗ ngồi: bài toán khó nhất mà không ai nói trước</h3><p>Một quy trình 4 bước để không ai phải ngồi sai bàn.</p></a></li>
+        <li class="article" data-topic="cau-chuyen"><a href="#">
+          <figure><img class="bw" src="https://images.unsplash.com/photo-1684244276932-6ae853774c4d?w=1000&q=75&auto=format&fit=crop" width="900" height="600" alt="Hai bàn tay đeo nhẫn đặt trên bó hoa" loading="lazy"></figure>
+          <p class="meta"><span class="pink">Câu chuyện</span>[Ngày]</p><h3>“Chúng tôi chỉ muốn một bữa tối dài với những người thân nhất”</h3><p>Phóng sự mẫu — sẽ thay bằng câu chuyện thật.</p></a></li>
+        <li class="article" data-topic="phong-cach"><a href="#">
+          <figure><img class="bw" src="https://images.unsplash.com/photo-1707294285115-bbbef91a6f7c?w=700&q=75&auto=format&fit=crop" width="560" height="700" alt="Đôi giày cưới và bó hoa" loading="lazy"></figure>
+          <p class="meta"><span class="pink">Phong cách</span>[Ngày]</p><h3>Đen trắng hay màu? Chọn tông ảnh cưới trước khi chọn nhiếp ảnh gia</h3><p>Tông ảnh quyết định cả trang trí và trang phục.</p></a></li>
+        <li class="article" data-topic="ke-hoach"><a href="#">
+          <figure><img class="bw" src="https://images.unsplash.com/photo-1723832348140-a2d9eb1753b1?w=700&q=75&auto=format&fit=crop" width="560" height="700" alt="Bàn tiệc với nến và đèn chùm" loading="lazy"></figure>
+          <p class="meta"><span class="pink">Kế hoạch</span>[Ngày]</p><h3>Lịch trình ngày cưới từng phút: mẫu để tự điền</h3><p>Từ trang điểm sáng sớm đến lúc tiễn khách.</p></a></li>
+        <li class="article" data-topic="cau-chuyen"><a href="#">
+          <figure><img class="bw" src="https://images.unsplash.com/photo-1777917676270-ce763c4f0833?w=1000&q=75&auto=format&fit=crop" width="900" height="600" alt="Cặp đôi áo dài trắng" loading="lazy"></figure>
+          <p class="meta"><span class="pink">Câu chuyện</span>[Ngày]</p><h3>Áo dài trắng, lễ gia tiên và một buổi chiều mưa</h3><p>Phóng sự mẫu — sẽ thay bằng câu chuyện thật.</p></a></li>
+      </ul>
+      <p class="muted" id="empty-state" hidden>Chưa có bài viết trong chuyên mục này.</p>
+    </div>
+  </section>
+
+  <!-- CTA — REQ-GLOBAL-003 -->
+  <section class="section ink" aria-labelledby="cta-title">
+    <div class="container" style="display:flex;flex-wrap:wrap;gap:2rem;align-items:end;justify-content:space-between">
+      <h2 id="cta-title" style="font-size:var(--display-l);max-width:16ch">Đọc đủ rồi? <em class="pink">Kể cho chúng tôi</em> về ngày của bạn.</h2>
+      <a class="btn btn--pink" href="home.html#dat-lich">Đặt lịch tư vấn</a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p class="footer__mast" aria-hidden="true">SO<span>N</span>G</p>
+    <div class="footer__row">
+      <div><span class="kicker">Studio</span>SONG Wedding Studio<br>(tên tạm)</div>
+      <div><span class="kicker">Trang</span><a href="home.html">Trang chủ</a><br><a href="about.html">Giới thiệu</a><br><a href="blog.html">Bài viết</a></div>
+      <div><span class="kicker">Liên hệ</span>[Điện thoại]<br>[Email]</div>
+      <div><span class="kicker">Theo dõi</span>[Instagram]<br>[Facebook]</div>
+    </div>
+    <p class="footer__legal">© 2026 SONG Wedding Studio · Số 01 · Bản thiết kế nháp — chờ duyệt</p>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Đúng Hạn — Thuế và hải quan cho doanh nghiệp ở Đồng Nai</title>
+<meta name="description" content="Kê khai thuế, hải quan và nhắc hạn cho doanh nghiệp vừa và nhỏ ở Biên Hòa, Đồng Nai. Lịch thuế cả năm, báo giá cố định, song ngữ Việt – Anh.">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/fonts.css">
+<link rel="stylesheet" href="assets/css/style.css?v=2">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#main" data-vi="Bỏ qua tới nội dung" data-en="Skip to content">Bỏ qua tới nội dung</a>
+<header class="head">
+  <div class="wrap head__in">
+    <a class="logo" href="index.html"><b>Đúng Hạn</b><small data-vi="Thuế &amp; hải quan" data-en="Tax &amp; customs">Thuế & hải quan</small></a>
+    <nav class="nav" aria-label="Chính"><a href="pages/dich-vu-phi.html" data-vi="Dịch vụ &amp; phí" data-en="Services &amp; fees">Dịch vụ & phí</a><a href="pages/lich-thue.html" data-vi="Lịch thuế" data-en="Tax calendar">Lịch thuế</a><a href="pages/hoi-dap.html" data-vi="Hỏi đáp" data-en="Q&amp;A">Hỏi đáp</a><a href="pages/lien-he.html" data-vi="Liên hệ" data-en="Contact">Liên hệ</a></nav>
+    <a class="head__tel" href="tel:+842513820188">(0251) 3820 188</a>
+    <button type="button" class="lang" aria-label="Switch to English">EN</button>
+    <button type="button" class="btn btn--sun head__cta" data-book><span data-vi="Đặt lịch tư vấn" data-en="Book a consultation">Đặt lịch tư vấn</span></button>
+    <button type="button" class="burger" aria-expanded="false" aria-controls="drawer" aria-label="Menu"><span></span><span></span></button>
+  </div>
+  <div class="drawer" id="drawer" hidden><nav class="wrap" aria-label="Menu"><a href="index.html" data-vi="Trang chủ" data-en="Home">Trang chủ</a><a href="pages/dich-vu-phi.html" data-vi="Dịch vụ &amp; phí" data-en="Services &amp; fees">Dịch vụ & phí</a><a href="pages/lich-thue.html" data-vi="Lịch thuế" data-en="Tax calendar">Lịch thuế</a><a href="pages/hoi-dap.html" data-vi="Hỏi đáp" data-en="Q&amp;A">Hỏi đáp</a><a href="pages/lien-he.html" data-vi="Liên hệ" data-en="Contact">Liên hệ</a><a href="tel:+842513820188">(0251) 3820 188</a><a href="https://zalo.me/0907333444" rel="noopener">Zalo 0907 333 444</a></nav></div>
+</header>
+<main id="main">
+<section class="hero">
+  <div class="wrap hero__in">
+    <div class="hero__t">
+      <h1 data-vi="Không bỏ lỡ hạn nộp thuế nào." data-en="Never miss a tax deadline.">Không bỏ lỡ hạn nộp thuế nào.</h1>
+      <p class="lead" data-vi="Chúng tôi kê khai thuế, làm thủ tục hải quan và nhắc bạn trước mỗi hạn, cho doanh nghiệp vừa và nhỏ ở Đồng Nai." data-en="We file your taxes, handle customs and remind you before every deadline, for small and mid-sized businesses in Dong Nai.">Chúng tôi kê khai thuế, làm thủ tục hải quan và nhắc bạn trước mỗi hạn, cho doanh nghiệp vừa và nhỏ ở Đồng Nai.</p>
+      <div class="hero__b"><button type="button" class="btn btn--sun btn--lg" data-book><span data-vi="Đặt lịch tư vấn" data-en="Book a consultation">Đặt lịch tư vấn</span></button><a class="btn btn--line-d btn--lg" href="pages/lich-thue.html"><span data-vi="Xem lịch thuế cả năm" data-en="See the full-year calendar">Xem lịch thuế cả năm</span></a></div>
+      <ul class="hero__tick"><li><span data-vi="Nhắc hạn 7 – 3 – 1 ngày" data-en="Reminders 7 – 3 – 1 days ahead">Nhắc hạn 7 – 3 – 1 ngày</span></li><li><span data-vi="Báo giá cố định" data-en="Fixed quotes">Báo giá cố định</span></li><li><span data-vi="Làm việc cả tiếng Anh" data-en="We work in English too">Làm việc cả tiếng Anh</span></li></ul>
+    </div>
+    <div class="cal" id="cal" aria-live="polite">
+      <div class="cal__top">
+        <p class="cal__ym"><b id="cal-m"></b> <span id="cal-y"></span></p>
+        <div class="seg" role="group" aria-label="Kỳ kê khai"><button type="button" aria-pressed="true" data-who="thang"><span data-vi="Khai theo tháng" data-en="Monthly">Khai theo tháng</span></button><button type="button" aria-pressed="false" data-who="quy"><span data-vi="Khai theo quý" data-en="Quarterly">Khai theo quý</span></button></div>
+      </div>
+      <table class="cal__grid" id="cal-grid"></table>
+      <div class="cal__next"><p class="cal__h"><span data-vi="Hạn sắp tới" data-en="Coming deadlines">Hạn sắp tới</span></p><ol id="cal-list"></ol></div>
+    </div>
+  </div>
+</section>
+<section class="sec sec--ledger">
+  <div class="wrap">
+    <div class="sec__h"><h2 data-vi="Việc chúng tôi lo" data-en="What we take care of">Việc chúng tôi lo</h2></div>
+    <ul class="ledger">
+      <li><div class="ledger__t"><h3 data-vi="Thuế hằng kỳ" data-en="Recurring tax">Thuế hằng kỳ</h3></div><div class="ledger__d"><p data-vi="Kê khai GTGT, TNCN, tạm nộp TNDN và đóng BHXH đúng hạn." data-en="VAT and PIT returns, provisional CIT and social insurance, on time.">Kê khai GTGT, TNCN, tạm nộp TNDN và đóng BHXH đúng hạn.</p></div><div class="ledger__p"><b data-vi="từ 1.200.000₫ / tháng" data-en="from 1,200,000₫ / month">từ 1.200.000₫ / tháng</b></div></li>
+      <li><div class="ledger__t"><h3 data-vi="Hải quan" data-en="Customs">Hải quan</h3></div><div class="ledger__d"><p data-vi="Khai tờ khai, phân loại mã HS, xin C/O, giải trình sau thông quan." data-en="Declarations, HS codes, certificates of origin, post-clearance explanations.">Khai tờ khai, phân loại mã HS, xin C/O, giải trình sau thông quan.</p></div><div class="ledger__p"><b data-vi="từ 450.000₫ / tờ khai" data-en="from 450,000₫ / declaration">từ 450.000₫ / tờ khai</b></div></li>
+      <li><div class="ledger__t"><h3 data-vi="Quyết toán và rà soát" data-en="Finalisation and review">Quyết toán và rà soát</h3></div><div class="ledger__d"><p data-vi="Quyết toán TNDN, TNCN, báo cáo tài chính; rà soát trước thanh tra." data-en="CIT, PIT and financial statements; review before an inspection.">Quyết toán TNDN, TNCN, báo cáo tài chính; rà soát trước thanh tra.</p></div><div class="ledger__p"><b data-vi="từ 3.500.000₫ / năm" data-en="from 3,500,000₫ / year">từ 3.500.000₫ / năm</b></div></li>
+    </ul>
+    <p class="more"><a href="pages/dich-vu-phi.html"><span data-vi="Xem toàn bộ dịch vụ và phí →" data-en="See all services and fees →">Xem toàn bộ dịch vụ và phí →</span></a></p>
+  </div>
+</section>
+<section class="sec sec--paper">
+  <div class="wrap">
+    <div class="sec__h"><h2 data-vi="Tháng nào dồn nhiều hạn nhất?" data-en="Which months are the heaviest?">Tháng nào dồn nhiều hạn nhất?</h2></div>
+    <div class="heat">
+      <div class="heat__c">
+        <ol class="hm"><li class="hm__c hm__c--3"><a href="pages/lich-thue.html#t1"><span class="hm__m" data-vi="Tháng 1" data-en="Jan">Tháng 1</span><b>5</b><span class="hm__u" data-vi="hạn" data-en="due">hạn</span></a></li><li class="hm__c hm__c--1"><a href="pages/lich-thue.html#t2"><span class="hm__m" data-vi="Tháng 2" data-en="Feb">Tháng 2</span><b>3</b><span class="hm__u" data-vi="hạn" data-en="due">hạn</span></a></li><li class="hm__c hm__c--4"><a href="pages/lich-thue.html#t3"><span class="hm__m" data-vi="Tháng 3" data-en="Mar">Tháng 3</span><b>7</b><span class="hm__u" data-vi="hạn" data-en="due">hạn</span></a></li><li class="hm__c hm__c--3"><a href="pages/lich-thue.html#t4"><span class="hm__m" data-vi="Tháng 4" data-en="Apr">Tháng 4</span><b>5</b><span class="hm__u" data-vi="hạn" data-en="due">hạn</span></a></li><li class="hm__c hm__c--1"><a href="pages/lich-thue.html#t5"><span class="hm__m" data-vi="Tháng 5" data-en="May">Tháng 5</span><b>3</b><span class="hm__u" data-vi="hạn" data-en="due">hạn</span></a></li><li class="hm__c hm__c--1"><a href="pages/lich-thue.html#t6"><span class="hm__m" data-vi="Tháng 6" data-en="Jun">Tháng 6</span><b>3</b><span class="hm__u" data-vi="hạn" data-en="due">hạn</span></a></li><li class="hm__c hm__c--2"><a href="pages/lich-thue.html#t7"><span class="hm__m" data-vi="Tháng 7" data-en="Jul">Tháng 7</span><b>4</b><span class="hm__u" data-vi="hạn" data-en="due">hạn</span></a></li><li class="hm__c hm__c--1"><a href="pages/lich-thue.html#t8"><span class="hm__m" data-vi="Tháng 8" data-en="Aug">Tháng 8</span><b>3</b><span class="hm__u" data-vi="hạn" data-en="due">hạn</span></a></li><li class="hm__c hm__c--1"><a href="pages/lich-thue.html#t9"><span class="hm__m" data-vi="Tháng 9" data-en="Sep">Tháng 9</span><b>3</b><span class="hm__u" data-vi="hạn" data-en="due">hạn</span></a></li><li class="hm__c hm__c--2"><a href="pages/lich-thue.html#t10"><span class="hm__m" data-vi="Tháng 10" data-en="Oct">Tháng 10</span><b>4</b><span class="hm__u" data-vi="hạn" data-en="due">hạn</span></a></li><li class="hm__c hm__c--1"><a href="pages/lich-thue.html#t11"><span class="hm__m" data-vi="Tháng 11" data-en="Nov">Tháng 11</span><b>3</b><span class="hm__u" data-vi="hạn" data-en="due">hạn</span></a></li><li class="hm__c hm__c--1"><a href="pages/lich-thue.html#t12"><span class="hm__m" data-vi="Tháng 12" data-en="Dec">Tháng 12</span><b>3</b><span class="hm__u" data-vi="hạn" data-en="due">hạn</span></a></li></ol>
+        <p class="heat__n" data-vi="Số hạn nộp mỗi tháng của doanh nghiệp khai theo tháng. Tháng 3 dồn nhiều nhất (7 hạn): báo cáo tài chính, quyết toán TNDN, TNCN và quyết toán nguyên liệu." data-en="Deadlines per month for a monthly filer. March is the heaviest (7): financial statements, CIT and PIT finalisation and the material usage report.">Số hạn nộp mỗi tháng của doanh nghiệp khai theo tháng. Tháng 3 dồn nhiều nhất (7 hạn): báo cáo tài chính, quyết toán TNDN, TNCN và quyết toán nguyên liệu.</p>
+        <p class="more"><a href="pages/lich-thue.html"><span data-vi="Mở lịch thuế đầy đủ →" data-en="Open the full calendar →">Mở lịch thuế đầy đủ →</span></a></p>
+      </div>
+      <figure class="heat__img"><img src="assets/img/lich-1.jpg" width="1800" height="1350" alt="Lịch để bàn màu xanh lục đậm" data-alt-vi="Lịch để bàn màu xanh lục đậm" data-alt-en="A deep green desk calendar" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+<section class="sec sec--dark">
+  <div class="wrap customs">
+    <figure class="customs__img"><img src="assets/img/cang-b.jpg" width="1800" height="1173" alt="Chồng container vàng dưới trời quang" data-alt-vi="Chồng container vàng dưới trời quang" data-alt-en="Stacked yellow containers under a clear sky" loading="lazy"></figure>
+    <div class="customs__t">
+      <h2 data-vi="Hàng đến cảng, bạn chỉ cần theo dõi một luồng." data-en="Cargo reaches the port; you only follow one lane.">Hàng đến cảng, bạn chỉ cần theo dõi một luồng.</h2>
+      <ol class="steps"><li><span data-vi="Khai tờ khai" data-en="Declare">Khai tờ khai</span></li><li><span data-vi="Phân luồng" data-en="Lane assigned">Phân luồng</span></li><li><span data-vi="Kiểm tra" data-en="Checks">Kiểm tra</span></li><li><span data-vi="Nộp thuế" data-en="Pay duty">Nộp thuế</span></li><li><span data-vi="Thông quan" data-en="Clearance">Thông quan</span></li></ol>
+      <ul class="lanes"><li class="lane lane--xanh"><b><span data-vi="Luồng xanh" data-en="Green lane">Luồng xanh</span></b><p data-vi="Thông quan ngay, không kiểm tra thêm." data-en="Cleared at once, no further checks.">Thông quan ngay, không kiểm tra thêm.</p></li><li class="lane lane--vang"><b><span data-vi="Luồng vàng" data-en="Yellow lane">Luồng vàng</span></b><p data-vi="Hải quan kiểm tra hồ sơ." data-en="Customs checks the documents.">Hải quan kiểm tra hồ sơ.</p></li><li class="lane lane--do"><b><span data-vi="Luồng đỏ" data-en="Red lane">Luồng đỏ</span></b><p data-vi="Kiểm tra hồ sơ và mở kiểm hàng thực tế." data-en="Documents and a physical inspection.">Kiểm tra hồ sơ và mở kiểm hàng thực tế.</p></li></ul>
+      <p class="more more--d"><a href="pages/dich-vu-phi.html"><span data-vi="Phí khai hải quan →" data-en="Customs fees →">Phí khai hải quan →</span></a></p>
+    </div>
+  </div>
+</section>
+<section class="sec ">
+  <div class="wrap">
+    <div class="sec__h"><h2 data-vi="Người nhắc hạn cho bạn" data-en="The people who remind you">Người nhắc hạn cho bạn</h2></div>
+    <ul class="team"><li class="tm"><figure><img src="assets/img/tv-1.jpg" width="1800" height="1013" alt="Nguyễn Thị Hồng Nhung" data-alt-vi="Nguyễn Thị Hồng Nhung" data-alt-en="Nguyen Thi Hong Nhung" loading="lazy"></figure><h3><span data-vi="Nguyễn Thị Hồng Nhung" data-en="Nguyen Thi Hong Nhung">Nguyễn Thị Hồng Nhung</span></h3><p class="tm__r"><span data-vi="Trưởng nhóm thuế" data-en="Head of tax">Trưởng nhóm thuế</span></p><p data-vi="Chứng chỉ hành nghề đại lý thuế; 14 năm với doanh nghiệp sản xuất." data-en="Licensed tax agent; 14 years with manufacturers.">Chứng chỉ hành nghề đại lý thuế; 14 năm với doanh nghiệp sản xuất.</p></li><li class="tm"><figure><img src="assets/img/tv-2.jpg" width="1800" height="1013" alt="Trần Quốc Bảo" data-alt-vi="Trần Quốc Bảo" data-alt-en="Tran Quoc Bao" loading="lazy"></figure><h3><span data-vi="Trần Quốc Bảo" data-en="Tran Quoc Bao">Trần Quốc Bảo</span></h3><p class="tm__r"><span data-vi="Phụ trách hải quan" data-en="Head of customs">Phụ trách hải quan</span></p><p data-vi="Chứng chỉ khai hải quan; quen cảng Cát Lái và cửa khẩu Biên Hòa." data-en="Customs broker licence; knows Cat Lai port and Bien Hoa terminals.">Chứng chỉ khai hải quan; quen cảng Cát Lái và cửa khẩu Biên Hòa.</p></li><li class="tm"><figure><img src="assets/img/tv-3.jpg" width="1800" height="1013" alt="Lê Phương Thảo" data-alt-vi="Lê Phương Thảo" data-alt-en="Le Phuong Thao" loading="lazy"></figure><h3><span data-vi="Lê Phương Thảo" data-en="Le Phuong Thao">Lê Phương Thảo</span></h3><p class="tm__r"><span data-vi="Kế toán thuế, nhắc hạn" data-en="Tax accountant, reminders">Kế toán thuế, nhắc hạn</span></p><p data-vi="Gọi bạn trước mỗi hạn và giữ lịch của từng khách." data-en="Calls you before each deadline and keeps every client’s calendar.">Gọi bạn trước mỗi hạn và giữ lịch của từng khách.</p></li></ul>
+  </div>
+</section>
+<section class="sec sec--paper">
+  <div class="wrap">
+    <div class="sec__h"><h2 data-vi="Hỏi nhanh" data-en="Quick questions">Hỏi nhanh</h2></div>
+    <div class="faq"><details class="q"><summary><span data-vi="Nên khai thuế theo tháng hay theo quý?" data-en="Monthly or quarterly filing?">Nên khai thuế theo tháng hay theo quý?</span></summary><p data-vi="Doanh thu năm trước đến 50 tỷ đồng được chọn khai GTGT theo quý; trên mức đó phải khai theo tháng." data-en="With last year’s revenue up to VND 50 billion you may file VAT quarterly; above that, monthly.">Doanh thu năm trước đến 50 tỷ đồng được chọn khai GTGT theo quý; trên mức đó phải khai theo tháng.</p></details><details class="q"><summary><span data-vi="Hạn nộp rơi vào cuối tuần thì sao?" data-en="What if the deadline is on a weekend?">Hạn nộp rơi vào cuối tuần thì sao?</span></summary><p data-vi="Hạn được dời sang ngày làm việc kế tiếp. Lịch của chúng tôi đã tính sẵn." data-en="It moves to the next working day. Our calendar already does this.">Hạn được dời sang ngày làm việc kế tiếp. Lịch của chúng tôi đã tính sẵn.</p></details><details class="q"><summary><span data-vi="Khai trễ thì bị gì?" data-en="What happens if I file late?">Khai trễ thì bị gì?</span></summary><p data-vi="Bị phạt hành chính theo số ngày trễ, kèm tiền chậm nộp 0,03% mỗi ngày trên số thuế còn nợ. Công cụ bên dưới tính nhanh phần tiền chậm nộp." data-en="An administrative fine by days late, plus 0.03% a day on unpaid tax. The tool below estimates the late-payment part.">Bị phạt hành chính theo số ngày trễ, kèm tiền chậm nộp 0,03% mỗi ngày trên số thuế còn nợ. Công cụ bên dưới tính nhanh phần tiền chậm nộp.</p></details></div><p class="more"><a href="pages/hoi-dap.html"><span data-vi="Xem thêm hỏi đáp →" data-en="More questions and answers →">Xem thêm hỏi đáp →</span></a></p>
+  </div>
+</section>
+</main>
+<section class="cta">
+  <div class="wrap cta__in">
+    <div><h2 data-vi="Hạn tới là ngày nào? Hãy để chúng tôi nhớ giúp." data-en="When is the next deadline? Let us remember it for you.">Hạn tới là ngày nào? Hãy để chúng tôi nhớ giúp.</h2><p data-vi="Buổi đầu 30 phút miễn phí." data-en="The first 30 minutes are free.">Buổi đầu 30 phút miễn phí.</p></div>
+    <div class="cta__b"><button type="button" class="btn btn--sun btn--lg" data-book><span data-vi="Đặt lịch tư vấn" data-en="Book a consultation">Đặt lịch tư vấn</span></button><a class="btn btn--line btn--lg" href="https://zalo.me/0907333444" rel="noopener">Zalo</a></div>
+  </div>
+</section>
+<footer class="foot">
+  <div class="wrap foot__in">
+    <div><p class="logo logo--light"><b>Đúng Hạn</b><small data-vi="Thuế &amp; hải quan" data-en="Tax &amp; customs">Thuế & hải quan</small></p><p class="foot__cred" data-vi="Công ty TNHH Dịch vụ Thuế và Hải quan Đúng Hạn (mẫu), Biên Hòa, Đồng Nai." data-en="Dung Han Tax and Customs Services Co., Ltd (sample), Bien Hoa, Dong Nai.">Công ty TNHH Dịch vụ Thuế và Hải quan Đúng Hạn (mẫu), Biên Hòa, Đồng Nai.</p></div>
+    <div><h3 data-vi="Trang" data-en="Pages">Trang</h3><ul><li><a href="index.html" data-vi="Trang chủ" data-en="Home">Trang chủ</a></li><li><a href="pages/dich-vu-phi.html" data-vi="Dịch vụ &amp; phí" data-en="Services &amp; fees">Dịch vụ & phí</a></li><li><a href="pages/lich-thue.html" data-vi="Lịch thuế" data-en="Tax calendar">Lịch thuế</a></li><li><a href="pages/hoi-dap.html" data-vi="Hỏi đáp" data-en="Q&amp;A">Hỏi đáp</a></li><li><a href="pages/lien-he.html" data-vi="Liên hệ" data-en="Contact">Liên hệ</a></li></ul></div>
+    <div><h3 data-vi="Văn phòng" data-en="Office">Văn phòng</h3><ul><li data-vi="Tầng 3, 118 Phạm Văn Thuận, Biên Hòa, Đồng Nai (dữ liệu mẫu)" data-en="3rd floor, 118 Pham Van Thuan, Bien Hoa, Dong Nai (sample data)">Tầng 3, 118 Phạm Văn Thuận, Biên Hòa, Đồng Nai (dữ liệu mẫu)</li><li data-vi="8:00 – 17:30, thứ 2 – thứ 6; thứ 7 sáng" data-en="8 am – 5:30 pm, Mon – Fri; Saturday morning">8:00 – 17:30, thứ 2 – thứ 6; thứ 7 sáng</li></ul></div>
+    <div><h3 data-vi="Liên hệ" data-en="Contact">Liên hệ</h3><ul><li><a href="tel:+842513820188">(0251) 3820 188</a></li><li><a href="https://zalo.me/0907333444" rel="noopener">Zalo 0907 333 444</a></li><li><a href="mailto:lienhe@dunghan.vn">lienhe@dunghan.vn</a></li></ul></div>
+  </div>
+  <div class="wrap foot__legal"><p data-vi="© &lt;span data-year&gt;&lt;/span&gt; Đúng Hạn (mẫu) · Đại lý thuế và đại lý làm thủ tục hải quan số 00 (mẫu) · Hạn nộp chỉ để tham khảo, hãy đối chiếu quy định hiện hành · Ảnh Unsplash" data-en="© &lt;span data-year&gt;&lt;/span&gt; Dung Han (sample) · Tax agent and customs broker licence no. 00 (sample) · Deadlines are for reference; check current rules · Photos Unsplash">© <span data-year></span> Đúng Hạn (mẫu) · Đại lý thuế và đại lý làm thủ tục hải quan số 00 (mẫu) · Hạn nộp chỉ để tham khảo, hãy đối chiếu quy định hiện hành · Ảnh Unsplash</p></div>
+</footer>
+<nav class="mobilebar" aria-label="Liên hệ nhanh">
+  <a href="tel:+842513820188" data-vi="Gọi" data-en="Call">Gọi</a>
+  <a href="https://zalo.me/0907333444" rel="noopener">Zalo</a>
+  <button type="button" class="mobilebar__book" data-book data-vi="Đặt lịch tư vấn" data-en="Book a consultation">Đặt lịch tư vấn</button>
+</nav>
+<dialog class="book" aria-labelledby="book-title">
+  <form method="dialog" novalidate>
+    <div class="book__head"><h2 id="book-title" data-vi="Đặt lịch tư vấn" data-en="Book a consultation">Đặt lịch tư vấn</h2><button type="button" class="book__close" aria-label="Đóng">×</button></div>
+    <div class="book__body"><div class="fgrid">
+        <label><span data-vi="Tên công ty *" data-en="Company name *">Tên công ty *</span><input name="cty" type="text" autocomplete="organization" required></label>
+        <label><span data-vi="Người liên hệ *" data-en="Contact person *">Người liên hệ *</span><input name="ten" type="text" autocomplete="name" required></label>
+        <label><span data-vi="Email *" data-en="Email *">Email *</span><input name="mail" type="email" autocomplete="email" required></label>
+        <label><span data-vi="Điện thoại / Zalo *" data-en="Phone / Zalo *">Điện thoại / Zalo *</span><input name="dt" type="tel" autocomplete="tel" required></label>
+        <label><span data-vi="Bạn cần gì?" data-en="What do you need?">Bạn cần gì?</span><select name="chude"><option data-vi="Kê khai thuế hằng kỳ" data-en="Recurring tax filing">Kê khai thuế hằng kỳ</option><option data-vi="Quyết toán thuế cuối năm" data-en="Year-end tax finalisation">Quyết toán thuế cuối năm</option><option data-vi="Hải quan nhập, xuất khẩu" data-en="Import / export customs">Hải quan nhập, xuất khẩu</option><option data-vi="Rà soát trước thanh tra" data-en="Pre-inspection review">Rà soát trước thanh tra</option><option data-vi="Việc khác" data-en="Something else">Việc khác</option></select></label>
+        <label><span data-vi="Kỳ kê khai hiện tại" data-en="Current filing period">Kỳ kê khai hiện tại</span><select name="ky"><option data-vi="Theo tháng" data-en="Monthly">Theo tháng</option><option data-vi="Theo quý" data-en="Quarterly">Theo quý</option><option data-vi="Chưa rõ" data-en="Not sure">Chưa rõ</option></select></label>
+        <label><span data-vi="Số hoá đơn mỗi tháng" data-en="Invoices a month">Số hoá đơn mỗi tháng</span><select name="hoadon"><option data-vi="Dưới 30 hoá đơn" data-en="Under 30 invoices">Dưới 30 hoá đơn</option><option data-vi="30 – 120 hoá đơn" data-en="30 – 120 invoices">30 – 120 hoá đơn</option><option data-vi="121 – 300 hoá đơn" data-en="121 – 300 invoices">121 – 300 hoá đơn</option><option data-vi="Trên 300 hoá đơn" data-en="Over 300 invoices">Trên 300 hoá đơn</option></select></label>
+        <label><span data-vi="Hình thức" data-en="How">Hình thức</span><select name="hinhthuc"><option data-vi="Tại văn phòng" data-en="At our office">Tại văn phòng</option><option data-vi="Chúng tôi đến công ty bạn" data-en="We visit you">Chúng tôi đến công ty bạn</option><option data-vi="Gọi video" data-en="Video call">Gọi video</option></select></label>
+        <label class="fgrid__w"><span data-vi="Ngày mong muốn *" data-en="Preferred date *">Ngày mong muốn *</span><input name="ngay" type="date" required></label>
+      </div>
+      <button type="submit" class="btn btn--sun btn--full"><span data-vi="Gửi yêu cầu" data-en="Send request">Gửi yêu cầu</span></button>
+      <p class="form__fine"><span data-vi="Buổi đầu 30 phút miễn phí. Chúng tôi gọi lại trong 2 giờ làm việc." data-en="The first 30 minutes are free. We call back within 2 working hours.">Buổi đầu 30 phút miễn phí. Chúng tôi gọi lại trong 2 giờ làm việc.</span></p>
+      <p class="formmsg" role="status" data-err-vi="Vui lòng điền các ô có dấu * và email đúng dạng." data-err-en="Please fill in the fields marked * with a valid email." data-ok-vi="Bản mẫu: yêu cầu chưa được gửi đi. Văn phòng thật sẽ gọi lại trong 2 giờ làm việc." data-ok-en="Demo only: nothing was sent. A real office would call back within 2 working hours."></p></div>
+  </form>
+</dialog>
+<script type="application/json" id="dl-data">[{"id": "gtgt-t", "t": "gtgt", "w": "thang", "m": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], "d": 20, "vi": "Tờ khai GTGT của tháng trước", "en": "VAT return for the previous month"}, {"id": "tncn-t", "t": "tncn", "w": "thang", "m": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], "d": 20, "vi": "Tờ khai TNCN khấu trừ của tháng trước", "en": "Withholding PIT return for the previous month"}, {"id": "bhxh", "t": "bhxh", "w": "all", "m": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], "d": -1, "vi": "Đóng BHXH, BHYT, BHTN của tháng này", "en": "Social insurance contribution for this month"}, {"id": "gtgt-q", "t": "gtgt", "w": "quy", "m": [1, 4, 7, 10], "d": -1, "vi": "Tờ khai GTGT của quý trước", "en": "VAT return for the previous quarter"}, {"id": "tncn-q", "t": "tncn", "w": "quy", "m": [1, 4, 7, 10], "d": -1, "vi": "Tờ khai TNCN khấu trừ của quý trước", "en": "Withholding PIT return for the previous quarter"}, {"id": "tndn-q", "t": "tndn", "w": "all", "m": [1, 4, 7, 10], "d": 30, "vi": "Tạm nộp thuế TNDN của quý trước", "en": "Provisional CIT payment for the previous quarter"}, {"id": "monbai", "t": "khac", "w": "all", "m": [1], "d": 30, "vi": "Nộp lệ phí môn bài cả năm", "en": "Annual business licence fee"}, {"id": "bctc", "t": "khac", "w": "all", "m": [3], "d": 31, "vi": "Nộp báo cáo tài chính năm", "en": "Annual financial statements"}, {"id": "qt-tndn", "t": "tndn", "w": "all", "m": [3], "d": 31, "vi": "Quyết toán thuế TNDN năm", "en": "Annual CIT finalisation"}, {"id": "qt-tncn", "t": "tncn", "w": "all", "m": [3], "d": 31, "vi": "Quyết toán TNCN do doanh nghiệp khấu trừ", "en": "PIT finalisation for tax withheld by the company"}, {"id": "hq-qt", "t": "hq", "w": "all", "m": [3], "d": 31, "vi": "Báo cáo quyết toán nguyên liệu (sản xuất xuất khẩu, gia công)", "en": "Material usage report (export production, processing)"}, {"id": "qt-cn", "t": "tncn", "w": "all", "m": [4], "d": 30, "vi": "Cá nhân tự quyết toán TNCN", "en": "Individuals’ own PIT finalisation"}]</script>
+<script src="assets/js/main.js?v=2"></script>
+</body>
+</html>

@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Liên Hệ — Vertex Dental Clinic</title>
+  <meta name="description" content="Thông tin liên hệ Nha Khoa Vertex Dental: Địa chỉ phòng khám, số điện thoại hotline, giờ làm việc và biểu mẫu gửi thắc mắc trực tuyến.">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <style>
+    /* Bổ sung tùy chỉnh riêng cho các block Liên hệ đều đặn */
+    .contact-container-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 32px;
+      align-items: stretch;
+    }
+    .contact-info-card {
+      background: #FFFFFF;
+      border: 1px solid var(--border-color);
+      padding: 32px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      height: 100%;
+    }
+    .contact-form-card {
+      background: #FFFFFF;
+      border: 1px solid var(--border-color);
+      padding: 32px;
+      height: 100%;
+    }
+    .contact-detail-item {
+      padding: 20px;
+      border: 1px solid var(--border-color);
+      background-color: var(--bg-light);
+      margin-bottom: 16px;
+    }
+    .contact-detail-item:last-child {
+      margin-bottom: 0;
+    }
+    .contact-detail-item h4 {
+      font-family: var(--font-heading);
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--primary-dark);
+      margin-bottom: 4px;
+      text-transform: uppercase;
+    }
+    .contact-detail-item p {
+      font-size: 0.92rem;
+      color: var(--text-main);
+      margin: 0;
+      line-height: 1.5;
+    }
+    @media (max-width: 992px) {
+      .contact-container-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- TOPBAR -->
+  <div class="wp-topbar">
+    <div class="container wp-topbar__inner">
+      <div class="wp-topbar__info">
+        <span>128 Công Nghệ, P. Giám, TP. Thuận An</span>
+        <span>08:00 - 20:00 (Thứ 2 - Chủ Nhật)</span>
+      </div>
+      <div class="wp-topbar__actions">
+        <a href="tel:0123456789" class="topbar-hotline">Hotline: 0123 456 789</a>
+        <div class="lang-switcher">
+          <button class="active" data-lang="vi">VI</button> | <button data-lang="en">EN</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- HEADER -->
+  <header class="wp-header">
+    <div class="container wp-header__inner">
+      <a class="wp-brand" href="../index.html">
+        <div class="wp-brand__text">
+          <span class="brand-name">VERTEX</span>
+          <span class="brand-sub">DENTAL CLINIC</span>
+        </div>
+      </a>
+
+      <nav class="wp-nav" id="drawer" aria-label="Menu chính">
+        <ul>
+          <li><a href="../index.html">Trang chủ</a></li>
+          <li><a href="ve-chung-toi.html">Giới thiệu</a></li>
+          <li class="has-dropdown">
+            <a href="dich-vu-bang-gia.html">Dịch vụ nha khoa</a>
+            <ul class="dropdown-menu">
+              <li><a href="dich-vu-bang-gia.html#implant">Cấy ghép Implant</a></li>
+              <li><a href="dich-vu-bang-gia.html#nieng-rang">Niềng răng Chỉnh nha</a></li>
+              <li><a href="dich-vu-bang-gia.html#rang-su">Bọc răng sứ Thẩm mỹ</a></li>
+              <li><a href="dich-vu-bang-gia.html#tong-quat">Nha khoa Tổng quát</a></li>
+            </ul>
+          </li>
+          <li><a href="dich-vu-bang-gia.html">Bảng giá</a></li>
+          <li><a href="lien-he.html" class="active">Liên hệ</a></li>
+        </ul>
+      </nav>
+
+      <div class="wp-header__cta">
+        <button type="button" class="btn btn-primary" data-book>
+          ĐẶT LỊCH KHÁM
+        </button>
+        <button type="button" class="nav-burger" aria-controls="drawer" aria-expanded="false" aria-label="Mở menu" data-vi-aria-open="Mở menu" data-vi-aria-close="Đóng menu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <!-- PAGE HERO -->
+    <section class="wp-hero" style="padding: 40px 0;">
+      <div class="container text-center">
+        <span class="wp-badge">THÔNG TIN LIÊN HỆ</span>
+        <h1 class="wp-hero__title" style="margin-bottom: 8px;">LIÊN HỆ PHÒNG KHÁM VERTEX DENTAL</h1>
+        <p class="wp-hero__desc" style="margin-inline: auto;">Chúng tôi luôn sẵn sàng hỗ trợ tư vấn và giải đáp mọi thắc mắc của bạn 24/7.</p>
+      </div>
+    </section>
+
+    <!-- NỘI DUNG LIÊN HỆ & FORM TƯ VẤN (BLOCK ĐỀU NHAU) -->
+    <section class="wp-section">
+      <div class="container">
+        <div class="contact-container-grid">
+          
+          <!-- THÔNG TIN PHÒNG KHÁM -->
+          <div class="contact-info-card">
+            <div>
+              <span class="sub-title">KÊNH LIÊN HỆ TRỰC TIẾP</span>
+              <h2 style="font-family: var(--font-heading); font-size: 1.4rem; color: var(--primary-dark); font-weight: 800; margin-bottom: 12px; text-transform: uppercase;">THÔNG TIN PHÒNG KHÁM</h2>
+              <p style="color: var(--text-muted); margin-bottom: 24px; font-size: 0.95rem;">Phòng khám Vertex Dental mở cửa phục vụ tất cả các ngày trong tuần. Có chỗ để xe ô tô miễn phí tại tầng hầm.</p>
+
+              <div class="contact-detail-item">
+                <h4>Địa Chỉ Cơ Sở</h4>
+                <p>128 Công Nghệ, Phường Giám, TP. Thuận An</p>
+              </div>
+
+              <div class="contact-detail-item">
+                <h4>Hotline Tư Vấn & Đặt Lịch</h4>
+                <p>0123 456 789 (Hỗ trợ 24/7)</p>
+              </div>
+
+              <div class="contact-detail-item">
+                <h4>Email Hỗ Trợ Khách Hàng</h4>
+                <p>cskh@vertexdental.vn</p>
+              </div>
+
+              <div class="contact-detail-item">
+                <h4>Thời Gian Làm Việc</h4>
+                <p>08:00 – 20:00 (Từ Thứ 2 đến Chủ Nhật)</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- FORM GỬI TIN NHẮN -->
+          <div class="contact-form-card">
+            <div style="margin-bottom: 20px;">
+              <span class="sub-title">GỬI TIN NHẮN TRỰC TUYẾN</span>
+              <h2 style="font-family: var(--font-heading); font-size: 1.4rem; color: var(--primary-dark); font-weight: 800; text-transform: uppercase;">TƯ VẤN NHANH</h2>
+              <p style="font-size: 0.88rem; color: var(--text-muted); margin-top: 6px;">Điền thông tin bên dưới, bộ phận CSKH sẽ phản hồi lại bạn ngay!</p>
+            </div>
+
+            <form class="contact-form" novalidate>
+              <div class="form-body">
+                <div class="field">
+                  <label for="ct-name">Họ và tên <span class="req">*</span></label>
+                  <input id="ct-name" name="name" type="text" required placeholder="Nguyễn Văn A">
+                </div>
+                <div class="field">
+                  <label for="ct-phone">Số điện thoại <span class="req">*</span></label>
+                  <input id="ct-phone" name="phone" type="tel" required placeholder="0900 123 456">
+                </div>
+                <div class="field">
+                  <label for="ct-email">Email (Không bắt buộc)</label>
+                  <input id="ct-email" name="email" type="email" placeholder="email@example.com">
+                </div>
+                <div class="field">
+                  <label for="ct-topic">Nhu cầu cần tư vấn <span class="req">*</span></label>
+                  <select id="ct-topic" name="topic" required>
+                    <option value="">— Chọn nhu cầu —</option>
+                    <option value="ask">Tư vấn dịch vụ & Báo giá</option>
+                    <option value="implant">Tư vấn Cấy ghép Implant</option>
+                    <option value="ortho">Tư vấn Niềng răng Chỉnh nha</option>
+                    <option value="est">Tư vấn Bọc răng sứ thẩm mỹ</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="ct-msg">Nội dung tin nhắn <span class="req">*</span></label>
+                  <textarea id="ct-msg" name="message" required placeholder="Mô tả tình trạng răng miệng của bạn..."></textarea>
+                </div>
+                <div class="form-foot" style="margin-top: 10px;">
+                  <button type="submit" class="btn btn-primary btn-block">GỬI YÊU CẦU TƯ VẤN</button>
+                </div>
+              </div>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- BANNER ĐẶT LỊCH -->
+    <section class="wp-cta-banner">
+      <div class="container wp-cta-banner__inner">
+        <div class="cta-text">
+          <h2>ĐĂNG KÝ KHÁM NGAY HÔM NAY</h2>
+          <p>Nhận ngay gói Khám & Thăm khám Scan 3D miễn phí trị giá 500.000đ</p>
+        </div>
+        <div class="cta-btn">
+          <button type="button" class="btn btn-light btn-lg" data-book>
+            ĐẶT LỊCH KHÁM NGAY
+          </button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="wp-footer">
+    <div class="container wp-footer__grid">
+      <div class="footer-col brand-col">
+        <a class="wp-brand" href="../index.html">
+          <div class="wp-brand__text">
+            <span class="brand-name">VERTEX</span>
+            <span class="brand-sub">DENTAL CLINIC</span>
+          </div>
+        </a>
+        <p>Phòng khám Nha Khoa Kỹ Thuật Số Uy Tín. Cam kết mang lại trải nghiệm điều trị nhẹ nhàng, an toàn và hiệu quả bền vững.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>DỊCH VỤ NỔI BẬT</h4>
+        <ul>
+          <li><a href="dich-vu-bang-gia.html#implant">Cấy ghép Implant</a></li>
+          <li><a href="dich-vu-bang-gia.html#rang-su">Bọc răng sứ thẩm mỹ</a></li>
+          <li><a href="dich-vu-bang-gia.html#nieng-rang">Niềng răng chỉnh nha</a></li>
+          <li><a href="dich-vu-bang-gia.html#tong-quat">Tẩy trắng răng</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>THÔNG TIN PHÒNG KHÁM</h4>
+        <ul class="contact-info">
+          <li>128 Công Nghệ, Phường Giám, TP. Thuận An</li>
+          <li>Hotline: 0123 456 789</li>
+          <li>Email: cskh@vertexdental.vn</li>
+          <li>08:00 - 20:00 (Tất cả các ngày)</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="wp-footer__bottom">
+      <div class="container text-center">
+        <p>© 2026 VERTEX DENTAL CLINIC. Tất cả quyền được bảo lưu.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- STICKY BAR MOBILE -->
+  <div class="wp-sticky-bar">
+    <a href="tel:0123456789" class="sticky-item call"><span>Gọi Ngay</span></a>
+    <a href="https://zalo.me/0123456789" target="_blank" class="sticky-item zalo"><span>Chat Zalo</span></a>
+    <button type="button" class="sticky-item book" data-book><span>Đặt Lịch Khám</span></button>
+  </div>
+
+  <!-- MODAL ĐẶT LỊCH -->
+  <dialog class="modal" id="booking-modal" aria-labelledby="modal-title">
+    <div class="modal__frame">
+      <div class="modal__head">
+        <div>
+          <span class="mono">VERTEX DENTAL CLINIC</span>
+          <h2 id="modal-title">ĐĂNG KÝ KHÁM & TƯ VẤN</h2>
+        </div>
+        <button type="button" class="modal__close" data-modal-close aria-label="Đóng">✕</button>
+      </div>
+      <p class="modal__sub">Vui lòng điền thông tin, nhân viên tư vấn sẽ gọi điện xác nhận trong 5 phút!</p>
+      
+      <form id="booking-form" novalidate>
+        <div class="form-body">
+          <div class="field">
+            <label for="bk-name">Họ và tên <span class="req">*</span></label>
+            <input id="bk-name" name="name" type="text" required placeholder="Nguyễn Văn A">
+          </div>
+          <div class="field">
+            <label for="bk-phone">Số điện thoại <span class="req">*</span></label>
+            <input id="bk-phone" name="phone" type="tel" required placeholder="0900 123 456">
+          </div>
+          <div class="field">
+            <label for="bk-service">Dịch vụ cần tư vấn <span class="req">*</span></label>
+            <select id="bk-service" name="service" required>
+              <option value="">— Chọn dịch vụ —</option>
+              <option value="est">Bọc răng sứ thẩm mỹ</option>
+              <option value="ortho">Niềng răng - Chỉnh nha</option>
+              <option value="implant">Cấy ghép Implant</option>
+              <option value="hygiene">Nha khoa tổng quát / Cạo vôi</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="bk-date">Ngày khám mong muốn <span class="req">*</span></label>
+            <input id="bk-date" name="date" type="date" required min="2026-10-21">
+          </div>
+          <div class="field field--full">
+            <label for="bk-note">Ghi chú thêm (Tình trạng răng)</label>
+            <textarea id="bk-note" name="note" placeholder="Ví dụ: Răng bị đau, muốn tư vấn trồng răng..."></textarea>
+          </div>
+          <div class="form-foot">
+            <button type="submit" class="btn btn-primary btn-block">XÁC NHẬN ĐẶT LỊCH HẸN</button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </dialog>
+
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

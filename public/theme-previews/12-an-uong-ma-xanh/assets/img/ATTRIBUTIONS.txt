@@ -1,0 +1,38 @@
+ATTRIBUTIONS — ma-xanh (web/assets/img)
+Nguồn: Unsplash (Unsplash License), tải 2026-10-22, nén ≤230 KB. Ảnh minh hoạ, không phải món/quán thật.
+
+file	unsplash page	alt
+bowl-flower.jpg	https://unsplash.com/photos/a-bowl-filled-with-fruit-and-vegetables-on-top-of-a-table-PBgbIbOsprk	a bowl filled with fruit and vegetables on top of a table
+bowl-wood.jpg	https://unsplash.com/photos/cooked-food-in-brown-wooden-bowl-FMjoqc4p8WE	cooked food in brown wooden bowl
+bowl-grain.jpg	https://unsplash.com/photos/plate-full-of-salad-with-spice-on-top-of-brown-board-fk6IiypMWss	plate full of salad with spice on top of brown board
+bowl-spread.jpg	https://unsplash.com/photos/sliced-tomato-and-green-vegetable-on-black-ceramic-plate-zTap5OUPDAE	sliced tomato and green vegetable on black ceramic plate
+bowl-hands.jpg	https://unsplash.com/photos/bowl-of-rice-and-vegetables-qXbhi37xgoc	A person holding a wooden bowl filled with rice, chickpeas, greens, and potatoes
+bowl-lap.jpg	https://unsplash.com/photos/man-enjoys-a-healthy-bowl-of-delicious-food-ztmNL8VCyXU	Man enjoys a healthy bowl of delicious food
+tofu-sauce.jpg	https://unsplash.com/photos/person-holding-white-and-blue-ceramic-plate-with-rice-and-sliced-cucumber-v-zpEVeWjy0	person holding white and blue ceramic plate with rice and sliced cucumber
+tofu-spread.jpg	https://unsplash.com/photos/a-wooden-table-topped-with-bowls-of-food-2CvGJqeZHNw	a wooden table topped with bowls of food
+tofu-pot.jpg	https://unsplash.com/photos/a-block-of-tofu-topped-with-sliced-green-onions-nYfkdPFWxtg	A block of tofu topped with sliced green onions
+tofu-plates.jpg	https://unsplash.com/photos/green-vegetable-dish-on-blue-ceramic-plate-LZpHRYb42BY	green vegetable dish on blue ceramic plate
+salad-veg.jpg	https://unsplash.com/photos/a-bowl-of-fruit-and-vegetables-on-a-wooden-table-b3lTBj5ZPH4	A bowl of fruit and vegetables on a wooden table
+salad-dark.jpg	https://unsplash.com/photos/grilled-chicken-salad-with-avocado-and-tomatoes-9TogNg01qzI	Grilled chicken salad with avocado and tomatoes
+soup-pot.jpg	https://unsplash.com/photos/vegetable-dish-in-black-bowl-1ly1n-PeoJk	vegetable dish in black bowl
+soup-yellow.jpg	https://unsplash.com/photos/two-bowls-of-soup-with-peas-carrots-and-broccoli-RHLtemkEAaM	two bowls of soup with peas, carrots and broccoli
+soup-cup.jpg	https://unsplash.com/photos/delicious-hearty-vegetable-soup-with-carrots-and-herbs-sIKxa702NbA	Delicious, hearty vegetable soup with carrots and herbs
+soup-miso.jpg	https://unsplash.com/photos/a-bowl-of-soup-6Ia1PRfvciQ	a bowl of soup
+mushroom-greens.jpg	https://unsplash.com/photos/cooked-food-on-blue-ceramic-plate-6EO9G_cOCi0	cooked food on blue ceramic plate
+veg-noodle.jpg	https://unsplash.com/photos/bowl-of-cooked-food-H6iSwrAOMG0	bowl of cooked food
+mushrooms.jpg	https://unsplash.com/photos/white-and-brown-mushrooms-on-black-background-M3K5DdHZz3I	white and brown mushrooms on black background
+rice-bowl.jpg	https://unsplash.com/photos/a-white-bowl-filled-with-rice-on-top-of-a-wooden-table-qM8PlclZGg4	a white bowl filled with rice on top of a wooden table
+rice-grain.jpg	https://unsplash.com/photos/brown-wooden-spoon-with-orange-fruits-sF5M0duT9hI	brown wooden spoon with orange fruits
+market-veg.jpg	https://unsplash.com/photos/vegetables-and-fruits-s285sDw5Ikc	vegetables and fruits
+market-roots.jpg	https://unsplash.com/photos/fresh-vegetables-on-market-stall-Zaiuy5dKeCk	Fresh vegetables including cauliflower, broccoli, radishes, and onions on a market stall
+farm-basket.jpg	https://unsplash.com/photos/bundle-of-assorted-vegetable-lot-xMh_ww8HN_Q	bundle of assorted vegetable lot
+farm-crate.jpg	https://unsplash.com/photos/harvest-basket-with-tomatoes-and-vegetables-hmoDcZnB7uw	A wooden harvest basket filled with assorted tomatoes, okra, shallots, and fresh herbs
+farm-tomato.jpg	https://unsplash.com/photos/orange-and-green-vegetables-on-brown-woven-basket-dp06f70Eyvc	orange and green vegetables on brown woven basket
+cafe-bright.jpg	https://unsplash.com/photos/green-potted-plants-on-white-table-pIO8zFpgL_s	green potted plants on white table
+cafe-plants.jpg	https://unsplash.com/photos/potted-plants-in-sunlit-shop-window-dDVU6D_6T80	Various potted plants on wooden stools and shelves in a sunlit shop window
+cafe-narrow.jpg	https://unsplash.com/photos/brown-wooden-round-table-with-chairs-D3MGQCho5vg	brown wooden round table with chairs
+juice-top.jpg	https://unsplash.com/photos/2-round-green-ceramic-bowls-JJKEQgcNzS4	2 round green ceramic bowls
+juice-pour.jpg	https://unsplash.com/photos/person-holding-clear-drinking-glass-with-green-liquid--ZvC04d-xLw	person holding clear drinking glass with green liquid
+prep-boxes.jpg	https://unsplash.com/photos/meal-prep-containers-with-healthy-food-lMcRyBx4G50	Three glass containers filled with rice, corn, olives, tomatoes, cucumbers, and lentils
+prep-jars.jpg	https://unsplash.com/photos/six-full-clear-glass-jars-on-white-surface-P4jRJYN33wE	six full clear glass jars on white surface
+prep-row.jpg	https://unsplash.com/photos/four-clear-plastic-bowls-with-vegetables-CJdZ800-Fbs	four clear plastic bowls with vegetables

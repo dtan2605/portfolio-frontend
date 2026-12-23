@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bếp Trưa 37 — Cơm trưa văn phòng giao tận nơi</title>
+<meta name="description" content="Cơm văn phòng nấu trong ngày, 4 món mới mỗi ngày, giao Quận 1, 3 và nội thành TP.HCM.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23C2551F'/%3E%3Ctext x='16' y='22' font-family='Arial' font-size='14' font-weight='700' fill='white' text-anchor='middle'%3E37%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/css/fonts.css">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#main" data-vi="Tới nội dung chính" data-en="Skip to content">Tới nội dung chính</a>
+<div class="topbar">
+  <div class="wrap topbar__in">
+    <span class="topbar__cut"><span data-vi="Chốt đơn trưa 10:30 · giao 11:00–12:30" data-en="Lunch orders close 10:30 · delivery 11:00–12:30">Chốt đơn trưa 10:30 · giao 11:00–12:30</span></span>
+    <a class="topbar__opt" href="tel:02838483737"><span data-vi="Hotline" data-en="Hotline">Hotline</span> <b>(028) 3848 3737</b></a>
+    <a class="topbar__opt" href="https://zalo.me/0908373737" target="_blank" rel="noopener">Zalo <b>0908 37 37 37</b></a>
+    <button class="lang" type="button" aria-label="Switch to English">EN</button>
+  </div>
+</div>
+<header class="head">
+  <div class="wrap head__in">
+    <a class="brand" href="index.html">Bếp Trưa <b>37</b></a>
+    <nav class="head__nav" aria-label="Chính">
+      <a href="index.html" aria-current="page" data-vi="Trang chủ" data-en="Home">Trang chủ</a>
+      <a href="pages/thuc-don.html" data-vi="Thực đơn & suất văn phòng" data-en="Menu & office meals">Thực đơn & suất văn phòng</a>
+      <a href="pages/khu-vuc-giao.html" data-vi="Khu vực & phí giao" data-en="Delivery areas">Khu vực & phí giao</a>
+      <a href="pages/ve-bep.html" data-vi="Về bếp" data-en="Our kitchen">Về bếp</a>
+      <a href="pages/lien-he.html" data-vi="Liên hệ" data-en="Contact">Liên hệ</a>
+    </nav>
+    <button type="button" class="cartbtn" data-order aria-label="Giỏ món"><span data-vi="Đơn của bạn" data-en="Your order">Đơn của bạn</span> <b class="cartcount">0</b></button>
+    <button type="button" class="btn btn--orange head__order" data-order data-vi="Đặt món / giao hàng" data-en="Order / delivery">Đặt món / giao hàng</button>
+    <button class="burger" type="button" aria-label="Mở menu" aria-expanded="false"><span></span><span></span></button>
+  </div>
+</header>
+<div class="drawer" hidden>
+  <nav aria-label="Menu">
+      <a href="index.html" aria-current="page" data-vi="Trang chủ" data-en="Home">Trang chủ</a>
+      <a href="pages/thuc-don.html" data-vi="Thực đơn & suất văn phòng" data-en="Menu & office meals">Thực đơn & suất văn phòng</a>
+      <a href="pages/khu-vuc-giao.html" data-vi="Khu vực & phí giao" data-en="Delivery areas">Khu vực & phí giao</a>
+      <a href="pages/ve-bep.html" data-vi="Về bếp" data-en="Our kitchen">Về bếp</a>
+      <a href="pages/lien-he.html" data-vi="Liên hệ" data-en="Contact">Liên hệ</a>
+  </nav>
+  <p><a href="tel:02838483737">(028) 3848 3737</a> · <a href="https://zalo.me/0908373737">Zalo 0908 37 37 37</a></p>
+</div>
+
+<main id="main">
+
+<section class="hero">
+  <div class="wrap hero__in">
+    <div class="hero__copy">
+      <p class="today"><span class="today__dot"></span><span class="today__text" data-today>Hôm nay</span> · <span class="today__left" data-left></span></p>
+      <h1><span data-vi="Cơm trưa văn phòng," data-en="Office lunch,">Cơm trưa văn phòng,</span><br><span data-vi="nấu sáng nay, giao trước 12:30." data-en="cooked this morning, delivered by 12:30.">nấu sáng nay, giao trước 12:30.</span></h1>
+      <p class="hero__lead" data-vi="Mỗi ngày 4 món mới, có 1 món chay. Suất từ 45.000₫, giao miễn phí Quận 1 và Quận 3." data-en="4 new dishes daily, one vegetarian. Meals from 45,000₫, free delivery in District 1 and 3.">Mỗi ngày 4 món mới, có 1 món chay. Suất từ 45.000₫, giao miễn phí Quận 1 và Quận 3.</p>
+      <form class="finder" action="pages/thuc-don.html">
+        <label><span data-vi="Giao tới" data-en="Deliver to">Giao tới</span><select name="finder-zone"><option data-vi="Chọn khu vực" data-en="Choose an area">Chọn khu vực</option><option data-vi="Quận 1, Quận 3" data-en="District 1, 3">Quận 1, Quận 3</option><option data-vi="Phú Nhuận, Bình Thạnh" data-en="Phu Nhuan, Binh Thanh">Phú Nhuận, Bình Thạnh</option><option data-vi="Tân Bình, Quận 10" data-en="Tan Binh, District 10">Tân Bình, Quận 10</option><option data-vi="Quận 4, Quận 5" data-en="District 4, 5">Quận 4, Quận 5</option><option data-vi="Thủ Đức (Thảo Điền, An Phú)" data-en="Thu Duc (Thao Dien, An Phu)">Thủ Đức (Thảo Điền, An Phú)</option><option data-vi="Khu vực khác (gọi hỏi)" data-en="Other area (call us)">Khu vực khác (gọi hỏi)</option></select></label>
+        <label><span data-vi="Giờ nhận" data-en="Arrive at">Giờ nhận</span><select name="slot"><option>11:00–11:30</option><option>11:30–12:00</option><option>12:00–12:30</option></select></label>
+        <a class="btn btn--orange" href="#hom-nay" data-vi="Xem món hôm nay" data-en="See today's dishes">Xem món hôm nay</a>
+      </form>
+      <p class="finder__note" data-zone-note><span data-vi="Chọn khu vực để xem phí giao và giờ chốt." data-en="Choose an area to see the fee and cut-off.">Chọn khu vực để xem phí giao và giờ chốt.</span></p>
+    </div>
+    <div class="hero__img"><img src="assets/img/hero-table.jpg" alt="Mâm cơm Việt nhiều món" width="1232" height="821" fetchpriority="high"></div>
+  </div>
+</section>
+
+<section class="facts">
+  <div class="wrap facts__in">
+    <div><b>45.000₫</b><span data-vi="suất từ" data-en="meals from">suất từ</span></div>
+    <div><b>10:30</b><span data-vi="giờ chốt đơn" data-en="order cut-off">giờ chốt đơn</span></div>
+    <div><b>4 + 1</b><span data-vi="món mỗi ngày, có món chay" data-en="dishes daily, incl. vegetarian">món mỗi ngày, có món chay</span></div>
+    <div><b>0₫</b><span data-vi="phí giao Q.1, Q.3" data-en="delivery to D1, D3">phí giao Q.1, Q.3</span></div>
+  </div>
+</section>
+
+<section class="sec" id="hom-nay">
+  <div class="wrap">
+    <div class="sh"><h2 data-vi="Thực đơn trong tuần" data-en="This week&#x27;s menu">Thực đơn trong tuần</h2><p class="sh__note" data-vi="Mỗi suất kèm canh và rau theo ngày. Bấm “+ Thêm” rồi đặt một lần." data-en="Every meal comes with the day&#x27;s soup and greens. Tap “+ Add”, then order once.">Mỗi suất kèm canh và rau theo ngày. Bấm “+ Thêm” rồi đặt một lần.</p><a class="link sh__link" href="pages/thuc-don.html" data-vi="Thực đơn đầy đủ →" data-en="Full menu →">Thực đơn đầy đủ →</a></div>
+    <div class="days" role="tablist">
+      <button type="button" role="tab" data-day="t2" aria-selected="true"><span data-vi="Thứ Hai" data-en="Monday">Thứ Hai</span></button>
+      <button type="button" role="tab" data-day="t3" aria-selected="false"><span data-vi="Thứ Ba" data-en="Tuesday">Thứ Ba</span></button>
+      <button type="button" role="tab" data-day="t4" aria-selected="false"><span data-vi="Thứ Tư" data-en="Wednesday">Thứ Tư</span></button>
+      <button type="button" role="tab" data-day="t5" aria-selected="false"><span data-vi="Thứ Năm" data-en="Thursday">Thứ Năm</span></button>
+      <button type="button" role="tab" data-day="t6" aria-selected="false"><span data-vi="Thứ Sáu" data-en="Friday">Thứ Sáu</span></button>
+    </div>
+    <div class="dishes" data-daypanel="t2">
+        <article class="dish">
+          <img src="assets/img/com-suon.jpg" alt="Cơm sườn nướng" width="1400" height="933" loading="lazy">
+          <div class="dish__body">
+            <h3>Cơm sườn nướng</h3>
+            <p class="dish__en" data-vi="Grilled pork chop rice" data-en="Grilled pork chop rice — Lemongrass pork chop, fried egg, pickles">Grilled pork chop rice</p>
+            <div class="dish__tags"></div>
+          </div>
+          <div class="dish__buy"><b>55.000₫</b><button type="button" class="add" data-add="suon" data-name="Cơm sườn nướng" data-price="55000" aria-label="Thêm Cơm sườn nướng"><span data-vi="+ Thêm" data-en="+ Add">+ Thêm</span></button></div>
+        </article>
+        <article class="dish">
+          <img src="assets/img/thit-kho-trung.jpg" alt="Cơm thịt kho trứng" width="1400" height="933" loading="lazy">
+          <div class="dish__body">
+            <h3>Cơm thịt kho trứng</h3>
+            <p class="dish__en" data-vi="Caramelised pork &amp; egg rice" data-en="Caramelised pork &amp; egg rice — Pork belly braised in coconut water">Caramelised pork & egg rice</p>
+            <div class="dish__tags"></div>
+          </div>
+          <div class="dish__buy"><b>50.000₫</b><button type="button" class="add" data-add="thitkho" data-name="Cơm thịt kho trứng" data-price="50000" aria-label="Thêm Cơm thịt kho trứng"><span data-vi="+ Thêm" data-en="+ Add">+ Thêm</span></button></div>
+        </article>
+        <article class="dish">
+          <img src="assets/img/ca-kho.jpg" alt="Cơm cá kho tộ" width="1400" height="933" loading="lazy">
+          <div class="dish__body">
+            <h3>Cơm cá kho tộ</h3>
+            <p class="dish__en" data-vi="Clay-pot braised fish rice" data-en="Clay-pot braised fish rice — Catfish braised with pepper, pickled greens">Clay-pot braised fish rice</p>
+            <div class="dish__tags"><i class="tag tag--S" title="Spicy"><span data-vi="Cay" data-en="Spicy">Cay</span></i><i class="tag tag--F" title="Seafood"><span data-vi="Hải sản" data-en="Seafood">Hải sản</span></i></div>
+          </div>
+          <div class="dish__buy"><b>55.000₫</b><button type="button" class="add" data-add="cakho" data-name="Cơm cá kho tộ" data-price="55000" aria-label="Thêm Cơm cá kho tộ"><span data-vi="+ Thêm" data-en="+ Add">+ Thêm</span></button></div>
+        </article>
+        <article class="dish">
+          <img src="assets/img/dau-xao.jpg" alt="Cơm đậu que xào tỏi" width="1400" height="933" loading="lazy">
+          <div class="dish__body">
+            <h3>Cơm đậu que xào tỏi</h3>
+            <p class="dish__en" data-vi="Garlic green beans rice" data-en="Garlic green beans rice — Stir-fried green beans, tofu">Garlic green beans rice</p>
+            <div class="dish__tags"><i class="tag tag--V" title="Vegetarian"><span data-vi="Chay" data-en="Vegetarian">Chay</span></i></div>
+          </div>
+          <div class="dish__buy"><b>45.000₫</b><button type="button" class="add" data-add="dauxao" data-name="Cơm đậu que xào tỏi" data-price="45000" aria-label="Thêm Cơm đậu que xào tỏi"><span data-vi="+ Thêm" data-en="+ Add">+ Thêm</span></button></div>
+        </article>
+    </div>
+    <div class="dishes" data-daypanel="t3" hidden>
+        <article class="dish">
+          <img src="assets/img/hop-ga.jpg" alt="Cơm gà xối mỡ" width="1400" height="933" loading="lazy">
+          <div class="dish__body">
+            <h3>Cơm gà xối mỡ</h3>
+            <p class="dish__en" data-vi="Crispy chicken rice" data-en="Crispy chicken rice — Crispy chicken leg, tomato rice">Crispy chicken rice</p>
+            <div class="dish__tags"></div>
+          </div>
+          <div class="dish__buy"><b>55.000₫</b><button type="button" class="add" data-add="ga" data-name="Cơm gà xối mỡ" data-price="55000" aria-label="Thêm Cơm gà xối mỡ"><span data-vi="+ Thêm" data-en="+ Add">+ Thêm</span></button></div>
+        </article>
+        <article class="dish">
+          <img src="assets/img/bun-thit-nuong.jpg" alt="Bún thịt nướng" width="1400" height="933" loading="lazy">
+          <div class="dish__body">
+            <h3>Bún thịt nướng</h3>
+            <p class="dish__en" data-vi="Grilled pork vermicelli" data-en="Grilled pork vermicelli — Herbs, peanuts, fish sauce">Grilled pork vermicelli</p>
+            <div class="dish__tags"><i class="tag tag--P" title="Peanuts"><span data-vi="Đậu phộng" data-en="Peanuts">Đậu phộng</span></i></div>
+          </div>
+          <div class="dish__buy"><b>50.000₫</b><button type="button" class="add" data-add="bunthit" data-name="Bún thịt nướng" data-price="50000" aria-label="Thêm Bún thịt nướng"><span data-vi="+ Thêm" data-en="+ Add">+ Thêm</span></button></div>
+        </article>
+        <article class="dish">
+          <img src="assets/img/canh-chua.jpg" alt="Cơm canh chua cá" width="1400" height="933" loading="lazy">
+          <div class="dish__body">
+            <h3>Cơm canh chua cá</h3>
+            <p class="dish__en" data-vi="Sweet-sour fish soup rice" data-en="Sweet-sour fish soup rice — Tamarind soup, fish, okra">Sweet-sour fish soup rice</p>
+            <div class="dish__tags"><i class="tag tag--F" title="Seafood"><span data-vi="Hải sản" data-en="Seafood">Hải sản</span></i></div>
+          </div>
+          <div class="dish__buy"><b>55.000₫</b><button type="button" class="add" data-add="canhchua" data-name="Cơm canh chua cá" data-price="55000" aria-label="Thêm Cơm canh chua cá"><span data-vi="+ Thêm" data-en="+ Add">+ Thêm</span></button></div>
+        </article>
+        <article class="dish">
+          <img src="assets/img/rau-xao.jpg" alt="Cơm rau củ xào" width="1400" height="933" loading="lazy">
+          <div class="dish__body">
+            <h3>Cơm rau củ xào</h3>
+            <p class="dish__en" data-vi="Stir-fried vegetables rice" data-en="Stir-fried vegetables rice — Broccoli, carrot, soy sauce">Stir-fried vegetables rice</p>
+            <div class="dish__tags"><i class="tag tag--V" title="Vegetarian"><span data-vi="Chay" data-en="Vegetarian">Chay</span></i></div>
+          </div>
+          <div class="dish__buy"><b>45.000₫</b><button type="button" class="add" data-add="rauxao" data-name="Cơm rau củ xào" data-price="45000" aria-label="Thêm Cơm rau củ xào"><span data-vi="+ Thêm" data-en="+ Add">+ Thêm</span></button></div>
+        </article>
+    </div>
+    <div class="dishes" data-daypanel="t4" hidden>
+        <article class="dish">
+          <img src="assets/img/hop-thit-quay.jpg" alt="Cơm thịt quay" width="1400" height="933" loading="lazy">
+          <div class="dish__body">
+            <h3>Cơm thịt quay</h3>
+            <p class="dish__en" data-vi="Roast pork rice" data-en="Roast pork rice — Crackling pork, soy egg">Roast pork rice</p>
+            <div class="dish__tags"></div>
+          </div>
+          <div class="dish__buy"><b>60.000₫</b><button type="button" class="add" data-add="quay" data-name="Cơm thịt quay" data-price="60000" aria-label="Thêm Cơm thịt quay"><span data-vi="+ Thêm" data-en="+ Add">+ Thêm</span></button></div>
+        </article>
+        <article class="dish">
+          <img src="assets/img/bun-cha.jpg" alt="Bún chả Hà Nội" width="1400" height="933" loading="lazy">
+          <div class="dish__body">
+            <h3>Bún chả Hà Nội</h3>
+            <p class="dish__en" data-vi="Hanoi grilled pork noodles" data-en="Hanoi grilled pork noodles — Grilled patties, dipping broth">Hanoi grilled pork noodles</p>
+            <div class="dish__tags"></div>
+          </div>
+          <div class="dish__buy"><b>55.000₫</b><button type="button" class="add" data-add="buncha" data-name="Bún chả Hà Nội" data-price="55000" aria-label="Thêm Bún chả Hà Nội"><span data-vi="+ Thêm" data-en="+ Add">+ Thêm</span></button></div>
+        </article>
+        <article class="dish">
+          <img src="assets/img/kho-to.jpg" alt="Cơm thịt kho tộ" width="1400" height="933" loading="lazy">
+          <div class="dish__body">
+            <h3>Cơm thịt kho tộ</h3>
+            <p class="dish__en" data-vi="Clay-pot pork rice" data-en="Clay-pot pork rice — Peppery braised pork">Clay-pot pork rice</p>
+            <div class="dish__tags"><i class="tag tag--S" title="Spicy"><span data-vi="Cay" data-en="Spicy">Cay</span></i></div>
+          </div>
+          <div class="dish__buy"><b>50.000₫</b><button type="button" class="add" data-add="khoto" data-name="Cơm thịt kho tộ" data-price="50000" aria-label="Thêm Cơm thịt kho tộ"><span data-vi="+ Thêm" data-en="+ Add">+ Thêm</span></button></div>
+        </article>
+        <article class="dish">
+          <img src="assets/img/com-trung.jpg" alt="Cơm trứng chiên" width="1400" height="933" loading="lazy">
+          <div class="dish__body">
+            <h3>Cơm trứng chiên</h3>
+            <p class="dish__en" data-vi="Egg &amp; vegetable rice" data-en="Egg &amp; vegetable rice — Omelette, tomato, greens">Egg & vegetable rice</p>
+            <div class="dish__tags"><i class="tag tag--V" title="Vegetarian"><span data-vi="Chay" data-en="Vegetarian">Chay</span></i></div>
+          </div>
+          <div class="dish__buy"><b>45.000₫</b><button type="button" class="add" data-add="trung" data-name="Cơm trứng chiên" data-price="45000" aria-label="Thêm Cơm trứng chiên"><span data-vi="+ Thêm" data-en="+ Add">+ Thêm</span></button></div>
+        </article>
+    </div>
+    <div class="dishes" data-daypanel="t5" hidden>
+        <article class="dish">
+          <img src="assets/img/pho-bo.jpg" alt="Phở bò" width="1400" height="933" loading="lazy">
+          <div class="dish__body">
+            <h3>Phở bò</h3>
+            <p class="dish__en" data-vi="Beef pho" data-en="Beef pho — Brisket, herbs, 12-hour broth">Beef pho</p>
+            <div class="dish__tags"></div>
+          </div>
+          <div class="dish__buy"><b>60.000₫</b><button type="button" class="add" data-add="phobo" data-name="Phở bò" data-price="60000" aria-label="Thêm Phở bò"><span data-vi="+ Thêm" data-en="+ Add">+ Thêm</span></button></div>
+        </article>
+        <article class="dish">
+          <img src="assets/img/thit-kho-chao.jpg" alt="Cơm thịt kho chảo" width="1400" height="933" loading="lazy">
+          <div class="dish__body">
+            <h3>Cơm thịt kho chảo</h3>
+            <p class="dish__en" data-vi="Pan-braised pork rice" data-en="Pan-braised pork rice — Pork and eggs, rice">Pan-braised pork rice</p>
+            <div class="dish__tags"></div>
+          </div>
+          <div class="dish__buy"><b>50.000₫</b><button type="button" class="add" data-add="khochao" data-name="Cơm thịt kho chảo" data-price="50000" aria-label="Thêm Cơm thịt kho chảo"><span data-vi="+ Thêm" data-en="+ Add">+ Thêm</span></button></div>
+        </article>
+        <article class="dish">
+          <img src="assets/img/salad-tom.jpg" alt="Gỏi tôm rau củ" width="1400" height="933" loading="lazy">
+          <div class="dish__body">
+            <h3>Gỏi tôm rau củ</h3>
+            <p class="dish__en" data-vi="Shrimp salad bowl" data-en="Shrimp salad bowl — Shrimp, herbs, lime dressing">Shrimp salad bowl</p>
+            <div class="dish__tags"><i class="tag tag--F" title="Seafood"><span data-vi="Hải sản" data-en="Seafood">Hải sản</span></i><i class="tag tag--S" title="Spicy"><span data-vi="Cay" data-en="Spicy">Cay</span></i></div>
+          </div>
+          <div class="dish__buy"><b>55.000₫</b><button type="button" class="add" data-add="goitom" data-name="Gỏi tôm rau củ" data-price="55000" aria-label="Thêm Gỏi tôm rau củ"><span data-vi="+ Thêm" data-en="+ Add">+ Thêm</span></button></div>
+        </article>
+        <article class="dish">
+          <img src="assets/img/dia-rau.jpg" alt="Cơm rau chay thập cẩm" width="1400" height="933" loading="lazy">
+          <div class="dish__body">
+            <h3>Cơm rau chay thập cẩm</h3>
+            <p class="dish__en" data-vi="Mixed vegetable rice" data-en="Mixed vegetable rice — Seasonal greens, tofu">Mixed vegetable rice</p>
+            <div class="dish__tags"><i class="tag tag--V" title="Vegetarian"><span data-vi="Chay" data-en="Vegetarian">Chay</span></i></div>
+          </div>
+          <div class="dish__buy"><b>45.000₫</b><button type="button" class="add" data-add="diarau" data-name="Cơm rau chay thập cẩm" data-price="45000" aria-label="Thêm Cơm rau chay thập cẩm"><span data-vi="+ Thêm" data-en="+ Add">+ Thêm</span></button></div>
+        </article>
+    </div>
+    <div class="dishes" data-daypanel="t6" hidden>
+        <article class="dish">
+          <img src="assets/img/pho-tai.jpg" alt="Phở tái" width="1400" height="933" loading="lazy">
+          <div class="dish__body">
+            <h3>Phở tái</h3>
+            <p class="dish__en" data-vi="Rare beef pho" data-en="Rare beef pho — Rare beef, onions, herbs">Rare beef pho</p>
+            <div class="dish__tags"></div>
+          </div>
+          <div class="dish__buy"><b>60.000₫</b><button type="button" class="add" data-add="photai" data-name="Phở tái" data-price="60000" aria-label="Thêm Phở tái"><span data-vi="+ Thêm" data-en="+ Add">+ Thêm</span></button></div>
+        </article>
+        <article class="dish">
+          <img src="assets/img/khay-com.jpg" alt="Khay cơm 4 món" width="1400" height="933" loading="lazy">
+          <div class="dish__body">
+            <h3>Khay cơm 4 món</h3>
+            <p class="dish__en" data-vi="4-dish lunch tray" data-en="4-dish lunch tray — Meat, egg, greens, soup">4-dish lunch tray</p>
+            <div class="dish__tags"></div>
+          </div>
+          <div class="dish__buy"><b>65.000₫</b><button type="button" class="add" data-add="khay" data-name="Khay cơm 4 món" data-price="65000" aria-label="Thêm Khay cơm 4 món"><span data-vi="+ Thêm" data-en="+ Add">+ Thêm</span></button></div>
+        </article>
+        <article class="dish">
+          <img src="assets/img/ca-kho.jpg" alt="Cơm cá kho tộ" width="1400" height="933" loading="lazy">
+          <div class="dish__body">
+            <h3>Cơm cá kho tộ</h3>
+            <p class="dish__en" data-vi="Clay-pot braised fish rice" data-en="Clay-pot braised fish rice — Catfish braised with pepper">Clay-pot braised fish rice</p>
+            <div class="dish__tags"><i class="tag tag--F" title="Seafood"><span data-vi="Hải sản" data-en="Seafood">Hải sản</span></i></div>
+          </div>
+          <div class="dish__buy"><b>55.000₫</b><button type="button" class="add" data-add="cakho6" data-name="Cơm cá kho tộ" data-price="55000" aria-label="Thêm Cơm cá kho tộ"><span data-vi="+ Thêm" data-en="+ Add">+ Thêm</span></button></div>
+        </article>
+        <article class="dish">
+          <img src="assets/img/com-bowls.jpg" alt="Cơm chay ba món" width="1400" height="933" loading="lazy">
+          <div class="dish__body">
+            <h3>Cơm chay ba món</h3>
+            <p class="dish__en" data-vi="Three-dish vegetarian rice" data-en="Three-dish vegetarian rice — Tofu, mushroom, greens">Three-dish vegetarian rice</p>
+            <div class="dish__tags"><i class="tag tag--V" title="Vegetarian"><span data-vi="Chay" data-en="Vegetarian">Chay</span></i></div>
+          </div>
+          <div class="dish__buy"><b>45.000₫</b><button type="button" class="add" data-add="chay" data-name="Cơm chay ba món" data-price="45000" aria-label="Thêm Cơm chay ba món"><span data-vi="+ Thêm" data-en="+ Add">+ Thêm</span></button></div>
+        </article>
+    </div>
+    <div class="drinks">
+      <h3 data-vi="Thêm đồ uống" data-en="Add a drink">Thêm đồ uống</h3>
+        <article class="dish">
+          <img src="assets/img/ca-phe-sua.jpg" alt="Cà phê sữa đá" width="1400" height="933" loading="lazy">
+          <div class="dish__body">
+            <h3>Cà phê sữa đá</h3>
+            <p class="dish__en" data-vi="Iced milk coffee" data-en="Iced milk coffee — Robusta, condensed milk">Iced milk coffee</p>
+            <div class="dish__tags"></div>
+          </div>
+          <div class="dish__buy"><b>25.000₫</b><button type="button" class="add" data-add="cafe" data-name="Cà phê sữa đá" data-price="25000" aria-label="Thêm Cà phê sữa đá"><span data-vi="+ Thêm" data-en="+ Add">+ Thêm</span></button></div>
+        </article>
+        <article class="dish">
+          <img src="assets/img/tra-da.jpg" alt="Trà chanh đá" width="1400" height="933" loading="lazy">
+          <div class="dish__body">
+            <h3>Trà chanh đá</h3>
+            <p class="dish__en" data-vi="Iced lemon tea" data-en="Iced lemon tea — Fresh lemon, less sugar on request">Iced lemon tea</p>
+            <div class="dish__tags"></div>
+          </div>
+          <div class="dish__buy"><b>15.000₫</b><button type="button" class="add" data-add="trada" data-name="Trà chanh đá" data-price="15000" aria-label="Thêm Trà chanh đá"><span data-vi="+ Thêm" data-en="+ Add">+ Thêm</span></button></div>
+        </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec--tint">
+  <div class="wrap steps">
+    <div class="sh"><h2 data-vi="Đặt trong 1 phút" data-en="Order in a minute">Đặt trong 1 phút</h2></div>
+    <ol>
+      <li><img src="assets/img/hop-laptop.jpg" alt="Cơm hộp bên laptop" width="1400" height="933" loading="lazy"><b>1</b><h3 data-vi="Chọn món" data-en="Pick dishes">Chọn món</h3><p data-vi="Theo thứ trong tuần; ghi chú ít cay, thêm cơm." data-en="By weekday; note less spicy or extra rice.">Theo thứ trong tuần; ghi chú ít cay, thêm cơm.</p></li>
+      <li><img src="assets/img/giao-xe.jpg" alt="Shipper giao cơm" width="1400" height="933" loading="lazy"><b>2</b><h3 data-vi="Chọn giờ giao" data-en="Choose a slot">Chọn giờ giao</h3><p data-vi="3 khung 11:00–12:30, giao tận bàn hoặc sảnh." data-en="Three slots 11:00–12:30, to your desk or lobby.">3 khung 11:00–12:30, giao tận bàn hoặc sảnh.</p></li>
+      <li><img src="assets/img/an-cung.jpg" alt="Đồng nghiệp ăn trưa" width="1400" height="933" loading="lazy"><b>3</b><h3 data-vi="Nhận và trả tiền" data-en="Receive and pay">Nhận và trả tiền</h3><p data-vi="Tiền mặt hoặc chuyển khoản khi nhận." data-en="Cash or transfer on delivery.">Tiền mặt hoặc chuyển khoản khi nhận.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <div class="sh"><h2 data-vi="Suất văn phòng" data-en="Office meal plans">Suất văn phòng</h2><p class="sh__note" data-vi="Cho người đặt hằng ngày hoặc cả phòng." data-en="For daily diners or whole teams.">Cho người đặt hằng ngày hoặc cả phòng.</p></div>
+    <div class="table-wrap"><table class="plans">
+      <thead><tr><th></th><th><span data-vi="Suất lẻ" data-en="Single meal">Suất lẻ</span></th><th><span data-vi="Thẻ 20 suất" data-en="20-meal card">Thẻ 20 suất</span></th><th><span data-vi="Nhóm 10+ suất/ngày" data-en="Team 10+ meals/day">Nhóm 10+ suất/ngày</span></th></tr></thead>
+      <tbody>
+        <tr><th><span data-vi="Giá mỗi suất" data-en="Price per meal">Giá mỗi suất</span></th><td>45.000–65.000₫</td><td><span data-vi="giảm 5.000₫" data-en="5,000₫ off">giảm 5.000₫</span></td><td><span data-vi="giảm 10%" data-en="10% off">giảm 10%</span></td></tr>
+        <tr><th><span data-vi="Chọn món" data-en="Choice">Chọn món</span></th><td><span data-vi="Tự do theo ngày" data-en="Any dish of the day">Tự do theo ngày</span></td><td><span data-vi="Tự do theo ngày" data-en="Any dish of the day">Tự do theo ngày</span></td><td><span data-vi="Chốt thực đơn chung" data-en="Shared team menu">Chốt thực đơn chung</span></td></tr>
+        <tr><th><span data-vi="Thanh toán" data-en="Payment">Thanh toán</span></th><td><span data-vi="Khi nhận" data-en="On delivery">Khi nhận</span></td><td><span data-vi="Trả trước, dùng 30 ngày" data-en="Prepaid, 30 days">Trả trước, dùng 30 ngày</span></td><td><span data-vi="Cuối tuần, có VAT" data-en="Weekly, VAT invoice">Cuối tuần, có VAT</span></td></tr>
+        <tr><th></th><td><button type="button" class="btn btn--orange" data-order data-vi="Đặt suất lẻ" data-en="Order a meal">Đặt suất lẻ</button></td><td><a class="btn btn--line" href="pages/thuc-don.html#goi" data-vi="Xem thẻ suất" data-en="See meal cards">Xem thẻ suất</a></td><td><a class="btn btn--line" href="pages/lien-he.html" data-vi="Nhận báo giá nhóm" data-en="Get a team quote">Nhận báo giá nhóm</a></td></tr>
+      </tbody>
+    </table></div>
+  </div>
+</section>
+
+<section class="sec sec--tint">
+  <div class="wrap kitchen">
+    <div class="kitchen__imgs">
+      <img src="assets/img/bep-lua.jpg" alt="Đầu bếp xào chảo lửa lớn" width="1100" height="1375" loading="lazy">
+      <img src="assets/img/cho-rau.jpg" alt="Rau tươi ở chợ" width="968" height="1089" loading="lazy">
+      <img src="assets/img/bep-quay.jpg" alt="Quầy chia suất" width="1400" height="931" loading="lazy">
+    </div>
+    <div>
+      <div class="sh"><h2 data-vi="Bếp mở lúc 6:00" data-en="Kitchen opens at 6:00">Bếp mở lúc 6:00</h2></div>
+      <ul class="ticks">
+        <li data-vi="Rau, thịt nhập chợ Tân Định mỗi sáng" data-en="Greens and meat from Tan Dinh market each morning">Rau, thịt nhập chợ Tân Định mỗi sáng</li>
+        <li data-vi="Nấu xong lúc 10:30, không hâm lại món hôm trước" data-en="Cooked by 10:30, nothing reheated from yesterday">Nấu xong lúc 10:30, không hâm lại món hôm trước</li>
+        <li data-vi="Lưu mẫu thức ăn 24 giờ theo quy định ATTP" data-en="Food samples kept 24 hours per food-safety rules">Lưu mẫu thức ăn 24 giờ theo quy định ATTP</li>
+      </ul>
+      <a class="link" href="pages/ve-bep.html" data-vi="Xem bếp làm việc →" data-en="See the kitchen at work →">Xem bếp làm việc →</a>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap zones-mini">
+    <div>
+      <div class="sh"><h2 data-vi="Giao tới đâu?" data-en="Where do we deliver?">Giao tới đâu?</h2></div>
+      <div class="table-wrap"><table class="ztable">
+        <thead><tr><th><span data-vi="Khu vực" data-en="Area">Khu vực</span></th><th><span data-vi="Phí" data-en="Fee">Phí</span></th><th><span data-vi="Chốt đơn" data-en="Cut-off">Chốt đơn</span></th></tr></thead>
+        <tbody>
+          <tr><td><span data-vi="Quận 1, Quận 3" data-en="District 1, 3">Quận 1, Quận 3</span></td><td><span data-vi="Miễn phí" data-en="Free">Miễn phí</span></td><td>10:30</td></tr>
+          <tr><td><span data-vi="Phú Nhuận, Bình Thạnh" data-en="Phu Nhuan, Binh Thanh">Phú Nhuận, Bình Thạnh</span></td><td><span data-vi="10.000₫" data-en="10,000₫">10.000₫</span></td><td>10:30</td></tr>
+          <tr><td><span data-vi="Tân Bình, Quận 10" data-en="Tan Binh, District 10">Tân Bình, Quận 10</span></td><td><span data-vi="15.000₫" data-en="15,000₫">15.000₫</span></td><td>10:15</td></tr>
+          <tr><td><span data-vi="Quận 4, Quận 5" data-en="District 4, 5">Quận 4, Quận 5</span></td><td><span data-vi="15.000₫" data-en="15,000₫">15.000₫</span></td><td>10:15</td></tr>
+          <tr><td><span data-vi="Thủ Đức (Thảo Điền, An Phú)" data-en="Thu Duc (Thao Dien, An Phu)">Thủ Đức (Thảo Điền, An Phú)</span></td><td><span data-vi="25.000₫" data-en="25,000₫">25.000₫</span></td><td>10:00</td></tr>
+        </tbody>
+      </table></div>
+      <a class="link" href="pages/khu-vuc-giao.html" data-vi="Chi tiết khu vực giao →" data-en="Delivery area details →">Chi tiết khu vực giao →</a>
+    </div>
+    <img class="zones-mini__img" src="assets/img/giao-dem.jpg" alt="Xe giao hàng trên phố" width="1400" height="997" loading="lazy">
+  </div>
+</section>
+
+<section class="sec sec--tint">
+  <div class="wrap faq">
+    <div><div class="sh"><h2 data-vi="Hỏi nhanh" data-en="Quick answers">Hỏi nhanh</h2></div><p class="faq__aside"><span data-vi="Hỏi thêm qua Zalo:" data-en="More questions on Zalo:">Hỏi thêm qua Zalo:</span> <a href="https://zalo.me/0908373737">0908 37 37 37</a></p></div>
+    <div class="faq__list">
+      <details open><summary><span data-vi="Mấy giờ chốt đơn?" data-en="When do orders close?">Mấy giờ chốt đơn?</span></summary><p data-vi="10:30 cho khu trung tâm, 10:00–10:15 cho khu xa. Sau giờ chốt vẫn nhận nếu bếp còn suất." data-en="10:30 for central areas, 10:00–10:15 for further ones. Late orders are taken while meals last.">10:30 cho khu trung tâm, 10:00–10:15 cho khu xa. Sau giờ chốt vẫn nhận nếu bếp còn suất.</p></details>
+      <details><summary><span data-vi="Có đặt trước cho cả tuần được không?" data-en="Can I order for the whole week?">Có đặt trước cho cả tuần được không?</span></summary><p data-vi="Được. Chọn món từng ngày trong thực đơn tuần, ghi rõ ngày ở ô ghi chú." data-en="Yes. Pick dishes from the weekly menu and note the days.">Được. Chọn món từng ngày trong thực đơn tuần, ghi rõ ngày ở ô ghi chú.</p></details>
+      <details><summary><span data-vi="Thanh toán thế nào?" data-en="How do I pay?">Thanh toán thế nào?</span></summary><p data-vi="Tiền mặt hoặc chuyển khoản khi nhận; văn phòng đặt nhóm có thể thanh toán cuối tuần, xuất hoá đơn VAT." data-en="Cash or bank transfer on delivery; team orders can pay weekly with a VAT invoice.">Tiền mặt hoặc chuyển khoản khi nhận; văn phòng đặt nhóm có thể thanh toán cuối tuần, xuất hoá đơn VAT.</p></details>
+      <details><summary><span data-vi="Có món chay, ghi chú dị ứng không?" data-en="Vegetarian and allergy notes?">Có món chay, ghi chú dị ứng không?</span></summary><p data-vi="Ngày nào cũng có ít nhất 1 món chay. Món có hải sản, đậu phộng được đánh dấu; ghi chú dị ứng khi đặt." data-en="There is a vegetarian dish every day. Seafood and peanuts are marked; add allergies in the note.">Ngày nào cũng có ít nhất 1 món chay. Món có hải sản, đậu phộng được đánh dấu; ghi chú dị ứng khi đặt.</p></details>
+      <details><summary><span data-vi="Hộp đựng là loại gì?" data-en="What packaging do you use?">Hộp đựng là loại gì?</span></summary><p data-vi="Hộp giấy kraft, canh đựng ly có nắp; muỗng đũa chỉ gửi khi bạn yêu cầu." data-en="Kraft paper boxes, soup in lidded cups; cutlery only on request.">Hộp giấy kraft, canh đựng ly có nắp; muỗng đũa chỉ gửi khi bạn yêu cầu.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="endcta">
+  <div class="wrap endcta__in">
+    <div>
+      <h2 data-vi="Đặt trước 10:30, cơm nóng tới bàn trước 12:30." data-en="Order by 10:30 for a hot lunch at your desk by 12:30.">Đặt trước 10:30, cơm nóng tới bàn trước 12:30.</h2>
+      <p data-vi="Đặt nhóm văn phòng từ 10 suất: gọi hotline để chốt thực đơn chung." data-en="Team orders of 10+ meals: call us to set a shared menu.">Đặt nhóm văn phòng từ 10 suất: gọi hotline để chốt thực đơn chung.</p>
+    </div>
+    <div class="endcta__btns">
+      <button type="button" class="btn btn--white" data-order data-vi="Đặt món / giao hàng" data-en="Order / delivery">Đặt món / giao hàng</button>
+      <a class="btn btn--ghost-light" href="tel:02838483737" data-vi="Gọi (028) 3848 3737" data-en="Call (028) 3848 3737">Gọi (028) 3848 3737</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__in">
+    <div>
+      <a class="brand brand--light" href="index.html">Bếp Trưa <b>37</b></a>
+      <p data-vi="Bếp cơm văn phòng nấu trong ngày, giao trong nội thành TP.HCM. Có chỗ ngồi tại quán." data-en="Office lunch cooked daily, delivered across central HCMC. Dine-in seats available.">Bếp cơm văn phòng nấu trong ngày, giao trong nội thành TP.HCM. Có chỗ ngồi tại quán.</p>
+    </div>
+    <div><h3 data-vi="Quán &amp; bếp" data-en="Kitchen &amp; dine-in">Quán & bếp</h3><p>37 Trần Quang Khải, P. Tân Định, Q.1, TP.HCM</p></div>
+    <div><h3 data-vi="Đặt món" data-en="Orders">Đặt món</h3><p><a href="tel:02838483737">(028) 3848 3737</a><br><a href="https://zalo.me/0908373737">Zalo 0908 37 37 37</a><br><a href="mailto:hello@beptrua37.vn">hello@beptrua37.vn</a></p></div>
+    <div><h3 data-vi="Giờ mở cửa" data-en="Opening hours">Giờ mở cửa</h3><p data-vi="Thứ Hai – Thứ Bảy&lt;br&gt;Ăn tại quán 10:30–14:00&lt;br&gt;Giao hàng 11:00–12:30" data-en="Monday – Saturday&lt;br&gt;Dine-in 10:30–14:00&lt;br&gt;Delivery 11:00–12:30">Thứ Hai – Thứ Bảy<br>Ăn tại quán 10:30–14:00<br>Giao hàng 11:00–12:30</p></div>
+  </div>
+  <div class="wrap foot__legal">© <span data-year>2026</span> Bếp Trưa 37 (mẫu) · <span data-vi="GCN cơ sở đủ điều kiện ATTP mẫu số 000/ATTP-CNĐK · Giá, khu vực, thực đơn là minh hoạ · Ảnh: Unsplash" data-en="Sample food-safety certificate 000/ATTP-CNĐK · Prices, areas and menu are illustrative · Photos: Unsplash">GCN cơ sở đủ điều kiện ATTP mẫu số 000/ATTP-CNĐK · Giá, khu vực, thực đơn là minh hoạ · Ảnh: Unsplash</span></div>
+</footer>
+
+<div class="mobilebar">
+  <a href="tel:02838483737" data-vi="Gọi" data-en="Call">Gọi</a>
+  <a href="https://zalo.me/0908373737">Zalo</a>
+  <button type="button" class="mobilebar__order" data-order><span data-vi="Đặt món" data-en="Order">Đặt món</span> <b class="cartcount">0</b></button>
+</div>
+
+<dialog class="sheet" aria-labelledby="sheet-title">
+  <form class="order-form" method="dialog" novalidate>
+    <div class="sheet__head">
+      <h2 id="sheet-title" data-vi="Đặt món / giao hàng" data-en="Order / delivery">Đặt món / giao hàng</h2>
+      <button type="button" class="sheet__close" aria-label="Đóng">×</button>
+    </div>
+    <fieldset class="seg">
+      <legend class="sr">Hình thức</legend>
+      <label><input type="radio" name="mode" value="ship" checked> <span data-vi="Giao tận nơi" data-en="Delivery">Giao tận nơi</span></label>
+      <label><input type="radio" name="mode" value="pick"> <span data-vi="Đến lấy / ăn tại quán" data-en="Pick-up / dine-in">Đến lấy / ăn tại quán</span></label>
+    </fieldset>
+    <div class="cart">
+      <ul class="cart__list"></ul>
+      <p class="cart__empty" data-vi="Chưa chọn món. Bạn có thể ghi món vào ô ghi chú hoặc chọn từ thực đơn." data-en="No dishes yet. Write them in the note or pick from the menu.">Chưa chọn món. Bạn có thể ghi món vào ô ghi chú hoặc chọn từ thực đơn.</p>
+      <p class="cart__sum"><span data-vi="Tạm tính" data-en="Subtotal">Tạm tính</span> <b class="cart__total">0₫</b></p>
+    </div>
+    <div class="fgrid">
+      <label><span data-vi="Họ và tên *" data-en="Full name *">Họ và tên *</span><input name="name" type="text" autocomplete="name" required data-ph-vi="VD: Nguyễn Thu Hà" data-ph-en="e.g. Anna Lee" placeholder="VD: Nguyễn Thu Hà"></label>
+      <label><span data-vi="Số điện thoại *" data-en="Phone *">Số điện thoại *</span><input name="phone" type="tel" autocomplete="tel" required data-ph-vi="VD: 0912 345 678" data-ph-en="e.g. 0912 345 678" placeholder="VD: 0912 345 678"></label>
+      <label><span data-vi="Khu vực" data-en="Area">Khu vực</span><select name="zone"><option data-vi="Chọn khu vực" data-en="Choose an area">Chọn khu vực</option><option data-vi="Quận 1, Quận 3" data-en="District 1, 3">Quận 1, Quận 3</option><option data-vi="Phú Nhuận, Bình Thạnh" data-en="Phu Nhuan, Binh Thanh">Phú Nhuận, Bình Thạnh</option><option data-vi="Tân Bình, Quận 10" data-en="Tan Binh, District 10">Tân Bình, Quận 10</option><option data-vi="Quận 4, Quận 5" data-en="District 4, 5">Quận 4, Quận 5</option><option data-vi="Thủ Đức (Thảo Điền, An Phú)" data-en="Thu Duc (Thao Dien, An Phu)">Thủ Đức (Thảo Điền, An Phú)</option><option data-vi="Khu vực khác (gọi hỏi)" data-en="Other area (call us)">Khu vực khác (gọi hỏi)</option></select></label>
+      <label><span data-vi="Giờ giao" data-en="Delivery time">Giờ giao</span><select name="slot"><option>11:00–11:30</option><option>11:30–12:00</option><option>12:00–12:30</option></select></label>
+      <label class="span2"><span data-vi="Địa chỉ / toà nhà, tầng *" data-en="Address / building, floor *">Địa chỉ / toà nhà, tầng *</span><input name="address" type="text" required data-ph-vi="VD: Toà Bitexco, tầng 12, Cty ABC" data-ph-en="e.g. Bitexco Tower, floor 12, ABC Co." placeholder="VD: Toà Bitexco, tầng 12, Cty ABC"></label>
+      <label class="span2"><span data-vi="Ghi chú (dị ứng, ít cay, thêm cơm…)" data-en="Notes (allergies, less spicy, extra rice…)">Ghi chú (dị ứng, ít cay, thêm cơm…)</span><input name="note" type="text"></label>
+      <label class="check"><input type="checkbox" name="consent" required> <span data-vi="Tôi đồng ý để bếp gọi xác nhận đơn." data-en="I agree to be called to confirm the order.">Tôi đồng ý để bếp gọi xác nhận đơn.</span></label>
+    </div>
+    <button class="btn btn--orange btn--full" type="submit" data-vi="Gửi đơn — thanh toán khi nhận" data-en="Send order — pay on delivery">Gửi đơn — thanh toán khi nhận</button>
+    <p class="formmsg" role="status" data-err-vi="Vui lòng điền tên, số điện thoại, địa chỉ và đánh dấu đồng ý." data-err-en="Please fill in name, phone, address and tick the consent box." data-ok-vi="Đã nhận đơn. Bếp gọi xác nhận trong 10 phút." data-ok-en="Order received. We will call to confirm within 10 minutes."></p>
+  </form>
+</dialog>
+<div class="toast" role="status" aria-live="polite"></div>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

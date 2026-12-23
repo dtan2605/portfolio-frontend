@@ -1,0 +1,24 @@
+ATTRIBUTIONS — xuong-mam-steam (web/assets/img)
+Nguồn: Unsplash (Unsplash License), tải 2026-10-27 / 2026-10-29, nén ≤1800px. Ảnh minh hoạ, không phải trường thật.
+thumb.jpg và screens/*.webp là ảnh chụp chính giao diện này.
+
+khoa-hoc.jpg	https://unsplash.com/photos/1788882681164-dbb55962857d	Cô và các bé quanh bàn thí nghiệm
+du-an-carton.jpg	https://unsplash.com/photos/1605627079912-97c3810a11a4	Bé vẽ trên bàn gỗ nhiều nguyên liệu
+du-an-nuoc.jpg	https://unsplash.com/photos/1694402315784-868e6bfb8aeb	Bé chơi bên bàn nước
+du-an-nha-chim.jpg	https://unsplash.com/photos/1496753902591-ced4b55638fd	Nhà chim gỗ nhỏ treo gần lá
+lop-vit.jpg	https://unsplash.com/photos/1788505433979-b9a68b3da444	Bé nhỏ xếp cốc màu
+lop-chong.jpg	https://unsplash.com/photos/1484820540004-14229fe36ca4	Bé xếp khối giấy cứng
+lop-voi.jpg	https://unsplash.com/photos/1761604478724-13fe879468cf	Cô hướng dẫn hai bé vẽ
+clb-mau-dang.jpg	https://unsplash.com/photos/1698340311456-77454d0abdc7	Bé nhảy múa trong lớp
+xep-khoi.jpg	https://unsplash.com/photos/1637672960996-cdad3e7b0f46	bé gái xếp khối nhiều màu
+thap-khoi.jpg	https://unsplash.com/photos/1501686637-b7aa9c48a882	bé trai dựng tháp khối
+nuoc-1.jpg	https://unsplash.com/photos/1684971563816-5663a5347241	bé rót nước ở bàn chơi nước
+nuoc-2.jpg	https://unsplash.com/photos/1659440107345-8891ed53e830	bé chơi với xô nước
+gieo-hat.jpg	https://unsplash.com/photos/1652040007040-6d8a8277536d	bé cầm xẻng nhỏ trồng cây
+lop-xuong.jpg	https://unsplash.com/photos/1761208663763-c4d30657c910	các bé chơi trên thảm xanh trong lớp
+thi-nghiem.jpg	https://unsplash.com/photos/1613271752699-ede48a285196	bé làm thí nghiệm với bình nước màu
+kinh-lup.jpg	https://unsplash.com/photos/1590326232147-2f5ce615bfc9	bé gái nhìn qua kính lúp
+lap-rap.jpg	https://unsplash.com/photos/1527689638836-411945a2b57c	bé ngồi lắp ghép trên sàn
+robot-giay.jpg	https://unsplash.com/photos/1586887100853-05208eb89758	bé đội robot làm từ thùng giấy
+nha-giay.jpg	https://unsplash.com/photos/1686644823153-634cdca20727	hai bé dựng nhà bằng bìa carton
+nghe-ke.jpg	https://unsplash.com/photos/1779398422654-ea500a9649c3	các bé ngồi nghe kể chuyện

@@ -1,0 +1,39 @@
+/* SONG Wedding Studio — design tokens (DRAFT, awaiting approval).
+   Black & white editorial + two pale pinks (#FFCED8, #FFDDDD). Contrast in design/color-typography-spec.md. */
+:root {
+  /* Color */
+  --color-paper: #FFFFFF;
+  --color-paper-2: #F4F2EF;       /* alternate page */
+  --color-ink: #0E0E0E;
+  --color-text-muted: #5C5C5C;
+  --color-ink-muted: #A6A6A6;     /* secondary text on ink */
+  --color-pink: #FFCED8;          /* hồng phấn — fills, highlighter, text on ink (13.86). NEVER text on white (1.39) */
+  --color-pink-2: #FFDDDD;        /* hồng sữa — soft bands, label chips, text on ink (15.3). NEVER text on white (1.26) */
+  --color-focus: var(--color-ink);
+  --color-error: #B00020;
+  --color-success: #1B6B3A;
+
+  /* Typography */
+  --font-display: "Playfair Display", Didot, Georgia, serif;
+  --font-body: "Inter", "Be Vietnam Pro", Arial, sans-serif;
+  --masthead: clamp(5rem, 24vw, 22rem);
+  --display-xl: clamp(2.8rem, 6.8vw, 6.4rem);
+  --display-l: clamp(2.1rem, 4.2vw, 3.8rem);
+  --heading-3: clamp(1.3rem, 1.9vw, 1.7rem);
+  --text-base: 1.0625rem;
+  --text-label: .75rem;
+  --line-height-body: 1.7;
+
+  /* Layout */
+  --header-h: 60px;
+  --container-max: 82rem;
+  --page-gutter: clamp(1rem, 3.5vw, 3rem);
+  --space-section: clamp(4.5rem, 10vw, 9rem);
+
+  /* Shape — stance: SQUARE (editorial print). Exceptions, by convention:
+     cover price sticker (circle) and filter chips (pill). */
+  --radius-none: 0;
+  --radius-full: 999px;
+  --radius-button: var(--radius-none);
+  --radius-input: var(--radius-none);
+}

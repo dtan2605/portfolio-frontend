@@ -1,0 +1,29 @@
+ATTRIBUTIONS — nhip-hotel-hanoi (web/assets/img)
+Nguồn: Unsplash (Unsplash License, lọc license=free), tải 2026-10-24, nén ≤1800px. Ảnh minh hoạ, không phải khách sạn thật.
+thumb.jpg và screens/*.webp là ảnh chụp chính giao diện này.
+
+file	size	unsplash page	alt
+phong-superior.jpg	1600x1067	https://unsplash.com/photos/hotel-room-with-city-view-07xOqX77LCI	A hotel room with a desk and city view through sheer curtains
+phong-deluxe.jpg	1200x1600	https://unsplash.com/photos/balcony-view-of-sunset-over-a-calm-lake-RTM-wpcE4FQ	Balcony view of sunset over a calm lake
+phong-executive.jpg	1600x1069	https://unsplash.com/photos/desk-with-chairs-and-lamp-in-a-dimly-lit-room-Ah8eP4Xvq4Y	Desk with chairs and lamp in a dimly lit room
+phong-family.jpg	1600x1067	https://unsplash.com/photos/brown-wooden-chair-beside-white-bed-bKngjZkGZ1o	brown wooden chair beside white bed
+phong-suite.jpg	1600x1067	https://unsplash.com/photos/black-flat-screen-tv-on-black-tv-rack-xZVUrCAI1bc	black flat screen tv on black tv rack
+club-lounge.jpg	1067x1600	https://unsplash.com/photos/modern-seating-area-with-large-windows-and-trees-outside-cR4vAqsb-lE	Modern seating area with large windows and trees outside
+ho-boi-vo-cuc.jpg	1600x1200	https://unsplash.com/photos/wide-angle-photo-of-brown-and-blue-building-_6ROq_LmdkM	wide angle photo of brown and blue building
+sky-bar.jpg	1600x900	https://unsplash.com/photos/aerial-photo-of-city-46gkGRZhiXk	aerial photo of city
+hoi-truong.jpg	1600x1067	https://unsplash.com/photos/a-room-filled-with-lots-of-white-chairs-Dbl5UilMGIQ	a room filled with lots of white chairs
+phong-hop-lon.jpg	1600x1067	https://unsplash.com/photos/white-and-gray-office-rolling-chairs-bIZJRVBLfOM	white and gray office rolling chairs
+phong-hop-nho.jpg	1600x1067	https://unsplash.com/photos/rectangular-brown-wooden-table-with-chair-lot-inside-building-0sT9YhNgSEs	rectangular brown wooden table with chair lot inside building
+kids-club.jpg	1600x1066	https://unsplash.com/photos/childrens-playroom-with-small-tables-and-chairs-7Lbw1Dxwj3Y	Children's playroom with small tables and chairs
+ho-tay.jpg	1600x1067	https://unsplash.com/photos/city-skyline-across-lake-at-dusk-DktWc3ry67Y	A city skyline across a lake with trees along the shore at dusk
+ho-tay-hoang-hon.jpg	1133x1600	https://unsplash.com/photos/people-fishing-on-embankment-at-golden-hour-WiSrMFJU-hY	Two people fishing on a concrete embankment during the golden hour
+ho-tay-dem.jpg	1600x1067	https://unsplash.com/photos/a-view-of-a-city-at-night-from-across-the-water-AkvxIF88txY	a view of a city at night from across the water
+tre-em-ho-boi.jpg	1600x1068	https://unsplash.com/photos/girl-in-pink-shirt-on-swimming-pool-during-daytime-akSG4TrVhr0	girl in pink shirt on swimming pool during daytime
+xe-dap-ho-tay.jpg	1600x1067	https://unsplash.com/photos/a-scooter-parked-next-to-a-body-of-water-qjjZ84lL-EM	a scooter parked next to a body of water
+nha-hang-sang.jpg	1200x1800	https://unsplash.com/photos/elegant-restaurant-dining-room-with-natural-light-zWLuDvEPbrM	Elegant restaurant dining room with natural light
+spa.jpg	1200x1800	https://unsplash.com/photos/massage-table-and-sink-in-spa-JnsuyfJrxQw	A massage table with a beige sheet beside a patterned sink in a spa
+bon-tam-view.jpg	1800x1200	https://unsplash.com/photos/luxury-hotel-room-with-city-view-and-bathtub-Yo-OcToq2XE	Luxury hotel room with city view and bathtub
+sanh-dem.jpg	1800x1200	https://unsplash.com/photos/a-large-room-with-tables-and-chairs-qeB5SaZyHAo	a large room with tables and chairs
+phong-king.jpg	1800x1200	https://unsplash.com/photos/white-bed-linen-on-bed-5BV56SdvLmo	white bed linen on bed
+chua-tran-quoc.jpg	1800x1200	https://unsplash.com/photos/a-pagoda-stands-proudly-over-calm-water-VzuWVdGKczY	A pagoda stands proudly over calm water
+cau-long-bien.jpg	1800x1245	https://unsplash.com/photos/people-riding-on-boat-on-water-under-blue-sky-during-daytime-9TANTZl8wWg	people riding on boat on water under blue sky during daytime

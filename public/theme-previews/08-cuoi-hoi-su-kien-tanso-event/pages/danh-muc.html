@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cho thuê thiết bị sự kiện — loa, micro, đèn, màn LED | TẦN SỐ</title>
+<meta name="description" content="Danh mục thiết bị cho thuê có giá theo ngày: loa line array, mixer, micro, đèn beam, màn LED, truss, sân khấu, kỹ thuật viên. Chọn ngày để xem tổng tiền.">
+<meta name="theme-color" content="#0e0f12">
+<meta property="og:type" content="website"><meta property="og:site_name" content="TẦN SỐ">
+<meta property="og:title" content="Cho thuê thiết bị sự kiện — loa, micro, đèn, màn LED | TẦN SỐ"><meta property="og:description" content="Danh mục thiết bị cho thuê có giá theo ngày: loa line array, mixer, micro, đèn beam, màn LED, truss, sân khấu, kỹ thuật viên. Chọn ngày để xem tổng tiền."><meta property="og:image" content="../assets/img/hero-rig.jpg">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/bevietnampro-800-vietnamese.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../css/fonts.css"><link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Bỏ qua, tới nội dung chính</a>
+<div class="demo-bar"><div class="wrap"><b>Bản mẫu thiết kế.</b> Tên TẦN SỐ, giá thuê, kho thiết bị và dự án là dữ liệu mẫu; chưa nhận đơn thật.</div></div>
+<header class="site-header"><div class="wrap hdr">
+  <a class="logo" href="trang-chu.html" aria-label="TẦN SỐ — trang chủ"><svg class="logo__wave" viewBox="0 0 30 18" aria-hidden="true"><path d="M1 9h4l3-7 4 14 4-12 3 9 3-4h7"/></svg><span class="logo__mark">TẦN SỐ</span><span class="logo__sub">Âm thanh · Ánh sáng · Sân khấu</span></a>
+  <nav class="nav" aria-label="Chính"><ul><li><a href="danh-muc.html" aria-current="page">Thiết bị</a></li><li><a href="goi-su-kien.html">Gói sự kiện</a></li><li><a href="du-an.html">Dự án</a></li><li><a href="chinh-sach.html">Chính sách & hỏi đáp</a></li><li><a href="bao-gia.html">Báo giá</a></li></ul></nav>
+  <a class="tool" href="danh-muc.html" aria-label="Tìm thiết bị"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg></a>
+  <a class="tool" href="gio-thue.html" aria-label="Giỏ thuê"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 6h2l2 10h10l2-7H7"/><circle cx="9" cy="20" r="1.3"/><circle cx="17" cy="20" r="1.3"/></svg><span class="tool__text">Giỏ thuê</span><span class="badge" data-cart-count data-zero="true">0</span></a>
+  <a class="btn btn--amber btn--sm hdr-quote" href="bao-gia.html">Nhận báo giá</a>
+  <button class="tool menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Menu"><svg class="icon icon-open" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="icon icon-close" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+</div>
+<nav class="mobile-nav" id="mobile-nav" aria-label="Chính (di động)"><ul class="wrap"><li><a href="danh-muc.html" aria-current="page">Thiết bị</a></li><li><a href="goi-su-kien.html">Gói sự kiện</a></li><li><a href="du-an.html">Dự án</a></li><li><a href="chinh-sach.html">Chính sách & hỏi đáp</a></li><li><a href="bao-gia.html">Báo giá</a></li><li><a href="gio-thue.html">Giỏ thuê</a></li></ul></nav>
+</header>
+
+<main id="main">
+<div class="datebar" aria-label="Ngày thuê"><div class="wrap datebar__in">
+  <div class="field"><label for="d-from">Ngày nhận</label><input id="d-from" type="date" data-date="from"></div>
+  <div class="field"><label for="d-to">Ngày trả</label><input id="d-to" type="date" data-date="to"></div>
+  <p class="datebar__days" aria-live="polite" data-days-label>Chọn ngày để xem giá theo số ngày thuê</p>
+</div></div>
+<nav class="crumbs wrap" aria-label="Đường dẫn"><ol><li><a href="trang-chu.html">Trang chủ</a></li><li aria-current="page">Thiết bị</li></ol></nav>
+<header class="page-head wrap"><h1>Thiết bị cho thuê</h1><p>Giá mẫu theo ngày, chưa gồm VAT và vận chuyển. <span data-q-label></span></p></header>
+<div class="wrap shop">
+  <button class="btn btn--ghost filters-toggle" type="button" aria-expanded="false" aria-controls="filters">Bộ lọc<span data-n></span></button>
+  <form class="filters" id="filters" hidden aria-label="Lọc thiết bị">
+    <fieldset><legend class="legend">Nhóm thiết bị</legend><label class="check"><input type="checkbox" name="cat" value="am-thanh" data-label="Âm thanh">Âm thanh<small>7</small></label><label class="check"><input type="checkbox" name="cat" value="anh-sang" data-label="Ánh sáng">Ánh sáng<small>5</small></label><label class="check"><input type="checkbox" name="cat" value="hinh-anh" data-label="Màn hình & chiếu">Màn hình & chiếu<small>2</small></label><label class="check"><input type="checkbox" name="cat" value="san-khau" data-label="Sân khấu & truss">Sân khấu & truss<small>2</small></label><label class="check"><input type="checkbox" name="cat" value="nhan-su" data-label="Kỹ thuật viên & quay">Kỹ thuật viên & quay<small>3</small></label></fieldset>
+    <fieldset><legend class="legend">Dùng cho sự kiện</legend><label class="check"><input type="checkbox" name="fit" value="cuoi" data-label="Tiệc cưới">Tiệc cưới<small>13</small></label><label class="check"><input type="checkbox" name="fit" value="hoi-nghi" data-label="Hội nghị – hội thảo">Hội nghị – hội thảo<small>10</small></label><label class="check"><input type="checkbox" name="fit" value="tat-nien" data-label="Tất niên – year-end party">Tất niên – year-end party<small>13</small></label><label class="check"><input type="checkbox" name="fit" value="khai-truong" data-label="Khai trương – ra mắt">Khai trương – ra mắt<small>11</small></label><label class="check"><input type="checkbox" name="fit" value="concert" data-label="Concert – lễ hội">Concert – lễ hội<small>12</small></label></fieldset>
+    <fieldset><legend class="legend">Giá mỗi ngày</legend><label class="check"><input type="radio" name="price" value="all" data-label="Tất cả" checked>Tất cả</label><label class="check"><input type="radio" name="price" value="0-500000" data-label="Dưới 500.000 ₫">Dưới 500.000 ₫</label><label class="check"><input type="radio" name="price" value="500000-1500000" data-label="500.000 – 1,5 triệu">500.000 – 1,5 triệu</label><label class="check"><input type="radio" name="price" value="1500000-" data-label="Trên 1,5 triệu">Trên 1,5 triệu</label></fieldset>
+    <button class="btn btn--ghost" type="button" data-reset>Xoá bộ lọc</button>
+  </form>
+  <div>
+    <div class="toolbar"><p class="result-count" aria-live="polite" data-count>19 thiết bị</p><div class="field"><label for="sort">Sắp xếp</label><select id="sort"><option value="rank">Hay thuê</option><option value="asc">Giá tăng dần</option><option value="desc">Giá giảm dần</option></select></div></div>
+    <div class="active" data-chips></div>
+    <div class="grid" data-catalog><article class="card" data-rank="0" data-sku="line-array" data-cat="am-thanh" data-fit="concert khai-truong tat-nien" data-rate="3800000" data-name="Hệ loa line array (cặp 2 cột)">
+  <div class="card__media"><img src="../assets/img/e-linearray.jpg" alt="Cụm loa line array treo dưới ánh đèn xanh" width="1600" height="1069" loading="lazy" decoding="async"><span class="photo-note">Ảnh minh hoạ</span></div>
+  <div class="card__body">
+    <p class="card__cat">Âm thanh</p>
+    <h3><a href="tb-line-array.html">Hệ loa line array (cặp 2 cột)</a></h3>
+    <ul class="specs"><li>8 thùng/cột</li><li>Phủ 300–1.500 khách</li><li>Kèm amply rack</li></ul>
+    <div class="card__foot"><span class="rate">3.800.000 ₫<small> /bộ/ngày</small></span><button class="btn btn--ink btn--sm add" type="button" data-add="line-array">Thêm vào giỏ</button></div>
+    <p class="card__est" data-est></p>
+    <p class="added" role="status" data-added-for="line-array"></p>
+  </div>
+</article><article class="card" data-rank="1" data-sku="sub-18" data-cat="am-thanh" data-fit="concert tat-nien cuoi" data-rate="1400000" data-name="Loa sub 18&quot; (đôi)">
+  <div class="card__media"><img src="../assets/img/e-sub.jpg" alt="Dãy loa siêu trầm xếp chồng trên sân khấu" width="1600" height="900" loading="lazy" decoding="async"><span class="photo-note">Ảnh minh hoạ</span></div>
+  <div class="card__body">
+    <p class="card__cat">Âm thanh</p>
+    <h3><a href="tb-sub-18.html">Loa sub 18&quot; (đôi)</a></h3>
+    <ul class="specs"><li>2 × 18&quot;</li><li>Đánh trầm cho tiệc &amp; concert</li></ul>
+    <div class="card__foot"><span class="rate">1.400.000 ₫<small> /đôi/ngày</small></span><button class="btn btn--ink btn--sm add" type="button" data-add="sub-18">Thêm vào giỏ</button></div>
+    <p class="card__est" data-est></p>
+    <p class="added" role="status" data-added-for="sub-18"></p>
+  </div>
+</article><article class="card" data-rank="2" data-sku="loa-full" data-cat="am-thanh" data-fit="cuoi hoi-nghi khai-truong" data-rate="900000" data-name="Loa full 15&quot; có chân (đôi)">
+  <div class="card__media"><img src="../assets/img/e-monitor.jpg" alt="Loa sân khấu đặt trên giá trong phòng tối" width="1100" height="1650" loading="lazy" decoding="async"><span class="photo-note">Ảnh minh hoạ</span></div>
+  <div class="card__body">
+    <p class="card__cat">Âm thanh</p>
+    <h3><a href="tb-loa-full.html">Loa full 15&quot; có chân (đôi)</a></h3>
+    <ul class="specs"><li>2 × 15&quot;</li><li>50–200 khách</li><li>Có chân đứng</li></ul>
+    <div class="card__foot"><span class="rate">900.000 ₫<small> /đôi/ngày</small></span><button class="btn btn--ink btn--sm add" type="button" data-add="loa-full">Thêm vào giỏ</button></div>
+    <p class="card__est" data-est></p>
+    <p class="added" role="status" data-added-for="loa-full"></p>
+  </div>
+</article><article class="card" data-rank="3" data-sku="mixer-32" data-cat="am-thanh" data-fit="concert hoi-nghi tat-nien" data-rate="1800000" data-name="Bàn mixer kỹ thuật số 32 kênh">
+  <div class="card__media"><img src="../assets/img/e-mixer32.jpg" alt="Bàn mixer kỹ thuật số với màn hình và hàng fader" width="1600" height="1200" loading="lazy" decoding="async"><span class="photo-note">Ảnh minh hoạ</span></div>
+  <div class="card__body">
+    <p class="card__cat">Âm thanh</p>
+    <h3><a href="tb-mixer-32.html">Bàn mixer kỹ thuật số 32 kênh</a></h3>
+    <ul class="specs"><li>32 kênh</li><li>Stagebox</li><li>Điều khiển iPad</li></ul>
+    <div class="card__foot"><span class="rate">1.800.000 ₫<small> /bộ/ngày</small></span><button class="btn btn--ink btn--sm add" type="button" data-add="mixer-32">Thêm vào giỏ</button></div>
+    <p class="card__est" data-est></p>
+    <p class="added" role="status" data-added-for="mixer-32"></p>
+  </div>
+</article><article class="card" data-rank="4" data-sku="mixer-16" data-cat="am-thanh" data-fit="cuoi khai-truong hoi-nghi" data-rate="700000" data-name="Bàn mixer 16 kênh">
+  <div class="card__media"><img src="../assets/img/e-mixer16.jpg" alt="Bàn mixer analog nhỏ gọn với nút vặn nhiều màu" width="1600" height="1067" loading="lazy" decoding="async"><span class="photo-note">Ảnh minh hoạ</span></div>
+  <div class="card__body">
+    <p class="card__cat">Âm thanh</p>
+    <h3><a href="tb-mixer-16.html">Bàn mixer 16 kênh</a></h3>
+    <ul class="specs"><li>16 kênh</li><li>Hiệu ứng tích hợp</li></ul>
+    <div class="card__foot"><span class="rate">700.000 ₫<small> /bộ/ngày</small></span><button class="btn btn--ink btn--sm add" type="button" data-add="mixer-16">Thêm vào giỏ</button></div>
+    <p class="card__est" data-est></p>
+    <p class="added" role="status" data-added-for="mixer-16"></p>
+  </div>
+</article><article class="card" data-rank="5" data-sku="micro-kd" data-cat="am-thanh" data-fit="cuoi hoi-nghi tat-nien khai-truong" data-rate="450000" data-name="Micro không dây cầm tay (cặp)">
+  <div class="card__media"><img src="../assets/img/e-micro.jpg" alt="Micro cầm tay dưới ánh đèn xanh" width="1100" height="1650" loading="lazy" decoding="async"><span class="photo-note">Ảnh minh hoạ</span></div>
+  <div class="card__body">
+    <p class="card__cat">Âm thanh</p>
+    <h3><a href="tb-micro-kd.html">Micro không dây cầm tay (cặp)</a></h3>
+    <ul class="specs"><li>2 micro</li><li>Tầm xa ≈ 80 m</li><li>Pin sạc</li></ul>
+    <div class="card__foot"><span class="rate">450.000 ₫<small> /cặp/ngày</small></span><button class="btn btn--ink btn--sm add" type="button" data-add="micro-kd">Thêm vào giỏ</button></div>
+    <p class="card__est" data-est></p>
+    <p class="added" role="status" data-added-for="micro-kd"></p>
+  </div>
+</article><article class="card" data-rank="6" data-sku="micro-hn" data-cat="am-thanh" data-fit="hoi-nghi" data-rate="1500000" data-name="Micro hội nghị cổ ngỗng (bộ 10)">
+  <div class="card__media"><img src="../assets/img/e-micro-hn.jpg" alt="Cận cảnh micro trên giá trong phòng họp" width="1600" height="1067" loading="lazy" decoding="async"><span class="photo-note">Ảnh minh hoạ</span></div>
+  <div class="card__body">
+    <p class="card__cat">Âm thanh</p>
+    <h3><a href="tb-micro-hn.html">Micro hội nghị cổ ngỗng (bộ 10)</a></h3>
+    <ul class="specs"><li>1 chủ toạ + 9 đại biểu</li><li>Bàn chủ trì ưu tiên</li></ul>
+    <div class="card__foot"><span class="rate">1.500.000 ₫<small> /bộ/ngày</small></span><button class="btn btn--ink btn--sm add" type="button" data-add="micro-hn">Thêm vào giỏ</button></div>
+    <p class="card__est" data-est></p>
+    <p class="added" role="status" data-added-for="micro-hn"></p>
+  </div>
+</article><article class="card" data-rank="7" data-sku="beam" data-cat="anh-sang" data-fit="concert tat-nien cuoi" data-rate="450000" data-name="Đèn moving head beam">
+  <div class="card__media"><img src="../assets/img/e-beam.jpg" alt="Một tia đèn beam xuyên qua khói trong bóng tối" width="1600" height="1067" loading="lazy" decoding="async"><span class="photo-note">Ảnh minh hoạ</span></div>
+  <div class="card__body">
+    <p class="card__cat">Ánh sáng</p>
+    <h3><a href="tb-beam.html">Đèn moving head beam</a></h3>
+    <ul class="specs"><li>Tia hẹp</li><li>Màu &amp; gobo</li><li>DMX</li></ul>
+    <div class="card__foot"><span class="rate">450.000 ₫<small> /cái/ngày</small></span><button class="btn btn--ink btn--sm add" type="button" data-add="beam">Thêm vào giỏ</button></div>
+    <p class="card__est" data-est></p>
+    <p class="added" role="status" data-added-for="beam"></p>
+  </div>
+</article><article class="card" data-rank="8" data-sku="par-led" data-cat="anh-sang" data-fit="cuoi hoi-nghi khai-truong tat-nien" data-rate="120000" data-name="Đèn par LED nhuộm màu">
+  <div class="card__media"><img src="../assets/img/e-par.jpg" alt="Giàn đèn sân khấu chiếu nhiều tia sáng trắng" width="1600" height="1067" loading="lazy" decoding="async"><span class="photo-note">Ảnh minh hoạ</span></div>
+  <div class="card__body">
+    <p class="card__cat">Ánh sáng</p>
+    <h3><a href="tb-par-led.html">Đèn par LED nhuộm màu</a></h3>
+    <ul class="specs"><li>RGBW</li><li>Wash sân khấu &amp; phông</li></ul>
+    <div class="card__foot"><span class="rate">120.000 ₫<small> /cái/ngày</small></span><button class="btn btn--ink btn--sm add" type="button" data-add="par-led">Thêm vào giỏ</button></div>
+    <p class="card__est" data-est></p>
+    <p class="added" role="status" data-added-for="par-led"></p>
+  </div>
+</article><article class="card" data-rank="9" data-sku="follow" data-cat="anh-sang" data-fit="cuoi concert tat-nien" data-rate="900000" data-name="Đèn follow (đèn dõi)">
+  <div class="card__media"><img src="../assets/img/e-follow.jpg" alt="Luồng đèn vàng chiếu xuống sân khấu tối" width="1100" height="1650" loading="lazy" decoding="async"><span class="photo-note">Ảnh minh hoạ</span></div>
+  <div class="card__body">
+    <p class="card__cat">Ánh sáng</p>
+    <h3><a href="tb-follow.html">Đèn follow (đèn dõi)</a></h3>
+    <ul class="specs"><li>Dõi MC, cô dâu chú rể</li><li>Có chân + người điều khiển</li></ul>
+    <div class="card__foot"><span class="rate">900.000 ₫<small> /cái/ngày</small></span><button class="btn btn--ink btn--sm add" type="button" data-add="follow">Thêm vào giỏ</button></div>
+    <p class="card__est" data-est></p>
+    <p class="added" role="status" data-added-for="follow"></p>
+  </div>
+</article><article class="card" data-rank="10" data-sku="haze" data-cat="anh-sang" data-fit="concert tat-nien cuoi" data-rate="350000" data-name="Máy khói haze">
+  <div class="card__media"><img src="../assets/img/e-haze.jpg" alt="Tia sáng hiện rõ trong làn khói mỏng" width="1600" height="1067" loading="lazy" decoding="async"><span class="photo-note">Ảnh minh hoạ</span></div>
+  <div class="card__body">
+    <p class="card__cat">Ánh sáng</p>
+    <h3><a href="tb-haze.html">Máy khói haze</a></h3>
+    <ul class="specs"><li>Khói mỏng làm rõ tia</li><li>Dịch khói kèm</li></ul>
+    <div class="card__foot"><span class="rate">350.000 ₫<small> /cái/ngày</small></span><button class="btn btn--ink btn--sm add" type="button" data-add="haze">Thêm vào giỏ</button></div>
+    <p class="card__est" data-est></p>
+    <p class="added" role="status" data-added-for="haze"></p>
+  </div>
+</article><article class="card" data-rank="11" data-sku="light-desk" data-cat="anh-sang" data-fit="concert tat-nien" data-rate="800000" data-name="Bàn điều khiển ánh sáng">
+  <div class="card__media"><img src="../assets/img/e-lightdesk.jpg" alt="Kỹ thuật viên ngồi trước bàn điều khiển có màn hình" width="1600" height="1067" loading="lazy" decoding="async"><span class="photo-note">Ảnh minh hoạ</span></div>
+  <div class="card__body">
+    <p class="card__cat">Ánh sáng</p>
+    <h3><a href="tb-light-desk.html">Bàn điều khiển ánh sáng</a></h3>
+    <ul class="specs"><li>4 universe DMX</li><li>Lưu cảnh sẵn</li></ul>
+    <div class="card__foot"><span class="rate">800.000 ₫<small> /bộ/ngày</small></span><button class="btn btn--ink btn--sm add" type="button" data-add="light-desk">Thêm vào giỏ</button></div>
+    <p class="card__est" data-est></p>
+    <p class="added" role="status" data-added-for="light-desk"></p>
+  </div>
+</article><article class="card" data-rank="12" data-sku="led-p39" data-cat="hinh-anh" data-fit="hoi-nghi khai-truong tat-nien cuoi" data-rate="380000" data-name="Màn LED P3.9 trong nhà">
+  <div class="card__media"><img src="../assets/img/e-led.jpg" alt="Cận cảnh các điểm sáng trên tấm màn LED" width="1408" height="939" loading="lazy" decoding="async"><span class="photo-note">Ảnh minh hoạ</span></div>
+  <div class="card__body">
+    <p class="card__cat">Màn hình & chiếu</p>
+    <h3><a href="tb-led-p39.html">Màn LED P3.9 trong nhà</a></h3>
+    <ul class="specs"><li>Tính theo m²</li><li>Kèm bộ xử lý</li></ul>
+    <div class="card__foot"><span class="rate">380.000 ₫<small> /m²/ngày</small></span><button class="btn btn--ink btn--sm add" type="button" data-add="led-p39">Thêm vào giỏ</button></div>
+    <p class="card__est" data-est></p>
+    <p class="added" role="status" data-added-for="led-p39"></p>
+  </div>
+</article><article class="card" data-rank="13" data-sku="projector" data-cat="hinh-anh" data-fit="hoi-nghi" data-rate="1600000" data-name="Máy chiếu 10.000 lumen + màn 200&quot;">
+  <div class="card__media"><img src="../assets/img/e-projector.jpg" alt="Màn chiếu lớn trong phòng hội nghị" width="1600" height="1143" loading="lazy" decoding="async"><span class="photo-note">Ảnh minh hoạ</span></div>
+  <div class="card__body">
+    <p class="card__cat">Màn hình & chiếu</p>
+    <h3><a href="tb-projector.html">Máy chiếu 10.000 lumen + màn 200&quot;</a></h3>
+    <ul class="specs"><li>10.000 lumen</li><li>Màn 200&quot;</li></ul>
+    <div class="card__foot"><span class="rate">1.600.000 ₫<small> /bộ/ngày</small></span><button class="btn btn--ink btn--sm add" type="button" data-add="projector">Thêm vào giỏ</button></div>
+    <p class="card__est" data-est></p>
+    <p class="added" role="status" data-added-for="projector"></p>
+  </div>
+</article><article class="card" data-rank="14" data-sku="truss" data-cat="san-khau" data-fit="concert khai-truong tat-nien" data-rate="80000" data-name="Khung truss nhôm 30 cm">
+  <div class="card__media"><img src="../assets/img/e-truss.jpg" alt="Tháp khung truss kim loại, ảnh đen trắng" width="1100" height="1650" loading="lazy" decoding="async"><span class="photo-note">Ảnh minh hoạ</span></div>
+  <div class="card__body">
+    <p class="card__cat">Sân khấu & truss</p>
+    <h3><a href="tb-truss.html">Khung truss nhôm 30 cm</a></h3>
+    <ul class="specs"><li>Tính theo mét</li><li>Cổng chào, khung treo</li></ul>
+    <div class="card__foot"><span class="rate">80.000 ₫<small> /m/ngày</small></span><button class="btn btn--ink btn--sm add" type="button" data-add="truss">Thêm vào giỏ</button></div>
+    <p class="card__est" data-est></p>
+    <p class="added" role="status" data-added-for="truss"></p>
+  </div>
+</article><article class="card" data-rank="15" data-sku="stage" data-cat="san-khau" data-fit="concert khai-truong cuoi" data-rate="160000" data-name="Sân khấu lắp ghép">
+  <div class="card__media"><img src="../assets/img/e-stage.jpg" alt="Kết cấu mái sân khấu ngoài trời, ảnh đen trắng" width="1408" height="792" loading="lazy" decoding="async"><span class="photo-note">Ảnh minh hoạ</span></div>
+  <div class="card__body">
+    <p class="card__cat">Sân khấu & truss</p>
+    <h3><a href="tb-stage.html">Sân khấu lắp ghép</a></h3>
+    <ul class="specs"><li>Cao 40–100 cm</li><li>Có váy sân khấu</li></ul>
+    <div class="card__foot"><span class="rate">160.000 ₫<small> /m²/ngày</small></span><button class="btn btn--ink btn--sm add" type="button" data-add="stage">Thêm vào giỏ</button></div>
+    <p class="card__est" data-est></p>
+    <p class="added" role="status" data-added-for="stage"></p>
+  </div>
+</article><article class="card" data-rank="16" data-sku="livestream" data-cat="nhan-su" data-fit="hoi-nghi concert khai-truong cuoi" data-rate="6500000" data-name="Gói quay &amp; livestream 3 máy">
+  <div class="card__media"><img src="../assets/img/e-live.jpg" alt="Máy quay trên cần cẩu ghi hình sự kiện" width="1600" height="1200" loading="lazy" decoding="async"><span class="photo-note">Ảnh minh hoạ</span></div>
+  <div class="card__body">
+    <p class="card__cat">Kỹ thuật viên & quay</p>
+    <h3><a href="tb-livestream.html">Gói quay &amp; livestream 3 máy</a></h3>
+    <ul class="specs"><li>3 máy quay</li><li>Bàn dựng trực tiếp</li><li>Kèm 4 người</li></ul>
+    <div class="card__foot"><span class="rate">6.500.000 ₫<small> /ngày/ngày</small></span><button class="btn btn--ink btn--sm add" type="button" data-add="livestream">Thêm vào giỏ</button></div>
+    <p class="card__est" data-est></p>
+    <p class="added" role="status" data-added-for="livestream"></p>
+  </div>
+</article><article class="card" data-rank="17" data-sku="kt-am-thanh" data-cat="nhan-su" data-fit="cuoi hoi-nghi concert tat-nien khai-truong" data-rate="1200000" data-name="Kỹ thuật viên âm thanh">
+  <div class="card__media"><img src="../assets/img/e-kt-am.jpg" alt="Kỹ thuật viên âm thanh làm việc bên bàn mixer" width="1600" height="1067" loading="lazy" decoding="async"><span class="photo-note">Ảnh minh hoạ</span></div>
+  <div class="card__body">
+    <p class="card__cat">Kỹ thuật viên & quay</p>
+    <h3><a href="tb-kt-am-thanh.html">Kỹ thuật viên âm thanh</a></h3>
+    <ul class="specs"><li>Ca 8 giờ</li><li>Kiểm âm trước giờ khách đến</li></ul>
+    <div class="card__foot"><span class="rate">1.200.000 ₫<small> /ca/ngày</small></span><button class="btn btn--ink btn--sm add" type="button" data-add="kt-am-thanh">Thêm vào giỏ</button></div>
+    <p class="card__est" data-est></p>
+    <p class="added" role="status" data-added-for="kt-am-thanh"></p>
+  </div>
+</article><article class="card" data-rank="18" data-sku="kt-anh-sang" data-cat="nhan-su" data-fit="cuoi concert tat-nien khai-truong" data-rate="1200000" data-name="Kỹ thuật viên ánh sáng">
+  <div class="card__media"><img src="../assets/img/e-kt-den.jpg" alt="Kỹ thuật viên điều khiển ánh sáng trong phòng tối" width="1600" height="1280" loading="lazy" decoding="async"><span class="photo-note">Ảnh minh hoạ</span></div>
+  <div class="card__body">
+    <p class="card__cat">Kỹ thuật viên & quay</p>
+    <h3><a href="tb-kt-anh-sang.html">Kỹ thuật viên ánh sáng</a></h3>
+    <ul class="specs"><li>Ca 8 giờ</li><li>Lập trình cảnh theo kịch bản</li></ul>
+    <div class="card__foot"><span class="rate">1.200.000 ₫<small> /ca/ngày</small></span><button class="btn btn--ink btn--sm add" type="button" data-add="kt-anh-sang">Thêm vào giỏ</button></div>
+    <p class="card__est" data-est></p>
+    <p class="added" role="status" data-added-for="kt-anh-sang"></p>
+  </div>
+</article></div>
+    <div class="empty" data-empty hidden><h2 style="font-size:var(--fs-h3)">Không có thiết bị khớp bộ lọc</h2><p class="muted">Kho thật có nhiều hơn danh sách mẫu — gửi yêu cầu để chúng tôi kiểm tra.</p><div class="actions" style="justify-content:center"><button class="btn btn--ghost" type="button" data-reset>Xoá bộ lọc</button><a class="btn btn--amber" href="bao-gia.html">Gửi yêu cầu</a></div></div>
+  </div>
+</div>
+</main>
+<footer class="site-footer"><div class="wrap">
+  <div class="foot-grid">
+    <div><span class="logo__mark" style="color:var(--on-dark)">TẦN SỐ</span><p style="margin-top:var(--s3)">Cho thuê âm thanh, ánh sáng, màn LED, sân khấu và kỹ thuật viên cho sự kiện tại TP.HCM, Bình Dương, Đồng Nai, Long An.</p></div>
+    <div><h2>Thuê</h2><ul><li><a href="danh-muc.html">Thiết bị lẻ</a></li><li><a href="goi-su-kien.html">Gói theo sự kiện</a></li><li><a href="gio-thue.html">Giỏ thuê</a></li><li><a href="bao-gia.html">Báo giá</a></li></ul></div>
+    <div><h2>Thông tin</h2><ul><li><a href="du-an.html">Dự án</a></li><li><a href="chinh-sach.html">Điều khoản thuê</a></li><li><a href="chinh-sach.html#hoi-dap">Hỏi đáp</a></li></ul></div>
+    <div><h2>Liên hệ</h2><ul><li><a href="tel:+842800005678">028 0000 5678</a></li><li><a href="https://zalo.me/0900005678" rel="noopener" target="_blank">Zalo 0900 005 678</a></li><li><a href="mailto:baogia@tanso.example">baogia@tanso.example</a></li><li>Kho 7, Đường Mẫu, Phường Thạnh Mỹ Lợi, TP. Thủ Đức, TP.HCM</li></ul></div>
+  </div>
+  <div class="foot-legal"><p>© <span data-year>2026</span> TẦN SỐ — tên thương hiệu đề xuất, bản mẫu thiết kế. Số điện thoại, Zalo, địa chỉ kho, giá và dự án là dữ liệu mẫu.</p><p>Ảnh: các tác giả trên Unsplash (Unsplash License). Thiết bị trong ảnh là minh hoạ, không phải kho thật của TẦN SỐ.</p></div>
+</div></footer>
+<script src="../js/data.js"></script>
+<script src="../js/main.js" defer></script>
+</body>
+</html>

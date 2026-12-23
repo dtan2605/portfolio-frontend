@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LỚP — Xưởng in 3D</title>
+  <meta name="description" content="Xưởng in 3D LỚP: in FDM, resin, nhựa kỹ thuật, hoàn thiện bề mặt. Gửi file 3D để báo giá.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <script>if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('js-motion');</script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js" defer></script>
+  <script src="motion.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Bỏ qua đến nội dung chính</a>
+<header class="topbar">
+  <a class="wordmark" href="index.html" aria-label="LỚP — xưởng in 3D, trang chủ">LỚP</a>
+  <nav class="pages" aria-label="Trang"><a href="index.html" aria-current="page"><span class="roll"><span>Trang chủ</span><span aria-hidden="true">Trang chủ</span></span></a><a href="about.html"><span class="roll"><span>Giới thiệu</span><span aria-hidden="true">Giới thiệu</span></span></a><a href="blog.html"><span class="roll"><span>Bài viết</span><span aria-hidden="true">Bài viết</span></span></a><a href="index.html#bao-gia"><span class="roll"><span>Gửi file báo giá ↘</span><span aria-hidden="true">Gửi file báo giá ↘</span></span></a></nav>
+  <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu">Menu</button>
+</header>
+<nav class="mobile-menu" id="mobile-menu" aria-label="Menu"><a href="index.html" aria-current="page">Trang chủ</a><a href="about.html">Giới thiệu</a><a href="blog.html">Bài viết</a><a href="index.html#bao-gia">Báo giá</a></nav>
+<main id="main">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero__bg" aria-hidden="true"><img src="https://images.unsplash.com/photo-1787039467622-ddec5c24320c?w=1800&q=72&auto=format&fit=crop" alt=""></div>
+    <h1 id="hero-title" class="hero__title display"><span class="fill" style="--fill:url('https://images.unsplash.com/photo-1616427030011-214e41469f40?w=1800&q=72&auto=format&fit=crop')">Xưởng Lớp</span></h1>
+    <ul class="hero__tags" aria-label="Dịch vụ"><li>#In FDM</li><li>#In resin</li><li>#Nhựa kỹ thuật</li><li>#Hoàn thiện</li></ul>
+    <div class="hero__foot">
+      <ul class="index" aria-hidden="true"><li><a href="#gioi-thieu" tabindex="-1"><span class="num">01</span><span class="roll"><span>Giới thiệu</span><span aria-hidden="true">Giới thiệu</span></span></a></li><li><a href="#du-an" tabindex="-1"><span class="num">02</span><span class="roll"><span>Dự án</span><span aria-hidden="true">Dự án</span></span></a></li><li><a href="#cong-nghe" tabindex="-1"><span class="num">03</span><span class="roll"><span>Công nghệ</span><span aria-hidden="true">Công nghệ</span></span></a></li><li><a href="#quy-trinh" tabindex="-1"><span class="num">04</span><span class="roll"><span>Quy trình</span><span aria-hidden="true">Quy trình</span></span></a></li><li><a href="#bao-gia" tabindex="-1"><span class="num">05</span><span class="roll"><span>Báo giá</span><span aria-hidden="true">Báo giá</span></span></a></li></ul>
+      <div class="hero__statement-wrap">
+        <span class="mouse" aria-hidden="true"></span>
+        <p class="hero__statement">In từng lớp 0,1 mm — từ file CAD đến chi tiết dùng được.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="marquee dark" aria-label="Năng lực xưởng">
+    <ul class="visually-hidden"><li>In FDM</li><li>In resin</li><li>Nhựa kỹ thuật</li><li>Mẫu thử nhanh</li><li>Sản xuất loạt nhỏ</li><li>Hoàn thiện bề mặt</li></ul>
+    <div class="marquee__inner" aria-hidden="true">
+      <div class="rows"><div class="row"><span>In FDM</span><span>In FDM</span><span>In FDM</span><span>In FDM</span><span>In FDM</span></div><div class="row"><span>In resin</span><span>In resin</span><span>In resin</span><span>In resin</span><span>In resin</span></div><div class="row"><span>Nhựa kỹ thuật</span><span>Nhựa kỹ thuật</span><span>Nhựa kỹ thuật</span><span>Nhựa kỹ thuật</span><span>Nhựa kỹ thuật</span></div><div class="row"><span>Mẫu thử nhanh</span><span>Mẫu thử nhanh</span><span>Mẫu thử nhanh</span><span>Mẫu thử nhanh</span><span>Mẫu thử nhanh</span></div><div class="row"><span>Sản xuất loạt nhỏ</span><span>Sản xuất loạt nhỏ</span><span>Sản xuất loạt nhỏ</span><span>Sản xuất loạt nhỏ</span><span>Sản xuất loạt nhỏ</span></div><div class="row"><span>Hoàn thiện bề mặt</span><span>Hoàn thiện bề mặt</span><span>Hoàn thiện bề mặt</span><span>Hoàn thiện bề mặt</span><span>Hoàn thiện bề mặt</span></div></div>
+      <div class="build"><div class="build__frame"><img src="https://images.unsplash.com/photo-1752614672115-adcf3e2596af?w=1800&q=72&auto=format&fit=crop" alt="" loading="lazy"><span class="build__layers"></span><span class="nozzle"></span></div></div>
+    </div>
+  </section>
+
+  <div class="content">
+    <aside class="content__index"><nav aria-label="Mục lục trang"><ul class="index"><li><a href="#gioi-thieu"><span class="num">01</span><span class="roll"><span>Giới thiệu</span><span aria-hidden="true">Giới thiệu</span></span></a></li><li><a href="#du-an"><span class="num">02</span><span class="roll"><span>Dự án</span><span aria-hidden="true">Dự án</span></span></a></li><li><a href="#cong-nghe"><span class="num">03</span><span class="roll"><span>Công nghệ</span><span aria-hidden="true">Công nghệ</span></span></a></li><li><a href="#quy-trinh"><span class="num">04</span><span class="roll"><span>Quy trình</span><span aria-hidden="true">Quy trình</span></span></a></li><li><a href="#bao-gia"><span class="num">05</span><span class="roll"><span>Báo giá</span><span aria-hidden="true">Báo giá</span></span></a></li></ul></nav></aside>
+    <div class="content__main">
+      <section id="gioi-thieu" aria-labelledby="about-title">
+        <h2 id="about-title" class="display h2" data-print>Từ file CAD<br>đến chi tiết thật</h2>
+        <div class="about__grid">
+          <div class="about__text" data-rise>
+            <p>LỚP là xưởng in 3D nhận in mẫu thử, chi tiết kỹ thuật và sản xuất loạt nhỏ cho kỹ sư, nhà thiết kế sản phẩm và studio. Mỗi file được kiểm tra trước khi in: độ dày thành, hướng đặt, support và dung sai lắp ghép.</p>
+            <p class="muted">Bạn nhận lại chi tiết đã bóc support, làm sạch và — nếu cần — chà nhám, sơn lót hoặc cấy ren. Không phải tự xử lý phần “sau khi in”.</p>
+            <span class="draft-note">Giới thiệu đề xuất — cần xưởng xác nhận</span>
+          </div>
+          <figure class="about__img"><img src="https://images.unsplash.com/photo-1737703121444-c568a9d3bc0e?w=900&q=72&auto=format&fit=crop" alt="Tường dụng cụ và các máy in 3D trong một xưởng nhỏ" loading="lazy"></figure>
+        </div>
+      </section>
+
+      <section id="du-an" aria-labelledby="work-title">
+        <h2 id="work-title" class="display h2" data-print>Dự án<br>tiêu biểu©</h2>
+        <ul class="projects">
+        <li class="project" data-rise>
+          <figure class="project__img"><img src="https://images.unsplash.com/photo-1769151174211-a1b2d41117bd?w=1600&q=72&auto=format&fit=crop" alt="Hai chi tiết in resin màu xám còn giữ cấu trúc support" loading="lazy"></figure>
+          <div class="project__intro"><h3 class="project__title display">Khung đỡ</h3><p class="project__cat">Resin kỹ thuật · bóc support · chà nhám</p><span class="project__year">([năm])</span></div>
+        </li>
+        <li class="project" data-rise>
+          <figure class="project__img"><img src="https://images.unsplash.com/photo-1740625940423-a59a65c753c0?w=1600&q=72&auto=format&fit=crop" alt="Bộ bánh răng và cánh quạt in nhựa đặt trên nền trắng" loading="lazy"></figure>
+          <div class="project__intro"><h3 class="project__title display">Bánh răng</h3><p class="project__cat">FDM · PETG · mẫu thử lắp ráp</p><span class="project__year">([năm])</span></div>
+        </li>
+        <li class="project" data-rise>
+          <figure class="project__img"><img src="https://images.unsplash.com/photo-1650288619836-ae092ba88d31?w=1600&q=72&auto=format&fit=crop" alt="Tay cầm mô hình hộp sọ khủng long in 3D màu trắng" loading="lazy"></figure>
+          <div class="project__intro"><h3 class="project__title display">Hộp sọ</h3><p class="project__cat">Resin · mô hình trưng bày · sơn lót</p><span class="project__year">([năm])</span></div>
+        </li>
+        <li class="project" data-rise>
+          <figure class="project__img"><img src="https://images.unsplash.com/photo-1597765206558-6f4e06954f2f?w=1600&q=72&auto=format&fit=crop" alt="Kết cấu dạng lưới trắng đang in trong buồng máy" loading="lazy"></figure>
+          <div class="project__intro"><h3 class="project__title display">Lattice</h3><p class="project__cat">FDM khổ lớn · kết cấu rỗng</p><span class="project__year">([năm])</span></div>
+        </li>
+        </ul>
+        <p class="credit">Ảnh minh họa (Unsplash) — chưa phải dự án của xưởng; thay bằng ảnh thật khi khách hàng đồng ý.</p>
+      </section>
+
+      <section id="cong-nghe" aria-labelledby="tech-title">
+        <h2 id="tech-title" class="display h2" data-print>Công nghệ</h2>
+        <dl class="spec">
+          <div class="spec__row" data-rise><dt>FDM</dt><dd><b>Vật liệu</b>PLA, PETG, ABS/ASA, TPU, nylon sợi carbon</dd><dd><b>Phù hợp</b>Vỏ thiết bị, đồ gá, mẫu thử chức năng</dd></div>
+          <div class="spec__row" data-rise><dt>Resin (MSLA)</dt><dd><b>Vật liệu</b>Resin tiêu chuẩn, resin dai (tough), resin đúc</dd><dd><b>Phù hợp</b>Chi tiết nhỏ, bề mặt mịn, mô hình</dd></div>
+          <div class="spec__row" data-rise><dt>Hoàn thiện</dt><dd><b>Công đoạn</b>Bóc support, chà nhám, sơn lót, sơn màu, cấy ren</dd><dd><b>Phù hợp</b>Trưng bày, chụp ảnh sản phẩm, lắp ráp</dd></div>
+          <div class="spec__row" data-rise><dt>Buồng in</dt><dd><b>Kích thước tối đa</b>[cập nhật theo máy của xưởng]</dd><dd><b>Độ dày lớp</b>[cập nhật — ví dụ 0,1–0,3 mm FDM]</dd></div>
+        </dl>
+        <span class="draft-note">Danh mục đề xuất — vật liệu và thông số cần xưởng xác nhận</span>
+      </section>
+
+      <section id="quy-trinh" aria-labelledby="proc-title">
+        <h2 id="proc-title" class="display h2" data-print>Quy trình</h2>
+        <ol class="steps">
+          <li data-rise><h3>Gửi file</h3><p class="muted">STL, STEP, OBJ hoặc 3MF — kèm số lượng, vật liệu mong muốn và hạn cần hàng.</p></li>
+          <li data-rise><h3>Kiểm file &amp; báo giá</h3><p class="muted">Kiểm độ dày thành, hướng in, support; báo giá theo vật liệu, thời gian máy và hoàn thiện.</p></li>
+          <li data-rise><h3>In &amp; kiểm tra</h3><p class="muted">In thử khi cần kiểm dung sai lắp ghép, sau đó in đủ số lượng.</p></li>
+          <li data-rise><h3>Hoàn thiện &amp; giao</h3><p class="muted">Bóc support, làm sạch, hoàn thiện theo yêu cầu; giao tận nơi hoặc nhận tại xưởng.</p></li>
+        </ol>
+      </section>
+
+      <section id="bao-gia" aria-labelledby="quote-title">
+        <h2 id="quote-title" class="display h2" data-print>Có file 3D?<br>Gửi để báo giá.</h2>
+        <div class="quote__grid">
+          <form class="form" id="quote-form" novalidate>
+            <div class="field"><label for="name">Họ tên *</label><input id="name" name="name" autocomplete="name" placeholder="Nhập họ tên" required aria-describedby="name-error"><span class="field__error" id="name-error" aria-live="polite"></span></div>
+            <div class="field"><label for="phone">Điện thoại *</label><input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="0912 345 678" required aria-describedby="phone-error"><span class="field__error" id="phone-error" aria-live="polite"></span></div>
+            <div class="field field--full"><label for="file">File 3D</label><input id="file" name="file" type="file" accept=".stl,.step,.stp,.obj,.3mf" aria-describedby="file-hint file-error"><span class="field__hint" id="file-hint">STL, STEP, OBJ, 3MF · tối đa 50 MB. Chưa có file? Mô tả ở ghi chú.</span><span class="field__error" id="file-error" aria-live="polite"></span></div>
+            <div class="field"><label for="tech">Công nghệ</label><select id="tech" name="tech"><option value="">Chưa rõ — xưởng tư vấn</option><option>FDM</option><option>Resin</option></select></div>
+            <div class="field"><label for="qty">Số lượng</label><input id="qty" name="qty" type="number" min="1" inputmode="numeric" placeholder="1"></div>
+            <div class="field field--full"><label for="note">Ghi chú</label><textarea id="note" name="note" placeholder="Vật liệu, màu, yêu cầu hoàn thiện, hạn cần hàng…"></textarea></div>
+            <div class="field--full"><button class="btn btn--molten" type="submit"><span class="roll"><span>Gửi yêu cầu báo giá</span><span aria-hidden="true">Gửi yêu cầu báo giá</span></span></button></div>
+            <div class="form__status" id="form-status" role="status" tabindex="-1" hidden>Đã nhận yêu cầu (bản mẫu — chưa gửi dữ liệu). Xưởng sẽ liên hệ để báo giá.</div>
+            <p class="draft-note field--full">Bản mẫu: form chỉ kiểm tra thông tin, chưa gửi file đi</p>
+          </form>
+          <ul class="contacts" aria-label="Liên hệ">
+            <li><span class="num">001</span><span>Điện thoại<small>[cập nhật]</small></span></li>
+            <li><span class="num">002</span><span>Zalo<small>[cập nhật]</small></span></li>
+            <li><span class="num">003</span><span>Email<small>[cập nhật]</small></span></li>
+            <li><span class="num">004</span><span>Xưởng<small>[Địa chỉ — cập nhật]</small></span></li>
+          </ul>
+        </div>
+      </section>
+    </div>
+  </div>
+</main>
+<footer class="footer">
+  <div class="footer__cols">
+    <span>LỚP<br>xưởng in 3D (tên tạm)</span>
+    <span><a href="index.html">Trang chủ</a><br><a href="about.html">Giới thiệu</a></span>
+    <span><a href="blog.html">Bài viết</a><br><a href="index.html#bao-gia">Báo giá</a></span>
+    <span>[Địa chỉ]<br>[Điện thoại]</span>
+  </div>
+  <a class="to-top" href="#main">Lên đầu trang ↑</a>
+  <p class="fine">© 2026 LỚP · Bản thiết kế nháp chờ duyệt · Ảnh minh họa: Unsplash</p>
+</footer>
+</body>
+</html>

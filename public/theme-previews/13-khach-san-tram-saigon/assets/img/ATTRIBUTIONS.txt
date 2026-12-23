@@ -1,0 +1,28 @@
+# Nguồn ảnh — tram-saigon
+
+Tất cả ảnh từ Unsplash (https://unsplash.com/license, free use) — tải thẳng qua ảnh CDN images.unsplash.com 2026-10-26. Ghi nhận đủ nguồn ảnh dưới images.tsv.
+
+| Ảnh | Unsplash photo id |
+|---|---|
+| skyline-vang.jpg | 1502920917128-1aa500764cbd |
+| mat-thap.jpg | 1541976590-713941681591 |
+| duong-thap.jpg | 1449824913935-59a10b8d2000 |
+| skyline-sang.jpg | 1480714378408-67cf0d13bc1b |
+| phong-cong-tac.jpg | 1618773928121-c32242e63f39 |
+| phong-kinh-do.jpg | 1631049307264-da0ec9d70304 |
+| phong-loft.jpg | 1568495248636-6432b97bd949 |
+| phong-sang.jpg | 1560448204-e02f11c3d0e2 |
+| phong-diem-hen.jpg | 1631049035182-249067d7618e |
+| hanh-lang-cong-so.jpg | 1497366754035-f200968a6e72 |
+| phong-hop-lon.jpg | 1517048676732-d65bc937f952 |
+| phong-hop-nho.jpg | 1522071820081-009f0129c71c |
+| hop-doan.jpg | 1556761175-5973dc0f32e7 |
+| table-lapti.jpg | 1486312338219-ce68d2c6f44d |
+| gio-dong.jpg | 1454165804606-c3d57bc86b40 |
+| may-bay-canh.jpg | 1436491865332-7a61a109cc05 |
+| duong-dem.jpg | 1519501025264-65ba15a82390 |
+| nha-hang.jpg | 1414235077428-338989a2e8c0 |
+| cafe-nhanh.jpg | 1495474472287-4d71bcdd2085 |
+
+Font: IBM Plex Sans / IBM Plex Mono — Google Fonts, Open Font License (https://fonts.google.com/ibm-plex).
+Logo/icon: chữ thuần + SVG inline tự vẽ, không dùng ảnh có thương hiệu.

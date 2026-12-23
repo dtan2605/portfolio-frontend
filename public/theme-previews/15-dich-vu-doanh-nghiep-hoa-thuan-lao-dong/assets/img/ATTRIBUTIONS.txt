@@ -1,0 +1,14 @@
+ATTRIBUTIONS — hoa-thuan-lao-dong (web/assets/img)
+Nguồn: Unsplash (Unsplash License), tải 2026-11-02, nén ≤1800px. Ảnh minh hoạ; người trong ảnh không phải nhân viên thật.
+thumb.jpg và screens/*.webp là ảnh chụp chính giao diện này.
+
+file	ảnh gốc	mô tả
+xuong-a.jpg	https://images.unsplash.com/photo-1761195696590-3490ea770aa1	quản lý trao đổi với công nhân trong nhà xưởng
+xuong-b.jpg	https://images.unsplash.com/photo-1652211955967-99c892925469	dây chuyền sản xuất nhìn từ trên cao
+pv.jpg	https://images.unsplash.com/photo-1758520144437-f068ecaf0d83	buổi phỏng vấn trong văn phòng
+ky.jpg	https://images.unsplash.com/photo-1664463760781-f159dfe3af30	hai bên ký giấy tờ trên bàn
+nn.jpg	https://images.unsplash.com/photo-1752650735608-6895f65de119	người nước ngoài trò chuyện với đồng nghiệp trong văn phòng
+hue.jpg	https://images.unsplash.com/photo-1664333039578-28ad613ee536	cổng thành cổ ở Huế
+tv-1.jpg	https://images.unsplash.com/photo-1573497019236-17f8177b81e8	chân dung nữ tư vấn viên ngồi trong văn phòng
+tv-2.jpg	https://images.unsplash.com/photo-1758599543230-652cc6831d69	chân dung nam tư vấn viên trước hàng cây
+tv-3.jpg	https://images.unsplash.com/photo-1581065178047-8ee15951ede6	chân dung nữ tư vấn viên mặc vest

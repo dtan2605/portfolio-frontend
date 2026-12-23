@@ -6,6 +6,8 @@
   "scripts": {
     "dev": "concurrently -n api,web -c magenta,cyan \"node server/index.mjs\" \"next dev -p 3000\"",
     "dev:api": "node server/index.mjs",
+    "prebuild": "node scripts/sync-themes.mjs",
+    "themes:sync": "node scripts/sync-themes.mjs",
     "build": "next build",
     "start": "concurrently -n api,web -c magenta,cyan \"node server/index.mjs\" \"next start -p 3000\"",
     "typecheck": "tsc --noEmit",

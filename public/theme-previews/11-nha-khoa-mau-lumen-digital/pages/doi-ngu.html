@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Đội ngũ — Lumen Dental (layout demo)</title>
+<meta name="description" content="Đội ngũ demo của Lumen Dental — nhân vật hư cấu, chân dung minh hoạ cho layout VI/EN.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main" data-vi="Tới nội dung chính" data-en="Skip to main content">Tới nội dung chính</a>
+
+<header class="topbar">
+  <div class="wrap topbar__inner">
+    <a class="brand" href="../index.html" aria-label="Trang chủ Lumen Dental">
+      <span>LUMEN DENTAL<span class="brand__sub">digital dentistry</span></span>
+    </a>
+    <nav class="nav" aria-label="Điều hướng chính">
+      <a href="../index.html" data-vi="Trang chủ" data-en="Home">Trang chủ</a>
+      <a href="dich-vu-bang-gia.html" data-vi="Dịch vụ và bảng giá" data-en="Services and Pricing">Dịch vụ và bảng giá</a>
+      <a href="doi-ngu.html" aria-current="page" data-vi="Đội ngũ" data-en="Team">Đội ngũ</a>
+      <a href="lien-he.html" data-vi="Liên hệ" data-en="Contact">Liên hệ</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Ngôn ngữ">
+      <button type="button" data-lang="vi" aria-pressed="true">VI</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+    <button type="button" class="btn btn--accent btn--sm topbar__cta" data-book data-vi="Đặt lịch khám" data-en="Book a visit">Đặt lịch khám</button>
+    <button type="button" class="nav-burger" aria-expanded="false" aria-controls="drawer" aria-label="Mở menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="drawer" id="drawer">
+  <a href="../index.html" data-vi="Trang chủ" data-en="Home">Trang chủ</a>
+  <a href="dich-vu-bang-gia.html" data-vi="Dịch vụ và bảng giá" data-en="Services and Pricing">Dịch vụ và bảng giá</a>
+  <a href="doi-ngu.html" aria-current="page" data-vi="Đội ngũ" data-en="Team">Đội ngũ</a>
+  <a href="lien-he.html" data-vi="Liên hệ" data-en="Contact">Liên hệ</a>
+  <button type="button" class="btn btn--accent" data-book data-vi="Đặt lịch khám" data-en="Book a visit">Đặt lịch khám</button>
+  <p class="drawer__note" data-vi="Hotline demo: 1900 0000 (không kết nối thật)" data-en="Demo hotline: 1900 0000 (no live connection)">Hotline demo: 1900 0000 (không kết nối thật)</p>
+</div>
+
+<main id="main">
+
+  <!-- ================= PAGE HERO ================= -->
+  <section class="pagehero">
+    <div class="wrap">
+      <span class="eyebrow" data-vi="Đội ngũ" data-en="The team">Đội ngũ</span>
+      <h1 class="pagehero__title" data-vi="Bốn vai trò, một cách làm việc" data-en="Four roles, one way of working">Bốn vai trò, một cách làm việc</h1>
+      <p class="pagehero__sub" data-vi="Nhân vật dưới đây là hư cấu cho layout demo; chân dung là ảnh minh hoạ lấy từ Wikimedia Commons. Với cơ sở thật, hồ sơ chuyên môn sẽ thay và kiểm chứng riêng." data-en="The people below are fictional for this demo layout; portraits are illustrative photos from Wikimedia Commons. A real practice would swap and verify proper credentials.">Nhân vật dưới đây là hư cấu cho layout demo; chân dung là ảnh minh hoạ lấy từ Wikimedia Commons. Với cơ sở thật, hồ sơ chuyên môn sẽ thay và kiểm chứng riêng.</p>
+    </div>
+  </section>
+
+  <!-- ================= TEAM GRID ================= -->
+  <section class="section" style="padding-top:0.6rem" aria-labelledby="team-grid-title">
+    <div class="wrap">
+      <h2 id="team-grid-title" hidden data-vi="Thành viên nhóm" data-en="Team members">Thành viên nhóm</h2>
+      <div class="team-grid">
+        <article class="member">
+          <div class="member__photo">
+            <img src="../assets/img/team-lumen-1.jpg"
+                 data-vi-alt="Chân dung demo nha sĩ mỉm cười nhìn máy ảnh"
+                 data-en-alt="Demo portrait of a smiling dentist looking at the camera"
+                 alt="Chân dung demo nha sĩ mỉm cười nhìn máy ảnh">
+            <span class="hero__chip" data-vi="Ảnh demo" data-en="Demo">Ảnh demo</span>
+          </div>
+          <div class="member__body">
+            <h3 data-vi="Nha sĩ Lê Minh" data-en="Le Minh, DDS">Nha sĩ Lê Minh</h3>
+            <p class="role" data-vi="Bác sĩ điều trị chính" data-en="Lead clinician">Bác sĩ điều trị chính</p>
+            <p data-vi="Nhân vật demo. Chịu trách nhiệm lâm sàng: chốt kế hoạch, điều trị chính và ca phức tạp (nội dung minh hoạ)." data-en="Fictional profile. Owns the clinical side: plan sign-off, main treatment and complex cases (illustrative copy).">Nhân vật demo. Chịu trách nhiệm lâm sàng: chốt kế hoạch, điều trị chính, ca phức tạp. <small data-vi="(minh hoạ)" data-en="(illustrative)">(minh hoạ)</small></p>
+          </div>
+        </article>
+        <article class="member">
+          <div class="member__photo">
+            <img src="../assets/img/team-lumen-2.jpg"
+                 data-vi-alt="Chân dung demo nha sĩ đang đọc phim X-quang"
+                 data-en-alt="Demo portrait of a dentist reading x-ray films"
+                 alt="Chân dung demo nha sĩ đang đọc phim X-quang">
+            <span class="hero__chip" data-vi="Ảnh demo" data-en="Demo">Ảnh demo</span>
+          </div>
+          <div class="member__body">
+            <h3 data-vi="Nha sĩ Trần Hạo" data-en="Tran Hao, DDS">Nha sĩ Trần Hạo</h3>
+            <p class="role" data-vi="Chẩn đoán hình ảnh" data-en="Imaging and diagnostics">Chẩn đoán hình ảnh</p>
+            <p data-vi="Nhân vật demo. Đọc phim và scan, so hồ sơ theo từng lần khám, ghi chú điểm để trao đổi với bạn (nội dung minh hoạ)." data-en="Fictional profile. Reads films and scans, compares records across visits, flags points for consult (illustrative copy).">Nhân vật demo. Đọc phim và scan, so hồ sơ theo từng lần khám, ghi chú điểm để trao đổi với bạn. <small data-vi="(minh hoạ)" data-en="(illustrative)">(minh hoạ)</small></p>
+          </div>
+        </article>
+        <article class="member">
+          <div class="member__photo">
+            <img src="../assets/img/team-lumen-3.jpg"
+                 data-vi-alt="Chân dung demo nha sĩ đeo kính lúp đang thao tác điều trị"
+                 data-en-alt="Demo portrait of a loupes-wearing dentist operating"
+                 alt="Chân dung demo nha sĩ đeo kính lúp đang thao tác điều trị">
+            <span class="hero__chip" data-vi="Ảnh demo" data-en="Demo">Ảnh demo</span>
+          </div>
+          <div class="member__body">
+            <h3 data-vi="Nha sĩ Phạm Tú" data-en="Pham Tu, DDS">Nha sĩ Phạm Tú</h3>
+            <p class="role" data-vi="Phục hình và implant" data-en="Restorative and implants">Phục hình và implant</p>
+            <p data-vi="Nhân vật demo. Trực các nhóm phục hình, implant và ca điều trị dài — làm việc cùng labo kỹ thuật số (nội dung minh hoạ)." data-en="Fictional profile. Runs restorative, implant and long-treatment groups — pairs with the digital lab (illustrative copy).">Nhân vật demo. Trực nhóm phục hình, implant và ca dài — kết hợp labo kỹ thuật số. <small data-vi="(minh hoạ)" data-en="(illustrative)">(minh hoạ)</small></p>
+          </div>
+        </article>
+        <article class="member">
+          <div class="member__photo">
+            <img src="../assets/img/team-lumen-4.jpg"
+                 data-vi-alt="Chân dung demo trợ lý nha khoa khoanh tay trong phòng khám"
+                 data-en-alt="Demo portrait of a dental assistant with crossed arms in a clinic"
+                 alt="Chân dung demo trợ lý nha khoa khoanh tay trong phòng khám">
+            <span class="hero__chip" data-vi="Ảnh demo" data-en="Demo">Ảnh demo</span>
+          </div>
+          <div class="member__body">
+            <h3 data-vi="Kỹ thuật số — Quốc An" data-en="Quoc An, digital technician">Kỹ thuật số — Quốc An</h3>
+            <p class="role" data-vi="Xử lý scan và mô hình" data-en="Scan and model workflow">Xử lý scan và mô hình</p>
+            <p data-vi="Nhân vật demo. Chia mosaic scan, dựng mô hình, chuẩn bị bản hướng in cho ca phẫu thuật (nội dung minh hoạ)." data-en="Fictional profile. Processes scans, builds models, preps printable surgical guides (illustrative copy).">Nhân vật demo. Xử lý scan, dựng mô hình, chuẩn bị bản hướng in cho ca phẫu thuật. <small data-vi="(minh hoạ)" data-en="(illustrative)">(minh hoạ)</small></p>
+          </div>
+        </article>
+      </div>
+      <p class="pricenote" data-vi="Vai trò, tên và chứng chỉ đều là nội dung demo — không đại diện người thật; ảnh là ảnh minh hoạ." data-en="Roles, names and credentials are demo copy — no real people are represented; photos are illustrative.">Vai trò, tên và chứng chỉ đều là nội dung demo — không đại diện người thật; ảnh là ảnh minh hoạ.</p>
+    </div>
+  </section>
+
+  <!-- ================= STORY SPLIT ================= -->
+  <section class="section section--surface" aria-labelledby="story-title">
+    <div class="wrap split2">
+      <div class="figure">
+        <img src="../assets/img/about-group.jpg"
+             data-vi-alt="Cảnh demo cả nhóm nha khoa đang làm việc quanh ghế khám"
+             data-en-alt="Demo scene of a dental team working around a treatment chair"
+             alt="Cảnh demo cả nhóm nha khoa đang làm việc quanh ghế khám">
+        <span class="hero__cap" data-vi="Ảnh demo — không phải nhân sự thật" data-en="Demo photo — not real staff">Ảnh demo — không phải nhân sự thật</span>
+      </div>
+      <div>
+        <span class="eyebrow" data-vi="Cách làm việc" data-en="How we work">Cách làm việc</span>
+        <h2 class="section-head__title" id="story-title" style="margin-top:1rem" data-vi="Một hồ sơ, bốn người cùng <em>nắm</em>" data-en="One record, four people, shared lead">Một hồ sơ, bốn người cùng <em>nắm</em></h2>
+        <p style="color:var(--color-ink-muted); margin-top:1rem; font-size:.95rem" data-vi="Cách làm việc của demo này: mọi người đọc từ cùng một bộ hình ảnh. Bác sĩ chính chốt kế hoạch; kỹ thuật số giữ dữ liệu; hỗ trợ ghế chạy phiên. Không ai đoán riêng, không ai quyết riêng (mô tả minh hoạ)." data-en="The picture painted by this demo: everyone reads from the same imaging set. The lead signs the plan; the digital tech keeps the data in order; chairside support runs the session. No one guesses alone, no one decides alone (illustrative copy).">Cách làm việc của demo này: mọi người đọc từ cùng một bộ hình ảnh. Bác sĩ chính chốt kế hoạch; kỹ thuật số giữ dữ liệu; hỗ trợ ghế chạy phiên. Không ai đoán riêng, không ai quyết riêng (mô tả minh hoạ).</p>
+        <ul style="margin-top:1.4rem; display:grid; gap:0.7rem">
+          <li class="chip" style="background:var(--color-canvas); border:1px solid var(--color-border)"><b style="color:var(--color-accent-strong); font-family:var(--font-display)">01</b> <span data-vi="Họp hồ sơ 15 phút mỗi sáng (demo)" data-en="15-minute morning record huddle (demo)">Họp hồ sơ 15 phút mỗi sáng (demo)</span></li>
+          <li class="chip" style="background:var(--color-canvas); border:1px solid var(--color-border)"><b style="color:var(--color-accent-strong); font-family:var(--font-display)">02</b> <span data-vi="Chỉ số nướu ghi mỗi lần khám (demo)" data-en="Gum indices charted at every visit (demo)">Chỉ số nướu ghi mỗi lần khám (demo)</span></li>
+          <li class="chip" style="background:var(--color-canvas); border:1px solid var(--color-border)"><b style="color:var(--color-accent-strong); font-family:var(--font-display)">03</b> <span data-vi="Bạn nhận bản in kế hoạch về nhà (demo)" data-en="You take a printed plan home (demo)">Bạn nhận bản in kế hoạch về nhà (demo)</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CTA ================= -->
+  <section class="section section--paper">
+    <div class="wrap cta-band">
+      <div>
+        <h2 data-vi="Muốn gặp <em>đội ngũ</em>?" data-en="Want to <em>meet</em> the team?">Muốn gặp <em>đội ngũ</em>?</h2>
+        <p data-vi="Giữ slot khám — phiên đầu gồm khám, tư vấn và scan với giá minh hoạ 0₫." data-en="Hold a slot — the first session includes exam, consult and scan at an illustrative 0₫ price.">Giữ slot khám — phiên đầu gồm khám, tư vấn và scan với giá minh hoạ 0₫.</p>
+      </div>
+      <div class="cta-band__actions">
+        <button type="button" class="btn btn--paper" data-book data-vi="Đặt lịch khám" data-en="Book a visit">Đặt lịch khám</button>
+        <a class="btn btn--ghost btn--paper-inv" href="../index.html" data-vi="Quay lại trang chủ" data-en="Back to home" style="color:var(--color-paper-ink); border-color:var(--color-paper-border)">Quay lại trang chủ</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- Shared booking modal -->
+<dialog class="modal" id="booking-modal" aria-labelledby="modal-title">
+  <div class="modal__head">
+    <div>
+      <span class="eyebrow" data-vi="Giữ chỗ — demo" data-en="Hold a slot — demo">Giữ chỗ — demo</span>
+      <h3 id="modal-title" data-vi="Đặt lịch khám" data-en="Book a visit">Đặt lịch khám</h3>
+    </div>
+    <button type="button" class="modal__x" data-modal-close aria-label="Đóng hộp thoại" data-vi-aria="Đóng hộp thoại" data-en-aria="Close dialog">✕</button>
+  </div>
+  <div class="modal__body">
+    <form class="dform" data-demo-form novalidate>
+      <div class="field-item field" data-required>
+        <label for="bk-name" data-vi="Họ và tên *" data-en="Full name *">Họ và tên *</label>
+        <input id="bk-name" name="name" type="text" autocomplete="name"
+               data-vi-ph="Nguyễn Văn A" data-en-ph="Jane Doe" placeholder="Nguyễn Văn A">
+        <span class="err" data-vi="Nhập họ tên" data-en="Enter your name">Nhập họ tên</span>
+      </div>
+      <div class="dform__row">
+        <div class="field-item field" data-required>
+          <label for="bk-phone" data-vi="Số điện thoại *" data-en="Phone *">Số điện thoại *</label>
+          <input id="bk-phone" name="phone" type="tel" autocomplete="tel"
+                 data-vi-ph="0900 000 000" data-en-ph="+1 555 000 000" placeholder="0900 000 000">
+          <span class="err" data-vi="Nhập số hợp lệ" data-en="Enter a valid phone">Nhập số hợp lệ</span>
+        </div>
+        <div class="field-item field" data-required>
+          <label for="bk-service" data-vi="Dịch vụ *" data-en="Service *">Dịch vụ *</label>
+          <select id="bk-service" name="service">
+            <option value="" disabled selected data-vi="Chọn dịch vụ…" data-en="Choose a service…">Chọn dịch vụ…</option>
+            <option data-vi="Khám và scan 3D" data-en="Exam and 3D scan">Khám và scan 3D</option>
+            <option data-vi="Trám răng / điều trị" data-en="Fillings / treatment">Trám răng / điều trị</option>
+            <option data-vi="Chỉnh nha" data-en="Aligners">Chỉnh nha</option>
+            <option data-vi="Implant" data-en="Implants">Implant</option>
+            <option data-vi="Thẩm mỹ và tẩy trắng" data-en="Cosmetic and whitening">Thẩm mỹ và tẩy trắng</option>
+          </select>
+          <span class="err" data-vi="Chọn dịch vụ" data-en="Pick a service">Chọn dịch vụ</span>
+        </div>
+      </div>
+      <div class="dform__row">
+        <div class="field-item field" data-required>
+          <label for="bk-date" data-vi="Ngày *" data-en="Date *">Ngày *</label>
+          <input id="bk-date" name="date" type="date">
+          <span class="err" data-vi="Chọn ngày" data-en="Pick a date">Chọn ngày</span>
+        </div>
+        <div class="field-item field" data-required>
+          <label for="bk-time" data-vi="Khung giờ *" data-en="Time slot *">Khung giờ *</label>
+          <select id="bk-time" name="time">
+            <option value="" disabled selected data-vi="Chọn khung giờ…" data-en="Choose a slot…">Chọn khung giờ…</option>
+            <option data-vi="08:00 – 09:30" data-en="08:00 – 09:30">08:00 – 09:30</option>
+            <option data-vi="09:30 – 11:00" data-en="09:30 – 11:00">09:30 – 11:00</option>
+            <option data-vi="14:00 – 15:30" data-en="14:00 – 15:30">14:00 – 15:30</option>
+            <option data-vi="18:30 – 20:00" data-en="18:30 – 20:00">18:30 – 20:00</option>
+          </select>
+          <span class="err" data-vi="Chọn khung giờ" data-en="Pick a time slot">Chọn khung giờ</span>
+        </div>
+      </div>
+      <div class="field-item field">
+        <label for="bk-note" data-vi="Ghi chú (tuỳ chọn)" data-en="Note (optional)">Ghi chú (tuỳ chọn)</label>
+        <textarea id="bk-note" name="note" rows="3"
+                  data-vi-ph="Triệu chứng, phim cũ…" data-en-ph="Symptoms, existing films…" placeholder="Triệu chứng, phim cũ…"></textarea>
+      </div>
+      <button type="submit" class="btn btn--accent btn--full" data-vi="Xác nhận giữ chỗ" data-en="Confirm hold">Xác nhận giữ chỗ</button>
+      <div class="form-success" data-vi="<b>Đã ghi nhận (demo).</b> Không có dữ liệu nào gửi ra ngoài trình duyệt." data-en="<b>Recorded (demo).</b> No data left the browser."><b>Đã ghi nhận (demo).</b> Không có dữ liệu nào gửi ra ngoài trình duyệt.</div>
+      <p class="modal__flag" data-vi="Biểu mẫu demo — không đặt lịch thật, không gửi dữ liệu." data-en="Demo form — no real bookings, no data sent.">Biểu mẫu demo — không đặt lịch thật, không gửi dữ liệu.</p>
+    </form>
+  </div>
+</dialog>
+
+<!-- Mobile bottom action bar -->
+<nav class="bottombar" aria-label="Thao tác nhanh">
+  <a class="bb-call" href="tel:19000000" data-vi="Gọi demo" data-en="Call demo">Gọi demo</a>
+  <button type="button" class="bb-book" data-book data-vi="Đặt lịch khám" data-en="Book a visit">Đặt lịch khám</button>
+</nav>
+
+<footer class="footer">
+  <div class="wrap footer__grid">
+    <div>
+      <div class="footer__brandline">
+        <span><strong>LUMEN DENTAL</strong></span>
+      </div>
+      <p data-vi="Phòng khám nha khoa hư cấu cho bộ layout demo — không phải cơ sở y tế thật." data-en="A fictional dental clinic for this demo layout — not a real medical practice.">Phòng khám nha khoa hư cấu cho bộ layout demo — không phải cơ sở y tế thật.</p>
+      <p style="margin-top:.8rem" data-vi="Địa chỉ demo: 99 Đường Ánh Sáng, Quận 1 (minh hoạ)" data-en="Demo address: 99 Light Avenue, District 1 (illustrative)">Địa chỉ demo: 99 Đường Ánh Sáng, Quận 1 (minh hoạ)</p>
+    </div>
+    <div>
+      <h4 data-vi="Điều hướng" data-en="Navigate">Điều hướng</h4>
+      <ul>
+        <li><a href="../index.html" data-vi="Trang chủ" data-en="Home">Trang chủ</a></li>
+        <li><a href="dich-vu-bang-gia.html" data-vi="Dịch vụ và bảng giá" data-en="Services and Pricing">Dịch vụ và bảng giá</a></li>
+        <li><a href="doi-ngu.html" data-vi="Đội ngũ" data-en="Team">Đội ngũ</a></li>
+        <li><a href="lien-he.html" data-vi="Liên hệ" data-en="Contact">Liên hệ</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 data-vi="Nhóm dịch vụ" data-en="Service groups">Nhóm dịch vụ</h4>
+      <ul>
+        <li><a href="dich-vu-bang-gia.html" data-vi="Khám và chẩn đoán số" data-en="Digital diagnostics">Khám và chẩn đoán số</a></li>
+        <li><a href="dich-vu-bang-gia.html" data-vi="Chỉnh nha trong suốt" data-en="Clear aligners">Chỉnh nha trong suốt</a></li>
+        <li><a href="dich-vu-bang-gia.html" data-vi="Implant kế hoạch số" data-en="Planned implants">Implant kế hoạch số</a></li>
+        <li><a href="dich-vu-bang-gia.html" data-vi="Phục hình CAD và CAM" data-en="CAD/CAM restorations">Phục hình CAD và CAM</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 data-vi="Giờ mở cửa (demo)" data-en="Opening hours (demo)">Giờ mở cửa (demo)</h4>
+      <ul>
+        <li><span data-vi="Thứ hai – Thứ sáu:" data-en="Monday – Friday:">Thứ hai – Thứ sáu:</span> <b>08:00 – 20:00</b></li>
+        <li><span data-vi="Thứ bảy:" data-en="Saturday:">Thứ bảy:</span> <b>08:00 – 16:00</b></li>
+        <li><span data-vi="Chủ nhật:" data-en="Sunday:">Chủ nhật:</span> <b data-vi="Nghỉ" data-en="Closed">Nghỉ</b></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap demo-note">
+    <span>© 2026 Lumen Dental — <span data-vi="layout demo, mọi dữ liệu minh hoạ" data-en="layout demo, all data illustrative">layout demo, mọi dữ liệu minh hoạ</span></span>
+    <span data-vi="Ảnh: Wikimedia Commons (xem tài liệu attribution)" data-en="Photos: Wikimedia Commons (see attribution docs)">Ảnh: Wikimedia Commons (xem tài liệu attribution)</span>
+  </div>
+</footer>
+
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

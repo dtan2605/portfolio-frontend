@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-i18n="meta.title.home">EliteCare International — Chuẩn mực chăm sóc y tế cao cấp</title>
+  <meta name="description" data-i18n-content="meta.desc.home" content="Bệnh viện tư nhân quốc tế EliteCare International. Đẳng cấp y khoa kết hợp không gian chữa lành riêng tư, phục vụ song ngữ chuẩn mực.">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body data-page="home">
+  <!-- Accessibility Skip Link -->
+  <a href="#main-content" class="skip-link">Chuyển đến nội dung chính</a>
+
+  <!-- Transparent Editorial Header -->
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="EliteCare International Home">
+        <span class="brand-logo-mark" aria-hidden="true">
+          <svg width="32" height="32" viewBox="0 0 48 48" fill="none">
+            <rect width="48" height="48" rx="8" fill="#0D1925"/>
+            <path d="M24 10v28M10 24h28" stroke="#C3A77E" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="24" cy="24" r="14" fill="none" stroke="#C3A77E" stroke-width="1.5" stroke-dasharray="2 3"/>
+            <circle cx="24" cy="24" r="3" fill="#C3A77E"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-title" data-i18n="brand.name">EliteCare</span>
+          <span class="brand-sub" data-i18n="brand.sub">INTERNATIONAL HOSPITAL</span>
+        </span>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="nav-desktop" aria-label="Main Navigation">
+        <a href="index.html" class="nav-link active" data-i18n="nav.home">Trang chủ</a>
+        <a href="pages/about.html" class="nav-link" data-i18n="nav.about">Giới thiệu</a>
+        <a href="pages/services.html" class="nav-link" data-i18n="nav.services">Chuyên khoa & Dịch vụ</a>
+        <a href="pages/patient-guide.html" class="nav-link" data-i18n="nav.guide">Hướng dẫn bệnh nhân</a>
+      </nav>
+
+      <!-- Header Actions: Language & Booking CTA -->
+      <div class="header-actions">
+        <div class="lang-switcher" role="group" aria-label="Language selection">
+          <button type="button" class="lang-btn active" data-lang="vi" aria-pressed="true">VI</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+
+        <button type="button" class="btn btn-primary" data-booking-open data-booking-placement="header">
+          <span data-i18n="nav.book">Đặt lịch khám</span>
+        </button>
+
+        <button type="button" class="menu-toggle" data-menu-toggle aria-expanded="false" data-i18n-aria-label="nav.menu.toggle" aria-label="Mở trình đơn">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="7" x2="21" y2="7"/>
+            <line x1="3" y1="12" x2="21" y2="12"/>
+            <line x1="3" y1="17" x2="21" y2="17"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div class="mobile-menu" data-mobile-menu aria-label="Mobile Navigation" role="dialog">
+    <div class="mobile-menu-header">
+      <div class="brand">
+        <span class="brand-title" data-i18n="brand.name">EliteCare</span>
+      </div>
+      <button type="button" class="mobile-menu-close" data-menu-toggle data-i18n-aria-label="nav.menu.close" aria-label="Đóng trình đơn">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"/>
+          <line x1="6" y1="6" x2="18" y2="18"/>
+        </svg>
+      </button>
+    </div>
+
+    <nav class="mobile-nav-links">
+      <a href="index.html" class="mobile-nav-link active" data-i18n="nav.home">Trang chủ</a>
+      <a href="pages/about.html" class="mobile-nav-link" data-i18n="nav.about">Giới thiệu</a>
+      <a href="pages/services.html" class="mobile-nav-link" data-i18n="nav.services">Chuyên khoa & Dịch vụ</a>
+      <a href="pages/patient-guide.html" class="mobile-nav-link" data-i18n="nav.guide">Hướng dẫn bệnh nhân</a>
+    </nav>
+
+    <div class="mobile-menu-actions">
+      <div class="lang-switcher" role="group" aria-label="Language selection">
+        <button type="button" class="lang-btn active" data-lang="vi" aria-pressed="true">VI</button>
+        <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <button type="button" class="btn btn-primary" data-booking-open data-booking-placement="mobile">
+        <span data-i18n="nav.book">Đặt lịch khám</span>
+      </button>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <!-- Cinematic Fullscreen Hero -->
+    <section class="hero" aria-label="Hero Section">
+      <div class="hero-bg">
+        <img src="assets/img/hero.jpg" alt="EliteCare International Hospital modern interior atrium" loading="eager">
+      </div>
+      <div class="hero-overlay"></div>
+      <div class="container hero-inner">
+        <span class="eyebrow" data-i18n="hero.eyebrow">BỆNH VIỆN TƯ NHÂN QUỐC TẾ CAO CẤP</span>
+        <h1 class="hero-title" data-i18n="hero.title">Chuẩn mực chăm sóc. Trải nghiệm khác biệt.</h1>
+        <p class="hero-subtitle" data-i18n="hero.subtitle">Sự giao hòa giữa chuyên môn y khoa xuất sắc và không gian trị liệu chuẩn mực quốc tế, kiến tạo hành trình chăm sóc sức khỏe an tâm, riêng tư và trọn vẹn.</p>
+        <div class="hero-actions">
+          <button type="button" class="btn btn-primary" data-booking-open>
+            <span data-i18n="hero.cta.book">Đặt lịch khám</span>
+          </button>
+          <a href="pages/services.html" class="btn btn-secondary">
+            <span data-i18n="hero.cta.services">Khám phá chuyên khoa</span>
+          </a>
+        </div>
+      </div>
+      <div class="hero-scroll-indicator" aria-hidden="true">
+        <span data-i18n="hero.scroll">Cuộn xuống để khám phá</span>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+          <path d="M12 5v14M19 12l-7 7-7-7"/>
+        </svg>
+      </div>
+    </section>
+
+    <!-- Quick Concierge Access Bar -->
+    <section class="concierge-bar" aria-label="Hospital Quick Access">
+      <div class="container">
+        <div class="concierge-grid">
+          <div class="concierge-item">
+            <svg class="concierge-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"/>
+              <polyline points="12 6 12 12 16 14"/>
+            </svg>
+            <div>
+              <h4 data-i18n="bar.hours.title">Giờ tiếp đón</h4>
+              <p data-i18n="bar.hours.desc">Thứ Hai – Chủ Nhật: 07:30 – 19:30</p>
+            </div>
+          </div>
+
+          <div class="concierge-item">
+            <svg class="concierge-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+            </svg>
+            <div>
+              <h4 data-i18n="bar.hotline.title">Hotline tư vấn</h4>
+              <p data-i18n="bar.hotline.desc">+84 (0) 28 3822 9999</p>
+            </div>
+          </div>
+
+          <div class="concierge-item">
+            <svg class="concierge-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+              <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+            </svg>
+            <div>
+              <h4 data-i18n="bar.emergency.title">Khoa cấp cứu 24/7</h4>
+              <p data-i18n="bar.emergency.desc">Sẵn sàng tiếp nhận khẩn cấp 24/7</p>
+            </div>
+          </div>
+
+          <div class="concierge-item">
+            <svg class="concierge-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"/>
+              <line x1="2" y1="12" x2="22" y2="12"/>
+              <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+            </svg>
+            <div>
+              <h4 data-i18n="bar.language.title">Song ngữ chuẩn mực</h4>
+              <p data-i18n="bar.language.desc">Hỗ trợ tiếng Việt &amp; tiếng Anh</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Care Philosophy (Editorial Split) -->
+    <section class="section" id="philosophy" aria-label="Care Philosophy">
+      <div class="container">
+        <div class="philosophy-grid">
+          <div>
+            <span class="eyebrow" data-i18n="philosophy.eyebrow">TRIẾT LÝ CHĂM SÓC</span>
+            <blockquote class="philosophy-quote" data-i18n="philosophy.quote">“Y khoa không chỉ là khoa học điều trị, mà là nghệ thuật lắng nghe và thấu cảm trong một không gian an yên tuyệt đối.”</blockquote>
+            <p class="philosophy-body" data-i18n="philosophy.body">Tại EliteCare International, chúng tôi định nghĩa lại trải nghiệm y tế: mỗi cá nhân được đón tiếp trong không gian tĩnh lặng, tôn trọng tối đa sự riêng tư và được đồng hành bởi hội đồng chuyên môn đa lĩnh vực.</p>
+
+            <div class="philosophy-pillars">
+              <div class="pillar-item">
+                <h3 class="pillar-title" data-i18n="philosophy.pillar1.title">Chăm sóc cá nhân hóa</h3>
+                <p class="pillar-desc" data-i18n="philosophy.pillar1.desc">Phác đồ điều trị và lộ trình chăm sóc được thiết kế riêng theo từng thể trạng và nhu cầu sinh hoạt.</p>
+              </div>
+              <div class="pillar-item">
+                <h3 class="pillar-title" data-i18n="philosophy.pillar2.title">Không gian chữa lành</h3>
+                <p class="pillar-desc" data-i18n="philosophy.pillar2.desc">Kiến trúc tận dụng ánh sáng tự nhiên, vật liệu sinh thái mang lại cảm giác thư thái như một kỳ nghỉ dưỡng.</p>
+              </div>
+              <div class="pillar-item">
+                <h3 class="pillar-title" data-i18n="philosophy.pillar3.title">Công nghệ chẩn đoán tiên tiến</h3>
+                <p class="pillar-desc" data-i18n="philosophy.pillar3.desc">Hệ thống chẩn đoán hình ảnh và xét nghiệm đồng bộ, mang lại kết quả nhanh chóng và độ chính xác cao.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="philosophy-visual">
+            <img src="assets/img/philosophy.jpg" alt="EliteCare private patient lounge and healing space" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Specialties (Dark Midnight Editorial Section) -->
+    <section class="section section--dark" id="specialties" aria-label="Featured Clinical Specialties">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow" data-i18n="home.specialties.eyebrow">CHUYÊN KHOA TIÊU BIỂU</span>
+          <h2 data-i18n="home.specialties.title">Năng lực y khoa chuyên sâu đa lĩnh vực</h2>
+          <p class="section-subtitle" data-i18n="home.specialties.desc">EliteCare quy tụ các chuyên khoa trọng yếu, kết hợp hội chẩn liên viện mang lại phác đồ can thiệp tối ưu nhất cho người bệnh.</p>
+        </div>
+
+        <div class="specialties-showcase">
+          <!-- Card 1: Cardiology -->
+          <article class="specialty-preview-card">
+            <div class="specialty-preview-media">
+              <img src="assets/img/specialty-cardiology.jpg" alt="Chuyên khoa Tim mạch EliteCare" loading="lazy">
+            </div>
+            <div class="specialty-preview-content">
+              <span class="specialty-preview-tag" data-i18n="spec.cardiology.tag">Chuyên sâu & Can thiệp</span>
+              <h3 class="specialty-preview-title" data-i18n="spec.cardiology.name">Tim mạch</h3>
+              <p class="specialty-preview-desc" data-i18n="spec.cardiology.short">Chẩn đoán và theo dõi bệnh lý tim mạch bằng công nghệ siêu âm tim màu và đo điện tim gắng sức.</p>
+              <div class="specialty-preview-actions">
+                <a href="pages/services.html" class="btn-link">
+                  <span data-i18n="home.specialties.viewall">Xem tất cả 8 chuyên khoa</span>
+                  <span aria-hidden="true">&rarr;</span>
+                </a>
+                <button type="button" class="btn btn-primary" data-booking-open data-specialty="cardiology">
+                  <span data-i18n="nav.book">Đặt lịch khám</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2: Gastroenterology -->
+          <article class="specialty-preview-card">
+            <div class="specialty-preview-media">
+              <img src="assets/img/specialty-gastroenterology.jpg" alt="Chuyên khoa Tiêu hóa & Gan mật EliteCare" loading="lazy">
+            </div>
+            <div class="specialty-preview-content">
+              <span class="specialty-preview-tag" data-i18n="spec.gastroenterology.tag">Chuyên sâu & Can thiệp</span>
+              <h3 class="specialty-preview-title" data-i18n="spec.gastroenterology.name">Tiêu hóa & Gan mật</h3>
+              <p class="specialty-preview-desc" data-i18n="spec.gastroenterology.short">Thăm khám các bệnh lý dạ dày, đại tràng, gan mật và nội soi không đau chuẩn quốc tế.</p>
+              <div class="specialty-preview-actions">
+                <a href="pages/services.html" class="btn-link">
+                  <span data-i18n="home.specialties.viewall">Xem tất cả 8 chuyên khoa</span>
+                  <span aria-hidden="true">&rarr;</span>
+                </a>
+                <button type="button" class="btn btn-primary" data-booking-open data-specialty="gastroenterology">
+                  <span data-i18n="nav.book">Đặt lịch khám</span>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Care Experience (Privilege Journey) -->
+    <section class="section section--soft" id="experience" aria-label="Care Experience">
+      <div class="container">
+        <div class="section-header section-header--center">
+          <span class="eyebrow" data-i18n="home.experience.eyebrow">TRẢI NGHIỆM ĐẶC QUYỀN</span>
+          <h2 data-i18n="home.experience.title">Mỗi bước đi là sự chu đáo và riêng tư</h2>
+        </div>
+
+        <div class="experience-grid">
+          <div class="experience-card">
+            <div class="experience-num" data-i18n="home.experience.step1.num">01</div>
+            <h3 data-i18n="home.experience.step1.title">Đặt hẹn & Đón tiếp riêng</h3>
+            <p data-i18n="home.experience.step1.desc">Khách hàng được tiếp đón tại sảnh chờ Concierge riêng biệt, hoàn tất thủ tục trong vòng vài phút.</p>
+          </div>
+
+          <div class="experience-card">
+            <div class="experience-num" data-i18n="home.experience.step2.num">02</div>
+            <h3 data-i18n="home.experience.step2.title">Thăm khám không vội vã</h3>
+            <p data-i18n="home.experience.step2.desc">Thời lượng tư vấn tối thiểu 30 phút cùng bác sĩ chuyên khoa, giải thích tường tận mọi thắc mắc.</p>
+          </div>
+
+          <div class="experience-card">
+            <div class="experience-num" data-i18n="home.experience.step3.num">03</div>
+            <h3 data-i18n="home.experience.step3.title">Hội chẩn đa chuyên khoa</h3>
+            <p data-i18n="home.experience.step3.desc">Đánh giá toàn diện các chỉ số sinh học và lập kế hoạch theo dõi sức khỏe dài hạn sau khám.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Executive Health Screening Packages -->
+    <section class="section" id="screening" aria-label="Health Screening Packages">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow" data-i18n="home.screening.eyebrow">TẦM SOÁT ĐỊNH KỲ</span>
+          <h2 data-i18n="home.screening.title">Chương trình kiểm tra sức khỏe thượng lưu</h2>
+          <p class="section-subtitle" data-i18n="home.screening.desc">Phòng bệnh hơn chữa bệnh. Các gói kiểm tra sức khỏe được cá nhân hóa theo độ tuổi, giới tính và tiền sử gia đình.</p>
+        </div>
+
+        <div class="screening-grid">
+          <div class="screening-card">
+            <h3 class="screening-title" data-i18n="home.screening.pkg1.title">Gói Tầm soát Tiêu chuẩn</h3>
+            <p class="screening-focus" data-i18n="home.screening.pkg1.focus">Đánh giá chức năng cơ bản, huyết áp, đường huyết, mỡ máu và tầm soát bệnh lý lối sống.</p>
+            <button type="button" class="btn btn-secondary--dark" data-booking-open data-specialty="preventive">
+              <span data-i18n="home.screening.consult">Nhận tư vấn gói khám</span>
+            </button>
+          </div>
+
+          <div class="screening-card featured">
+            <h3 class="screening-title" data-i18n="home.screening.pkg2.title">Gói Tầm soát Chuyên sâu Executive</h3>
+            <p class="screening-focus" data-i18n="home.screening.pkg2.focus">Tầm soát tim mạch toàn diện, nội soi tiêu hóa không đau, khảo sát chức năng gan mật và hô hấp.</p>
+            <button type="button" class="btn btn-primary" data-booking-open data-specialty="preventive">
+              <span data-i18n="home.screening.consult">Nhận tư vấn gói khám</span>
+            </button>
+          </div>
+
+          <div class="screening-card">
+            <h3 class="screening-title" data-i18n="home.screening.pkg3.title">Gói Tầm soát Toàn diện Elite Signature</h3>
+            <p class="screening-focus" data-i18n="home.screening.pkg3.focus">Đánh giá di truyền chuyên sâu, tầm soát ung thư sớm đa cơ quan, cộng hưởng từ MRI và chụp CT liều thấp.</p>
+            <button type="button" class="btn btn-secondary--dark" data-booking-open data-specialty="preventive">
+              <span data-i18n="home.screening.consult">Nhận tư vấn gói khám</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Patient Guide Teaser -->
+    <section class="section section--dark" id="guide-teaser" aria-label="International Patient Support">
+      <div class="container">
+        <div class="philosophy-grid">
+          <div>
+            <span class="eyebrow" data-i18n="home.guide.eyebrow">DÀNH CHO BỆNH NHÂN</span>
+            <h2 data-i18n="home.guide.title">Tiếp đón chu đáo bệnh nhân trong nước và quốc tế</h2>
+            <p class="section-subtitle" style="margin-bottom: 2rem;" data-i18n="home.guide.desc">Từ hướng dẫn bảo lãnh viện phí trực tiếp, hỗ trợ ngôn ngữ đến quy trình chuẩn bị trước xét nghiệm, chúng tôi luôn đồng hành cùng bạn.</p>
+            <a href="pages/patient-guide.html" class="btn btn-primary">
+              <span data-i18n="home.guide.btn">Xem hướng dẫn chi tiết</span>
+            </a>
+          </div>
+
+          <div class="philosophy-visual">
+            <img src="assets/img/guide-arrival.jpg" alt="EliteCare international concierge team" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Editorial Booking Callout Banner -->
+    <section class="editorial-cta" aria-label="Booking Call to Action">
+      <div class="container editorial-cta-inner">
+        <span class="eyebrow" data-i18n="cta.banner.eyebrow">SỨC KHỎE LÀ TÀI SẢN QUÝ GIÁ NHẤT</span>
+        <h2 class="editorial-cta-title" data-i18n="cta.banner.title">Khởi đầu hành trình chăm sóc sức khỏe chuẩn mực</h2>
+        <p class="editorial-cta-desc" data-i18n="cta.banner.desc">Đội ngũ chuyên viên y tế EliteCare International sẵn sàng lắng nghe và tư vấn lịch hẹn phù hợp nhất với quỹ thời gian của bạn.</p>
+        <button type="button" class="btn btn-primary" data-booking-open>
+          <span data-i18n="cta.banner.btn">Đặt lịch khám trực tuyến</span>
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <!-- Luxury Footer -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand-col">
+          <div class="brand">
+            <span class="brand-title" data-i18n="brand.name">EliteCare</span>
+            <span class="brand-sub" data-i18n="brand.sub">INTERNATIONAL HOSPITAL</span>
+          </div>
+          <p data-i18n="footer.desc">EliteCare International là bệnh viện tư nhân cao cấp giả định thuộc dự án LASA 1000 Themes. Website được thiết kế với mục đích trình diễn giao diện và công nghệ web.</p>
+          <p class="footer-disclaimer-notice" data-i18n="footer.disclaimer">Lưu ý y tế: Nội dung trên website chỉ mang tính chất minh họa trải nghiệm người dùng, không cấu thành lời khuyên y khoa, chỉ định chẩn đoán hay điều trị thực tế.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-i18n="footer.nav.title">Khám phá EliteCare</h4>
+          <ul class="footer-links">
+            <li><a href="index.html" data-i18n="nav.home">Trang chủ</a></li>
+            <li><a href="pages/about.html" data-i18n="nav.about">Giới thiệu</a></li>
+            <li><a href="pages/services.html" data-i18n="nav.services">Chuyên khoa & Dịch vụ</a></li>
+            <li><a href="pages/patient-guide.html" data-i18n="nav.guide">Hướng dẫn bệnh nhân</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-i18n="footer.service.title">Chuyên khoa mũi nhọn</h4>
+          <ul class="footer-links">
+            <li><a href="pages/services.html" data-i18n="spec.cardiology.name">Tim mạch</a></li>
+            <li><a href="pages/services.html" data-i18n="spec.gastroenterology.name">Tiêu hóa & Gan mật</a></li>
+            <li><a href="pages/services.html" data-i18n="spec.neurology.name">Thần kinh & Giấc ngủ</a></li>
+            <li><a href="pages/services.html" data-i18n="spec.preventive.name">Y học dự phòng & Tầm soát</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-i18n="footer.contact.title">Địa chỉ & Liên hệ</h4>
+          <div class="footer-contact-info">
+            <p data-i18n="footer.address">Khu đô thị Y tế Quốc tế, Quận 1, TP. Hồ Chí Minh (Địa chỉ mô phỏng minh họa)</p>
+            <p data-i18n="footer.tel">Hotline đặt hẹn: +84 (0) 28 3822 9999</p>
+            <p data-i18n="footer.email">Email: concierge@elitecare-hospital.vn</p>
+          </div>
+          <button type="button" class="btn btn-primary" data-booking-open data-booking-placement="footer">
+            <span data-i18n="nav.book">Đặt lịch khám</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p data-i18n="footer.rights">© 2026 EliteCare International Hospital. Mã giao diện LASA: MED-02. Bản quyền thuộc dự án LASA 1000 Themes.</p>
+        <a href="#main-content" class="btn-link" data-i18n="footer.backtotop">Về đầu trang</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Floating Sticky CTA -->
+  <div class="mobile-sticky-bar" aria-label="Mobile Sticky Action">
+    <button type="button" class="btn btn-primary" data-booking-open data-booking-placement="mobile">
+      <span data-i18n="nav.book">Đặt lịch khám</span>
+    </button>
+  </div>
+
+  <!-- Shared Booking Dialog Modal -->
+  <dialog class="booking-dialog" data-booking-modal aria-labelledby="modal-booking-title">
+    <div class="modal-header">
+      <span class="eyebrow" data-i18n="modal.eyebrow">ĐẶT LỊCH HẸN TRỰC TUYẾN</span>
+      <h2 id="modal-booking-title" data-i18n="modal.title">Hành trình chăm sóc sức khỏe thượng lưu</h2>
+      <p class="modal-intro" data-i18n="modal.intro">Vui lòng hoàn tất thông tin bên dưới. Chuyên viên chăm sóc khách hàng EliteCare sẽ liên hệ xác nhận lịch khám phù hợp nhất.</p>
+      <button type="button" class="modal-close-btn" data-booking-close data-i18n-aria-label="modal.close" aria-label="Đóng cửa sổ">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"/>
+          <line x1="6" y1="6" x2="18" y2="18"/>
+        </svg>
+      </button>
+    </div>
+
+    <div class="modal-body">
+      <form data-booking-form novalidate>
+        <div class="form-grid">
+          <div class="form-group">
+            <label class="form-label" for="booking-name" data-i18n="form.name">Họ và tên</label>
+            <input type="text" id="booking-name" name="name" required class="form-input" data-i18n-placeholder="form.name.placeholder" placeholder="Ví dụ: Nguyễn Văn An" aria-describedby="error-name" autocomplete="off">
+            <p class="field-error" id="error-name" hidden></p>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="booking-phone" data-i18n="form.phone">Số điện thoại liên hệ</label>
+            <input type="tel" id="booking-phone" name="phone" required class="form-input" data-i18n-placeholder="form.phone.placeholder" placeholder="Ví dụ: 0901 234 567" aria-describedby="error-phone" autocomplete="off">
+            <p class="field-error" id="error-phone" hidden></p>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="booking-email" data-i18n="form.email">Email liên hệ</label>
+            <input type="email" id="booking-email" name="email" class="form-input" data-i18n-placeholder="form.email.placeholder" placeholder="Ví dụ: an.nguyen@example.com" aria-describedby="error-email" autocomplete="off">
+            <p class="field-error" id="error-email" hidden></p>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="booking-service" data-i18n="form.service">Chuyên khoa mong muốn</label>
+            <select id="booking-service" name="service" required class="form-select" aria-describedby="error-service">
+              <option value="" data-i18n="form.service.placeholder">Chọn chuyên khoa phù hợp</option>
+              <option value="general" data-i18n="spec.general.name">Nội tổng quát</option>
+              <option value="cardiology" data-i18n="spec.cardiology.name">Tim mạch</option>
+              <option value="gastroenterology" data-i18n="spec.gastroenterology.name">Tiêu hóa & Gan mật</option>
+              <option value="orthopedics" data-i18n="spec.orthopedics.name">Cơ xương khớp & Cột sống</option>
+              <option value="neurology" data-i18n="spec.neurology.name">Thần kinh & Giấc ngủ</option>
+              <option value="obgyn" data-i18n="spec.obgyn.name">Sản phụ khoa</option>
+              <option value="pediatrics" data-i18n="spec.pediatrics.name">Nhi khoa & Tiêm chủng</option>
+              <option value="preventive" data-i18n="spec.preventive.name">Y học dự phòng & Tầm soát</option>
+            </select>
+            <p class="field-error" id="error-service" hidden></p>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="booking-date" data-i18n="form.date">Ngày khám mong muốn</label>
+            <input type="date" id="booking-date" name="date" required class="form-input" aria-describedby="error-date">
+            <p class="field-error" id="error-date" hidden></p>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="booking-time" data-i18n="form.time">Khung giờ ưu tiên</label>
+            <select id="booking-time" name="time" required class="form-select" aria-describedby="error-time">
+              <option value="" data-i18n="form.time.placeholder">Chọn khung giờ thăm khám</option>
+              <option value="morning" data-i18n="form.time.morning">Buổi sáng — 08:00 – 12:00</option>
+              <option value="afternoon" data-i18n="form.time.afternoon">Buổi chiều — 13:30 – 17:30</option>
+            </select>
+            <p class="field-error" id="error-time" hidden></p>
+          </div>
+
+          <div class="form-group full-width">
+            <label class="form-label" for="booking-lang" data-i18n="form.language">Ngôn ngữ giao tiếp ưu tiên</label>
+            <select id="booking-lang" name="preferred_language" class="form-select">
+              <option value="vi" data-i18n="form.lang.vi">Tiếng Việt (Vietnamese)</option>
+              <option value="en" data-i18n="form.lang.en">Tiếng Anh (English)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-consent">
+          <input type="checkbox" id="booking-consent" name="consent" required aria-describedby="error-consent">
+          <label for="booking-consent" data-i18n="form.consent">Tôi hiểu đây là bản demo minh họa giao diện; thông tin cá nhân chỉ được kiểm tra tạm thời, không được gửi qua mạng hay lưu trữ.</label>
+        </div>
+        <p class="field-error" id="error-consent" hidden style="margin-top: -1rem; margin-bottom: 1rem;"></p>
+
+        <div class="form-submit-row">
+          <button type="submit" class="btn btn-primary">
+            <span data-i18n="form.submit">Gửi yêu cầu đặt lịch demo</span>
+          </button>
+        </div>
+      </form>
+
+      <div data-booking-status role="status" aria-live="polite" class="demo-status"></div>
+    </div>
+  </dialog>
+
+  <!-- Scripts -->
+  <script src="assets/js/content.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

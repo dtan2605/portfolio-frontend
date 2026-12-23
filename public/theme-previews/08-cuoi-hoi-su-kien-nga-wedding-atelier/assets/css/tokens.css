@@ -1,0 +1,62 @@
+/* NGÀ Wedding Atelier — tokens following the Nothin' design system (DESIGN.md).
+   Source values from Nothin' are kept verbatim; additions are marked [ext] and justified in design/DESIGN.md. */
+:root {
+  /* Color (Nothin') */
+  --color-surface-base: #000000;
+  --color-border-default: #ffffff;
+  --color-text-tertiary: #8e8e8e;            /* 6.41:1 on surface.base */
+  /* Color [ext] */
+  --color-text-primary: #ffffff;             /* 21:1 — implied by border.default; Nothin' text is white on black */
+  --color-text-inverse: #000000;             /* on filled (white) controls */
+  --color-feedback-error: #ff8a80;           /* 9.2:1 on surface.base — error state required by component rules */
+  /* [ext] Light surface — Nothin' opens on white and turns black on scroll (observed on noth.in) */
+  --color-surface-inverse: #ffffff;
+  --color-text-tertiary-on-light: #5c5c5c;   /* 6.69:1 on white; #8e8e8e is only 3.28:1 there */
+
+  /* Typography (Nothin') */
+  --font-family-primary: "PP Neue Montreal", "Inter Tight", Arial, sans-serif; /* Neue Montreal is commercial; Inter Tight is the licensed-free fallback with Vietnamese */
+  --font-size-xs: 11.52px;
+  --font-size-sm: 13.44px;
+  --font-size-md: 14px;
+  --font-size-lg: 15.36px;
+  --font-size-xl: 24px;
+  --font-size-2xl: 38.4px;
+  --font-size-3xl: 76.8px;
+  --font-weight-base: 500;
+  --font-line-height-base: 1.1;              /* 15.4px / 14px */
+  /* [ext] reading text needs more leading than 1.1 for Vietnamese diacritics */
+  --font-line-height-body: 1.45;
+
+  /* Spacing (Nothin') */
+  --space-1: 1.54px;
+  --space-2: 3.84px;
+  --space-3: 6px;
+  --space-4: 7.68px;
+  --space-5: 13.44px;
+  --space-6: 15.36px;
+  --space-7: 19.2px;
+  --space-8: 19.68px;
+  /* Layout composites — multiples of Nothin' tokens only, no new base values */
+  --space-gutter: calc(var(--space-7) * 2);        /* 38.4px */
+  --space-block: calc(var(--space-8) * 3);         /* 59px */
+  --space-section: calc(var(--space-8) * 7);       /* 137.8px */
+
+  /* Radius / motion (Nothin') */
+  --radius-xs: 4px;                                 /* inputs, media */
+  --radius-sm: 96px;                                /* buttons */
+  --radius-md: 100px;                               /* chips / tags */
+  --motion-duration-instant: 300ms;
+  --motion-duration-fast: 400ms;
+  --motion-easing: cubic-bezier(.22, 1, .36, 1);    /* [ext] easing not specified by Nothin' */
+  /* [ext] Choreography measured from noth.in main.js (GSAP): power4.inOut,
+     char reveal 1.2s / stagger .03s, clip reveal 1.4s, page curtain 1s. UI state changes keep instant/fast. */
+  --motion-reveal: 1.2s;
+  --motion-clip: 1.4s;
+
+  /* Layout [ext] */
+  --container-max: 1440px;
+  --header-height: calc(var(--space-8) * 4);       /* 78.7px */
+}
+@media (max-width: 760px) {
+  :root { --space-gutter: var(--space-6); --space-section: calc(var(--space-8) * 4); --space-block: calc(var(--space-8) * 2); }
+}

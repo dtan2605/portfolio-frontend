@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gửi bản vẽ xin báo giá gia công CNC — TINH</title><meta name="description" content="Tải file STEP, IGES, PDF hoặc DWG; ghi vật liệu, số lượng, dung sai, xử lý bề mặt. Báo giá trong 24 giờ làm việc.">
+<meta property="og:title" content="Gửi bản vẽ xin báo giá gia công CNC — TINH"><meta property="og:description" content="Tải file STEP, IGES, PDF hoặc DWG; ghi vật liệu, số lượng, dung sai, xử lý bề mặt. Báo giá trong 24 giờ làm việc."><meta property="og:image" content="../assets/img/split.jpg">
+<link rel="alternate" hreflang="en" href="en/rfq.html">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../css/fonts.css"><link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Bỏ qua, tới nội dung chính</a>
+<p class="demo-note">Bản mẫu thiết kế — tên TINH, máy móc, số liệu, khách hàng và chứng nhận là dữ liệu mẫu, không đại diện doanh nghiệp thật.</p>
+<header class="site-header"><div class="wrap hdr">
+  <a class="logo" href="trang-chu.html" aria-label="TINH — Trang chủ"><svg viewBox="0 0 30 30" aria-hidden="true"><rect x=".5" y=".5" width="29" height="29" fill="none" stroke="currentColor"/><circle cx="15" cy="15" r="9" fill="none" stroke="#0d6e6e" stroke-width="2"/><circle cx="15" cy="15" r="4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><b>TINH</b><span>Gia công CNC</span></a>
+  <nav class="nav" id="site-nav" aria-label="Điều hướng chính"><ul><li><a href="phay-tien-cnc.html">Dịch vụ</a></li><li><a href="nganh.html">Ngành</a></li><li><a href="nang-luc.html">Năng lực</a></li><li><a href="gioi-thieu.html">Giới thiệu</a></li><li><a href="tin-tuc.html">Tin tức</a></li></ul></nav>
+  <a class="lang" href="en/rfq.html" hreflang="en" lang="en"><span class="sr-only">English: </span>EN</a>
+  <a class="btn btn--fill btn--sm hdr-cta" href="bao-gia.html">Gửi bản vẽ báo giá</a>
+  <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><svg class="icon m" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="icon x" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+</div></header>
+
+<main id="main">
+<section class="p-hero"><div class="wrap">
+  <p class="crumbs"><a href="trang-chu.html">Trang chủ</a> / Báo giá</p>
+  <span class="label">RFQ</span><h1>Gửi bản vẽ, nhận báo giá trong 24 giờ làm việc</h1>
+  <p class="lead muted">Trường có dấu * là bắt buộc. Cần ít nhất một file bản vẽ hoặc phần mô tả.</p>
+</div></section>
+<section class="section" style="padding-top:var(--s7)"><div class="wrap cols2">
+  <form class="form" novalidate data-form aria-labelledby="f-h">
+    <h2 id="f-h" class="field--full" style="font-size:1.5rem;margin:0">Chi tiết cần gia công</h2>
+    <div class="field field--full"><label for="f-file">File bản vẽ (STEP, IGES, PDF, DWG)</label><input id="f-file" name="files" type="file" multiple accept=".step,.stp,.igs,.iges,.pdf,.dwg,.dxf,.x_t,.zip" aria-describedby="h-file e-file"><span class="hint" id="h-file">Bản mẫu: file không được tải lên đâu cả.</span><ul class="filelist" data-filelist></ul><span class="err" id="e-file"></span></div>
+    <div class="field field--full"><label for="f-desc">Mô tả</label><textarea id="f-desc" name="desc" aria-describedby="h-desc"></textarea><span class="hint" id="h-desc">Công dụng chi tiết, kích thước quan trọng, yêu cầu đặc biệt.</span></div>
+    <div class="field"><label for="f-svc">Dịch vụ</label><select id="f-svc" name="service"><option value="">— Chọn —</option><option value="svc-mill">Phay & tiện CNC chính xác</option><option value="svc-proto">Đơn mẫu & số lượng nhỏ</option><option value="svc-batch">Sản xuất loạt & xử lý bề mặt</option><option value="svc-qc">Đo kiểm & hồ sơ chất lượng</option><option value="svc-extra">Dịch vụ mở rộng</option></select></div>
+    <div class="field"><label for="f-ind">Ngành</label><select id="f-ind" name="industry"><option value="">— Chọn —</option><option value="ind-auto">Ô tô & xe máy</option><option value="ind-elec">Điện tử & bán dẫn</option><option value="ind-optic">Quang học & thiết bị đo</option><option value="ind-med">Thiết bị y tế</option><option value="ind-mach">Máy công nghiệp & phụ tùng thay thế</option></select></div>
+    <div class="field"><label for="f-mat">Vật liệu</label><select id="f-mat" name="material"><option value="">— Chọn —</option><option>Nhôm</option><option>Thép</option><option>Inox</option><option>Đồng</option><option>Nhựa kỹ thuật</option><option>Khác / chưa rõ</option></select></div>
+    <div class="field"><label for="f-qty">Số lượng *</label><input id="f-qty" name="qty" inputmode="numeric" required aria-describedby="h-qty e-qty"><span class="hint" id="h-qty">Có thể ghi nhiều mức: 10 / 500 / 5000</span><span class="err" id="e-qty"></span></div>
+    <div class="field"><label for="f-tol">Dung sai chặt nhất (mm)</label><input id="f-tol" name="tol" placeholder="±0,01"></div>
+    <div class="field"><label for="f-fin">Xử lý bề mặt</label><input id="f-fin" name="finish" placeholder="Anod đen, mạ niken…"></div>
+    <div class="field"><label for="f-date">Ngày cần hàng</label><input id="f-date" name="date" type="date"></div>
+    <fieldset class="field field--full"><legend>Hồ sơ cần kèm</legend><div class="choices">
+      <label><input type="checkbox" name="docs" value="fai">FAI</label><label><input type="checkbox" name="docs" value="cmm">Báo cáo CMM</label><label><input type="checkbox" name="docs" value="coc">CO/CQ vật liệu</label><label><input type="checkbox" name="docs" value="nda">Cần ký NDA trước</label></div></fieldset>
+    <h2 class="field--full" style="font-size:1.5rem;margin:var(--s5) 0 0">Thông tin liên hệ & giao hàng</h2>
+    <div class="field"><label for="f-name">Họ tên *</label><input id="f-name" name="name" autocomplete="name" required aria-describedby="e-name"><span class="err" id="e-name"></span></div>
+    <div class="field"><label for="f-co">Công ty</label><input id="f-co" name="company" autocomplete="organization"></div>
+    <div class="field"><label for="f-mail">Email *</label><input id="f-mail" name="email" type="email" autocomplete="email" required aria-describedby="e-mail"><span class="err" id="e-mail"></span></div>
+    <div class="field"><label for="f-phone">Điện thoại / Zalo</label><input id="f-phone" name="phone" type="tel" autocomplete="tel"></div>
+    <div class="field"><label for="f-ctry">Quốc gia giao hàng</label><select id="f-ctry" name="country" data-country><option value="VN" selected>Việt Nam</option><option value="JP">Nhật Bản</option><option value="KR">Hàn Quốc</option><option value="EU">Liên minh châu Âu</option><option value="US">Hoa Kỳ</option><option value="OT">Khác</option></select></div>
+    <div class="field" data-incoterm><label for="f-inco">Incoterms</label><select id="f-inco" name="incoterm"><option>EXW</option><option selected>FOB Cát Lái</option><option>DAP</option><option>Chưa rõ — tư vấn giúp</option></select></div>
+    <div class="field field--full"><button class="btn btn--fill" type="submit">Gửi yêu cầu báo giá</button></div>
+    <div class="status" role="status" tabindex="-1" hidden data-status></div>
+  </form>
+  <aside class="aside"><h2 style="font-size:1.3rem">Sau khi gửi</h2>
+    <ul class="ticks"><li>Kỹ sư xác nhận đã nhận trong 2 giờ làm việc (mẫu).</li><li>Ghi chú DFM nếu có điểm khó gia công.</li><li>Báo giá theo số lượng, thời gian giao trong 24 giờ làm việc.</li><li>Đặt hàng → mẫu đầu + FAI → sản xuất.</li></ul>
+    <p class="muted">Bảo mật: bản vẽ chỉ dùng để báo giá; ký NDA trước khi bạn gửi nếu cần.</p>
+    <p><a href="mailto:rfq@tinh.example">rfq@tinh.example</a><br><a href="tel:+842740006886">0274 000 6886</a> · Zalo 0900 333 886</p></aside>
+</div></section>
+</main>
+<section class="cta dark" aria-labelledby="cta-h"><div class="wrap cta__grid">
+  <div><span class="label">Báo giá</span><h2 id="cta-h">Gửi bản vẽ trước 15:00, nhận báo giá trước 9:00 sáng hôm sau giờ Tokyo – Seoul.</h2></div>
+  <div><p class="muted">Vì Việt Nam ở GMT+7, báo giá làm trong chiều – tối nay đến tay bạn đầu ngày làm việc tiếp theo ở Nhật, Hàn (cam kết mẫu).</p>
+  <div class="actions"><a class="btn btn--fill" href="bao-gia.html">Gửi bản vẽ báo giá <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn btn--line" href="mailto:rfq@tinh.example">rfq@tinh.example</a></div></div>
+</div></section>
+<footer class="site-footer dark"><div class="wrap">
+  <div class="foot">
+    <div><a class="logo" href="trang-chu.html" aria-label="TINH"><svg viewBox="0 0 30 30" aria-hidden="true"><rect x=".5" y=".5" width="29" height="29" fill="none" stroke="currentColor"/><circle cx="15" cy="15" r="9" fill="none" stroke="#0d6e6e" stroke-width="2"/><circle cx="15" cy="15" r="4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><b>TINH</b></a><p style="margin-top:var(--s4)">Xưởng gia công CNC chính xác tại Bình Dương: phay, tiện, đơn mẫu, sản xuất loạt, đo kiểm — cho khách trong nước và xuất khẩu.</p><p>KCN mẫu, Thuận An, Bình Dương</p></div>
+    <div><h2>Dịch vụ</h2><ul><li><a href="phay-tien-cnc.html">Phay & tiện CNC chính xác</a></li><li><a href="gia-cong-mau.html">Đơn mẫu & số lượng nhỏ</a></li><li><a href="san-xuat-loat.html">Sản xuất loạt & xử lý bề mặt</a></li><li><a href="do-kiem-chat-luong.html">Đo kiểm & hồ sơ chất lượng</a></li><li><a href="dich-vu-mo-rong.html">Dịch vụ mở rộng</a></li></ul></div>
+    <div><h2>Ngành</h2><ul><li><a href="nganh-o-to.html">Ô tô & xe máy</a></li><li><a href="nganh-dien-tu.html">Điện tử & bán dẫn</a></li><li><a href="nganh-quang-hoc.html">Quang học & thiết bị đo</a></li><li><a href="nganh-y-te.html">Thiết bị y tế</a></li><li><a href="nganh-may-cong-nghiep.html">Máy công nghiệp & phụ tùng thay thế</a></li></ul></div>
+    <div><h2>Liên hệ</h2><ul><li><a href="tel:+842740006886">0274 000 6886</a></li><li><a href="mailto:rfq@tinh.example">rfq@tinh.example</a></li><li>Zalo 0900 333 886</li><li><a href="nang-luc.html">Năng lực</a></li><li><a href="gioi-thieu.html">Giới thiệu</a></li><li><a href="tin-tuc.html">Tin tức</a></li></ul></div>
+  </div>
+  <div class="legal"><p>© <span data-year>2026</span> TINH — tên đề xuất cho bản mẫu. Máy móc, dung sai, số liệu, khách hàng, địa chỉ và chứng nhận là dữ liệu mẫu, cần thay bằng thông tin thật trước khi xuất bản.</p><p>Ảnh minh hoạ từ Unsplash, không phải chi tiết do TINH gia công.</p></div>
+</div></footer>
+<script src="../js/main.js" defer></script>
+</body>
+</html>

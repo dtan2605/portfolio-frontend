@@ -1,0 +1,29 @@
+ATTRIBUTIONS — nha-lim-hanoi (web/assets/img)
+Nguồn: Unsplash (Unsplash License, lọc license=free), tải 2026-10-26, nén ≤1800px. Ảnh minh hoạ, không phải khách sạn thật.
+thumb.jpg và screens/*.webp là ảnh chụp chính giao diện này.
+
+file	ảnh gốc	từ khoá
+n-mat-tien.jpg	https://images.unsplash.com/photo-1600869080148-338f85fb17f8	hanoi-old-quarter
+n-ban-cong.jpg	https://images.unsplash.com/photo-1616424649579-4d280a3680e2	hanoi-balcony
+n-xich-lo.jpg	https://images.unsplash.com/photo-1758104372690-0e14bc4dec5c	hanoi-vintage
+n-pho-vang.jpg	https://images.unsplash.com/photo-1650283591980-82762ab855dc	hanoi-vintage
+n-ho-guom.jpg	https://images.unsplash.com/photo-1676557058640-ac6ed13a68de	hoan-kiem-lake
+n-cua-go.jpg	https://images.unsplash.com/photo-1754078226734-a3a10f467f84	vietnamese-wooden-house
+n-cua-go-2.jpg	https://images.unsplash.com/photo-1754078218043-c26baf4030a6	vietnamese-wooden-house
+n-cau-thang.jpg	https://images.unsplash.com/photo-1781010080417-240b32d76d63	indochine-interior
+n-phong-1.jpg	https://images.unsplash.com/photo-1661205581050-5f433903720a	hoi-an-room
+n-phong-2.jpg	https://images.unsplash.com/photo-1582719478250-c89cae4dc85b	hoi-an-room
+n-phong-3.jpg	https://images.unsplash.com/photo-1708517196691-b1d75c483e4b	hoi-an-room
+n-phong-4.jpg	https://images.unsplash.com/photo-1706093537058-751d5a49a8c3	hoi-an-room
+n-phong-5.jpg	https://images.unsplash.com/photo-1744100011702-b3b465b32bd5	hoi-an-room
+n-pho.jpg	https://images.unsplash.com/photo-1677837914128-2367031a11e7	hanoi-pho
+n-bun-cha.jpg	https://images.unsplash.com/photo-1742893368398-128bded9c656	bun-cha
+n-ca-phe-trung.jpg	https://images.unsplash.com/photo-1751569543716-70c5fb9a8298	egg-coffee
+n-tra.jpg	https://images.unsplash.com/photo-1613573488857-3ace0b5ac0c7	vietnamese-tea
+n-tra-2.jpg	https://images.unsplash.com/photo-1721373489867-b95a7b3fe16c	vietnamese-tea
+n-ganh-hoa.jpg	https://images.unsplash.com/photo-1677837616189-499d9da0f522	hanoi-street
+n-duong-tau.jpg	https://images.unsplash.com/photo-1692872031707-4214d2f62adc	hanoi-train-street
+n-gom.jpg	https://images.unsplash.com/photo-1696527354499-c8ee63cf90da	vietnam-ceramics
+n-ao-dai.jpg	https://images.unsplash.com/photo-1722111008496-8c8cdbd51d82	ao-dai
+n-pho-dem.jpg	https://images.unsplash.com/photo-1718942900361-d01a1ee8d077	hanoi-night
+n-tuong-do.jpg	https://images.unsplash.com/photo-1765994898128-ded6c47fb713	hoi-an-room

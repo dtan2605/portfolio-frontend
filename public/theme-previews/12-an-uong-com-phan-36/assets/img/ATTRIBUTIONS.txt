@@ -1,0 +1,31 @@
+ATTRIBUTIONS — com-phan-36 (web/assets/img)
+Nguồn: Unsplash (Unsplash License), tải 2026-10-22, nén ≤230 KB. Ảnh minh hoạ, không phải quán/món thật.
+
+file	unsplash page	alt
+com-trang.jpg	https://unsplash.com/photos/a-bowl-of-white-rice-with-black-sesame-seeds-ysxmxPaeiIc	a bowl of white rice with black sesame seeds
+com-lut.jpg	https://unsplash.com/photos/a-wooden-bowl-filled-with-rice-on-top-of-a-table-XwqOKY7evdw	a wooden bowl filled with rice on top of a table
+com-it.jpg	https://unsplash.com/photos/rice-with-sesame-in-black-bowl-zXNC_lBBVGE	rice with sesame in black bowl
+ga-kho-gung.jpg	https://unsplash.com/photos/cooked-food-on-white-ceramic-plate-VhuC3z2o8vQ	cooked food on white ceramic plate
+thit-kho.jpg	https://unsplash.com/photos/a-close-up-of-food-in-a-bowl-on-a-table-kRYg25DO9R0	a close up of food in a bowl on a table
+heo-quay.jpg	https://unsplash.com/photos/brown-and-black-bread-on-black-ceramic-plate-fLGAFGpqzKk	brown and black bread on black ceramic plate
+ca-chien.jpg	https://unsplash.com/photos/cooked-food-on-black-tray-v5yVy3IhSRU	cooked food on black tray
+dau-hu-sot-ca.jpg	https://unsplash.com/photos/soup-with-vegetables-in-brown-ceramic-bowl-RKlo9m49Axc	soup with vegetables in brown ceramic bowl
+trung-op-la.jpg	https://unsplash.com/photos/sunny-side-up-egg-on-black-ceramic-plate-uh0zvg5VjlA	sunny side up egg on black ceramic plate
+ga-xao.jpg	https://unsplash.com/photos/a-plate-of-chicken-and-rice-with-cucumbers-and-a-glass-of-wine-RO_TscDvpqY	a plate of chicken and rice with cucumbers and a glass of wine
+rau-muong-xao.jpg	https://unsplash.com/photos/a-bowl-of-broccoli-and-other-vegetables-on-a-table-KB2dZ9qBnA4	a bowl of broccoli and other vegetables on a table
+rau-cai-tay.jpg	https://unsplash.com/photos/a-fork-stirs-a-pot-of-cooked-green-vegetables-qkrbc0HjY0k	A fork stirs a pot of cooked green vegetables
+rau-xao-toi.jpg	https://unsplash.com/photos/a-white-plate-topped-with-green-beans-and-veggies-0dIp5xbSJ8U	a white plate topped with green beans and veggies
+canh-cai.jpg	https://unsplash.com/photos/napa-cabbage-soup-with-mushrooms-osrRzwRbOAc	A small bowl of soup with napa cabbage and shiitake mushrooms on wood
+canh-chua.jpg	https://unsplash.com/photos/cooked-vegetables-in-bowl-ZPWR_TWZ4HA	cooked vegetables in bowl
+canh-bi.jpg	https://unsplash.com/photos/vegetable-soup-in-black-bowl-YdMbzFOxbMQ	A bowl of vegetable soup with cabbage and carrots on a green placemat
+tra-chanh.jpg	https://unsplash.com/photos/clear-drinking-glass-with-tea-kbch-i63YTg	clear drinking glass with tea
+nuoc-chanh.jpg	https://unsplash.com/photos/lemon-juice-in-glass-with-mint-herb-cLmCH3aygHk	lemon juice in glass with mint herb
+tra-cam.jpg	https://unsplash.com/photos/beverage-with-lemon-WKCjwrtjhVg	beverage with lemon
+tra-nong.jpg	https://unsplash.com/photos/two-glasses-of-hot-tea-with-lemon-WZM7niGwWr8	Two glasses of hot tea with lemon
+do-chua.jpg	https://unsplash.com/photos/clear-glass-jar-with-green-fruit-inside-AjPYvrd5yN8	clear glass jar with green fruit inside
+quay-com.jpg	https://unsplash.com/photos/street-food-stall-with-many-dishes-and-varied-dishes-puqIBmyZPGA	Street food stall with many dishes and varied dishes
+an-nhom.jpg	https://unsplash.com/photos/group-of-friends-gathered-around-a-table-for-a-meal-MAFMkfevd7w	Group of friends gathered around a table for a meal
+mam-top.jpg	https://unsplash.com/photos/people-sharing-meal-of-tofu-GjOOyePlMqM	People sharing a meal of tofu, cucumber salad, and vegetables at a table
+an-ban.jpg	https://unsplash.com/photos/people-eating-dumplings-with-soy-sauce-6YflGmx1wPE	Two people using chopsticks to eat dumplings from a plate with soy sauce
+mam-dau-hu.jpg	https://unsplash.com/photos/a-wooden-table-topped-with-bowls-of-food-idveVMe3GGg	a wooden table topped with bowls of food
+ga-nuong.jpg	https://unsplash.com/photos/a-plate-of-food-on-a-table-Dci1H_S8htY	a plate of food on a table

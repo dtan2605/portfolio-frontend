@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NGÀ Wedding Atelier — Ngày cưới, may đo tinh tế</title>
+  <meta name="description" content="Wedding planner lên kế hoạch, thiết kế không gian và điều phối đám cưới theo phong cách may đo. Đặt lịch tư vấn.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;800&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <script>if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('js-motion');</script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js" defer></script>
+  <script src="motion.js" defer></script>
+</head>
+<body class="is-light has-hero">
+<a class="skip-link" href="#main">Bỏ qua đến nội dung chính</a>
+<div class="curtain" aria-hidden="true"></div>
+<div class="cursor" aria-hidden="true"><span>Xem</span></div>
+
+<header class="site-header">
+  <a class="logo" href="index.html" aria-label="NGÀ Wedding Atelier — Trang chủ">NGÀ</a>
+  <div class="menu">
+    <button class="menu__toggle" type="button" aria-expanded="false" aria-controls="menu-list">Menu <span aria-hidden="true">::</span></button>
+    <nav class="menu__list" id="menu-list" aria-label="Menu chính">
+      <ul>
+        <li><a href="index.html" aria-current="page">Trang chủ</a></li>
+        <li><a href="about.html">Giới thiệu</a></li>
+        <li><a href="blog.html">Bài viết</a></li>
+        <li><a href="index.html#dat-lich">Đặt lịch</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- HERO — giant wordmark (REQ-HOME-001) -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero__top">
+      <p class="hero__tag" data-split="lines" data-load data-delay="0.1">Không phải một gói dịch vụ, mà là một số đo.<br>Vì ngày cưới của bạn chỉ có một.</p>
+      <a class="btn btn--solid" href="#dat-lich" data-fade data-load data-delay="0.5">Đặt lịch tư vấn <span aria-hidden="true">→</span></a>
+    </div>
+    <h1 id="hero-title" class="hero__logo" aria-label="NGÀ Wedding Atelier"><span class="hero__mask" aria-hidden="true"><span data-logo>N</span><span data-logo>G</span><span data-logo>À</span></span></h1>
+    <div class="hero__bottom">
+      <span data-fade data-load data-delay="0.9">Wedding atelier · [Thành phố]</span>
+      <span data-fade data-load data-delay="1"><a class="link" href="#">Instagram</a> / <a class="link" href="#">Facebook</a></span>
+    </div>
+  </section>
+
+  <!-- STATEMENT + MEDIA CARD (REQ-HOME-002) -->
+  <section class="section statement-block" aria-labelledby="st-title">
+    <div class="container">
+      <h2 id="st-title" class="h-display" data-split>Phần lớn đám cưới được tổ chức.<br>Chúng tôi may đo chúng.</h2>
+    </div>
+    <div class="expand" data-expand>
+      <figure data-clip="0"><img src="https://images.unsplash.com/photo-1469371670807-013ccf25f16a?w=1800&q=75&auto=format&fit=crop" width="1800" height="1013" alt="Lối đi lễ cưới ngoài trời hai bên là những trụ hoa hồng trắng và hồng phấn"></figure>
+      <p class="credit">Ảnh minh họa (Unsplash) — sẽ thay bằng đám cưới do NGÀ thực hiện</p>
+    </div>
+  </section>
+
+  <!-- WORKS — page turns black here (REQ-HOME-004) -->
+  <section class="section works" data-dark aria-labelledby="works-title">
+    <div class="container">
+      <div class="works__head">
+        <h2 id="works-title" class="h-section" data-split>Những chi tiết</h2>
+        <p class="muted" data-fade>Nơi gu thẩm mỹ gặp câu chuyện của hai bạn.</p>
+      </div>
+      <ul class="works__grid">
+        <li class="work" style="--col:1 / 7"><a href="#" data-cursor="Xem"><figure data-clip><img src="https://images.unsplash.com/photo-1655516433028-9e0e1599cf8b?w=1000&q=72&auto=format&fit=crop" width="900" height="1100" alt="Đại sảnh cổ điển với đèn chùm pha lê và vòm trần" loading="lazy"></figure><span class="label">Không gian</span><h3>Đại sảnh dưới ánh đèn chùm.</h3></a></li>
+        <li class="work work--end" style="--col:9 / 13"><a href="#" data-cursor="Xem"><figure data-clip><img src="https://images.unsplash.com/photo-1649615644622-6d83f48e69c5?w=800&q=72&auto=format&fit=crop" width="600" height="760" alt="Bàn tiệc trắng ngà với ly pha lê và hoa khô" loading="lazy"></figure><span class="label">Bàn tiệc</span><h3>Ly pha lê, khăn ngà.</h3></a></li>
+        <li class="work" style="--col:3 / 11"><a href="#" data-cursor="Xem"><figure data-clip><img src="https://images.unsplash.com/photo-1525441273400-056e9c7517b3?w=1400&q=72&auto=format&fit=crop" width="1400" height="900" alt="Bàn tiệc dài phủ khăn trắng với hoa hồng phấn và nến" loading="lazy"></figure><span class="label">Hoa &amp; ánh sáng</span><h3>Một bàn tiệc kể một câu chuyện.</h3></a></li>
+        <li class="work" style="--col:1 / 5"><a href="#" data-cursor="Xem"><figure data-clip><img src="https://images.unsplash.com/photo-1633037773384-27d7ac0491e7?w=700&q=72&auto=format&fit=crop" width="560" height="700" alt="Bộ thiệp cưới với hoa hồng và ruy băng" loading="lazy"></figure><span class="label">Giấy tờ cưới</span><h3>Thiệp, ruy băng, hoa ép.</h3></a></li>
+        <li class="work work--end" style="--col:7 / 13"><a href="#" data-cursor="Xem"><figure data-clip><img src="assets/joli2.jpg" width="1080" height="1440" alt="Váy cưới xòe đính hoa trên ma-nơ-canh, voan dài trải rộng (ảnh tham khảo Jolipoli Haute Couture)" loading="lazy"></figure><span class="label">Váy cưới · tham khảo</span><h3>Ảnh: Jolipoli Haute Couture.</h3></a></li>
+        <li class="work" style="--col:2 / 8"><a href="#" data-cursor="Xem"><figure data-clip><img src="https://images.unsplash.com/photo-1707707178778-bec9382d152c?w=1000&q=72&auto=format&fit=crop" width="900" height="700" alt="Khách mời nâng ly champagne" loading="lazy"></figure><span class="label">Khoảnh khắc</span><h3>Ly champagne đầu tiên.</h3></a></li>
+      </ul>
+      <p class="credit">Ảnh Unsplash minh họa; ảnh váy © Jolipoli Haute Couture — chỉ tham khảo, chưa có quyền sử dụng.</p>
+    </div>
+  </section>
+
+  <!-- FILM — full-bleed + scrambled text (REQ-HOME-005) -->
+  <section class="film" aria-labelledby="film-title">
+    <figure class="film__media" data-clip="0"><img src="https://images.unsplash.com/photo-1712314947761-a8d718bd8c32?w=2000&q=72&auto=format&fit=crop" width="2000" height="1200" alt="Sảnh tiệc cưới với đèn chùm pha lê và bàn tiệc" loading="lazy"></figure>
+    <div class="film__shade" aria-hidden="true"></div>
+    <h2 id="film-title" class="film__title" data-split>Chúng tôi may đo<br>những ngày cưới.</h2>
+    <div class="scramble" aria-hidden="true">
+      <p data-scramble style="--x:10%;--y:14%">chúng tôi là ngà</p>
+      <p data-scramble style="--x:72%;--y:20%">chúng tôi là ngà</p>
+      <p data-scramble style="--x:18%;--y:62%">chúng tôi là ngà</p>
+      <p data-scramble style="--x:68%;--y:66%">chúng tôi là ngà</p>
+    </div>
+  </section>
+
+  <!-- SERVICES (REQ-HOME-003) -->
+  <section class="section" data-dark aria-labelledby="svc-title">
+    <div class="container">
+      <div class="split mb-block">
+        <span class="label" data-fade>( Dịch vụ )</span>
+        <h2 id="svc-title" class="h-section" data-split>Bốn đường may cho một ngày.</h2>
+      </div>
+      <ul class="svc">
+        <li tabindex="0" data-fade><span class="num">01</span><h3>Trọn gói</h3><figure class="svc__img" aria-hidden="true"><img src="https://images.unsplash.com/photo-1712314947761-a8d718bd8c32?w=600&q=70&auto=format&fit=crop" alt="" loading="lazy"></figure><p>Ý tưởng, ngân sách, nhà cung cấp và điều phối — một đầu mối từ đầu đến cuối.</p></li>
+        <li tabindex="0" data-fade><span class="num">02</span><h3>Thiết kế không gian &amp; hoa</h3><figure class="svc__img" aria-hidden="true"><img src="https://images.unsplash.com/photo-1525441273400-056e9c7517b3?w=600&q=70&auto=format&fit=crop" alt="" loading="lazy"></figure><p>Concept, bàn tiệc, hoa tươi, ánh nến và lễ đường.</p></li>
+        <li tabindex="0" data-fade><span class="num">03</span><h3>Điều phối ngày cưới</h3><figure class="svc__img" aria-hidden="true"><img src="https://images.unsplash.com/photo-1727425383452-2be55354f06e?w=600&q=70&auto=format&fit=crop" alt="" loading="lazy"></figure><p>Tiếp nhận vài tuần trước, có mặt trọn ngày để hai bạn chỉ việc tận hưởng.</p></li>
+        <li tabindex="0" data-fade><span class="num">04</span><h3>Kết nối váy cưới</h3><figure class="svc__img" aria-hidden="true"><img src="assets/joli3.jpg" alt="" loading="lazy"></figure><p>Giới thiệu nhà thiết kế, sắp lịch thử váy, phối voan và phụ kiện. [Đối tác — cần xác nhận]</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- PROCESS (REQ-HOME-006) -->
+  <section class="section" data-dark aria-labelledby="proc-title">
+    <div class="container">
+      <div class="split mb-block">
+        <span class="label" data-fade>( Quy trình )</span>
+        <h2 id="proc-title" class="h-section" data-split>Từ số đo đến buổi thử cuối.</h2>
+      </div>
+      <div class="process">
+        <span class="process__line" data-line aria-hidden="true"></span>
+        <ol>
+          <li data-fade><b>i.</b><h3>Lấy số đo</h3><p>Buổi gặp đầu tiên: câu chuyện, số khách, ngân sách, mong muốn.</p></li>
+          <li data-fade data-delay="0.1"><b>ii.</b><h3>Phác thảo</h3><p>Concept, bảng màu, chất liệu và dự trù theo hạng mục.</p></li>
+          <li data-fade data-delay="0.2"><b>iii.</b><h3>May đo</h3><p>Chọn nhà cung cấp, thiết kế không gian, tổng duyệt kịch bản.</p></li>
+          <li data-fade data-delay="0.3"><b>iv.</b><h3>Buổi thử cuối</h3><p>Ngày cưới: chúng tôi điều phối, hai bạn tận hưởng.</p></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOOKING (REQ-HOME-007) -->
+  <section class="section booking" id="dat-lich" data-dark aria-labelledby="book-title">
+    <div class="container booking__grid">
+      <div>
+        <span class="label" data-fade>( Đặt lịch tư vấn )</span>
+        <h2 id="book-title" class="mt-5" data-split>Hãy để chúng tôi lấy số đo ngày của bạn.</h2>
+        <dl class="contact-list">
+          <div><dt>Điện thoại</dt><dd>[cập nhật]</dd></div>
+          <div><dt>Email</dt><dd>[cập nhật]</dd></div>
+          <div><dt>Atelier</dt><dd>[Địa chỉ — cập nhật]</dd></div>
+        </dl>
+      </div>
+      <form class="form" id="booking-form" novalidate>
+        <div class="field"><label for="name">Tên hai bạn *</label><input id="name" name="name" autocomplete="name" required aria-describedby="name-error"><span class="field__error" id="name-error" aria-live="polite"></span></div>
+        <div class="field"><label for="phone">Điện thoại *</label><input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required aria-describedby="phone-error"><span class="field__error" id="phone-error" aria-live="polite"></span></div>
+        <div class="field"><label for="date">Ngày cưới dự kiến</label><input id="date" name="date" type="date"></div>
+        <div class="field"><label for="guests">Số khách</label><select id="guests" name="guests"><option value="">Chưa rõ</option><option>Dưới 100</option><option>100 – 300</option><option>Trên 300</option></select></div>
+        <div class="field field--full"><label for="note">Câu chuyện của hai bạn</label><textarea id="note" name="note"></textarea></div>
+        <div class="field--full"><button class="btn btn--solid" type="submit">Gửi yêu cầu</button></div>
+        <div class="form__status" id="form-status" role="status" tabindex="-1" hidden>Đã nhận (bản mẫu — chưa gửi dữ liệu). NGÀ sẽ liên hệ để hẹn buổi tư vấn.</div>
+        <p class="draft-note field--full m-0">Bản mẫu: form chỉ kiểm tra thông tin, chưa gửi đi</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" data-dark>
+  <div class="container">
+    <p class="footer__mark" aria-hidden="true" data-split>NGÀ</p>
+    <div class="footer__row">
+      <span>© 2026 NGÀ Wedding Atelier (tên tạm)</span>
+      <span><a href="index.html">Trang chủ</a> · <a href="about.html">Giới thiệu</a> · <a href="blog.html">Bài viết</a></span>
+      <span>Ảnh váy © Jolipoli Haute Couture — tham khảo · Bản nháp chờ duyệt</span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

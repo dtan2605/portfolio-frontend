@@ -1,0 +1,14 @@
+ATTRIBUTIONS — xac-tin-kiem-toan (web/assets/img)
+Nguồn: Unsplash (Unsplash License), tải 2026-10-30, nén ≤1800px. Ảnh minh hoạ; người trong ảnh không phải nhân viên thật.
+thumb.jpg và screens/*.webp là ảnh chụp chính giao diện này.
+
+file	ảnh gốc	mô tả
+hero.jpg	https://images.unsplash.com/photo-1606185540834-d6e7483ee1a4	tàu container ra vào cảng nhìn từ trên cao
+nha-may.jpg	https://images.unsplash.com/photo-1717386255773-1e3037c81788	dây chuyền sản xuất trong nhà máy
+kcn.jpg	https://images.unsplash.com/photo-1586528321409-9c7853d54ff1	khu công nghiệp nhìn từ trên cao
+hop.jpg	https://images.unsplash.com/photo-1775163024488-e88e4a71179f	tay soát giấy tờ trên bàn họp
+toa-nha.jpg	https://images.unsplash.com/photo-1621831337128-35676ca30868	toà nhà kính cong dưới trời xanh
+ceo.jpg	https://images.unsplash.com/photo-1622902141397-a89655353bec	chân dung nam giám đốc mặc vest
+tv-1.jpg	https://images.unsplash.com/photo-1758691737605-69a0e78bd193	chân dung nữ kiểm toán viên cười
+tv-2.jpg	https://images.unsplash.com/photo-1720501828093-c792c10e3f0b	chân dung nam kiểm toán viên bên cửa sổ
+tv-3.jpg	https://images.unsplash.com/photo-1758600587730-a11917c13b85	chân dung nữ kiểm toán viên đeo kính

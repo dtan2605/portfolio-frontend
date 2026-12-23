@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Thực đơn & suất văn phòng — Mạ Xanh</title>
+<meta name="description" content="Thực đơn chay lọc theo calo, đạm; suất văn phòng 3 mức năng lượng.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23111'/%3E%3Ctext x='16' y='22' font-family='Arial' font-size='14' font-weight='700' fill='%237FA650' text-anchor='middle'%3EMX%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/css/fonts.css">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#main" data-vi="Tới nội dung chính" data-en="Skip to content">Tới nội dung chính</a>
+<header class="head">
+  <div class="wrap head__in">
+    <a class="brand" href="../index.html"><b>Mạ</b> Xanh</a>
+    <nav class="head__nav" aria-label="Chính">
+      <a href="../index.html" data-vi="Trang chủ" data-en="Home">Trang chủ</a>
+      <a href="../pages/thuc-don.html" aria-current="page" data-vi="Thực đơn & suất VP" data-en="Menu & office meals">Thực đơn & suất VP</a>
+      <a href="../pages/dat-ban.html" data-vi="Đặt bàn" data-en="Book">Đặt bàn</a>
+      <a href="../pages/nguyen-lieu.html" data-vi="Nguyên liệu" data-en="Ingredients">Nguyên liệu</a>
+      <a href="../pages/lien-he.html" data-vi="Liên hệ" data-en="Contact">Liên hệ</a>
+    </nav>
+    <button class="lang" type="button" aria-label="Switch to English">EN</button>
+    <button type="button" class="cartbtn" data-order aria-label="Đơn của bạn"><b class="cartcount">0</b><span class="cartkcal">0 kcal</span></button>
+    <button type="button" class="btn btn--green head__order" data-order data-vi="Đặt món / giao hàng" data-en="Order / delivery">Đặt món / giao hàng</button>
+    <button class="burger" type="button" aria-label="Mở menu" aria-expanded="false"><span></span><span></span></button>
+  </div>
+  <div class="drawer" hidden>
+    <nav class="wrap" aria-label="Menu">
+      <a href="../index.html" data-vi="Trang chủ" data-en="Home">Trang chủ</a>
+      <a href="../pages/thuc-don.html" aria-current="page" data-vi="Thực đơn & suất VP" data-en="Menu & office meals">Thực đơn & suất VP</a>
+      <a href="../pages/dat-ban.html" data-vi="Đặt bàn" data-en="Book">Đặt bàn</a>
+      <a href="../pages/nguyen-lieu.html" data-vi="Nguyên liệu" data-en="Ingredients">Nguyên liệu</a>
+      <a href="../pages/lien-he.html" data-vi="Liên hệ" data-en="Contact">Liên hệ</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+
+<div class="ptitle"><p class="crumb"><a href="../index.html" data-vi="Trang chủ" data-en="Home">Trang chủ</a> / <span data-vi="Thực đơn &amp; suất văn phòng" data-en="Menu &amp; office meals">Thực đơn & suất văn phòng</span></p><h1 data-vi="Thực đơn &amp; suất văn phòng" data-en="Menu &amp; office meals">Thực đơn & suất văn phòng</h1><p data-vi="Lọc theo calo, đạm hoặc nhãn món. Số liệu ước tính cho 1 phần." data-en="Filter by kcal, protein or label. Figures are estimates per serving.">Lọc theo calo, đạm hoặc nhãn món. Số liệu ước tính cho 1 phần.</p></div>
+<div class="tools" role="group" aria-label="Lọc món">
+  <button type="button" data-filter="all" aria-pressed="true"><span data-vi="Tất cả" data-en="All">Tất cả</span></button>
+  <button type="button" data-filter="light" aria-pressed="false"><span data-vi="Dưới 450 kcal" data-en="Under 450 kcal">Dưới 450 kcal</span></button>
+  <button type="button" data-filter="protein" aria-pressed="false"><span data-vi="Từ 20 g đạm" data-en="20 g+ protein">Từ 20 g đạm</span></button>
+  <button type="button" data-filter="N" aria-pressed="false"><span data-vi="Không hành tỏi" data-en="No onion/garlic">Không hành tỏi</span></button>
+  <label class="tools__sort"><span data-vi="Sắp xếp" data-en="Sort">Sắp xếp</span><select data-sort><option value="" data-vi="Mặc định" data-en="Default">Mặc định</option><option value="kcal" data-vi="Calo tăng dần" data-en="Kcal, low to high">Calo tăng dần</option><option value="protein" data-vi="Đạm giảm dần" data-en="Protein, high to low">Đạm giảm dần</option></select></label>
+</div>
+<div class="bento bento--menu" data-list>
+      <article class="tile tile--dish" data-kcal="560" data-protein="24" data-tags="V">
+        <img src="../assets/img/tofu-sauce.jpg" alt="Cơm gạo lứt đậu hũ sốt cà" width="1600" height="1067" loading="lazy">
+        <div class="dish__body">
+          <h3>Cơm gạo lứt đậu hũ sốt cà</h3>
+          <p class="dish__desc" data-vi="Đậu hũ áp chảo, sốt cà chua, rau luộc" data-en="Brown rice, tofu in tomato — Pan-fried tofu, tomato sauce, greens">Đậu hũ áp chảo, sốt cà chua, rau luộc</p>
+          <div class="dish__tags"><i class="tag"><span data-vi="Thuần thực vật" data-en="Plant-based">Thuần thực vật</span></i></div>
+          <dl class="macro"><div><dt>kcal</dt><dd>560</dd></div><div><dt><span data-vi="đạm" data-en="protein">đạm</span></dt><dd>24 g</dd></div><div><dt><span data-vi="xơ" data-en="fibre">xơ</span></dt><dd>8 g</dd></div></dl>
+          <div class="dish__buy"><b>55.000₫</b><button type="button" class="add" data-add="dauhu-ca" data-name="Cơm gạo lứt đậu hũ sốt cà" data-price="55000" data-kcal="560"><span data-vi="+ Thêm" data-en="+ Add">+ Thêm</span></button></div>
+        </div>
+      </article>
+      <article class="tile tile--dish" data-kcal="520" data-protein="18" data-tags="VN">
+        <img src="../assets/img/mushroom-greens.jpg" alt="Nấm kho tiêu, rau luộc" width="1600" height="1067" loading="lazy">
+        <div class="dish__body">
+          <h3>Nấm kho tiêu, rau luộc</h3>
+          <p class="dish__desc" data-vi="Nấm đùi gà, nấm rơm, cơm gạo lứt" data-en="Peppered braised mushrooms — King oyster and straw mushrooms, brown rice">Nấm đùi gà, nấm rơm, cơm gạo lứt</p>
+          <div class="dish__tags"><i class="tag"><span data-vi="Thuần thực vật" data-en="Plant-based">Thuần thực vật</span></i><i class="tag"><span data-vi="Không hành tỏi" data-en="No onion/garlic">Không hành tỏi</span></i></div>
+          <dl class="macro"><div><dt>kcal</dt><dd>520</dd></div><div><dt><span data-vi="đạm" data-en="protein">đạm</span></dt><dd>18 g</dd></div><div><dt><span data-vi="xơ" data-en="fibre">xơ</span></dt><dd>9 g</dd></div></dl>
+          <div class="dish__buy"><b>58.000₫</b><button type="button" class="add" data-add="nam-tieu" data-name="Nấm kho tiêu, rau luộc" data-price="58000" data-kcal="520"><span data-vi="+ Thêm" data-en="+ Add">+ Thêm</span></button></div>
+        </div>
+      </article>
+      <article class="tile tile--dish" data-kcal="610" data-protein="22" data-tags="V">
+        <img src="../assets/img/bowl-grain.jpg" alt="Bowl ngũ cốc, đậu gà" width="1100" height="1466" loading="lazy">
+        <div class="dish__body">
+          <h3>Bowl ngũ cốc, đậu gà</h3>
+          <p class="dish__desc" data-vi="Diêm mạch, đậu gà, bí nướng, sốt mè" data-en="Grain bowl with chickpeas — Quinoa, chickpeas, roast squash, sesame">Diêm mạch, đậu gà, bí nướng, sốt mè</p>
+          <div class="dish__tags"><i class="tag"><span data-vi="Thuần thực vật" data-en="Plant-based">Thuần thực vật</span></i></div>
+          <dl class="macro"><div><dt>kcal</dt><dd>610</dd></div><div><dt><span data-vi="đạm" data-en="protein">đạm</span></dt><dd>22 g</dd></div><div><dt><span data-vi="xơ" data-en="fibre">xơ</span></dt><dd>12 g</dd></div></dl>
+          <div class="dish__buy"><b>65.000₫</b><button type="button" class="add" data-add="bowl-hat" data-name="Bowl ngũ cốc, đậu gà" data-price="65000" data-kcal="610"><span data-vi="+ Thêm" data-en="+ Add">+ Thêm</span></button></div>
+        </div>
+      </article>
+      <article class="tile tile--dish" data-kcal="430" data-protein="14" data-tags="VN">
+        <img src="../assets/img/soup-pot.jpg" alt="Rau củ hầm, cơm lứt" width="1600" height="1067" loading="lazy">
+        <div class="dish__body">
+          <h3>Rau củ hầm, cơm lứt</h3>
+          <p class="dish__desc" data-vi="Củ quả hầm nước dùng nấm, ít muối" data-en="Vegetable stew, brown rice — Root veg in mushroom broth, low salt">Củ quả hầm nước dùng nấm, ít muối</p>
+          <div class="dish__tags"><i class="tag"><span data-vi="Thuần thực vật" data-en="Plant-based">Thuần thực vật</span></i><i class="tag"><span data-vi="Không hành tỏi" data-en="No onion/garlic">Không hành tỏi</span></i></div>
+          <dl class="macro"><div><dt>kcal</dt><dd>430</dd></div><div><dt><span data-vi="đạm" data-en="protein">đạm</span></dt><dd>14 g</dd></div><div><dt><span data-vi="xơ" data-en="fibre">xơ</span></dt><dd>10 g</dd></div></dl>
+          <div class="dish__buy"><b>49.000₫</b><button type="button" class="add" data-add="canh-ham" data-name="Rau củ hầm, cơm lứt" data-price="49000" data-kcal="430"><span data-vi="+ Thêm" data-en="+ Add">+ Thêm</span></button></div>
+        </div>
+      </article>
+      <article class="tile tile--dish" data-kcal="380" data-protein="20" data-tags="VP">
+        <img src="../assets/img/salad-veg.jpg" alt="Gỏi rau củ đậu phụ" width="1600" height="1067" loading="lazy">
+        <div class="dish__body">
+          <h3>Gỏi rau củ đậu phụ</h3>
+          <p class="dish__desc" data-vi="Rau sống, đậu phụ, đậu phộng rang" data-en="Tofu and vegetable salad — Greens, tofu, roast peanuts">Rau sống, đậu phụ, đậu phộng rang</p>
+          <div class="dish__tags"><i class="tag"><span data-vi="Thuần thực vật" data-en="Plant-based">Thuần thực vật</span></i><i class="tag"><span data-vi="Có đậu phộng" data-en="Contains peanuts">Có đậu phộng</span></i></div>
+          <dl class="macro"><div><dt>kcal</dt><dd>380</dd></div><div><dt><span data-vi="đạm" data-en="protein">đạm</span></dt><dd>20 g</dd></div><div><dt><span data-vi="xơ" data-en="fibre">xơ</span></dt><dd>7 g</dd></div></dl>
+          <div class="dish__buy"><b>52.000₫</b><button type="button" class="add" data-add="goi-dauhu" data-name="Gỏi rau củ đậu phụ" data-price="52000" data-kcal="380"><span data-vi="+ Thêm" data-en="+ Add">+ Thêm</span></button></div>
+        </div>
+      </article>
+      <article class="tile tile--dish" data-kcal="540" data-protein="15" data-tags="V">
+        <img src="../assets/img/veg-noodle.jpg" alt="Bún xào rau nấm" width="1100" height="1649" loading="lazy">
+        <div class="dish__body">
+          <h3>Bún xào rau nấm</h3>
+          <p class="dish__desc" data-vi="Bún gạo lứt, nấm, cải ngọt" data-en="Stir-fried vermicelli — Brown-rice vermicelli, mushrooms, greens">Bún gạo lứt, nấm, cải ngọt</p>
+          <div class="dish__tags"><i class="tag"><span data-vi="Thuần thực vật" data-en="Plant-based">Thuần thực vật</span></i></div>
+          <dl class="macro"><div><dt>kcal</dt><dd>540</dd></div><div><dt><span data-vi="đạm" data-en="protein">đạm</span></dt><dd>15 g</dd></div><div><dt><span data-vi="xơ" data-en="fibre">xơ</span></dt><dd>6 g</dd></div></dl>
+          <div class="dish__buy"><b>52.000₫</b><button type="button" class="add" data-add="bun-xao" data-name="Bún xào rau nấm" data-price="52000" data-kcal="540"><span data-vi="+ Thêm" data-en="+ Add">+ Thêm</span></button></div>
+        </div>
+      </article>
+      <article class="tile tile--dish" data-kcal="320" data-protein="19" data-tags="V">
+        <img src="../assets/img/tofu-pot.jpg" alt="Đậu hũ non hấp xì dầu" width="1600" height="1067" loading="lazy">
+        <div class="dish__body">
+          <h3>Đậu hũ non hấp xì dầu</h3>
+          <p class="dish__desc" data-vi="Đậu hũ làm tại bếp, gừng, hành lá" data-en="Steamed silken tofu — House-made silken tofu, ginger, scallion">Đậu hũ làm tại bếp, gừng, hành lá</p>
+          <div class="dish__tags"><i class="tag"><span data-vi="Thuần thực vật" data-en="Plant-based">Thuần thực vật</span></i></div>
+          <dl class="macro"><div><dt>kcal</dt><dd>320</dd></div><div><dt><span data-vi="đạm" data-en="protein">đạm</span></dt><dd>19 g</dd></div><div><dt><span data-vi="xơ" data-en="fibre">xơ</span></dt><dd>2 g</dd></div></dl>
+          <div class="dish__buy"><b>45.000₫</b><button type="button" class="add" data-add="dauhu-non" data-name="Đậu hũ non hấp xì dầu" data-price="45000" data-kcal="320"><span data-vi="+ Thêm" data-en="+ Add">+ Thêm</span></button></div>
+        </div>
+      </article>
+      <article class="tile tile--dish" data-kcal="90" data-protein="6" data-tags="V">
+        <img src="../assets/img/soup-miso.jpg" alt="Súp miso rong biển" width="1100" height="1650" loading="lazy">
+        <div class="dish__body">
+          <h3>Súp miso rong biển</h3>
+          <p class="dish__desc" data-vi="Miso, rong biển, đậu hũ" data-en="Miso and seaweed soup — Miso, seaweed, tofu">Miso, rong biển, đậu hũ</p>
+          <div class="dish__tags"><i class="tag"><span data-vi="Thuần thực vật" data-en="Plant-based">Thuần thực vật</span></i></div>
+          <dl class="macro"><div><dt>kcal</dt><dd>90</dd></div><div><dt><span data-vi="đạm" data-en="protein">đạm</span></dt><dd>6 g</dd></div><div><dt><span data-vi="xơ" data-en="fibre">xơ</span></dt><dd>2 g</dd></div></dl>
+          <div class="dish__buy"><b>25.000₫</b><button type="button" class="add" data-add="miso" data-name="Súp miso rong biển" data-price="25000" data-kcal="90"><span data-vi="+ Thêm" data-en="+ Add">+ Thêm</span></button></div>
+        </div>
+      </article>
+      <article class="tile tile--dish" data-kcal="120" data-protein="2" data-tags="VN">
+        <img src="../assets/img/juice-top.jpg" alt="Nước ép cải xanh, táo" width="1600" height="1067" loading="lazy">
+        <div class="dish__body">
+          <h3>Nước ép cải xanh, táo</h3>
+          <p class="dish__desc" data-vi="Ép lạnh, không đường" data-en="Kale and apple juice — Cold-pressed, no sugar">Ép lạnh, không đường</p>
+          <div class="dish__tags"><i class="tag"><span data-vi="Thuần thực vật" data-en="Plant-based">Thuần thực vật</span></i><i class="tag"><span data-vi="Không hành tỏi" data-en="No onion/garlic">Không hành tỏi</span></i></div>
+          <dl class="macro"><div><dt>kcal</dt><dd>120</dd></div><div><dt><span data-vi="đạm" data-en="protein">đạm</span></dt><dd>2 g</dd></div><div><dt><span data-vi="xơ" data-en="fibre">xơ</span></dt><dd>1 g</dd></div></dl>
+          <div class="dish__buy"><b>35.000₫</b><button type="button" class="add" data-add="nuoc-ep" data-name="Nước ép cải xanh, táo" data-price="35000" data-kcal="120"><span data-vi="+ Thêm" data-en="+ Add">+ Thêm</span></button></div>
+        </div>
+      </article>
+</div>
+<p class="note" data-empty hidden><span data-vi="Không có món phù hợp bộ lọc." data-en="No dishes match this filter.">Không có món phù hợp bộ lọc.</span></p>
+<div class="bento bento--office" id="van-phong">
+  <section class="tile tile--tint tile--plans">
+    <p class="kicker" data-vi="Suất văn phòng" data-en="Office meals">Suất văn phòng</p>
+    <h2 data-vi="Suất văn phòng theo mức năng lượng" data-en="Office meals by energy level">Suất văn phòng theo mức năng lượng</h2>
+    <div class="table-wrap"><table class="plans">
+    <thead><tr><th></th><th><span data-vi="Suất nhẹ" data-en="Light">Suất nhẹ</span></th><th><span data-vi="Suất cân bằng" data-en="Balanced">Suất cân bằng</span></th><th><span data-vi="Suất no" data-en="Big">Suất no</span></th></tr></thead>
+    <tbody>
+      <tr><th><span data-vi="Giá" data-en="Price">Giá</span></th><td class="num">49.000₫</td><td class="num">55.000₫</td><td class="num">65.000₫</td></tr>
+      <tr><th>kcal</th><td>380–450</td><td>520–600</td><td>650–720</td></tr>
+      <tr><th><span data-vi="Đạm" data-en="Protein">Đạm</span></th><td>≥ 14 g</td><td>≥ 22 g</td><td>≥ 26 g</td></tr>
+      <tr><th><span data-vi="Gồm" data-en="Includes">Gồm</span></th><td><span data-vi="Cơm lứt + 1 món + canh" data-en="Brown rice + 1 dish + soup">Cơm lứt + 1 món + canh</span></td><td><span data-vi="Cơm lứt + 2 món + canh + trái cây" data-en="Brown rice + 2 dishes + soup + fruit">Cơm lứt + 2 món + canh + trái cây</span></td><td><span data-vi="Cơm lứt + 2 món + bowl + canh" data-en="Brown rice + 2 dishes + bowl + soup">Cơm lứt + 2 món + bowl + canh</span></td></tr>
+      <tr><th></th><td><button type="button" class="add" data-add="plan-nhe" data-name="Suất nhẹ" data-price="49000" data-kcal="380"><span data-vi="+ Thêm" data-en="+ Add">+ Thêm</span></button></td><td><button type="button" class="add" data-add="plan-can-bang" data-name="Suất cân bằng" data-price="55000" data-kcal="520"><span data-vi="+ Thêm" data-en="+ Add">+ Thêm</span></button></td><td><button type="button" class="add" data-add="plan-no" data-name="Suất no" data-price="65000" data-kcal="650"><span data-vi="+ Thêm" data-en="+ Add">+ Thêm</span></button></td></tr>
+    </tbody>
+  </table></div>
+  </section>
+  <figure class="tile tile--photo"><img src="../assets/img/prep-row.jpg" alt="Hộp suất văn phòng" width="1600" height="1044" loading="lazy"></figure>
+  <section class="tile tile--black">
+    <p class="kicker" data-vi="Cách đặt" data-en="How to order">Cách đặt</p>
+    <ol class="steps">
+      <li data-vi="Đặt trước 10:30, giao 11:30–12:30 trong 3 km" data-en="Order by 10:30, delivered 11:30–12:30 within 3 km">Đặt trước 10:30, giao 11:30–12:30 trong 3 km</li>
+      <li data-vi="Gói 5 bữa trong tuần giảm 10%" data-en="10% off a 5-meal weekly pack">Gói 5 bữa trong tuần giảm 10%</li>
+      <li data-vi="Từ 10 suất miễn phí giao, có hoá đơn" data-en="Free delivery from 10 meals, invoices">Từ 10 suất miễn phí giao, có hoá đơn</li>
+    </ol>
+  </section>
+</div>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__in">
+    <div><p class="foot__brand"><b>Mạ</b> Xanh</p><p data-vi="Cơm chay, ghi số liệu dinh dưỡng ước tính cho từng phần. Tên, giá, số liệu trong bản mẫu là minh hoạ." data-en="Vegetarian kitchen listing estimated nutrition per serving. Names, prices and figures are illustrative.">Cơm chay, ghi số liệu dinh dưỡng ước tính cho từng phần. Tên, giá, số liệu trong bản mẫu là minh hoạ.</p></div>
+    <div><h3 data-vi="Địa chỉ" data-en="Address">Địa chỉ</h3><p>19 Trần Cao Vân, P. Đa Kao, Q.1, TP.HCM</p></div>
+    <div><h3 data-vi="Liên hệ" data-en="Contact">Liên hệ</h3><p><a href="tel:02839112266">(028) 3911 2266</a><br><a href="https://zalo.me/0918112266">Zalo 0918 112 266</a><br><a href="mailto:chao@maxanh.vn">chao@maxanh.vn</a></p></div>
+    <div><h3 data-vi="Giờ mở cửa" data-en="Hours">Giờ mở cửa</h3><p data-vi="10:00–21:00&lt;br&gt;Nghỉ thứ Hai" data-en="10:00–21:00&lt;br&gt;Closed Mondays">10:00–21:00<br>Nghỉ thứ Hai</p></div>
+  </div>
+  <p class="wrap foot__legal">© <span data-year>2026</span> Mạ Xanh (mẫu) · <span data-vi="Số liệu dinh dưỡng là ước tính, không thay lời khuyên y tế · Ảnh: Unsplash" data-en="Nutrition figures are estimates, not medical advice · Photos: Unsplash">Số liệu dinh dưỡng là ước tính, không thay lời khuyên y tế · Ảnh: Unsplash</span></p>
+</footer>
+
+<div class="mobilebar">
+  <a href="tel:02839112266" data-vi="Gọi" data-en="Call">Gọi</a>
+  <a href="../pages/dat-ban.html" data-vi="Đặt bàn" data-en="Book">Đặt bàn</a>
+  <button type="button" class="mobilebar__order" data-order><span data-vi="Đặt món" data-en="Order">Đặt món</span> <b class="cartcount">0</b></button>
+</div>
+
+<dialog class="sheet" aria-labelledby="sheet-title">
+  <form class="mx-form" method="dialog" novalidate>
+    <div class="sheet__head">
+      <h2 id="sheet-title" data-vi="Đặt món / giao hàng" data-en="Order / delivery">Đặt món / giao hàng</h2>
+      <button type="button" class="sheet__close" aria-label="Đóng">×</button>
+    </div>
+    <div class="sheet__grid">
+      <div class="sheet__tray">
+        <h3><span data-vi="Món đã chọn" data-en="Your dishes">Món đã chọn</span></h3>
+        <ul class="tray__list"></ul>
+        <p class="tray__empty" data-vi="Chưa có món. Bấm “+ Thêm” ở các ô món." data-en="No dishes yet. Tap “+ Add” on a dish.">Chưa có món. Bấm “+ Thêm” ở các ô món.</p>
+        <dl class="tray__sum">
+          <div><dt data-vi="Năng lượng" data-en="Energy">Năng lượng</dt><dd class="tray__kcal">0 kcal</dd></div>
+          <div><dt data-vi="Tạm tính" data-en="Subtotal">Tạm tính</dt><dd class="tray__total">0₫</dd></div>
+        </dl>
+      </div>
+      <div>
+        <fieldset class="seg"><legend class="sr">Hình thức</legend>
+          <label><input type="radio" name="mode" value="ship" checked> <span data-vi="Giao tận nơi" data-en="Delivery">Giao tận nơi</span></label>
+          <label><input type="radio" name="mode" value="pick"> <span data-vi="Đến lấy" data-en="Pick-up">Đến lấy</span></label>
+        </fieldset>
+        <div class="fgrid">
+          <label><span data-vi="Tên *" data-en="Name *">Tên *</span><input name="name" type="text" autocomplete="name" required data-ph-vi="VD: Lý Ngọc Hân" data-ph-en="e.g. Mia Park" placeholder="VD: Lý Ngọc Hân"></label>
+          <label><span data-vi="Điện thoại *" data-en="Phone *">Điện thoại *</span><input name="phone" type="tel" autocomplete="tel" required data-ph-vi="VD: 0912 345 678" data-ph-en="e.g. 0912 345 678" placeholder="VD: 0912 345 678"></label>
+          <label class="span2 ship-only"><span data-vi="Địa chỉ giao *" data-en="Delivery address *">Địa chỉ giao *</span><input name="address" type="text" required></label>
+          <label><span data-vi="Giờ nhận" data-en="Time">Giờ nhận</span><select name="when"><option data-vi="Càng sớm càng tốt" data-en="As soon as possible">Càng sớm càng tốt</option><option>11:30–12:00</option><option>12:00–12:30</option><option>18:00–19:00</option></select></label>
+          <label><span data-vi="Ghi chú" data-en="Note">Ghi chú</span><input name="note" type="text" data-ph-vi="Không hành tỏi, ít muối…" data-ph-en="No onion/garlic, less salt…" placeholder="Không hành tỏi, ít muối…"></label>
+          <label class="check"><input type="checkbox" name="consent" required> <span data-vi="Đồng ý để quán gọi xác nhận." data-en="I agree to be called to confirm.">Đồng ý để quán gọi xác nhận.</span></label>
+        </div>
+        <button class="btn btn--green btn--full" type="submit" data-vi="Gửi đơn" data-en="Send order">Gửi đơn</button>
+        <p class="formmsg" role="status" data-err-vi="Vui lòng điền các ô có dấu * và đánh dấu đồng ý." data-err-en="Please fill in the fields marked * and tick the consent box." data-ok-vi="Đã nhận đơn. Quán gọi xác nhận trong 5 phút." data-ok-en="Order received. We will call within 5 minutes."></p>
+      </div>
+    </div>
+  </form>
+</dialog>
+<div class="toast" role="status" aria-live="polite"></div>
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

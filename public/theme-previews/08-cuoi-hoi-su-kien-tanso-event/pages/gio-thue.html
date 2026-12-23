@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Giỏ thuê | TẦN SỐ</title>
+<meta name="description" content="Giỏ thuê thiết bị sự kiện: ngày thuê, số lượng, tạm tính và gửi yêu cầu xác nhận.">
+<meta name="theme-color" content="#0e0f12">
+<meta property="og:type" content="website"><meta property="og:site_name" content="TẦN SỐ">
+<meta property="og:title" content="Giỏ thuê | TẦN SỐ"><meta property="og:description" content="Giỏ thuê thiết bị sự kiện: ngày thuê, số lượng, tạm tính và gửi yêu cầu xác nhận."><meta property="og:image" content="../assets/img/hero-rig.jpg">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/bevietnampro-800-vietnamese.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../css/fonts.css"><link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Bỏ qua, tới nội dung chính</a>
+<div class="demo-bar"><div class="wrap"><b>Bản mẫu thiết kế.</b> Tên TẦN SỐ, giá thuê, kho thiết bị và dự án là dữ liệu mẫu; chưa nhận đơn thật.</div></div>
+<header class="site-header"><div class="wrap hdr">
+  <a class="logo" href="trang-chu.html" aria-label="TẦN SỐ — trang chủ"><svg class="logo__wave" viewBox="0 0 30 18" aria-hidden="true"><path d="M1 9h4l3-7 4 14 4-12 3 9 3-4h7"/></svg><span class="logo__mark">TẦN SỐ</span><span class="logo__sub">Âm thanh · Ánh sáng · Sân khấu</span></a>
+  <nav class="nav" aria-label="Chính"><ul><li><a href="danh-muc.html">Thiết bị</a></li><li><a href="goi-su-kien.html">Gói sự kiện</a></li><li><a href="du-an.html">Dự án</a></li><li><a href="chinh-sach.html">Chính sách & hỏi đáp</a></li><li><a href="bao-gia.html">Báo giá</a></li></ul></nav>
+  <a class="tool" href="danh-muc.html" aria-label="Tìm thiết bị"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg></a>
+  <a class="tool" href="gio-thue.html" aria-label="Giỏ thuê"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 6h2l2 10h10l2-7H7"/><circle cx="9" cy="20" r="1.3"/><circle cx="17" cy="20" r="1.3"/></svg><span class="tool__text">Giỏ thuê</span><span class="badge" data-cart-count data-zero="true">0</span></a>
+  <a class="btn btn--amber btn--sm hdr-quote" href="bao-gia.html">Nhận báo giá</a>
+  <button class="tool menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Menu"><svg class="icon icon-open" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="icon icon-close" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+</div>
+<nav class="mobile-nav" id="mobile-nav" aria-label="Chính (di động)"><ul class="wrap"><li><a href="danh-muc.html">Thiết bị</a></li><li><a href="goi-su-kien.html">Gói sự kiện</a></li><li><a href="du-an.html">Dự án</a></li><li><a href="chinh-sach.html">Chính sách & hỏi đáp</a></li><li><a href="bao-gia.html">Báo giá</a></li><li><a href="gio-thue.html" aria-current="page">Giỏ thuê</a></li></ul></nav>
+</header>
+
+<main id="main">
+<nav class="crumbs wrap" aria-label="Đường dẫn"><ol><li><a href="trang-chu.html">Trang chủ</a></li><li aria-current="page">Giỏ thuê</li></ol></nav>
+<header class="page-head wrap"><h1>Giỏ thuê</h1><p>Gửi yêu cầu, nhân viên kiểm kho và xác nhận qua Zalo. Chưa thu tiền ở bước này.</p></header>
+<form class="wrap cart-layout" data-cart-form novalidate>
+  <div>
+    <div class="grid-2"><div class="field"><label for="c-from">Ngày nhận</label><input id="c-from" type="date" data-date="from" required data-error="Chọn ngày nhận thiết bị."><p class="err" id="c-from-err"></p></div><div class="field"><label for="c-to">Ngày trả</label><input id="c-to" type="date" data-date="to" required data-error="Chọn ngày trả (sau hoặc bằng ngày nhận)."><p class="err" id="c-to-err"></p></div></div>
+    <p class="muted" data-seed hidden style="font-size:var(--fs-meta)">Giỏ thuê mẫu đã được thêm sẵn để duyệt giao diện.</p>
+    <ul class="lines" data-lines></ul>
+    <div class="empty" data-empty hidden><h2 style="font-size:var(--fs-h3)">Giỏ thuê đang trống</h2><p class="muted">Chọn thiết bị lẻ, hoặc bắt đầu từ gói theo sự kiện.</p><div class="actions" style="justify-content:center"><a class="btn btn--ink" href="danh-muc.html">Xem thiết bị</a><a class="btn btn--ghost" href="goi-su-kien.html">Gói sự kiện</a></div></div>
+    <p class="sr-only" role="status" data-live></p>
+    <fieldset style="margin-top:var(--s7)"><legend class="legend" style="font-size:var(--fs-h4)">Thông tin sự kiện</legend>
+      <div class="grid-2">
+        <div class="field"><label for="c-name">Họ tên / công ty</label><input id="c-name" autocomplete="name" required data-error="Nhập tên người liên hệ hoặc công ty."><p class="err" id="c-name-err"></p></div>
+        <div class="field"><label for="c-phone">Số điện thoại / Zalo</label><input id="c-phone" type="tel" inputmode="tel" autocomplete="tel" required pattern="(\+84|0)[0-9 ]{9,12}" data-error="Nhập số điện thoại Việt Nam, ví dụ 0901 234 567."><p class="err" id="c-phone-err"></p></div>
+        <div class="field"><label for="c-area">Khu vực</label><select id="c-area" data-area><option value="noi-thanh">TP.HCM — nội thành</option><option value="ven">TP.HCM — Thủ Đức, Bình Chánh, Hóc Môn, Nhà Bè</option><option value="lan-can">Bình Dương, Đồng Nai, Long An</option></select></div>
+        <div class="field"><label for="c-venue">Địa điểm</label><input id="c-venue" placeholder="Tên nhà hàng / khách sạn / địa chỉ" required data-error="Nhập địa điểm tổ chức."><p class="err" id="c-venue-err"></p></div>
+      </div>
+      <label class="check"><input type="checkbox" id="c-tech" data-tech> Cần kỹ thuật viên vận hành (thêm 1.200.000 ₫/ca)</label>
+      <label class="check"><input type="checkbox" id="c-vat"> Xuất hoá đơn VAT cho doanh nghiệp</label>
+      <label class="check"><input type="checkbox" id="c-out"> Sự kiện ngoài trời — cần phương án mưa</label>
+      <div class="field" style="margin-top:var(--s4)"><label for="c-note">Ghi chú (giờ vào sảnh, giờ tháo dỡ…)</label><textarea id="c-note"></textarea></div>
+    </fieldset>
+  </div>
+  <aside class="summary" aria-labelledby="sum-h">
+    <h2 id="sum-h">Tạm tính</h2>
+    <dl>
+      <div><dt>Số ngày thuê</dt><dd data-s-days>1</dd></div>
+      <div><dt>Thiết bị</dt><dd data-s-items>0 ₫</dd></div>
+      <div><dt>Giảm theo số ngày</dt><dd data-s-disc>0 ₫</dd></div>
+      <div><dt>Kỹ thuật viên</dt><dd data-s-tech>Không</dd></div>
+      <div><dt>Vận chuyển 2 chiều</dt><dd data-s-ship>0 ₫</dd></div>
+      <div class="total"><dt>Tổng tạm tính</dt><dd data-s-total>0 ₫</dd></div>
+    </dl>
+    <p class="note">Chưa gồm VAT 8–10%. Cọc 30% sau khi xác nhận (mẫu).</p>
+    <button class="btn btn--amber btn--block" type="submit">Gửi yêu cầu thuê</button>
+    <div class="status" data-status hidden tabindex="-1"></div>
+  </aside>
+</form>
+</main>
+<footer class="site-footer"><div class="wrap">
+  <div class="foot-grid">
+    <div><span class="logo__mark" style="color:var(--on-dark)">TẦN SỐ</span><p style="margin-top:var(--s3)">Cho thuê âm thanh, ánh sáng, màn LED, sân khấu và kỹ thuật viên cho sự kiện tại TP.HCM, Bình Dương, Đồng Nai, Long An.</p></div>
+    <div><h2>Thuê</h2><ul><li><a href="danh-muc.html">Thiết bị lẻ</a></li><li><a href="goi-su-kien.html">Gói theo sự kiện</a></li><li><a href="gio-thue.html">Giỏ thuê</a></li><li><a href="bao-gia.html">Báo giá</a></li></ul></div>
+    <div><h2>Thông tin</h2><ul><li><a href="du-an.html">Dự án</a></li><li><a href="chinh-sach.html">Điều khoản thuê</a></li><li><a href="chinh-sach.html#hoi-dap">Hỏi đáp</a></li></ul></div>
+    <div><h2>Liên hệ</h2><ul><li><a href="tel:+842800005678">028 0000 5678</a></li><li><a href="https://zalo.me/0900005678" rel="noopener" target="_blank">Zalo 0900 005 678</a></li><li><a href="mailto:baogia@tanso.example">baogia@tanso.example</a></li><li>Kho 7, Đường Mẫu, Phường Thạnh Mỹ Lợi, TP. Thủ Đức, TP.HCM</li></ul></div>
+  </div>
+  <div class="foot-legal"><p>© <span data-year>2026</span> TẦN SỐ — tên thương hiệu đề xuất, bản mẫu thiết kế. Số điện thoại, Zalo, địa chỉ kho, giá và dự án là dữ liệu mẫu.</p><p>Ảnh: các tác giả trên Unsplash (Unsplash License). Thiết bị trong ảnh là minh hoạ, không phải kho thật của TẦN SỐ.</p></div>
+</div></footer>
+<script src="../js/data.js"></script>
+<script src="../js/main.js" defer></script>
+</body>
+</html>

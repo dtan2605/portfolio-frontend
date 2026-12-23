@@ -192,6 +192,9 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
                     <span className="work-card__year mono">{project.year}</span>
                   </div>
                   <p className="work-card__summary">{project.summary[locale]}</p>
+                  {project.notice && (
+                    <p className="project-notice-chip">{project.notice.title[locale]}</p>
+                  )}
                   <div className="work-card__foot">
                     <ul className="work-card__stack">
                       {project.stack.slice(0, 5).map((item) => (

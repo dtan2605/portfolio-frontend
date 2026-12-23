@@ -115,6 +115,30 @@ export function ProjectDialog({ project, locale, dict, categories, onClose }: Pr
             <p className="project-dialog__summary">{project.summary[locale]}</p>
             <p className="project-dialog__description">{project.description[locale]}</p>
 
+            {project.notice && (
+              <aside className="project-notice" data-track-ignore aria-label={dict.dialog.notice}>
+                <p className="project-notice__eyebrow">{dict.dialog.notice}</p>
+                <h3 className="project-notice__title">{project.notice.title[locale]}</h3>
+                <p className="project-notice__body">{project.notice.body[locale]}</p>
+                <div className="project-notice__contacts">
+                  {project.notice.contacts.map((contact) => {
+                    const external = contact.href.startsWith("http");
+                    return (
+                      <a
+                        key={contact.href}
+                        className="project-notice__contact"
+                        href={contact.href}
+                        {...(external ? { target: "_blank", rel: "noreferrer" } : {})}
+                      >
+                        {contact.label}
+                        {external && <ArrowUpRight size={13} />}
+                      </a>
+                    );
+                  })}
+                </div>
+              </aside>
+            )}
+
             <section className="project-dialog__section">
               <h3 className="project-dialog__section-title">{dict.dialog.outcomes}</h3>
               <ol className="outcomes">

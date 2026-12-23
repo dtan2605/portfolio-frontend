@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Công cụ chọn máy nén khí theo nhu cầu &amp; đổi đơn vị | NHỊP</title><meta name="description" content="Ước tính lưu lượng khí cần dùng từ danh sách dụng cụ khí nén, gợi ý công suất máy nén khí; đổi đơn vị bar–psi, m³/phút–CFM, kW–HP.">
+<meta property="og:title" content="Công cụ chọn máy nén khí theo nhu cầu &amp; đổi đơn vị | NHỊP"><meta property="og:description" content="Ước tính lưu lượng khí cần dùng từ danh sách dụng cụ khí nén, gợi ý công suất máy nén khí; đổi đơn vị bar–psi, m³/phút–CFM, kW–HP."><meta property="og:image" content="../assets/img/p-comp2.jpg">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../css/fonts.css"><link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Bỏ qua, tới nội dung chính</a>
+<p class="demo-note">Bản mẫu thiết kế — tên NHỊP, mã hàng, thông số, tồn kho và liên hệ là dữ liệu mẫu; không đại diện hãng nào.</p>
+<header class="site-header"><div class="wrap hdr">
+  <a class="logo" href="trang-chu.html" aria-label="NHỊP Industrial Supply — trang chủ"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="6" fill="#121a24"/><path d="M9 23V9l14 14V9" fill="none" stroke="#e05a12" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><b>NHỊP</b><span>Thiết bị công nghiệp</span></a>
+  <form class="search" action="danh-muc.html" method="get" role="search"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><label class="sr-only" for="q-top">Tìm mã hoặc thông số</label><input id="q-top" name="q" type="search" placeholder="Tìm mã hàng, công suất… ví dụ: 22 kW"></form>
+  <a class="btn btn--orange btn--sm hdr-call" href="tel:+842800006868"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 4h3.5l2 5-2.5 1.5a11 11 0 0 0 5.5 5.5l1.5-2.5 5 2V19a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>028 0000 6868</a>
+  <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Menu"><svg class="icon m" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="icon x" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+</div>
+<div class="mobile-nav wrap" id="mobile-nav"><form class="search" action="danh-muc.html" method="get" role="search"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><label class="sr-only" for="q-mob">Tìm mã hoặc thông số</label><input id="q-mob" name="q" type="search" placeholder="Tìm mã hàng, công suất… ví dụ: 22 kW"></form><ul><li><a href="danh-muc.html">Tất cả sản phẩm</a></li><li><a href="danh-muc.html?nhom=khi-nen">Khí nén</a></li><li><a href="danh-muc.html?nhom=bom-dong-co">Bơm & động cơ</a></li><li><a href="danh-muc.html?nhom=tu-dong-hoa">Tự động hoá</a></li><li><a href="danh-muc.html?nhom=xuong">Thiết bị xưởng</a></li><li><a href="chon-may.html" aria-current="page">Chọn máy nén khí</a></li><li><a href="lien-he.html">Kho & liên hệ</a></li></ul></div>
+<nav class="catnav" aria-label="Nhóm sản phẩm"><ul class="wrap"><li><a href="danh-muc.html">Tất cả sản phẩm</a></li><li><a href="danh-muc.html?nhom=khi-nen">Khí nén</a></li><li><a href="danh-muc.html?nhom=bom-dong-co">Bơm & động cơ</a></li><li><a href="danh-muc.html?nhom=tu-dong-hoa">Tự động hoá</a></li><li><a href="danh-muc.html?nhom=xuong">Thiết bị xưởng</a></li><li><a href="chon-may.html" aria-current="page">Chọn máy nén khí</a></li><li><a href="lien-he.html">Kho & liên hệ</a></li></ul></nav>
+</header>
+
+<main id="main">
+<nav class="crumbs wrap" aria-label="Đường dẫn"><ol><li><a href="trang-chu.html">Trang chủ</a></li><li aria-current="page">Công cụ chọn máy</li></ol></nav>
+<header class="page-head wrap"><h1>Chọn máy nén khí</h1><p>Ước tính sơ bộ để trao đổi nhanh với kỹ sư — kết quả cuối cùng cần khảo sát thực tế tại xưởng.</p></header>
+<div class="wrap tool" style="padding-bottom:var(--s7)">
+  <form class="panel" data-sizer novalidate>
+    <h2 style="font-size:var(--fs-h3)">1. Dụng cụ dùng khí</h2>
+    <p class="muted" style="font-size:var(--fs-meta)">Lưu lượng từng dụng cụ là giá trị tham khảo (mẫu). Nhập số lượng và tỉ lệ thời gian dùng đồng thời.</p>
+    <ul class="loads" data-loads></ul>
+    <template data-load-tpl><li><select aria-label="Loại dụng cụ"><option value="150" data-key="sung-xi">Súng xì khô — 150 L/phút</option><option value="120" data-key="van-oc">Máy vặn ốc 1/2" — 120 L/phút</option><option value="250" data-key="son">Súng phun sơn — 250 L/phút</option><option value="450" data-key="mai">Máy mài khí — 450 L/phút</option><option value="300" data-key="khoan">Máy khoan khí — 300 L/phút</option><option value="60" data-key="xilanh">Xi lanh / van trên máy (ước tính) — 60 L/phút</option></select><input type="number" min="1" max="200" value="1" inputmode="numeric" aria-label="Số lượng"><button type="button" aria-label="Xoá dòng" data-remove>×</button></li></template>
+    <button class="btn btn--line btn--sm" type="button" data-add-load>+ Thêm dụng cụ</button>
+    <h2 style="font-size:var(--fs-h3);margin-top:var(--s6)">2. Điều kiện sử dụng</h2>
+    <div class="field"><label for="use">Tỉ lệ dùng đồng thời</label><select id="use"><option value="0.5">Thấp — dùng xen kẽ (50%)</option><option value="0.7" selected>Trung bình (70%)</option><option value="1">Liên tục (100%)</option></select></div>
+    <div class="field"><label for="bar">Áp suất cần</label><select id="bar"><option value="7">7 bar</option><option value="8" selected>8 bar</option><option value="10">10 bar</option></select></div>
+    <div class="field"><label for="vary">Nhu cầu khí thay đổi nhiều trong ca?</label><select id="vary"><option value="no">Khá ổn định</option><option value="yes">Thay đổi nhiều (lúc cao lúc thấp)</option></select></div>
+    <div class="field"><label for="hours">Số giờ chạy mỗi ngày</label><input id="hours" type="number" min="1" max="24" value="8" inputmode="numeric" data-error="Nhập từ 1 đến 24 giờ."><p class="err" id="hours-err"></p></div>
+  </form>
+  <section class="result dark" aria-labelledby="res-title" aria-live="polite">
+    <h2 id="res-title">Kết quả ước tính</h2>
+    <p class="muted" style="margin:0">Lưu lượng khí cần (đã cộng 10% rò rỉ, 20% dự phòng)</p>
+    <p class="big" data-fad>—</p>
+    <dl><dt>Tổng tiêu thụ dụng cụ</dt><dd data-raw>—</dd><dt>Quy đổi</dt><dd data-cfm>—</dd><dt>Bình chứa tham khảo</dt><dd data-tank>—</dd><dt>Điện năng ước tính/tháng</dt><dd data-kwh>—</dd></dl>
+    <div data-pick></div>
+    <p class="muted" style="font-size:var(--fs-meta)">Công thức sơ bộ, chỉ để trao đổi. Kỹ sư sẽ kiểm tra lại theo khảo sát thực tế.</p>
+    <div class="actions"><a class="btn btn--orange" href="https://zalo.me/0900111001" rel="noopener" target="_blank"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5h16v11H9l-5 4z"/></svg>Gửi kết quả cho kỹ sư qua Zalo</a></div>
+  </section>
+</div>
+<section class="section surface" id="doi-don-vi" aria-labelledby="conv-title"><div class="wrap">
+  <h2 id="conv-title" style="font-size:var(--fs-h3)">Đổi đơn vị nhanh</h2>
+  <div class="conv" data-conv>
+    <div class="panel"><div class="row"><div class="field"><label for="u-bar">bar</label><input id="u-bar" type="number" step="any" inputmode="decimal" data-pair="psi" data-k="14.5038" value="8"></div><div class="field"><label for="u-psi">psi</label><input id="u-psi" type="number" step="any" inputmode="decimal" data-pair="bar" data-k="0.0689476"></div></div></div>
+    <div class="panel"><div class="row"><div class="field"><label for="u-m3">m³/phút</label><input id="u-m3" type="number" step="any" inputmode="decimal" data-pair="cfm" data-k="35.3147" value="3.6"></div><div class="field"><label for="u-cfm">CFM</label><input id="u-cfm" type="number" step="any" inputmode="decimal" data-pair="m3" data-k="0.0283168"></div></div></div>
+    <div class="panel"><div class="row"><div class="field"><label for="u-kw">kW</label><input id="u-kw" type="number" step="any" inputmode="decimal" data-pair="hp" data-k="1.34102" value="22"></div><div class="field"><label for="u-hp">HP</label><input id="u-hp" type="number" step="any" inputmode="decimal" data-pair="kw" data-k="0.7457"></div></div></div>
+  </div>
+</div></section>
+</main>
+<footer class="site-footer"><div class="wrap">
+  <div class="foot">
+    <div><a class="logo" href="trang-chu.html" aria-label="NHỊP"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="6" fill="#121a24"/><path d="M9 23V9l14 14V9" fill="none" stroke="#e05a12" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><b>NHỊP</b></a><p style="margin-top:var(--s3)">Cung cấp máy nén khí, bơm, động cơ, tự động hoá và thiết bị xưởng cho nhà máy, nhà thầu M&amp;E và đại lý trên toàn quốc.</p></div>
+    <div><h2>Sản phẩm</h2><ul><li><a href="danh-muc.html?nhom=khi-nen">Máy nén khí & khí nén</a></li><li><a href="danh-muc.html?nhom=bom-dong-co">Bơm, động cơ, hộp số</a></li><li><a href="danh-muc.html?nhom=tu-dong-hoa">Tự động hoá & điện</a></li><li><a href="danh-muc.html?nhom=xuong">Dụng cụ & thiết bị xưởng</a></li></ul></div>
+    <div><h2>Tiện ích</h2><ul><li><a href="chon-may.html">Chọn máy nén khí</a></li><li><a href="chon-may.html#doi-don-vi">Đổi đơn vị</a></li><li><a href="lien-he.html">Kho hàng</a></li></ul></div>
+    <div><h2>Hỏi hàng theo nhóm</h2><ul><li><a href="https://zalo.me/0900111001" rel="noopener" target="_blank">Nhóm khí nén: Zalo 0900 111 001</a></li><li><a href="https://zalo.me/0900111002" rel="noopener" target="_blank">Nhóm truyền động: Zalo 0900 111 002</a></li><li><a href="https://zalo.me/0900111003" rel="noopener" target="_blank">Nhóm tự động hoá: Zalo 0900 111 003</a></li><li><a href="https://zalo.me/0900111004" rel="noopener" target="_blank">Nhóm thiết bị xưởng: Zalo 0900 111 004</a></li><li><a href="mailto:banhang@nhip.example">banhang@nhip.example</a></li></ul></div>
+  </div>
+  <div class="legal"><p>© <span data-year>2026</span> NHỊP Industrial Supply — tên đề xuất, bản mẫu thiết kế. Mã hàng, thông số, tồn kho, giá và liên hệ là dữ liệu mẫu.</p><p>Ảnh minh hoạ từ Unsplash, không phải sản phẩm thật của NHỊP.</p></div>
+</div></footer>
+<script src="../js/data.js"></script>
+<script src="../js/main.js" defer></script>
+</body>
+</html>

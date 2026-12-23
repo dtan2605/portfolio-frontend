@@ -185,6 +185,9 @@ export function WorkExplorer({ locale, dict, initialProjects, categories }: Prop
                   </div>
                   <h2 className="project-card__title">{project.title[locale]}</h2>
                   <p className="project-card__summary">{project.summary[locale]}</p>
+                  {project.notice && (
+                    <p className="project-notice-chip">{project.notice.title[locale]}</p>
+                  )}
                   <ul className="project-card__stack">
                     {project.stack.map((item) => (
                       <li key={item}>{item}</li>

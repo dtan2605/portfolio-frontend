@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thanh toán — Lụa Pet Spa &amp; Shop</title>
+<meta name="description" content="Nhập thông tin nhận hàng và chọn phương thức thanh toán.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Fraunces:opsz,wght@9..144,500&display=swap">
+<link rel="stylesheet" href="../assets/css/tokens.css">
+<link rel="stylesheet" href="../css/styles.css">
+<link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip-link" href="#main">Bỏ qua, tới nội dung chính</a>
+<p class="proto-notice">Bản nháp thiết kế (prototype) — ảnh, giá và thông tin liên hệ là chỗ trống chờ bổ sung; các form chưa kết nối hệ thống.</p>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="trang-chu.html"><span class="brand__name">Lụa</span><span class="brand__tag">Pet spa &amp; shop</span></a>
+    <nav id="site-nav" class="site-nav" aria-label="Menu chính"><ul><li><a href="dich-vu.html">Dịch vụ</a></li><li><a href="cua-hang.html" aria-current="true">Cửa hàng</a></li><li><a href="gioi-thieu.html">Giới thiệu</a></li><li><a href="lien-he.html">Liên hệ</a></li></ul></nav>
+    <div class="header-actions">
+      <a class="cart-link" href="gio-hang.html" aria-label="Giỏ hàng: 2 sản phẩm"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-cart"/></svg><span class="cart-count" aria-hidden="true">2</span></a>
+      <a class="btn header-cta" href="dat-lich.html"><svg class="icon icon--sm" aria-hidden="true" focusable="false"><use href="#i-calendar"/></svg>Đặt lịch<span class="header-cta__long"> spa</span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><svg class="icon icon--sm icon-open" aria-hidden="true" focusable="false"><use href="#i-menu"/></svg><svg class="icon icon--sm icon-close" aria-hidden="true" focusable="false"><use href="#i-close"/></svg><span class="nav-toggle__label">Menu</span></button>
+    </div>
+  </div>
+</header>
+<main id="main">
+
+<section class="section section--tight"><div class="container">
+  <nav class="breadcrumb" aria-label="Đường dẫn"><ol><li><a href="trang-chu.html">Trang chủ</a></li><li><a href="gio-hang.html">Giỏ hàng</a></li><li aria-current="page">Thanh toán</li></ol></nav>
+  <h1>Thanh toán</h1>
+  <div class="layout-aside" style="margin-top:1.5rem">
+    <form data-proto action="#" method="post">
+      <fieldset class="group"><legend><span class="legend-num">1</span>Người nhận</legend>
+        <div class="form-grid form-grid--2">
+          <div class="field"><label for="co-name">Họ tên <span class="req" aria-hidden="true">*</span></label><input id="co-name" name="co-name" type="text" aria-describedby="co-name-error" required data-error="Vui lòng nhập họ tên người nhận." autocomplete="name"><span class="field-error" id="co-name-error"></span></div>
+          <div class="field"><label for="co-phone">Số điện thoại <span class="req" aria-hidden="true">*</span></label><input id="co-phone" name="co-phone" type="tel" aria-describedby="co-phone-error" required data-error="Số điện thoại cần 10 số, bắt đầu bằng 0." autocomplete="tel" inputmode="tel" pattern="0[0-9]{9}"><span class="field-error" id="co-phone-error"></span></div>
+          <div class="span-2"><div class="field"><label for="co-address">Địa chỉ <span class="req" aria-hidden="true">*</span></label><input id="co-address" name="co-address" type="text" aria-describedby="co-address-error" required data-error="Vui lòng nhập địa chỉ nhận hàng." autocomplete="street-address"><span class="field-error" id="co-address-error"></span></div></div>
+          <div class="field"><label for="co-district">Quận/huyện <span class="req" aria-hidden="true">*</span></label><select id="co-district" required data-error="Vui lòng chọn quận/huyện." aria-describedby="co-district-error"><option value="">Chọn quận/huyện</option><option>[Quận 1]</option><option>[Quận 2]</option><option>[Quận 3]</option><option>[Quận 4]</option></select><span class="field-error" id="co-district-error"></span></div>
+        </div>
+      </fieldset>
+      <fieldset class="group"><legend><span class="legend-num">2</span>Nhận hàng</legend>
+        <div class="options">
+          <label class="option"><input type="radio" name="ship" value="giao" checked><span><strong>Giao tận nơi nội thành</strong><span class="muted">Phí: [cần bổ sung]</span></span></label>
+          <label class="option"><input type="radio" name="ship" value="nhan"><span><strong>Nhận tại cửa hàng</strong><span class="muted">Có thể nhận khi đưa bé đi spa</span></span></label>
+        </div>
+      </fieldset>
+      <fieldset class="group"><legend><span class="legend-num">3</span>Thanh toán</legend>
+        <div class="options">
+          <label class="option"><input type="radio" name="pay" value="cod" required data-error="Vui lòng chọn cách thanh toán." aria-describedby="pay-error"><span><strong>Tiền mặt khi nhận hàng</strong></span></label>
+          <label class="option"><input type="radio" name="pay" value="ck" aria-describedby="pay-error"><span><strong>Chuyển khoản</strong><span class="muted">Thông tin tài khoản hiển thị sau khi đặt</span></span></label>
+          <label class="option"><input type="radio" name="pay" value="online" aria-describedby="pay-error"><span><strong>Thanh toán online</strong><span class="muted">[Cổng thanh toán chưa chọn]</span></span></label>
+        </div><span class="field-error" id="pay-error"></span>
+      </fieldset>
+      <div class="field"><label for="co-note">Ghi chú đơn hàng  <span class="muted">(không bắt buộc)</span></label><textarea id="co-note" name="co-note" aria-describedby="co-note-error" ></textarea><span class="field-error" id="co-note-error"></span></div>
+      <button class="btn" type="submit" style="margin-top:1.5rem">Đặt hàng</button>
+      <div class="status" data-proto-status role="status" tabindex="-1" hidden><strong>Bản prototype — đơn hàng chưa được gửi.</strong> Thông tin đã hợp lệ, nhưng trang này chưa kết nối hệ thống. Khi dựng WordPress, bước này sẽ gửi tới WooCommerce.</div>
+    </form>
+    <aside class="aside-sticky panel panel--shadow" aria-label="Đơn hàng của bạn">
+      <h2 style="font-size:var(--text-xl)">Đơn hàng</h2>
+      <ul class="summary"><li><span>Sữa tắm cho chó lông dài × 1</span><span>[Giá]</span></li><li><span>Lược chải gỡ rối răng thưa × 1</span><span>[Giá]</span></li><li><span>Phí giao hàng</span><span>[—]</span></li></ul>
+      <div class="summary-total"><span>Tổng</span><span>[—]</span></div>
+      <a class="small" href="gio-hang.html">Sửa giỏ hàng</a>
+    </aside>
+  </div>
+</div></section>
+
+</main>
+<footer class="site-footer on-dark">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="trang-chu.html"><span class="brand__name">Lụa</span><span class="brand__tag" style="color:inherit">Pet spa &amp; shop</span></a>
+        <p class="small" style="margin-top:1rem">Spa, grooming và đồ dùng chăm sóc cho chó mèo nội thành. <span class="tag-pending" style="color:inherit;border-color:currentColor">Tên tạm</span></p>
+      </div>
+      <div><h2>Dịch vụ</h2><ul><li><a href="dich-vu.html">Dịch vụ &amp; bảng giá</a></li><li><a href="dat-lich.html">Đặt lịch spa</a></li></ul></div>
+      <div><h2>Cửa hàng</h2><ul><li><a href="cua-hang.html">Tất cả sản phẩm</a></li><li><a href="gio-hang.html">Giỏ hàng</a></li></ul></div>
+      <div><h2>Liên hệ</h2><ul><li>[Địa chỉ cửa hàng]</li><li>[Số điện thoại]</li><li>[Giờ mở cửa]</li><li><a href="lien-he.html">Tất cả kênh liên hệ</a></li></ul></div>
+    </div>
+    <p class="footer-bottom">© [Năm] [Tên pháp lý của cửa hàng]. Trang chính sách đổi trả, giao hàng, bảo mật sẽ bổ sung trước khi bán online.</p>
+  </div>
+</footer>
+<nav class="quick-contact on-dark" aria-label="Liên hệ nhanh">
+  <a href="lien-he.html#kenh"><svg class="icon icon--sm" aria-hidden="true" focusable="false"><use href="#i-phone"/></svg>Gọi</a>
+  <a href="lien-he.html#kenh"><svg class="icon icon--sm" aria-hidden="true" focusable="false"><use href="#i-chat"/></svg>Zalo</a>
+  <a href="lien-he.html#kenh"><svg class="icon icon--sm" aria-hidden="true" focusable="false"><use href="#i-chat"/></svg>Messenger</a>
+</nav>
+<script src="../js/icons.js"></script>
+<script src="../js/main.js"></script>
+</body>
+</html>

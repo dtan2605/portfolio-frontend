@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Request a CNC machining quote — TINH</title><meta name="description" content="Upload STEP, IGES, PDF or DWG files; give material, quantity, tolerance and finish. Quote within 24 working hours.">
+<meta property="og:title" content="Request a CNC machining quote — TINH"><meta property="og:description" content="Upload STEP, IGES, PDF or DWG files; give material, quantity, tolerance and finish. Quote within 24 working hours."><meta property="og:image" content="../../assets/img/split.jpg">
+<link rel="alternate" hreflang="vi" href="../bao-gia.html">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../css/fonts.css"><link rel="stylesheet" href="../../css/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<p class="demo-note">Design prototype — the TINH name, machines, figures, clients and certificates are sample data and do not represent a real company.</p>
+<header class="site-header"><div class="wrap hdr">
+  <a class="logo" href="home.html" aria-label="TINH — Home"><svg viewBox="0 0 30 30" aria-hidden="true"><rect x=".5" y=".5" width="29" height="29" fill="none" stroke="currentColor"/><circle cx="15" cy="15" r="9" fill="none" stroke="#0d6e6e" stroke-width="2"/><circle cx="15" cy="15" r="4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><b>TINH</b><span>CNC machining</span></a>
+  <nav class="nav" id="site-nav" aria-label="Main navigation"><ul><li><a href="cnc-milling-turning.html">Services</a></li><li><a href="industries.html">Industries</a></li><li><a href="capabilities.html">Capabilities</a></li><li><a href="about.html">About</a></li><li><a href="news.html">News</a></li></ul></nav>
+  <a class="lang" href="../bao-gia.html" hreflang="vi" lang="vi"><span class="sr-only">Tiếng Việt: </span>VI</a>
+  <a class="btn btn--fill btn--sm hdr-cta" href="rfq.html">Send drawings for a quote</a>
+  <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><svg class="icon m" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="icon x" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+</div></header>
+
+<main id="main">
+<section class="p-hero"><div class="wrap">
+  <p class="crumbs"><a href="home.html">Home</a> / Quote</p>
+  <span class="label">RFQ</span><h1>Send drawings, get a quote within 24 working hours</h1>
+  <p class="lead muted">Fields marked * are required. Attach at least one drawing or write a description.</p>
+</div></section>
+<section class="section" style="padding-top:var(--s7)"><div class="wrap cols2">
+  <form class="form" novalidate data-form aria-labelledby="f-h">
+    <h2 id="f-h" class="field--full" style="font-size:1.5rem;margin:0">Part details</h2>
+    <div class="field field--full"><label for="f-file">Drawing files (STEP, IGES, PDF, DWG)</label><input id="f-file" name="files" type="file" multiple accept=".step,.stp,.igs,.iges,.pdf,.dwg,.dxf,.x_t,.zip" aria-describedby="h-file e-file"><span class="hint" id="h-file">Prototype: files are not uploaded anywhere.</span><ul class="filelist" data-filelist></ul><span class="err" id="e-file"></span></div>
+    <div class="field field--full"><label for="f-desc">Description</label><textarea id="f-desc" name="desc" aria-describedby="h-desc"></textarea><span class="hint" id="h-desc">What the part does, critical dimensions, special requirements.</span></div>
+    <div class="field"><label for="f-svc">Service</label><select id="f-svc" name="service"><option value="">— Select —</option><option value="svc-mill">Precision CNC milling & turning</option><option value="svc-proto">Prototypes & low volume</option><option value="svc-batch">Production runs & finishing</option><option value="svc-qc">Inspection & quality records</option><option value="svc-extra">More services</option></select></div>
+    <div class="field"><label for="f-ind">Industry</label><select id="f-ind" name="industry"><option value="">— Select —</option><option value="ind-auto">Automotive & motorcycles</option><option value="ind-elec">Electronics & semiconductor</option><option value="ind-optic">Optics & instruments</option><option value="ind-med">Medical devices</option><option value="ind-mach">Industrial machinery & spares</option></select></div>
+    <div class="field"><label for="f-mat">Material</label><select id="f-mat" name="material"><option value="">— Select —</option><option>Aluminium</option><option>Steel</option><option>Stainless</option><option>Copper alloys</option><option>Engineering plastics</option><option>Other / not sure</option></select></div>
+    <div class="field"><label for="f-qty">Quantity *</label><input id="f-qty" name="qty" inputmode="numeric" required aria-describedby="h-qty e-qty"><span class="hint" id="h-qty">Several breaks allowed: 10 / 500 / 5000</span><span class="err" id="e-qty"></span></div>
+    <div class="field"><label for="f-tol">Tightest tolerance (mm)</label><input id="f-tol" name="tol" placeholder="±0,01"></div>
+    <div class="field"><label for="f-fin">Finish</label><input id="f-fin" name="finish" placeholder="Black anodise, nickel plate…"></div>
+    <div class="field"><label for="f-date">Required date</label><input id="f-date" name="date" type="date"></div>
+    <fieldset class="field field--full"><legend>Documents needed</legend><div class="choices">
+      <label><input type="checkbox" name="docs" value="fai">FAI</label><label><input type="checkbox" name="docs" value="cmm">CMM report</label><label><input type="checkbox" name="docs" value="coc">Material certs</label><label><input type="checkbox" name="docs" value="nda">NDA first</label></div></fieldset>
+    <h2 class="field--full" style="font-size:1.5rem;margin:var(--s5) 0 0">Contact & delivery</h2>
+    <div class="field"><label for="f-name">Full name *</label><input id="f-name" name="name" autocomplete="name" required aria-describedby="e-name"><span class="err" id="e-name"></span></div>
+    <div class="field"><label for="f-co">Company</label><input id="f-co" name="company" autocomplete="organization"></div>
+    <div class="field"><label for="f-mail">Email *</label><input id="f-mail" name="email" type="email" autocomplete="email" required aria-describedby="e-mail"><span class="err" id="e-mail"></span></div>
+    <div class="field"><label for="f-phone">Phone / WhatsApp / Zalo</label><input id="f-phone" name="phone" type="tel" autocomplete="tel"></div>
+    <div class="field"><label for="f-ctry">Ship-to country</label><select id="f-ctry" name="country" data-country><option value="VN">Vietnam</option><option value="JP" selected>Japan</option><option value="KR">South Korea</option><option value="EU">European Union</option><option value="US">United States</option><option value="OT">Other</option></select></div>
+    <div class="field" data-incoterm><label for="f-inco">Incoterms</label><select id="f-inco" name="incoterm"><option>EXW</option><option selected>FOB Cát Lái</option><option>DAP</option><option>Not sure — advise me</option></select></div>
+    <div class="field field--full"><button class="btn btn--fill" type="submit">Send quote request</button></div>
+    <div class="status" role="status" tabindex="-1" hidden data-status></div>
+  </form>
+  <aside class="aside"><h2 style="font-size:1.3rem">What happens next</h2>
+    <ul class="ticks"><li>An engineer confirms receipt within 2 working hours (sample).</li><li>DFM notes if any feature is hard to machine.</li><li>Price breaks and lead time within 24 working hours.</li><li>Order → first article + FAI → production.</li></ul>
+    <p class="muted">Confidentiality: drawings are used only for quoting; we sign an NDA first if needed.</p>
+    <p><a href="mailto:rfq@tinh.example">rfq@tinh.example</a><br><a href="tel:+842740006886">0274 000 6886</a> · Zalo 0900 333 886</p></aside>
+</div></section>
+</main>
+<section class="cta dark" aria-labelledby="cta-h"><div class="wrap cta__grid">
+  <div><span class="label">Quote</span><h2 id="cta-h">Send drawings before 15:00 Vietnam time, get a quote before 9:00 next morning in Tokyo or Seoul.</h2></div>
+  <div><p class="muted">With Vietnam at GMT+7, a quote prepared this afternoon reaches Japan or Korea at the start of their next working day (sample commitment).</p>
+  <div class="actions"><a class="btn btn--fill" href="rfq.html">Send drawings for a quote <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn btn--line" href="mailto:rfq@tinh.example">rfq@tinh.example</a></div></div>
+</div></section>
+<footer class="site-footer dark"><div class="wrap">
+  <div class="foot">
+    <div><a class="logo" href="home.html" aria-label="TINH"><svg viewBox="0 0 30 30" aria-hidden="true"><rect x=".5" y=".5" width="29" height="29" fill="none" stroke="currentColor"/><circle cx="15" cy="15" r="9" fill="none" stroke="#0d6e6e" stroke-width="2"/><circle cx="15" cy="15" r="4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><b>TINH</b></a><p style="margin-top:var(--s4)">Precision CNC machine shop in Binh Duong, Vietnam: milling, turning, prototypes, production runs and inspection for domestic and export customers.</p><p>Sample industrial park, Thuan An, Binh Duong</p></div>
+    <div><h2>Services</h2><ul><li><a href="cnc-milling-turning.html">Precision CNC milling & turning</a></li><li><a href="prototypes.html">Prototypes & low volume</a></li><li><a href="production.html">Production runs & finishing</a></li><li><a href="inspection.html">Inspection & quality records</a></li><li><a href="more-services.html">More services</a></li></ul></div>
+    <div><h2>Industries</h2><ul><li><a href="industry-automotive.html">Automotive & motorcycles</a></li><li><a href="industry-electronics.html">Electronics & semiconductor</a></li><li><a href="industry-optics.html">Optics & instruments</a></li><li><a href="industry-medical.html">Medical devices</a></li><li><a href="industry-machinery.html">Industrial machinery & spares</a></li></ul></div>
+    <div><h2>Contact</h2><ul><li><a href="tel:+842740006886">0274 000 6886</a></li><li><a href="mailto:rfq@tinh.example">rfq@tinh.example</a></li><li>Zalo 0900 333 886</li><li><a href="capabilities.html">Capabilities</a></li><li><a href="about.html">About</a></li><li><a href="news.html">News</a></li></ul></div>
+  </div>
+  <div class="legal"><p>© <span data-year>2026</span> TINH — proposed name for this prototype. Machines, tolerances, figures, clients, address and certificates are sample data and must be replaced before publishing.</p><p>Illustrative photos from Unsplash, not parts made by TINH.</p></div>
+</div></footer>
+<script src="../../js/main.js" defer></script>
+</body>
+</html>

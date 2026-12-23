@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aurélia Dental Studio — Nha khoa thẩm mỹ</title>
+<meta name="description" content="Layout demo nha khoa thẩm mỹ cao cấp, song ngữ Việt–Anh. Demo design — not a live clinic.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=Be+Vietnam+Pro:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-title-key="title.home">
+<a class="skip-link" href="#main" data-i18n="skip">Bỏ tới nội dung chính</a>
+
+<div class="utility-bar">
+  <div class="container">
+    <span class="utility-note" data-i18n="util.houropen">Mở cửa 8:00–20:00 · Thứ Hai–Thứ Bảy</span>
+    <div style="display:flex;gap:18px;align-items:center;">
+      <a href="tel:+842800000000" data-i18n="util.hotline">Hotline 24/7</a>
+      <div class="lang-switch" role="group" aria-label="Ngôn ngữ / Language">
+        <button type="button" data-lang="vi" aria-pressed="true">VI</button><span class="u-sep">|</span><button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="container header-row">
+    <a href="index.html" class="brand">Aurélia <em>dental</em><small data-i18n="util.tagline">Phòng khám nha khoa thẩm mỹ</small></a>
+    <nav class="main-nav" aria-label="Chính">
+      <ul>
+        <li><a href="index.html" aria-current="page" data-i18n="nav.home">Trang chủ</a></li>
+        <li><a href="pages/gioi-thieu.html" data-i18n="nav.about">Giới thiệu</a></li>
+        <li><a href="pages/dich-vu-bang-gia.html" data-i18n="nav.pricing">Dịch vụ &amp; bảng giá</a></li>
+        <li><a href="pages/doi-ngu-bac-si.html" data-i18n="nav.team">Đội ngũ bác sĩ</a></li>
+        <li><a href="pages/lien-he-dat-lich.html" data-i18n="nav.contact">Liên hệ &amp; đặt lịch</a></li>
+      </ul>
+    </nav>
+    <button class="btn btn-clay btn-sm header-cta" data-open-booking data-i18n="cta.book">Đặt lịch tư vấn</button>
+    <button class="nav-toggle" aria-label="Mở menu" aria-haspopup="true"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu" role="dialog" aria-modal="true" aria-label="Menu" hidden>
+  <div class="mobile-menu-top">
+    <span class="brand">Aurélia <em>dental</em></span>
+    <button class="mm-close" data-i18n="cta.close">Đóng</button>
+  </div>
+  <nav aria-label="Menu di động">
+    <ul>
+      <li><a href="index.html" aria-current="page" data-i18n="nav.home">Trang chủ</a></li>
+      <li><a href="pages/gioi-thieu.html" data-i18n="nav.about">Giới thiệu</a></li>
+      <li><a href="pages/dich-vu-bang-gia.html" data-i18n="nav.pricing">Dịch vụ &amp; bảng giá</a></li>
+      <li><a href="pages/doi-ngu-bac-si.html" data-i18n="nav.team">Đội ngũ bác sĩ</a></li>
+      <li><a href="pages/lien-he-dat-lich.html" data-i18n="nav.contact">Liên hệ &amp; đặt lịch</a></li>
+    </ul>
+  </nav>
+  <div class="lang-switch" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-lang="vi" aria-pressed="true">VI</button><span class="u-sep">|</span><button type="button" data-lang="en" aria-pressed="false">EN</button>
+  </div>
+</div>
+
+<main id="main">
+  <!-- HERO editorial bất đối xứng -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-grid">
+        <figure class="hero-media">
+          <span class="hero-badge" data-i18n="hero.badge">Phác đồ dựng 3D</span>
+          <img src="assets/img/hero.jpg" width="1050" height="1400" alt="Phòng điều trị nha khoa Aurélia — ảnh minh hoạ" loading="eager">
+          <figcaption data-i18n="hero.caption">Phòng tư vấn — Aurélia flagship, ảnh minh hoạ</figcaption>
+        </figure>
+        <div class="hero-copy">
+          <p class="kicker" data-i18n="hero.kicker">Nha khoa thẩm mỹ · TP.HCM</p>
+          <h1 class="h-hero" data-i18n="hero.title">Nụ cười được <em>chạm khắc</em> theo độ chính xác của thợ kim hoàn.</h1>
+          <p class="lede" data-i18n="hero.lede">Aurélia là phòng khám boutique chuyên nha khoa thẩm mỹ. Mỗi phác đồ đều được hội đồng ba bác sĩ duyệt và dựng hình 3D trước khi can thiệp — anh/chị duyệt kết quả trước, chúng tôi mới bắt đầu.</p>
+          <div class="hero-actions">
+            <button class="btn btn-clay" data-open-booking data-i18n="cta.consult">Tư vấn miễn phí</button>
+            <a class="btn btn-ink" href="pages/dich-vu-bang-gia.html" data-i18n="cta.viewprice">Xem dịch vụ &amp; bảng giá</a>
+          </div>
+        </div>
+      </div>
+      <div class="ledger">
+        <ol class="reveal">
+          <li><span class="idx">01</span><div><strong data-i18n="ledger.1.v">12+</strong><span data-i18n="ledger.1.l">Năm chuyên sâu thẩm mỹ nha khoa</span></div></li>
+          <li><span class="idx">02</span><div><strong data-i18n="ledger.2.v">6.500+</strong><span data-i18n="ledger.2.l">Nụ cười thay đổi</span></div></li>
+          <li><span class="idx">03</span><div><strong data-i18n="ledger.3.v">98%</strong><span data-i18n="ledger.3.l">Kết quả đạt hoặc vượt kỳ vọng</span></div></li>
+          <li><span class="idx">04</span><div><strong data-i18n="ledger.4.v">0</strong><span data-i18n="ledger.4.l">Chi phí phát sinh bất ngờ</span></div></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- MANIFESTO -->
+  <section class="section section-soft">
+    <div class="container">
+      <div class="section-head reveal">
+        <div><p class="kicker" data-i18n="manifesto.kicker">02 · Vì sao Aurélia</p></div>
+        <h2 class="h-display" data-i18n="manifesto.title">Chất <em>cao cấp</em> của sự lặng lẽ.</h2>
+      </div>
+      <div class="manifesto-grid">
+        <div class="manifesto-item reveal"><span class="num">/ 01</span><h3 data-i18n="manifesto.1.t">Duyệt nụ cười trước</h3><p data-i18n="manifesto.1.d">Nụ cười anh/chị được thiết kế trên scan 3D, cân theo tỷ lệ gương mặt, rồi anh/chị duyệt trước khi điều trị.</p></div>
+        <div class="manifesto-item reveal"><span class="num">/ 02</span><h3 data-i18n="manifesto.2.t">Một con số, viết xuống giấy</h3><p data-i18n="manifesto.2.d">Số trong sổ báo giá là số anh/chị trả. Không thu phát sinh sau khi gây tê.</p></div>
+        <div class="manifesto-item reveal"><span class="num">/ 03</span><h3 data-i18n="manifesto.3.t">Hội đồng, không phải một ý kiến</h3><p data-i18n="manifesto.3.d">Ca phức tạp được ba bác sĩ cùng đọc: phục hình, chỉnh nha và phẫu thuật.</p></div>
+        <div class="manifesto-item reveal"><span class="num">/ 04</span><h3 data-i18n="manifesto.4.t">Vật liệu có giấy tờ</h3><p data-i18n="manifesto.4.d">Mỗi veneer, implant, trụ sứ mang chứng chỉ gốc anh/chị giữ lại.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES INDEX -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <div><p class="kicker" data-i18n="svc.kicker">01 · Chúng tôi làm gì</p></div>
+        <p class="lede" data-i18n="svc.lede">Chỉ năm nhóm dịch vụ này thôi — mỗi nhóm một ekip chuyên môn riêng.</p>
+      </div>
+      <ul class="svc-list reveal">
+        <li><a class="svc-row" href="pages/dich-vu-bang-gia.html"><span class="idx">02.1</span><h3 data-i18n="svc.1.t">Dự phòng &amp; vệ sinh răng</h3><p data-i18n="svc.1.d">Cạo vôi siêu âm, trám không đau, kiểm tra men răng.</p><span class="go" data-i18n="svc.go">Xem &amp; giá</span></a></li>
+        <li><a class="svc-row" href="pages/dich-vu-bang-gia.html"><span class="idx">02.2</span><h3 data-i18n="svc.2.t">Thẩm mỹ nụ cười</h3><p data-i18n="svc.2.d">Veneer Emax, tẩy trắng laser, chụp sứ toàn phần.</p><span class="go" data-i18n="svc.go">Xem &amp; giá</span></a></li>
+        <li><a class="svc-row" href="pages/dich-vu-bang-gia.html"><span class="idx">02.3</span><h3 data-i18n="svc.3.t">Chỉnh nha &amp; khay trong suốt</h3><p data-i18n="svc.3.d">Invisalign và mắc cài kín đáo.</p><span class="go" data-i18n="svc.go">Xem &amp; giá</span></a></li>
+        <li><a class="svc-row" href="pages/dich-vu-bang-gia.html"><span class="idx">02.4</span><h3 data-i18n="svc.4.t">Cấy ghép implant</h3><p data-i18n="svc.4.d">Straumann Thụy Sĩ &amp; Dentium Hàn, phẫu thuật có dẫn hướng.</p><span class="go" data-i18n="svc.go">Xem &amp; giá</span></a></li>
+        <li><a class="svc-row" href="pages/dich-vu-bang-gia.html"><span class="idx">02.5</span><h3 data-i18n="svc.5.t">Nha khoa trẻ em &amp; cấp cứu</h3><p data-i18n="svc.5.d">Khu vực nhẹ nhàng cho bé, slot cấp cứu trong ngày.</p><span class="go" data-i18n="svc.go">Xem &amp; giá</span></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- TECH SPLIT -->
+  <section class="section section-forest">
+    <div class="container split">
+      <div class="reveal">
+        <p class="kicker" data-i18n="tech.kicker">03 · Phòng khám</p>
+        <h2 class="h-display" style="margin-top:14px;" data-i18n="tech.title">Kỷ luật lâm sàng sau mặt <em>êm dịu</em>.</h2>
+        <ul class="check-list">
+          <li><span class="num">03.1</span><span><strong data-i18n="tech.1.t">Chụp CT Cone-beam 3D</strong> — <span data-i18n="tech.1.d">Lập kế hoạch dưới mức milimet cho implant.</span></span></li>
+          <li><span class="num">03.2</span><span><strong data-i18n="tech.2.t">Scan nụ cười quang học</strong> — <span data-i18n="tech.2.d">Không cần lấy dấu kim loại; scan 5 phút.</span></span></li>
+          <li><span class="num">03.3</span><span><strong data-i18n="tech.3.t">Tiệt trùng Class B</strong> — <span data-i18n="tech.3.d">Autoclave chuẩn châu Âu, log theo từng chu kỳ.</span></span></li>
+          <li><span class="num">03.4</span><span><strong data-i18n="tech.4.t">Lab sứ tại chỗ</strong> — <span data-i18n="tech.4.d">Lấy màu trong tuần với nghệ nhân sứ của phòng khám.</span></span></li>
+        </ul>
+      </div>
+      <img class="reveal" src="assets/img/tech.jpg" width="1200" height="900" alt="Dụng cụ nha khoa trên bậu cửa sổ — ảnh minh hoạ" loading="lazy">
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <div><p class="kicker" data-i18n="process.kicker">04 · Hành trình</p></div>
+        <h2 class="h-display" data-i18n="process.title">Năm lần hẹn, <em>không</em> hồi hộp.</h2>
+      </div>
+      <ol class="steps reveal">
+        <li class="step"><span class="num">Bước / i</span><h3 data-i18n="process.1.t">Tư vấn</h3><p data-i18n="process.1.d">60 phút: scan, chụp ảnh, lắng nghe.</p></li>
+        <li class="step"><span class="num">ii</span><h3 data-i18n="process.2.t">Dựng 3D</h3><p data-i18n="process.2.d">Nụ cười tương lai mô phỏng trên dữ liệu scan.</p></li>
+        <li class="step"><span class="num">iii</span><h3 data-i18n="process.3.t">Duyệt &amp; chốt</h3><p data-i18n="process.3.d">Anh/chị duyệt mock-up và báo giá chốt.</p></li>
+        <li class="step"><span class="num">iv</span><h3 data-i18n="process.4.t">Điều trị</h3><p data-i18n="process.4.d">Các buổi theo lịch, mỗi buổi một chuyên khoa.</p></li>
+        <li class="step"><span class="num">v</span><h3 data-i18n="process.5.t">Sau điều trị</h3><p data-i18n="process.5.d">Hẹn lại 6 tháng/lần trong 5 năm.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- DOCTORS -->
+  <section class="section section-soft">
+    <div class="container">
+      <div class="section-head reveal">
+        <div><p class="kicker" data-i18n="doc.kicker">05 · Nhân sự</p></div>
+        <a class="btn btn-ink btn-sm" href="pages/doi-ngu-bac-si.html" data-i18n="cta.team">Gặp đội ngũ</a>
+      </div>
+      <div class="doc-grid">
+        <a class="doc-card reveal" href="pages/doi-ngu-bac-si.html">
+          <img src="assets/img/doctor-1.jpg" width="900" height="1200" alt="Chân dung BS. Minh Anh Trần — ảnh minh hoạ" loading="lazy">
+          <span class="role" data-i18n="doc.1.r">Phục hình · Trưởng ekip</span>
+          <h3 data-i18n="doc.1.n">BS. Minh Anh Trần</h3>
+          <p data-i18n="doc.1.d">20 năm; giảng viên cũ, Răng Hàm Mặt TP.HCM.</p>
+        </a>
+        <a class="doc-card reveal" href="pages/doi-ngu-bac-si.html">
+          <img src="assets/img/doctor-2.jpg" width="900" height="1200" alt="Chân dung BS. Hải Yến Lê — ảnh minh hoạ" loading="lazy">
+          <span class="role" data-i18n="doc.2.r">Chỉnh nha</span>
+          <h3 data-i18n="doc.2.n">BS. Hải Yến Lê</h3>
+          <p data-i18n="doc.2.d">Invisalign Diamond provider; 1.400 ca.</p>
+        </a>
+        <a class="doc-card reveal" href="pages/doi-ngu-bac-si.html">
+          <img src="assets/img/doctor-3.jpg" width="900" height="1200" alt="Chân dung BS. Quốc Bảo Nguyễn — ảnh minh hoạ" loading="lazy">
+          <span class="role" data-i18n="doc.3.r">Phẫu thuật implant</span>
+          <h3 data-i18n="doc.3.n">BS. Quốc Bảo Nguyễn</h3>
+          <p data-i18n="doc.3.d">Phẫu thuật hàm mặt; chứng chỉ Straumann.</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUOTES -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head reveal"><div><p class="kicker" data-i18n="quote.kicker">06 · Câu chuyện khách</p></div></div>
+      <div class="quote-grid">
+        <div class="quote reveal"><blockquote data-i18n="quote.1.t">“Tôi thấy nụ cười mới của mình trên màn hình trước khi có chạm răng. Điều đó thay đổi tất cả.”</blockquote><cite data-i18n="quote.1.c">Linh P. — 12 veneer, 2025</cite></div>
+        <div class="quote reveal"><blockquote data-i18n="quote.2.t">“Giá trong sổ không đổi. Hai implant, in ra, ký tên.”</blockquote><cite data-i18n="quote.2.c">Marcus R. — khách du lịch y tế, Úc</cite></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BAND -->
+  <section class="section-forest cta-band">
+    <div class="container reveal">
+      <h2 class="h-display" data-i18n="cta.title">Tư vấn của anh/chị chỉ cần <em>một</em> tin nhắn.</h2>
+      <p class="lede" data-i18n="cta.lede">Gửi một tin ngắn — chúng tôi nhắc lại trong 2 giờ làm việc với hai khung giờ gợi ý và báo giá dự trù theo ca.</p>
+      <button class="btn btn-clay" data-open-booking data-i18n="cta.book">Đặt lịch tư vấn</button>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <span class="brand">Aurélia <em>dental</em><small data-i18n="util.tagline">Phòng khám nha khoa thẩm mỹ</small></span>
+        <p data-i18n="foot.tag">Phòng khám nha khoa thẩm mỹ boutique tại TP.HCM. Chăm sóc song ngữ Việt – Anh.</p>
+      </div>
+      <div class="footer-links">
+        <h3 data-i18n="foot.nav">Khám phá</h3>
+        <ul>
+          <li><a href="pages/dich-vu-bang-gia.html" data-i18n="nav.pricing">Dịch vụ &amp; bảng giá</a></li>
+          <li><a href="pages/gioi-thieu.html" data-i18n="nav.about">Giới thiệu</a></li>
+          <li><a href="pages/doi-ngu-bac-si.html" data-i18n="nav.team">Đội ngũ bác sĩ</a></li>
+          <li><a href="pages/lien-he-dat-lich.html" data-i18n="nav.contact">Liên hệ &amp; đặt lịch</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h3 data-i18n="foot.visit">Gặp trực tiếp</h3>
+        <address>
+          <span data-i18n="foot.addr">88 Đường Placeholder, Quận 3, TP. Hồ Chí Minh, Việt Nam</span><br>
+          <a href="tel:+842800000000">(+84) 28 0000 0000</a><br>
+          <a href="mailto:hello@aurelia-demo.vn">hello@aurelia-demo.vn</a>
+        </address>
+        <button class="btn btn-clay btn-sm" style="margin-top:20px;" data-open-booking data-i18n="cta.book">Đặt lịch tư vấn</button>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span data-i18n="foot.copyright">© 2026 Aurélia Dental Studio. Layout demo — giá gợi ý tham khảo.</span>
+      <span data-i18n="foot.demo">Demo layout · không đặt lịch thực</span>
+    </div>
+  </div>
+</footer>
+
+<button class="float-cta" data-open-booking>
+  <span aria-hidden="true">●</span><span data-i18n="fcta.open">Đặt lịch ngay</span>
+</button>
+
+<!-- BOOKING MODAL (single instance, demo only) -->
+<div class="modal-backdrop" id="bookingBackdrop" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="bmTitle" id="bookingModal">
+    <div class="modal-head">
+      <div>
+        <p class="kicker" data-i18n="modal.kicker">Lịch hẹn</p>
+        <h2 id="bmTitle" data-i18n="modal.title">Giữ chỗ <em>tư vấn</em>.</h2>
+      </div>
+      <button class="modal-close" data-i18n="cta.close">Đóng</button>
+    </div>
+    <p class="modal-note" data-i18n="modal.note">Chỉ là demo — không gửi đi đâu.</p>
+    <form id="bookingForm" class="form-grid booking-form" novalidate>
+      <div class="field">
+        <label for="bf-name" data-i18n="modal.name">Họ và tên</label>
+        <input id="bf-name" name="bf-name" type="text" autocomplete="name" required>
+        <p class="err" aria-live="polite"></p>
+      </div>
+      <div class="field">
+        <label for="bf-phone" data-i18n="modal.phone">Số điện thoại</label>
+        <input id="bf-phone" name="bf-phone" type="tel" autocomplete="tel" required>
+        <p class="err" aria-live="polite"></p>
+      </div>
+      <div class="field field-full">
+        <label for="bf-email" data-i18n="modal.email">Email (không bắt buộc)</label>
+        <input id="bf-email" name="bf-email" type="email" autocomplete="email">
+      </div>
+      <div class="field field-full">
+        <label for="bf-service" data-i18n="modal.service">Dịch vụ mong muốn</label>
+        <select id="bf-service" name="bf-service" required>
+          <option value="">—</option>
+          <option value="preventive" data-i18n="svc.opt.preventive">Dự phòng &amp; vệ sinh răng</option>
+          <option value="aesthetic" data-i18n="svc.opt.aesthetic">Thẩm mỹ nụ cười (veneer, tẩy trắng)</option>
+          <option value="ortho" data-i18n="svc.opt.ortho">Chỉnh nha &amp; khay trong suốt</option>
+          <option value="implant" data-i18n="svc.opt.implant">Cấy ghép implant</option>
+          <option value="child" data-i18n="svc.opt.child">Nha khoa trẻ em &amp; cấp cứu</option>
+        </select>
+        <p class="err" aria-live="polite"></p>
+      </div>
+      <div class="field">
+        <label for="bf-date" data-i18n="modal.date">Ngày ưu tiên</label>
+        <input id="bf-date" name="bf-date" type="date" required>
+        <p class="err" aria-live="polite"></p>
+      </div>
+      <div class="field">
+        <label for="bf-time" data-i18n="modal.time">Giờ ưu tiên</label>
+        <input id="bf-time" name="bf-time" type="time" required>
+        <p class="err" aria-live="polite"></p>
+      </div>
+      <div class="field field-full">
+        <label for="bf-note" data-i18n="modal.note2">Ghi chú (không bắt buộc)</label>
+        <textarea id="bf-note" name="bf-note" rows="3" data-i18n-ph="modal.note.ph"></textarea>
+      </div>
+      <div class="form-foot">
+        <button type="submit" class="btn btn-clay" data-i18n="modal.send">Gửi yêu cầu</button>
+        <span class="form-demo-tag" data-i18n="foot.demo">Demo layout · không đặt lịch thực</span>
+      </div>
+    </form>
+    <div class="form-success" id="bookingSuccess" role="status" data-form-success>
+      <h3 data-i18n="modal.success.t">Đã ghi nhận yêu cầu — như trong phòng khám thực.</h3>
+      <p data-i18n="modal.success.d">Đây là bản demo thiết kế: không phòng khám nào nhận được nội dung này.</p>
+      <button class="btn btn-ink btn-sm" style="margin-top:16px;" data-sendagain data-i18n="modal.sendagain">Gửi thêm yêu cầu</button>
+    </div>
+  </div>
+</div>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>

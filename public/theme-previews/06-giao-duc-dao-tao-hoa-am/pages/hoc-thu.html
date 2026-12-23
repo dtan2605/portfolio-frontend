@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Đăng ký học thử miễn phí 45 phút | Hoà Âm</title><meta name="description" content="Chọn môn, cơ sở và khung giờ; tự kiểm tra trình độ trong 1 phút. Trung tâm gọi lại để xếp lịch (bản mẫu, chưa gửi đi).">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/fonts.css"><link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Bỏ qua, tới nội dung chính</a>
+<div class="infobar"><div class="wrap"><span>Bản mẫu thiết kế — tên Hoà Âm, giáo viên, lịch học và học phí là dữ liệu mẫu.</span><span>Q.3 · TP. Thủ Đức · <a href="tel:+842800002468">028 0000 2468</a></span></div></div>
+<header class="site-header"><div class="wrap hdr">
+  <a class="logo" href="../index.html" aria-label="Hoà Âm — trang chủ"><svg viewBox="0 0 38 38" aria-hidden="true"><circle cx="19" cy="19" r="18" fill="#7d2f24"/><path d="M12 26V12M26 26V12M12 19h14" stroke="#fffdf9" stroke-width="2.4" stroke-linecap="round"/><circle cx="19" cy="19" r="2.6" fill="#a8741a"/></svg><span><b>Hoà Âm</b><small>Trường nhạc</small></span></a>
+  <nav class="nav" id="site-nav" aria-label="Điều hướng chính"><ul><li><a href="../index.html#khoa-hoc">Khoá học</a></li><li><a href="giao-vien.html">Giáo viên</a></li><li><a href="lich-hoc-hoc-phi.html">Lịch học & học phí</a></li></ul></nav>
+  <a class="btn btn--primary btn--sm hdr-cta" href="hoc-thu.html">Học thử miễn phí</a>
+  <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><svg class="icon m" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="icon x" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+</div></header>
+
+<main id="main">
+<section class="p-hero"><div class="wrap"><p class="crumbs"><a href="../index.html">Trang chủ</a> / Học thử miễn phí</p>
+  <span class="kicker">Học thử miễn phí</span><h1>Đặt một buổi thử <em>45 phút</em></h1>
+  <p class="lead muted">Điền thông tin dưới đây; trung tâm gọi hoặc nhắn Zalo để chốt giờ. Trường có dấu * là bắt buộc.</p></div></section>
+<section class="section" style="padding-top:var(--s7)"><div class="wrap cols2">
+  <div class="box"><h2 style="font-size:1.6rem">Thông tin đăng ký</h2>
+  <form class="form" novalidate data-trial>
+    <div class="field"><label for="t-name">Họ tên *</label><input id="t-name" name="name" autocomplete="name" required aria-describedby="e-name"><span class="err" id="e-name"></span></div>
+    <div class="field"><label for="t-phone">Số điện thoại / Zalo *</label><input id="t-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required aria-describedby="e-phone"><span class="err" id="e-phone"></span></div>
+    <div class="field"><label for="t-subj">Môn muốn học thử *</label><select id="t-subj" name="mon" required aria-describedby="e-subj"><option value="">— Chọn môn —</option><option value="thanh-nhac">Thanh nhạc</option><option value="guitar">Guitar</option><option value="piano">Piano</option><option value="trong">Trống</option><option value="violin">Violin</option><option value="nhac-ly-luyen-thi">Nhạc lý & luyện thi năng khiếu</option></select><span class="err" id="e-subj"></span></div>
+    <div class="field"><label for="t-age">Nhóm tuổi</label><select id="t-age" name="tuoi"><option value="">— Chọn —</option><option value="13-18">13 – 18 tuổi</option><option value="19-39">19 – 39 tuổi</option><option value="40+">Từ 40 tuổi</option></select></div>
+    <fieldset class="field field--full"><legend>Cơ sở *</legend><div class="choices"><label><input type="radio" name="coso" value="q3" checked>Cơ sở Quận 3</label><label><input type="radio" name="coso" value="td">Cơ sở TP. Thủ Đức</label></div></fieldset>
+    <fieldset class="field field--full" aria-describedby="e-slot"><legend>Khung giờ bạn rảnh * (chọn một hoặc nhiều)</legend><div class="choices"><label><input type="checkbox" name="gio" value="sang">Sáng (người lớn tuổi)</label><label><input type="checkbox" name="gio" value="toi">Tối sau giờ làm</label><label><input type="checkbox" name="gio" value="cuoi-tuan">Cuối tuần</label></div><span class="err" id="e-slot"></span></fieldset>
+    <div class="field field--full"><label for="t-song">Bài hát bạn muốn học (không bắt buộc)</label><input id="t-song" name="bai" placeholder="Ví dụ: Diễm xưa, Hà Nội mùa vắng những cơn mưa…"></div>
+    <div class="field field--full"><label for="t-class">Lớp quan tâm</label><input id="t-class" name="lop" readonly aria-describedby="h-class"><span class="hint" id="h-class">Tự điền khi bạn bấm “Học thử lớp này” ở trang lịch học.</span></div>
+    <input type="hidden" name="trinhdo" id="t-level">
+    <div class="field field--full"><button class="btn btn--primary" type="submit">Gửi đăng ký học thử</button></div>
+    <div class="status" role="status" tabindex="-1" hidden data-status></div>
+  </form></div>
+  <aside>
+    <div class="box" id="kiem-tra"><h2 style="font-size:1.4rem">Tự kiểm tra trình độ</h2><p class="muted">4 câu, khoảng 1 phút. Kết quả chỉ để gợi ý cấp độ; giáo viên sẽ xác nhận trong buổi thử.</p>
+    <form class="form" novalidate data-quiz style="grid-template-columns:minmax(0,1fr)"><fieldset class="field field--full"><legend>1. Bạn đã từng học môn này chưa?</legend><div class="choices choices--col"><label><input type=radio name=q1 value=0 required>Chưa bao giờ</label><label><input type=radio name=q1 value=1 required>Tự học qua video một thời gian</label><label><input type=radio name=q1 value=2 required>Đã học ở trung tâm hoặc với giáo viên</label></div></fieldset><fieldset class="field field--full"><legend>2. Bạn đọc được bản nhạc (nốt nhạc) không?</legend><div class="choices choices--col"><label><input type=radio name=q2 value=0 required>Chưa đọc được</label><label><input type=radio name=q2 value=1 required>Đọc chậm từng nốt</label><label><input type=radio name=q2 value=2 required>Đọc được và chơi/hát theo</label></div></fieldset><fieldset class="field field--full"><legend>3. Bạn chơi hoặc hát trọn được bao nhiêu bài?</legend><div class="choices choices--col"><label><input type=radio name=q3 value=0 required>Chưa bài nào</label><label><input type=radio name=q3 value=1 required>1 – 3 bài</label><label><input type=radio name=q3 value=2 required>Nhiều hơn 3 bài</label></div></fieldset><fieldset class="field field--full"><legend>4. Mỗi tuần bạn luyện tập được bao lâu?</legend><div class="choices choices--col"><label><input type=radio name=q4 value=0 required>Dưới 1 giờ</label><label><input type=radio name=q4 value=1 required>1 – 3 giờ</label><label><input type=radio name=q4 value=2 required>Hơn 3 giờ</label></div></fieldset><div class="field"><button class="btn btn--ghost" type="submit">Xem gợi ý cấp độ</button></div></form>
+    <div class="quiz-result" role="status" tabindex="-1" hidden data-quiz-result></div></div>
+    <div class="box" style="margin-top:var(--s5)"><h2 style="font-size:1.3rem">Sau khi đăng ký</h2><ol style="padding-left:1.2rem;margin:0"><li>Trung tâm gọi hoặc nhắn Zalo trong giờ làm việc (cam kết mẫu).</li><li>Chốt giờ học thử tại cơ sở bạn chọn.</li><li>Học thử 45 phút, nhận lộ trình và học phí — chưa cần đóng tiền.</li></ol></div>
+  </aside>
+</div></section>
+<section class="section tint" aria-labelledby="br3-h"><div class="wrap"><h2 id="br3-h">Hai cơ sở</h2><div class="branches"><div class="branch"><h3>Cơ sở Quận 3</h3><p>Số mẫu 12 đường Mẫu, phường Võ Thị Sáu, Quận 3</p><p>6 phòng tập cách âm, 1 phòng thu nhỏ. Gửi xe máy miễn phí trong hẻm.</p><p><b>Giờ mở cửa:</b> 9:00 – 21:00, thứ Hai – Chủ nhật</p></div><div class="branch"><h3>Cơ sở TP. Thủ Đức</h3><p>Số mẫu 48 đường Mẫu, phường Thảo Điền, TP. Thủ Đức</p><p>5 phòng tập, sân khấu nhỏ 60 chỗ cho đêm diễn. Gửi xe máy miễn phí.</p><p><b>Giờ mở cửa:</b> 14:00 – 21:00 ngày thường; 8:00 – 20:00 cuối tuần</p></div></div></div></section>
+</main>
+<footer class="site-footer dark"><div class="wrap">
+  <div class="foot">
+    <div><a class="logo" href="../index.html" aria-label="Hoà Âm"><svg viewBox="0 0 38 38" aria-hidden="true"><circle cx="19" cy="19" r="18" fill="#7d2f24"/><path d="M12 26V12M26 26V12M12 19h14" stroke="#fffdf9" stroke-width="2.4" stroke-linecap="round"/><circle cx="19" cy="19" r="2.6" fill="#a8741a"/></svg><span><b>Hoà Âm</b><small>Trường nhạc</small></span></a>
+    <p style="margin-top:var(--s4)">Thanh nhạc và nhạc cụ cho thiếu niên, người đi làm và người lớn tuổi tại TP.HCM.</p></div>
+    <div><h2>Khoá học</h2><ul><li><a href="thanh-nhac.html">Thanh nhạc</a></li><li><a href="guitar.html">Guitar</a></li><li><a href="piano.html">Piano</a></li><li><a href="trong.html">Trống</a></li><li><a href="violin.html">Violin</a></li><li><a href="nhac-ly-luyen-thi.html">Nhạc lý & luyện thi năng khiếu</a></li></ul></div>
+    <div><h2>Học viên</h2><ul><li><a href="lich-hoc-hoc-phi.html">Lịch học &amp; học phí</a></li><li><a href="giao-vien.html">Giáo viên</a></li><li><a href="hoc-thu.html">Học thử miễn phí</a></li><li><a href="hoc-thu.html#kiem-tra">Tự kiểm tra trình độ</a></li></ul></div>
+    <div><h2>Liên hệ</h2><ul><li><a href="tel:+842800002468">028 0000 2468</a></li><li>Zalo 0900 246 810</li><li><a href="mailto:hocthu@hoaam.example">hocthu@hoaam.example</a></li><li>Cơ sở Quận 3</li><li>Cơ sở TP. Thủ Đức</li></ul></div>
+  </div>
+  <div class="legal"><p>© <span data-year>2026</span> Hoà Âm — tên đề xuất cho bản mẫu. Địa chỉ, giáo viên, lịch học, học phí là dữ liệu mẫu, cần thay bằng thông tin thật.</p><p>Ảnh minh hoạ từ Unsplash; ảnh giáo viên là ảnh nhạc cụ, không phải chân dung giáo viên.</p></div>
+</div></footer>
+<script src="../assets/js/main.js" defer></script>
+</body>
+</html>

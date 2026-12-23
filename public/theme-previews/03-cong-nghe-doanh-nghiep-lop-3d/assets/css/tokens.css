@@ -1,0 +1,39 @@
+/* LỚP — xưởng in 3D · design tokens (DRAFT, awaiting approval).
+   Structure learned from john-moore-template.webflow.io (Q20: visual + motion only): giant condensed uppercase display,
+   bold grotesk body, white/black rhythm, numbered pill index. Industrial-premium palette: aluminium + graphite + one molten accent. */
+:root {
+  /* Color */
+  --c-paper: #F1F1EF;           /* brushed aluminium — light surface */
+  --c-white: #FFFFFF;
+  --c-ink: #0D0E10;             /* graphite — text + dark surface */
+  --c-muted: #55585C;           /* secondary text on paper */
+  --c-line: rgba(13, 14, 16, .22);
+  --c-on-dark: #F1F1EF;
+  --c-on-dark-muted: #9A9EA3;   /* secondary text on ink */
+  --c-marquee: #6E7175;         /* decorative giant words on ink (not body text) */
+  --c-molten: #FF5B1F;          /* nozzle-hot accent: CTA fill (ink text), nozzle line, focus; accents on ink */
+  --c-error: #B3261E;
+  --c-error-on-dark: #FF8A80;
+
+  /* Typography */
+  --f-display: "Anton", "Archivo", Impact, sans-serif;   /* reference uses Anton — open font, Vietnamese verified */
+  --f-body: "Archivo", Arial, sans-serif;                /* stands in for Mona Sans; Vietnamese verified */
+  --t-sm: .9375rem; --t-base: 1.25rem; --t-lg: 1.5rem;   /* reference body 20px / 30px */
+  --t-lead: clamp(1.75rem, 3.4vw, 3.05rem);              /* reference statement 48.6px @1440 */
+  --t-index: clamp(1.6rem, 2.5vw, 2.25rem);              /* index nav labels ~36px */
+  --t-h2: clamp(3rem, 9.5vw, 8.55rem);                   /* reference 136.8px @1440 */
+  --t-hero: clamp(4.5rem, 18.6vw, 17rem);                /* reference 288px name @1440 */
+  --lh-display: 1.16;                                    /* room for stacked Vietnamese marks (Ổ, Ế, Ă) between lines */
+
+  /* Layout */
+  --pad: clamp(1rem, 2.1vw, 1.875rem);                   /* reference 30px page gutter */
+  --space: clamp(5rem, 11vw, 10rem);
+  --index-w: clamp(14rem, 25vw, 22rem);
+
+  /* Shape — MIXED: images + table rows square; inputs 6px; pills only for index numbers, chips, submit */
+  --r-0: 0; --r-input: 6px; --r-pill: 999px;
+
+  /* Motion — reference Webflow IX2 (measured states): load y80/x32 → 0, scale 1.1 → 1; scroll-linked marquee; image .45 → 1 */
+  --ease-out: cubic-bezier(.22, 1, .36, 1);
+  --dur: .35s;
+}

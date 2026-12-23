@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Giới thiệu — LỚP xưởng in 3D</title>
+  <meta name="description" content="LỚP: xưởng in 3D làm việc như một phòng kỹ thuật. Nguyên tắc, thiết bị và đội ngũ.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <script>if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('js-motion');</script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js" defer></script>
+  <script src="motion.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Bỏ qua đến nội dung chính</a>
+<header class="topbar">
+  <a class="wordmark" href="index.html" aria-label="LỚP — xưởng in 3D, trang chủ">LỚP</a>
+  <nav class="pages" aria-label="Trang"><a href="index.html"><span class="roll"><span>Trang chủ</span><span aria-hidden="true">Trang chủ</span></span></a><a href="about.html" aria-current="page"><span class="roll"><span>Giới thiệu</span><span aria-hidden="true">Giới thiệu</span></span></a><a href="blog.html"><span class="roll"><span>Bài viết</span><span aria-hidden="true">Bài viết</span></span></a><a href="index.html#bao-gia"><span class="roll"><span>Gửi file báo giá ↘</span><span aria-hidden="true">Gửi file báo giá ↘</span></span></a></nav>
+  <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu">Menu</button>
+</header>
+<nav class="mobile-menu" id="mobile-menu" aria-label="Menu"><a href="index.html">Trang chủ</a><a href="about.html" aria-current="page">Giới thiệu</a><a href="blog.html">Bài viết</a><a href="index.html#bao-gia">Báo giá</a></nav>
+<main id="main">
+  <section class="page-head" aria-labelledby="about-title">
+    <h1 id="about-title" class="display" data-print>Mỗi lớp<br>đều được kiểm.</h1>
+    <p class="lead" data-rise>Một xưởng in 3D nhỏ, làm việc như một phòng kỹ thuật: đọc file trước khi in, nói rõ giới hạn của từng vật liệu.</p>
+    <span class="draft-note">Nội dung đề xuất — cần xưởng xác nhận</span>
+  </section>
+  <div class="strip" aria-hidden="true"><div class="row"><span>PLA</span><span>·</span><span>PETG</span><span>·</span><span>ABS</span><span>·</span><span>ASA</span><span>·</span><span>TPU</span><span>·</span><span>Nylon CF</span><span>·</span><span>Resin</span><span>·</span><span>PLA</span><span>·</span><span>PETG</span><span>·</span><span>ABS</span><span>·</span><span>ASA</span><span>·</span><span>TPU</span><span>·</span><span>Nylon CF</span><span>·</span><span>Resin</span><span>·</span><span>PLA</span><span>·</span><span>PETG</span><span>·</span><span>ABS</span><span>·</span><span>ASA</span><span>·</span><span>TPU</span><span>·</span><span>Nylon CF</span><span>·</span><span>Resin</span><span>·</span></div></div>
+
+  <section class="section" aria-labelledby="story-title">
+    <div class="split">
+      <figure class="about__img" data-parallax><img src="https://images.unsplash.com/photo-1611117775350-ac3950990985?w=1000&q=72&auto=format&fit=crop" alt="Một hàng máy in 3D đang in các chi tiết nhựa xanh trên bàn gỗ" loading="lazy"></figure>
+      <div>
+        <h2 id="story-title" class="display" style="font-size:clamp(2.6rem,6vw,5.5rem);margin-bottom:2rem" data-print>Vì sao là “Lớp”?</h2>
+        <p data-rise>Máy in 3D không tạo ra vật thể trong một lần — nó đắp từng lớp mỏng, hàng trăm đến hàng nghìn lần. Một lớp lệch là cả chi tiết hỏng.</p>
+        <p class="muted" data-rise>Cái tên nhắc chúng tôi làm việc theo cùng tinh thần: kiểm từng bước nhỏ — file, hướng in, nhiệt độ, vật liệu — trước khi giao một chi tiết hoàn chỉnh.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section dark" aria-labelledby="rules-title">
+    <h2 id="rules-title" class="display h2" data-print>Ba nguyên tắc</h2>
+    <ol class="rules">
+      <li data-rise><h3>Kiểm file trước khi in</h3><p class="muted">Báo lỗi thành mỏng, lỗ hở mesh, chi tiết quá nhỏ — trước khi tốn thời gian máy.</p></li>
+      <li data-rise><h3>Báo giá rõ ràng</h3><p class="muted">Tách vật liệu, thời gian in và hoàn thiện; không phát sinh sau khi đã chốt.</p></li>
+      <li data-rise><h3>In thử khi cần</h3><p class="muted">Với chi tiết lắp ghép, in một mẫu để kiểm dung sai trước khi in số lượng.</p></li>
+    </ol>
+    <span class="draft-note">Đề xuất — cần xưởng xác nhận</span>
+  </section>
+
+  <section class="section" aria-labelledby="shop-title">
+    <h2 id="shop-title" class="display h2" data-print>Trong xưởng</h2>
+    <dl class="spec">
+      <div class="spec__row" data-rise><dt>Máy FDM</dt><dd><b>Model / số lượng</b>[cập nhật]</dd><dd><b>Buồng in</b>[cập nhật]</dd></div>
+      <div class="spec__row" data-rise><dt>Máy resin</dt><dd><b>Model / số lượng</b>[cập nhật]</dd><dd><b>Buồng in</b>[cập nhật]</dd></div>
+      <div class="spec__row" data-rise><dt>Hậu kỳ</dt><dd><b>Thiết bị</b>Máy rửa &amp; sấy UV, bàn chà nhám, buồng sơn [xác nhận]</dd><dd><b>Ghi chú</b>[cập nhật]</dd></div>
+    </dl>
+    <div class="split" style="margin-top:clamp(3rem,7vw,6rem)">
+      <figure class="about__img" data-parallax><img src="https://images.unsplash.com/photo-1739169169463-450148af26ce?w=900&q=72&auto=format&fit=crop" alt="Cuộn nhựa in 3D màu cam lắp trên máy" loading="lazy"></figure>
+      <figure class="about__img" data-parallax style="aspect-ratio:16/10"><img src="https://images.unsplash.com/photo-1704283860614-803aa8be7993?w=1200&q=72&auto=format&fit=crop" alt="Đầu phun đang in lớp đầu tiên màu cam trên bàn in" loading="lazy"></figure>
+    </div>
+    <p class="credit">Ảnh minh họa (Unsplash) — thiết bị thực tế cần xưởng cập nhật.</p>
+  </section>
+
+  <section class="section" aria-labelledby="team-title" style="padding-top:0">
+    <h2 id="team-title" class="display h2" data-print>Đội ngũ</h2>
+    <ul class="team">
+      <li><div class="slot">[Ảnh — cập nhật]</div><b>[Tên]</b><span class="muted">Kỹ sư in 3D · kiểm file</span></li>
+      <li><div class="slot">[Ảnh — cập nhật]</div><b>[Tên]</b><span class="muted">Vận hành máy · vật liệu</span></li>
+      <li><div class="slot">[Ảnh — cập nhật]</div><b>[Tên]</b><span class="muted">Hoàn thiện &amp; sơn</span></li>
+    </ul>
+  </section>
+
+  <section class="cta dark" aria-labelledby="cta-title">
+    <h2 id="cta-title" class="display" data-print>Có file?<br>Gửi ngay.</h2>
+    <a class="btn btn--molten" href="index.html#bao-gia"><span class="roll"><span>Gửi file báo giá</span><span aria-hidden="true">Gửi file báo giá</span></span></a>
+  </section>
+</main>
+<footer class="footer">
+  <div class="footer__cols">
+    <span>LỚP<br>xưởng in 3D (tên tạm)</span>
+    <span><a href="index.html">Trang chủ</a><br><a href="about.html">Giới thiệu</a></span>
+    <span><a href="blog.html">Bài viết</a><br><a href="index.html#bao-gia">Báo giá</a></span>
+    <span>[Địa chỉ]<br>[Điện thoại]</span>
+  </div>
+  <a class="to-top" href="#main">Lên đầu trang ↑</a>
+  <p class="fine">© 2026 LỚP · Bản thiết kế nháp chờ duyệt · Ảnh minh họa: Unsplash</p>
+</footer>
+</body>
+</html>

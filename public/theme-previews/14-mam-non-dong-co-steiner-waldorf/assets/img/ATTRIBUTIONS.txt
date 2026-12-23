@@ -1,0 +1,22 @@
+ATTRIBUTIONS — dong-co-steiner-waldorf (web/assets/img)
+Nguồn: Unsplash (Unsplash License), tải 2026-10-27 / 2026-10-29, nén ≤1800px. Ảnh minh hoạ, không phải trường thật.
+thumb.jpg và screens/*.webp là ảnh chụp chính giao diện này.
+
+file	ảnh gốc	mô tả
+san-co.jpg	https://unsplash.com/photos/young-girl-running-through-a-field-of-wildflowers-nCZLA0fbwDI	Young girl running through a field of wildflowers
+lop-mam.jpg	https://unsplash.com/photos/three-children-are-sitting-in-a-field-of-tall-grass-sW6TRpgZLMw	three children are sitting in a field of tall grass
+chuyen-tiep.jpg	https://unsplash.com/photos/child-reading-book-at-wooden-table-BPXSTl_HBhk	A child in a striped shirt reading a book at a wooden table
+ban-me.jpg	https://unsplash.com/photos/a-man-and-a-child-sitting-at-a-table-HB9AevTx9bw	a man and a child sitting at a table
+mau-nuoc.jpg	https://unsplash.com/photos/boy-using-watercolor-5uaZwt3x7nU	boy using watercolor
+sap-ong.jpg	https://unsplash.com/photos/play-dough-1VT2qoBtc-k	play dough
+bep-banh.jpg	https://unsplash.com/photos/a-group-of-people-standing-around-a-table-making-dough-5a3RXo1zmRY	a group of people standing around a table making dough
+nuoc-nang.jpg	https://unsplash.com/photos/five-children-playing-water-during-day-time-p1dUXr9zNHs	five children playing water during day time
+duong-vao.jpg	https://unsplash.com/photos/dirt-path-through-meadow-and-forest-05ThSXArYw8	A dirt path through a grassy meadow with a forest under low sun
+giu-tay.jpg	https://images.unsplash.com/photo-1627764940620-90393d0e8c34	trẻ nắm tay nhảy vòng tròn trên bãi cỏ
+den-long.jpg	https://images.unsplash.com/photo-1759430710327-26274a35591f	bé cầm đèn lồng Trung thu
+ke-chuyen.jpg	https://images.unsplash.com/photo-1588075592446-265fd1e6e76f	các bé ngồi nghe kể chuyện trong lớp
+co-tich.jpg	https://images.unsplash.com/photo-1527490087278-9c75be0b8052	hai bé đọc sách trên bãi cỏ
+di-rung.jpg	https://images.unsplash.com/photo-1576252951301-3b7b1e4278d0	bé đeo ba lô đi trong rừng
+dat-gom.jpg	https://images.unsplash.com/photo-1765314399224-9e8e85df2951	hai bé chơi đồ chơi gỗ trên sàn
+mam-xanh.jpg	https://images.unsplash.com/photo-1527863280617-15596f92e5c8	bé trồng cây trong vườn
+san-cat.jpg	https://images.unsplash.com/photo-1599376672737-bd66af54c8f5	các bé chơi cát giữa khúc gỗ

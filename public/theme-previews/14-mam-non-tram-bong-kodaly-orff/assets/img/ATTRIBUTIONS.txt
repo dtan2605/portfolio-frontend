@@ -1,0 +1,23 @@
+ATTRIBUTIONS — tram-bong-kodaly-orff (web/assets/img)
+Nguồn: Unsplash (Unsplash License), tải 2026-10-27 / 2026-10-29, nén ≤1800px. Ảnh minh hoạ, không phải trường thật.
+thumb.jpg và screens/*.webp là ảnh chụp chính giao diện này.
+
+lop-sol.jpg	https://unsplash.com/photos/1558576997	note-phan Nốt Sol
+lop-mi.jpg	https://unsplash.com/photos/1786292949404	note-phan Nốt Mi
+lop-la.jpg	https://unsplash.com/photos/1780844824360	note-phan Nốt La
+clb-piano.jpg	https://unsplash.com/photos/1761243839303	clb Piano nhỏ
+clb-chuyen.jpg	https://unsplash.com/photos/1476234251651	clb Câu chuyện tiếng Anh
+giao-cu.jpg	https://unsplash.com/photos/1509781827353	note-phan.orff (xylophone sơn màu)
+hop-bua.jpg	https://unsplash.com/photos/1777056491418	(dự trữ, không dùng trực tiếp)
+san-choi.jpg	https://unsplash.com/photos/1579476484441	(dự trữ, không dùng trực tiếp)
+phong-nhac.jpg	https://unsplash.com/photos/1786667395451	(dự trữ, không dùng trực tiếp)
+lop-do.jpg	https://unsplash.com/photos/photo-1757692144573-3d2e00383cc6	bé nhỏ ngồi chơi đàn phím đồ chơi
+clb-trong.jpg	https://unsplash.com/photos/photo-1589555646862-e17e99bc2621	bé gõ trống djembe
+clb-mua.jpg	https://unsplash.com/photos/photo-1621354898916-3e81b78554f3	các bé ngồi vỗ tay theo nhịp
+vong-tron.jpg	https://unsplash.com/photos/photo-1588075592446-265fd1e6e76f	cả lớp ngồi vòng tròn cùng cô
+dan-orff.jpg	https://unsplash.com/photos/photo-1587616211892-f743fcca64f9	các bé cầm nhạc cụ nhỏ cùng nhau
+chuong.jpg	https://unsplash.com/photos/photo-1774624345025-f73936b94dbf	bé gõ chuông ống nhiều màu
+vo-tay.jpg	https://unsplash.com/photos/photo-1737567427481-543c88189b2e	hai bé vỗ tay cùng nhau
+ukulele.jpg	https://unsplash.com/photos/photo-1753631688092-f0c32888a334	bé gái tập đàn ukulele
+nghe-chuyen.jpg	https://unsplash.com/photos/photo-1588075592405-d3d4f0846961	các bé ngồi nghe cô trong lớp
+san-ngoai.jpg	https://unsplash.com/photos/photo-1502086223501-7ea6ecd79368	các bé chạy nhảy dưới hàng cây

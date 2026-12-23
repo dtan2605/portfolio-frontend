@@ -1,0 +1,18 @@
+ATTRIBUTIONS — Cầu Vồng (cau-vong-song-ngu, 14-mam-non)
+Nguồn ảnh: Unsplash (unsplash.com) — Unsplash License.
+Tải w=1800, nén giữ bản gốc cho mục đích trình diễn.
+
+web/assets/img/hero.jpg  <-  https://unsplash.com/photos/1771169204750-3b1b20d98053  (Sân chơi ống trườn sắc cầu vồng / Rainbow-coloured tube slide playground)
+web/assets/img/lop-do.jpg  <-  https://unsplash.com/photos/1558576997-a29a7b11a56c  (Bé chơi đàn gõ nhiều màu / A toddler playing a colourful xylophone)
+web/assets/img/lop-vang.jpg  <-  https://unsplash.com/photos/1537817988477-dc5a64fda0ce  (Bé tô màu trên giấy / A toddler painting on paper)
+web/assets/img/lop-xanh.jpg  <-  https://unsplash.com/photos/1578349035260-9f3d4042f1f7  (Các bé chơi cùng nhau trên sàn lớp / Children playing together on the classroom floor)
+web/assets/img/lop-tim.jpg  <-  https://unsplash.com/photos/1786293424429-c181dea1d5f3  (Cô chỉ sách tranh cho các bé / A teacher pointing at a picture book)
+web/assets/img/co-so-binh-thanh.jpg  <-  https://unsplash.com/photos/1759776050712-2b7880af8cd4  (Sân chơi ống trườn nhiều màu của trường / The school playground with colourful tube slides)
+web/assets/img/co-so-bt-2.jpg  <-  https://unsplash.com/photos/1631512700403-ee66a05fd497  (Bé trèo cầu trượt xanh / A toddler climbing a green slide)
+web/assets/img/co-so-nha-be.jpg  <-  https://unsplash.com/photos/1652040004899-6391e16b8781  (Bé cầm xẻng nhỏ trong vườn rau / A toddler with a small shovel in the garden)
+web/assets/img/co-so-nb-2.jpg  <-  https://unsplash.com/photos/1611843467160-25afb8df1074  (Trồng cây con vào luống đất / Planting seedlings in a garden bed)
+web/assets/img/nam-hoc.jpg  <-  https://unsplash.com/photos/1761266158207-26a70892763d  (Các bé đeo ba lô qua đường / Children with backpacks crossing the street)
+web/assets/img/he.jpg  <-  https://unsplash.com/photos/1521220609214-a8552380c7a4  (Năm bé chơi nước vào ngày hè / Five children playing with water on a summer day)
+web/assets/img/an-trua.jpg  <-  https://unsplash.com/photos/1672886940830-1e70d68e600d  (Các bé ăn cùng nhau tại bàn / Children eating together at a table)
+web/assets/img/van-dong.jpg  <-  https://unsplash.com/photos/1667386425968-c36b01b63e54  (Các bé trong buổi vận động theo nhạc / Children in a music and movement session)
+web/assets/img/goi-xep.jpg  <-  https://unsplash.com/photos/1638802538115-041e14d28d6a  (Tháp khối gỗ nhiều màu / A structure of colourful wooden blocks)

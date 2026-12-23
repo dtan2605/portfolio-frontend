@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cẩm nang cưới — Trầu Cau Wedding Planner</title>
+  <meta name="description" content="Bài viết về phong tục cưới hỏi Việt, kế hoạch và ngân sách, kinh nghiệm chuẩn bị đám cưới.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,600;1,500&display=swap">
+  <link rel="stylesheet" href="../styles.css">
+  <script src="../scripts.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Bỏ qua đến nội dung chính</a>
+
+<header class="site-header">
+  <div class="container site-header__inner">
+    <a class="brand" href="home.html" aria-label="Trầu Cau Wedding Planner — Trang chủ">
+      <span class="brand__name">Trầu Cau</span>
+      <span class="brand__tag">Wedding Planner</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Mở menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
+    </button>
+    <nav class="nav" id="site-nav" aria-label="Menu chính">
+      <ul class="nav__list">
+        <li><a href="home.html">Trang chủ</a></li>
+        <li><a href="about.html">Giới thiệu</a></li>
+        <li><a href="blog.html" aria-current="page">Bài viết</a></li>
+      </ul>
+      <a class="btn" href="home.html#dat-lich">Đặt lịch tư vấn</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- INTRO — REQ-BLOG-001 -->
+  <section class="page-intro" aria-labelledby="blog-title">
+    <div class="container">
+      <span class="eyebrow">Bài viết</span>
+      <h1 id="blog-title">Cẩm nang cưới</h1>
+      <p class="lead">Phong tục, kế hoạch và kinh nghiệm thực tế — viết ngắn gọn để hai gia đình dễ bàn bạc cùng nhau.</p>
+      <span class="draft-note">Bài mẫu: tiêu đề và tóm tắt là nội dung minh họa, chưa phải bài đã xuất bản</span>
+    </div>
+  </section>
+
+  <section class="section" aria-label="Danh sách bài viết" style="padding-top:clamp(2.5rem,5vw,3.5rem)">
+    <div class="container">
+      <!-- FILTER — REQ-BLOG-002 -->
+      <div class="filters" role="group" aria-label="Lọc theo chủ đề">
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">Tất cả</button>
+        <button class="chip" type="button" data-filter="phong-tuc" aria-pressed="false">Phong tục</button>
+        <button class="chip" type="button" data-filter="ke-hoach" aria-pressed="false">Kế hoạch &amp; ngân sách</button>
+        <button class="chip" type="button" data-filter="kinh-nghiem" aria-pressed="false">Kinh nghiệm</button>
+      </div>
+
+      <!-- FEATURED — REQ-BLOG-003 -->
+      <article class="featured">
+        <figure class="media media--stock"><img src="https://images.unsplash.com/photo-1790845160169-f0b118c85671?w=1200&q=75&auto=format&fit=crop" width="1200" height="800" alt="Cô dâu mặc áo dài hồng cầm hương trong lễ gia tiên"></figure>
+        <div>
+          <span class="tag">Kế hoạch &amp; ngân sách · Nổi bật</span>
+          <h2 style="margin-top:.6rem"><a href="#">Mốc thời gian chuẩn bị đám cưới trong 6 tháng</a></h2>
+          <p class="muted">Từ lúc hai gia đình ngồi lại với nhau đến ngày thành hôn: việc nào cần làm sớm, việc nào để sát ngày, và đâu là những mốc dễ bị quên.</p>
+          <p class="post-meta"><time datetime="2026-09-20">20/09/2026</time> · 8 phút đọc</p>
+          <a class="link-arrow" href="#">Đọc bài viết</a>
+        </div>
+      </article>
+
+      <!-- GRID — REQ-BLOG-004 -->
+      <div class="post-grid">
+        <article class="post-card" data-category="phong-tuc">
+          <figure class="media media--stock"><img src="https://images.unsplash.com/photo-1777917676270-ce763c4f0833?w=700&q=75&auto=format&fit=crop" width="700" height="525" alt="Cặp đôi mặc áo dài trắng" loading="lazy"></figure>
+          <span class="tag">Phong tục</span>
+          <h3><a href="#">Lễ dạm ngõ: chuẩn bị gì và ai nên đi cùng?</a></h3>
+          <p>Buổi gặp đầu tiên giữa hai nhà thường giản dị, nhưng vẫn có vài điều nên bàn trước để không ai bối rối.</p>
+          <p class="post-meta"><time datetime="2026-10-02">02/10/2026</time> · 5 phút đọc</p>
+        </article>
+        <article class="post-card" data-category="phong-tuc">
+          <figure class="media media--stock"><img src="https://images.unsplash.com/photo-1791276091344-a3a38f43ea90?w=700&q=75&auto=format&fit=crop" width="700" height="525" alt="Đội bê tráp cầm lẵng hoa đỏ" loading="lazy"></figure>
+          <span class="tag">Phong tục</span>
+          <h3><a href="#">Mâm quả ăn hỏi: các lễ vật thường gặp và ý nghĩa</a></h3>
+          <p>Trầu cau, bánh, trà rượu… mỗi lễ vật mang một lời chúc. Mỗi vùng lại có cách chuẩn bị riêng.</p>
+          <p class="post-meta"><time datetime="2026-09-08">08/09/2026</time> · 6 phút đọc</p>
+        </article>
+        <article class="post-card" data-category="kinh-nghiem">
+          <figure class="media media--stock"><img src="https://images.unsplash.com/photo-1760410179576-a2764d7ce91f?w=700&q=75&auto=format&fit=crop" width="700" height="525" alt="Cô dâu áo dài đỏ và chú rể trong ngõ nhỏ" loading="lazy"></figure>
+          <span class="tag">Kinh nghiệm</span>
+          <h3><a href="#">Gợi ý chọn áo dài cho ngày ăn hỏi</a></h3>
+          <p>Màu sắc, chất liệu và cách phối với trang phục của chú rể để ảnh cưới hài hòa.</p>
+          <p class="post-meta"><time datetime="2026-08-25">25/08/2026</time> · 4 phút đọc</p>
+        </article>
+        <article class="post-card" data-category="ke-hoach">
+          <figure class="media media--stock"><img src="https://images.unsplash.com/photo-1737131148863-30bdc1f0af49?w=700&q=75&auto=format&fit=crop" width="700" height="525" alt="Hàng ghế gỗ buộc nơ trắng" loading="lazy"></figure>
+          <span class="tag">Kế hoạch &amp; ngân sách</span>
+          <h3><a href="#">Lập ngân sách cưới theo từng hạng mục</a></h3>
+          <p>Cách chia ngân sách cho tiệc, lễ, trang phục và chụp ảnh — kèm mẫu bảng để hai bạn tự điền.</p>
+          <p class="post-meta"><time datetime="2026-08-12">12/08/2026</time> · 7 phút đọc</p>
+        </article>
+        <article class="post-card" data-category="phong-tuc">
+          <figure class="media media--stock"><img src="https://images.unsplash.com/photo-1791276091377-58c2553d5b5f?w=700&q=75&auto=format&fit=crop" width="700" height="525" alt="Cô dâu mặc váy trắng cầm bó hoa" loading="lazy"></figure>
+          <span class="tag">Phong tục</span>
+          <h3><a href="#">Lễ gia tiên nhà trai và nhà gái khác nhau thế nào?</a></h3>
+          <p>Thứ tự nghi thức, người làm lễ và những điều hai bạn nên hỏi trước ông bà, cha mẹ.</p>
+          <p class="post-meta"><time datetime="2026-07-30">30/07/2026</time> · 6 phút đọc</p>
+        </article>
+        <article class="post-card" data-category="kinh-nghiem">
+          <figure class="media media--stock"><img src="https://images.unsplash.com/photo-1777917674958-45afef4e2b83?w=700&q=75&auto=format&fit=crop" width="700" height="525" alt="Ảnh đen trắng cô dâu chú rể" loading="lazy"></figure>
+          <span class="tag">Kinh nghiệm</span>
+          <h3><a href="#">Chọn ngày cưới: những điều hai gia đình nên bàn trước</a></h3>
+          <p>Xem ngày, lịch nghỉ của khách ở xa, mùa cưới và thời tiết — sắp xếp thế nào cho êm cả hai nhà.</p>
+          <p class="post-meta"><time datetime="2026-07-14">14/07/2026</time> · 5 phút đọc</p>
+        </article>
+      </div>
+      <p class="empty-state" id="empty-state" hidden>Chưa có bài viết trong chủ đề này.</p>
+    </div>
+  </section>
+
+  <!-- CTA — REQ-GLOBAL-003 -->
+  <section class="section cta-band" aria-labelledby="cta-title">
+    <div class="container cta-band__inner">
+      <div>
+        <h2 id="cta-title">Còn điều gì chưa rõ về lễ cưới?</h2>
+        <p>Đặt lịch tư vấn — chúng tôi trả lời riêng cho trường hợp của gia đình bạn.</p>
+      </div>
+      <a class="btn btn--light" href="home.html#dat-lich">Đặt lịch tư vấn</a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div>
+        <a class="brand" href="home.html"><span class="brand__name">Trầu Cau</span><span class="brand__tag">Wedding Planner</span></a>
+        <p style="margin-top:1.25rem;max-width:22rem">Miếng trầu là đầu câu chuyện — và chúng tôi ở đây để câu chuyện của hai bạn bắt đầu thật trọn vẹn.</p>
+      </div>
+      <div>
+        <p class="footer__title">Trang</p>
+        <ul class="footer__list">
+          <li><a href="home.html">Trang chủ</a></li>
+          <li><a href="about.html">Giới thiệu</a></li>
+          <li><a href="blog.html">Bài viết</a></li>
+          <li><a href="home.html#dat-lich">Đặt lịch tư vấn</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="footer__title">Liên hệ</p>
+        <ul class="footer__list">
+          <li>Hotline: [cần cập nhật]</li>
+          <li>Zalo: [cần cập nhật]</li>
+          <li>[Địa chỉ — cần cập nhật]</li>
+        </ul>
+      </div>
+    </div>
+    <p class="footer__bottom">© 2026 Trầu Cau Wedding Planner (tên tạm). Bản thiết kế nháp — chờ duyệt.</p>
+  </div>
+</footer>
+</body>
+</html>

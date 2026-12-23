@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Đặt bàn — Mạ Xanh</title>
+<meta name="description" content="Giữ bàn tại quán cơm chay Mạ Xanh.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23111'/%3E%3Ctext x='16' y='22' font-family='Arial' font-size='14' font-weight='700' fill='%237FA650' text-anchor='middle'%3EMX%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/css/fonts.css">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#main" data-vi="Tới nội dung chính" data-en="Skip to content">Tới nội dung chính</a>
+<header class="head">
+  <div class="wrap head__in">
+    <a class="brand" href="../index.html"><b>Mạ</b> Xanh</a>
+    <nav class="head__nav" aria-label="Chính">
+      <a href="../index.html" data-vi="Trang chủ" data-en="Home">Trang chủ</a>
+      <a href="../pages/thuc-don.html" data-vi="Thực đơn & suất VP" data-en="Menu & office meals">Thực đơn & suất VP</a>
+      <a href="../pages/dat-ban.html" aria-current="page" data-vi="Đặt bàn" data-en="Book">Đặt bàn</a>
+      <a href="../pages/nguyen-lieu.html" data-vi="Nguyên liệu" data-en="Ingredients">Nguyên liệu</a>
+      <a href="../pages/lien-he.html" data-vi="Liên hệ" data-en="Contact">Liên hệ</a>
+    </nav>
+    <button class="lang" type="button" aria-label="Switch to English">EN</button>
+    <button type="button" class="cartbtn" data-order aria-label="Đơn của bạn"><b class="cartcount">0</b><span class="cartkcal">0 kcal</span></button>
+    <button type="button" class="btn btn--green head__order" data-order data-vi="Đặt món / giao hàng" data-en="Order / delivery">Đặt món / giao hàng</button>
+    <button class="burger" type="button" aria-label="Mở menu" aria-expanded="false"><span></span><span></span></button>
+  </div>
+  <div class="drawer" hidden>
+    <nav class="wrap" aria-label="Menu">
+      <a href="../index.html" data-vi="Trang chủ" data-en="Home">Trang chủ</a>
+      <a href="../pages/thuc-don.html" data-vi="Thực đơn & suất VP" data-en="Menu & office meals">Thực đơn & suất VP</a>
+      <a href="../pages/dat-ban.html" aria-current="page" data-vi="Đặt bàn" data-en="Book">Đặt bàn</a>
+      <a href="../pages/nguyen-lieu.html" data-vi="Nguyên liệu" data-en="Ingredients">Nguyên liệu</a>
+      <a href="../pages/lien-he.html" data-vi="Liên hệ" data-en="Contact">Liên hệ</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+
+<div class="ptitle"><p class="crumb"><a href="../index.html" data-vi="Trang chủ" data-en="Home">Trang chủ</a> / <span data-vi="Đặt bàn" data-en="Book a table">Đặt bàn</span></p><h1 data-vi="Đặt bàn" data-en="Book a table">Đặt bàn</h1><p data-vi="Quán giữ bàn 15 phút sau giờ hẹn. Nhóm từ 10 người vui lòng gọi trước." data-en="We hold tables for 15 minutes. Groups of 10+ please call ahead.">Quán giữ bàn 15 phút sau giờ hẹn. Nhóm từ 10 người vui lòng gọi trước.</p></div>
+<div class="bento bento--book">
+  <section class="tile tile--form">
+    <form class="mx-form" novalidate>
+      <div class="fgrid">
+        <label><span data-vi="Ngày *" data-en="Date *">Ngày *</span><input name="date" type="date" required></label>
+        <label><span data-vi="Giờ *" data-en="Time *">Giờ *</span><select name="time" required><option value="" data-vi="Chọn giờ" data-en="Choose a time">Chọn giờ</option><option>11:00</option><option>11:30</option><option>12:00</option><option>12:30</option><option>18:00</option><option>18:30</option><option>19:00</option><option>19:30</option></select></label>
+        <label><span data-vi="Số người *" data-en="Guests *">Số người *</span><input name="guests" type="number" min="1" max="20" value="2" required></label>
+        <label><span data-vi="Chỗ ngồi" data-en="Seating">Chỗ ngồi</span><select name="area"><option data-vi="Chưa chắc, quán xếp giúp" data-en="No preference">Chưa chắc, quán xếp giúp</option><option data-vi="Cạnh cửa sổ" data-en="Window">Cạnh cửa sổ</option><option data-vi="Bàn dài (6–10 người)" data-en="Long table (6–10)">Bàn dài (6–10 người)</option><option data-vi="Quầy bar" data-en="Counter">Quầy bar</option></select></label>
+        <label><span data-vi="Tên *" data-en="Name *">Tên *</span><input name="name" type="text" required data-ph-vi="VD: Lý Ngọc Hân" data-ph-en="e.g. Mia Park" placeholder="VD: Lý Ngọc Hân"></label>
+        <label><span data-vi="Điện thoại *" data-en="Phone *">Điện thoại *</span><input name="phone" type="tel" required data-ph-vi="VD: 0912 345 678" data-ph-en="e.g. 0912 345 678" placeholder="VD: 0912 345 678"></label>
+        <label class="span2"><span data-vi="Ghi chú (dị ứng, ghế trẻ em…)" data-en="Notes (allergies, high chair…)">Ghi chú (dị ứng, ghế trẻ em…)</span><input name="note" type="text"></label>
+        <label class="check"><input type="checkbox" name="consent" required> <span data-vi="Đồng ý để quán gọi xác nhận." data-en="I agree to be called to confirm.">Đồng ý để quán gọi xác nhận.</span></label>
+      </div>
+      <button class="btn btn--green btn--full" type="submit" data-vi="Gửi yêu cầu đặt bàn" data-en="Request the table">Gửi yêu cầu đặt bàn</button>
+      <p class="formmsg" role="status" data-err-vi="Vui lòng điền các ô có dấu * và đánh dấu đồng ý." data-err-en="Please fill in the fields marked * and tick the consent box." data-ok-vi="Đã nhận yêu cầu. Quán gọi xác nhận trong 15 phút." data-ok-en="Request received. We will call within 15 minutes."></p>
+    </form>
+  </section>
+  <figure class="tile tile--photo"><img src="../assets/img/cafe-plants.jpg" alt="Góc cây xanh" width="1100" height="1650" loading="lazy"></figure>
+  <div class="tile tile--green"><b class="big">12</b><p data-vi="chỗ cạnh cửa sổ, bàn 2–4 người" data-en="window seats, tables of 2–4">chỗ cạnh cửa sổ, bàn 2–4 người</p></div>
+  <div class="tile tile--black"><b class="big">2 × 10</b><p data-vi="bàn dài cho nhóm và gia đình" data-en="long tables for groups and families">bàn dài cho nhóm và gia đình</p></div>
+  <div class="tile tile--tint"><b class="big">8</b><p data-vi="chỗ quầy bar, không cần đặt" data-en="counter seats, no booking needed">chỗ quầy bar, không cần đặt</p></div>
+</div>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__in">
+    <div><p class="foot__brand"><b>Mạ</b> Xanh</p><p data-vi="Cơm chay, ghi số liệu dinh dưỡng ước tính cho từng phần. Tên, giá, số liệu trong bản mẫu là minh hoạ." data-en="Vegetarian kitchen listing estimated nutrition per serving. Names, prices and figures are illustrative.">Cơm chay, ghi số liệu dinh dưỡng ước tính cho từng phần. Tên, giá, số liệu trong bản mẫu là minh hoạ.</p></div>
+    <div><h3 data-vi="Địa chỉ" data-en="Address">Địa chỉ</h3><p>19 Trần Cao Vân, P. Đa Kao, Q.1, TP.HCM</p></div>
+    <div><h3 data-vi="Liên hệ" data-en="Contact">Liên hệ</h3><p><a href="tel:02839112266">(028) 3911 2266</a><br><a href="https://zalo.me/0918112266">Zalo 0918 112 266</a><br><a href="mailto:chao@maxanh.vn">chao@maxanh.vn</a></p></div>
+    <div><h3 data-vi="Giờ mở cửa" data-en="Hours">Giờ mở cửa</h3><p data-vi="10:00–21:00&lt;br&gt;Nghỉ thứ Hai" data-en="10:00–21:00&lt;br&gt;Closed Mondays">10:00–21:00<br>Nghỉ thứ Hai</p></div>
+  </div>
+  <p class="wrap foot__legal">© <span data-year>2026</span> Mạ Xanh (mẫu) · <span data-vi="Số liệu dinh dưỡng là ước tính, không thay lời khuyên y tế · Ảnh: Unsplash" data-en="Nutrition figures are estimates, not medical advice · Photos: Unsplash">Số liệu dinh dưỡng là ước tính, không thay lời khuyên y tế · Ảnh: Unsplash</span></p>
+</footer>
+
+<div class="mobilebar">
+  <a href="tel:02839112266" data-vi="Gọi" data-en="Call">Gọi</a>
+  <a href="../pages/dat-ban.html" data-vi="Đặt bàn" data-en="Book">Đặt bàn</a>
+  <button type="button" class="mobilebar__order" data-order><span data-vi="Đặt món" data-en="Order">Đặt món</span> <b class="cartcount">0</b></button>
+</div>
+
+<dialog class="sheet" aria-labelledby="sheet-title">
+  <form class="mx-form" method="dialog" novalidate>
+    <div class="sheet__head">
+      <h2 id="sheet-title" data-vi="Đặt món / giao hàng" data-en="Order / delivery">Đặt món / giao hàng</h2>
+      <button type="button" class="sheet__close" aria-label="Đóng">×</button>
+    </div>
+    <div class="sheet__grid">
+      <div class="sheet__tray">
+        <h3><span data-vi="Món đã chọn" data-en="Your dishes">Món đã chọn</span></h3>
+        <ul class="tray__list"></ul>
+        <p class="tray__empty" data-vi="Chưa có món. Bấm “+ Thêm” ở các ô món." data-en="No dishes yet. Tap “+ Add” on a dish.">Chưa có món. Bấm “+ Thêm” ở các ô món.</p>
+        <dl class="tray__sum">
+          <div><dt data-vi="Năng lượng" data-en="Energy">Năng lượng</dt><dd class="tray__kcal">0 kcal</dd></div>
+          <div><dt data-vi="Tạm tính" data-en="Subtotal">Tạm tính</dt><dd class="tray__total">0₫</dd></div>
+        </dl>
+      </div>
+      <div>
+        <fieldset class="seg"><legend class="sr">Hình thức</legend>
+          <label><input type="radio" name="mode" value="ship" checked> <span data-vi="Giao tận nơi" data-en="Delivery">Giao tận nơi</span></label>
+          <label><input type="radio" name="mode" value="pick"> <span data-vi="Đến lấy" data-en="Pick-up">Đến lấy</span></label>
+        </fieldset>
+        <div class="fgrid">
+          <label><span data-vi="Tên *" data-en="Name *">Tên *</span><input name="name" type="text" autocomplete="name" required data-ph-vi="VD: Lý Ngọc Hân" data-ph-en="e.g. Mia Park" placeholder="VD: Lý Ngọc Hân"></label>
+          <label><span data-vi="Điện thoại *" data-en="Phone *">Điện thoại *</span><input name="phone" type="tel" autocomplete="tel" required data-ph-vi="VD: 0912 345 678" data-ph-en="e.g. 0912 345 678" placeholder="VD: 0912 345 678"></label>
+          <label class="span2 ship-only"><span data-vi="Địa chỉ giao *" data-en="Delivery address *">Địa chỉ giao *</span><input name="address" type="text" required></label>
+          <label><span data-vi="Giờ nhận" data-en="Time">Giờ nhận</span><select name="when"><option data-vi="Càng sớm càng tốt" data-en="As soon as possible">Càng sớm càng tốt</option><option>11:30–12:00</option><option>12:00–12:30</option><option>18:00–19:00</option></select></label>
+          <label><span data-vi="Ghi chú" data-en="Note">Ghi chú</span><input name="note" type="text" data-ph-vi="Không hành tỏi, ít muối…" data-ph-en="No onion/garlic, less salt…" placeholder="Không hành tỏi, ít muối…"></label>
+          <label class="check"><input type="checkbox" name="consent" required> <span data-vi="Đồng ý để quán gọi xác nhận." data-en="I agree to be called to confirm.">Đồng ý để quán gọi xác nhận.</span></label>
+        </div>
+        <button class="btn btn--green btn--full" type="submit" data-vi="Gửi đơn" data-en="Send order">Gửi đơn</button>
+        <p class="formmsg" role="status" data-err-vi="Vui lòng điền các ô có dấu * và đánh dấu đồng ý." data-err-en="Please fill in the fields marked * and tick the consent box." data-ok-vi="Đã nhận đơn. Quán gọi xác nhận trong 5 phút." data-ok-en="Order received. We will call within 5 minutes."></p>
+      </div>
+    </div>
+  </form>
+</dialog>
+<div class="toast" role="status" aria-live="polite"></div>
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

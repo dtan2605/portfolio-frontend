@@ -1,0 +1,43 @@
+/* TRỤC Kiến trúc & Xây dựng — design tokens (DRAFT, awaiting approval).
+   Contrast values calculated in design/color-typography-spec.md. */
+:root {
+  /* Color — "giấy can, mực in, gạch nung" */
+  --color-canvas: #EEEBE5;        /* giấy can — page */
+  --color-surface: #E2DED6;       /* bê tông nhạt — alternate band, form fields */
+  --color-ink: #1A1B1D;           /* mực — text, dark sections */
+  --color-text-muted: #56534E;
+  --color-primary: #A23B1C;       /* gạch nung — CTA, dimension lines, bars */
+  --color-primary-on-dark: #E0693F; /* gạch sáng — accents on ink */
+  --color-on-primary: #FFFFFF;
+  --color-on-dark: #EEEBE5;
+  --color-on-dark-muted: #9A958C;
+  --color-line: #B9B3A8;          /* grid axes, rules — decorative */
+  --color-focus: #A23B1C;
+  --color-error: #A3241A;
+  --color-success: #2F6B3A;
+
+  /* Typography */
+  --font-display: "Archivo", "Arial Narrow", Arial, sans-serif;
+  --font-body: "Archivo", Arial, sans-serif;
+  --font-mono: "JetBrains Mono", Consolas, monospace;
+  --display-xl: clamp(2.9rem, 7.4vw, 7.6rem);
+  --display-l: clamp(2.2rem, 4.6vw, 4.4rem);
+  --heading-3: clamp(1.25rem, 1.8vw, 1.6rem);
+  --text-base: 1.0625rem;
+  --text-sm: 0.875rem;
+  --text-mono: 0.78rem;
+  --line-height-body: 1.65;
+
+  /* Layout */
+  --rail: 0px;                    /* 104px on ≥1100px, set in styles.css */
+  --container-max: 80rem;
+  --page-gutter: clamp(1rem, 4vw, 3rem);
+  --space-section: clamp(4.5rem, 10vw, 8.5rem);
+
+  /* Shape — stance: SQUARE. Everything 0. Only exception: axis bubbles
+     (architectural drawing convention, decorative). No pill. */
+  --radius-none: 0;
+  --radius-full: 999px;           /* axis bubbles only */
+  --radius-button: var(--radius-none);
+  --radius-input: var(--radius-none);
+}

@@ -1,0 +1,2 @@
+/* Generated sample catalogue for the selector tool. */
+window.NHIP = {"compressors": [{"code": "MN-TV-075", "name": "Máy nén khí trục vít 7,5 kW", "href": "sp-mn-tv-075.html", "kw": 7.5, "fad": 1.2, "vsd": false, "fad_min": 0}, {"code": "MN-TV-220V", "name": "Máy nén khí trục vít biến tần 22 kW", "href": "sp-mn-tv-220v.html", "kw": 22, "fad": 3.6, "vsd": true, "fad_min": 1.1}, {"code": "MN-TV-370", "name": "Máy nén khí trục vít 37 kW", "href": "sp-mn-tv-370.html", "kw": 37, "fad": 6.2, "vsd": false, "fad_min": 0}]};

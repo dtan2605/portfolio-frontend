@@ -1,0 +1,28 @@
+Hình ảnh minh hoạ (demo) — nguồn Wikimedia Commons, thu thập 2026-10.
+
+1) room-wide.webp (Phòng trị liệu)
+   Nguồn: "Dental treatment room featuring equipment and chair in a modern..."
+   License: CC BY 2.0
+   Trang mô tả: https://commons.wikimedia.org/wiki/File:Dental_treatment_room_featuring_equipment_and_chair_in_a_modern_dental_office.jpg
+   Ghi chú: đã crop/resize từ bản gốc 1920x2876.
+
+2) lab-detail.webp (Kỹ thuật/lab)
+   Nguồn: "Dental technician 2.jpg"
+   License: CC BY-SA 4.0
+   Trang mô tả: https://commons.wikimedia.org/wiki/File:Dental_technician_2.jpg
+   Ghi chú: đã crop/resize từ bản gốc 1920x1448.
+
+3) kid-brush.webp (Nhi)
+   Nguồn: "Brushing a Baby's Mouth with a Soft Silicon Brush.jpg"
+   License: CC BY-SA 4.0
+   Trang mô tả: https://commons.wikimedia.org/wiki/File:Brushing_a_Baby%27s_Mouth_with_a_Soft_Silicon_Brush.jpg
+   Ghi chú: đã crop/resize từ bản gốc 1920x1440.
+
+4) smile-woman.webp (Bệnh nhân cười)
+   Nguồn: "Closeup of woman smiling (48576099182).jpg"
+   License: CC BY 2.0
+   Trang mô tả: https://commons.wikimedia.org/wiki/File:Closeup_of_woman_smiling_(48576099182).jpg
+   Ghi chú: đã crop/resize từ bản gốc 1920x2534.
+
+Ảnh chỉ dùng cho mục đích demo giao diện (layout template), không đại diện
+cho cơ sở thật của thương hiệu mẫu "Nha Khoa An Nhiên".

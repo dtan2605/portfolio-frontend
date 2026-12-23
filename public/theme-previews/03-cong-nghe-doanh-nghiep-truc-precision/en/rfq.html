@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Request a CNC machining quote | TRỤC Precision</title><meta name="description" content="Upload 2D/3D drawings (PDF, DWG, DXF, STEP, IGES), choose material, quantity and tolerance, and get a quote within 48 working hours.">
+<meta property="og:title" content="Request a CNC machining quote | TRỤC Precision"><meta property="og:description" content="Upload 2D/3D drawings (PDF, DWG, DXF, STEP, IGES), choose material, quantity and tolerance, and get a quote within 48 working hours."><meta property="og:image" content="../assets/img/hero-spindle.jpg">
+<link rel="alternate" hreflang="vi" href="../pages/bao-gia.html">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../css/fonts.css"><link rel="stylesheet" href="../css/styles.css">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<p class="demo-note"><b>Design prototype.</b> The TRỤC Precision name, capability figures, machines, certificates and projects are sample data.</p>
+<header class="site-header"><div class="wrap hdr">
+  <a class="logo" href="home.html" aria-label="TRỤC Precision — home"><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="12.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M14 3v22M3 14h22" stroke="#b2440e" stroke-width="1.5"/><circle cx="14" cy="14" r="4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><b>TRỤC</b><span>Precision</span></a>
+  <nav class="nav" aria-label="Main"><ul><li><a href="home.html">Home</a></li><li><a href="capabilities.html">Capabilities</a></li><li><a href="quality.html">Quality</a></li><li><a href="industries.html">Industries & parts</a></li><li><a href="about.html">About & factory</a></li></ul></nav>
+  <span class="lang" role="group" aria-label="Language"><a href="../pages/bao-gia.html" lang="vi" hreflang="vi" aria-label="Tiếng Việt">VI</a><span aria-current="true" lang="en">EN</span></span>
+  <a class="btn btn--orange btn--sm hdr-rfq" href="rfq.html">Send drawings</a>
+  <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Menu"><svg class="icon m" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="icon x" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+</div><nav class="mobile-nav" id="mobile-nav" aria-label="Main (mobile)"><ul class="wrap"><li><a href="home.html">Home<span aria-hidden="true">→</span></a></li><li><a href="capabilities.html">Capabilities<span aria-hidden="true">→</span></a></li><li><a href="quality.html">Quality<span aria-hidden="true">→</span></a></li><li><a href="industries.html">Industries & parts<span aria-hidden="true">→</span></a></li><li><a href="about.html">About & factory<span aria-hidden="true">→</span></a></li><li><a href="rfq.html" aria-current="page">Request a quote<span aria-hidden="true">→</span></a></li></ul></nav></header>
+
+<main id="main" class="grid-paper">
+<nav class="crumbs wrap" aria-label="Breadcrumb"><ol><li><a href="home.html">Home</a></li><li aria-current="page">Request a quote</li></ol></nav>
+<header class="wrap page-head"><dl class="titleblock" aria-label="Drawing title block"><div><dt>DWG No.</dt><dd>TP-500</dd></div><div><dt>Scale</dt><dd>1:1</dd></div><div><dt>Rev</dt><dd>A</dd></div><div><dt>Data</dt><dd>SAMPLE</dd></div></dl><h1>Send drawings, get a quote</h1><p class="lead">Drawings are kept confidential; we can sign an NDA first if needed.</p></header>
+<div class="wrap rfq">
+  <form data-rfq novalidate>
+    <fieldset><legend>1. Drawings</legend>
+      <div class="field"><label for="r-files">Drawing files (PDF, DWG, DXF, STEP, STP, IGES, X_T — max 20 MB each)</label><input id="r-files" type="file" multiple required accept=".pdf,.dwg,.dxf,.step,.stp,.igs,.iges,.x_t" data-max-mb="20" data-error="Add at least one valid drawing file."><p class="err" id="r-files-err"></p><ul class="files" data-files aria-live="polite"></ul></div>
+    </fieldset>
+    <fieldset><legend>2. Requirements</legend>
+      <div class="form-grid">
+        <div class="field"><label for="r-mat">Material</label><select id="r-mat"><option>Al 6061</option><option>Al 7075</option><option>S45C</option><option>SKD11</option><option>SUS304</option><option>SUS316</option><option>C3604</option><option>POM / PEEK</option><option>Other / per drawing</option></select></div>
+        <div class="field"><label for="r-qty">Quantity</label><input id="r-qty" type="number" min="1" inputmode="numeric" required data-error="Enter a quantity (1 or more)."><p class="err" id="r-qty-err"></p></div>
+        <div class="field"><label for="r-tol">Tightest tolerance</label><select id="r-tol"><option>±0.1 mm</option><option>±0.05 mm</option><option>±0.01 mm</option><option>±0.005 mm</option><option>Per drawing</option></select></div>
+        <div class="field"><label for="r-date">Required by</label><input id="r-date" type="date"></div>
+        <div class="field full"><label for="r-finish">Finish / heat treatment</label><input id="r-finish" placeholder="e.g. black anodise, zinc plating, harden 58–60 HRC…"></div>
+        <div class="field full"><label for="r-note">Notes</label><textarea id="r-note" placeholder="Critical dimensions, report requirements (FAI, PPAP), packing…"></textarea></div>
+      </div>
+    </fieldset>
+    <fieldset><legend>3. Contact</legend>
+      <div class="form-grid">
+        <div class="field"><label for="r-company">Company</label><input id="r-company" autocomplete="organization" required data-error="Enter your company name."><p class="err" id="r-company-err"></p></div>
+        <div class="field"><label for="r-name">Contact person</label><input id="r-name" autocomplete="name" required data-error="Enter a contact name."><p class="err" id="r-name-err"></p></div>
+        <div class="field"><label for="r-email">Email</label><input id="r-email" type="email" autocomplete="email" required data-error="Enter a valid email."><p class="err" id="r-email-err"></p></div>
+        <div class="field"><label for="r-phone">Phone</label><input id="r-phone" type="tel" autocomplete="tel" inputmode="tel"></div>
+      </div>
+      <label class="check"><input type="checkbox" id="r-nda"> I’d like to sign an NDA before sending full drawings</label>
+    </fieldset>
+    <button class="btn btn--orange" type="submit"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 16V4M7 9l5-5 5 5M4 20h16"/></svg>Submit quote request</button>
+    <div class="status" data-status hidden tabindex="-1"></div>
+  </form>
+  <aside class="aside-box" aria-labelledby="next-title">
+    <h2 id="next-title" style="font-size:var(--fs-h3)">What happens next</h2>
+    <ol class="steps"><li><b>Within 24 h</b><span>Receipt confirmed, open points clarified.</span></li><li><b>Within 48 working h</b><span>Quote with lead time and DFM suggestions.</span></li><li><b>On order</b><span>First article + FAI report before series.</span></li></ol>
+    <p class="note">Times are sample commitments.<br><a class="link" href="mailto:rfq@truc-precision.example">rfq@truc-precision.example</a></p>
+  </aside>
+</div>
+</main>
+<footer class="site-footer"><div class="wrap">
+  <div class="foot">
+    <div><a class="logo" href="home.html" aria-label="TRỤC Precision"><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="12.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M14 3v22M3 14h22" stroke="#b2440e" stroke-width="1.5"/><circle cx="14" cy="14" r="4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><b>TRỤC</b></a><p style="margin-top:var(--s3)">CNC precision machining for FDI manufacturers and industrial projects in Vietnam.</p></div>
+    <div><h2>Pages</h2><ul><li><a href="home.html">Home</a></li><li><a href="capabilities.html">Capabilities</a></li><li><a href="quality.html">Quality</a></li><li><a href="industries.html">Industries & parts</a></li><li><a href="about.html">About & factory</a></li><li><a href="rfq.html">Request a quote</a></li></ul></div>
+    <div><h2>Contact</h2><ul><li><a href="mailto:rfq@truc-precision.example">rfq@truc-precision.example</a></li><li><a href="tel:+842740000000">+84 274 000 0000</a></li><li>Zalo 0900 000 274</li></ul></div>
+    <div><h2>Factory</h2><address style="font-style:normal">Lot C-12, Sample Industrial Park, Thuan An, Binh Duong, Vietnam</address></div>
+  </div>
+  <div class="legal"><p>© <span data-year>2026</span> TRỤC Precision — proposed name, design prototype. All figures, certificates, addresses and contacts are sample data.</p><p>Illustrative photos from Unsplash; not TRỤC’s actual factory or parts.</p></div>
+</div></footer>
+<script src="../js/main.js" defer></script>
+</body>
+</html>

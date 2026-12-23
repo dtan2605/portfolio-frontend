@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { Archivo, Be_Vietnam_Pro, JetBrains_Mono } from "next/font/google";
 import { notFound } from "next/navigation";
-import "../globals.css";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import { TrafficTracker } from "@/components/TrafficTracker";
@@ -75,12 +74,11 @@ export default async function LocaleLayout({
   const dict = dictionaries[locale];
 
   return (
-    <html
+    <div
       lang={locale}
       data-scroll-behavior="smooth"
       className={`${display.variable} ${sans.variable} ${mono.variable}`}
     >
-      <body id="top">
         <a className="skip-link" href="#main">
           {dict.a11y.skip}
         </a>
@@ -88,7 +86,6 @@ export default async function LocaleLayout({
         {children}
         <Footer locale={locale} dict={dict} />
         <TrafficTracker />
-      </body>
-    </html>
+    </div>
   );
 }

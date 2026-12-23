@@ -1,0 +1,31 @@
+ATTRIBUTIONS — cua-song-phu-quoc (web/assets/img)
+Nguồn: Unsplash (Unsplash License, lọc license=free), tải 2026-10-24, nén ≤1800px. Ảnh minh hoạ, không phải khách sạn thật.
+thumb.jpg và screens/*.webp là ảnh chụp chính giao diện này.
+
+file	size	unsplash page	alt
+hero-hoang-hon.jpg	1800x1200	https://unsplash.com/photos/fishing-boats-float-on-the-calm-sea-at-sunset-6wimV2uxhGE	Fishing boats float on the calm sea at sunset
+thuyen-co.jpg	1800x1350	https://unsplash.com/photos/fishing-boats-with-vietnamese-flags-JN_-S5_B0Lg	Blue and red fishing boats with Vietnamese flags on calm water at gold
+cang-ca.jpg	1800x1192	https://unsplash.com/photos/colorful-fishing-boats-docked-in-a-busy-harbor--BodCAVtynU	Colorful fishing boats docked in a busy harbor
+vinh-thuyen.jpg	1800x1350	https://unsplash.com/photos/a-large-group-of-boats-floating-on-top-of-a-body-of-water-QM00ARA-yqk	a large group of boats floating on top of a body of water
+tau-hoang-hon.jpg	1800x1800	https://unsplash.com/photos/silhouette-of-man-on-boat-during-golden-hour-N5n9FDQkmGQ	silhouette of man on boat during golden hour
+song-hoang-hon.jpg	1800x1200	https://unsplash.com/photos/the-sun-is-setting-over-a-body-of-water-Pvm0NWP5IeA	the sun is setting over a body of water
+boong-tau.jpg	1800x1350	https://unsplash.com/photos/empty-alley-boat-hBURMnft-8k	empty alley boat
+du-thuyen.jpg	1800x1200	https://unsplash.com/photos/white-yacht-on-sea-during-sunset-UhY5KPlbIwQ	white yacht on sea during sunset
+du-thuyen-rieng.jpg	1800x1201	https://unsplash.com/photos/a-group-of-people-sitting-on-top-of-a-boat-1gx4lbaXIN8	a group of people sitting on top of a boat
+ban-cong-bien.jpg	1800x1350	https://unsplash.com/photos/wide-angle-photography-of-brown-huts-surrounded-by-coconut-palm-trees-during-daytime-39e3IQRhC4U	wide-angle photography of brown huts surrounded by coconut palm trees 
+bungalow.jpg	1800x1200	https://unsplash.com/photos/tropical-hut-with-thatched-roof-beside-clear-blue-ocean-8-Vo24R0ssM	Tropical hut with thatched roof beside clear blue ocean
+villa.jpg	1800x1200	https://unsplash.com/photos/white-and-brown-house-near-swimming-pool-during-daytime-HKr5cn6S0q0	white and brown house near swimming pool during daytime
+phong-vuon.jpg	1800x1200	https://unsplash.com/photos/hotel-bedroom-with-wooden-bed-T5pL6ciEn-I	A hotel bedroom with a wooden bed, teal pillows, and a private garden 
+phong-ban-cong.jpg	1800x1200	https://unsplash.com/photos/white-bed-linen-with-brown-wooden-bed-frame-67-sOi7mVIk	white bed linen with brown wooden bed frame
+suite.jpg	1800x1347	https://unsplash.com/photos/a-bedroom-with-a-large-bed-and-a-fan-QAzk_ceFf-w	a bedroom with a large bed and a fan
+hai-san.jpg	1800x1200	https://unsplash.com/photos/brown-bread-on-brown-wooden-tray-N6BTNbaKZMo	brown bread on brown wooden tray
+bep-than.jpg	1013x1800	https://unsplash.com/photos/octopus-tentacles-grilling-over-hot-coals-FMm27Ekxm7s	Octopus tentacles grilling over hot coals
+bar.jpg	1800x1200	https://unsplash.com/photos/a-person-sitting-on-a-boat-watching-the-sun-set-hV134-SbHAI	a person sitting on a boat watching the sun set
+spa.jpg	1200x1800	https://unsplash.com/photos/a-wooden-bench-in-front-of-a-shed-HdIKEomMJPw	a wooden bench in front of a shed
+spa-bon.jpg	1800x1122	https://unsplash.com/photos/a-row-of-hot-tubs-sitting-next-to-each-other-uezwVBK4tPs	A row of hot tubs sitting next to each other
+ho-boi.jpg	1800x1197	https://unsplash.com/photos/infinity-pool-overlooking-ocean-with-boats-TVvefwabLKA	An infinity pool overlooking the ocean with palm trees and boats under
+san-ho.jpg	1800x1200	https://unsplash.com/photos/a-woman-scubas-over-a-colorful-coral-reef-jTxhUMyPTrE	a woman scubas over a colorful coral reef
+cau-muc.jpg	1800x1013	https://unsplash.com/photos/a-boat-on-the-water-YTFLo291BN0	a boat on the water
+tieu.jpg	1350x1800	https://unsplash.com/photos/green-fruit-with-green-leaves-FbW2r_TelCU	green fruit with green leaves
+dao.jpg	1200x1800	https://unsplash.com/photos/a-group-of-boats-floating-on-top-of-a-body-of-water-Ju_QkcMBkbU	a group of boats floating on top of a body of water
+gia-dinh.jpg	1800x1200	https://unsplash.com/photos/man-woman-and-child-holding-hands-on-seashore-SIOdjcYotms	man, woman and child holding hands on seashore

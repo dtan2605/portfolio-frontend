@@ -1,0 +1,26 @@
+ATTRIBUTIONS — song-nho-nha-trang (web/assets/img)
+Nguồn: Unsplash (Unsplash License), tải 2026-10-29, nén ≤1800px. Ảnh minh hoạ, không phải trường thật.
+thumb.jpg và screens/*.webp là ảnh chụp chính giao diện này.
+
+file	ảnh gốc	mô tả
+be-cuoi.jpg	https://images.unsplash.com/photo-1638614644399-e1f15fde7c41	bé gái cười tươi
+hai-be.jpg	https://images.unsplash.com/photo-1585735197098-b96a813183c6	hai bé trai ngồi cười
+nhom-be.jpg	https://images.unsplash.com/photo-1621353417044-d9585aee7346	nhóm bé đứng cùng nhau ngoài sân
+be-trai.jpg	https://images.unsplash.com/photo-1641886000798-41c1adbebb3b	hai bé trai cười trong lớp
+xe.jpg	https://images.unsplash.com/photo-1650172101138-c0bb7bc32ffa	xe đưa đón nhỏ màu vàng
+kham.jpg	https://images.unsplash.com/photo-1576766125535-b04e15fd0273	bé gái được khám sức khoẻ
+an-rau.jpg	https://images.unsplash.com/photo-1588075592719-8ca3d8075b88	các bé ăn trưa cùng nhau
+an-trua.jpg	https://images.unsplash.com/photo-1588075506728-9faba14208cd	các bé ăn ở bàn
+cau-truot.jpg	https://images.unsplash.com/photo-1605813968977-07f8b75c0bf0	bé chơi cầu trượt
+san-choi.jpg	https://images.unsplash.com/photo-1759776050712-2b7880af8cd4	sân chơi nhiều màu
+bien.jpg	https://images.unsplash.com/photo-1687025846473-9bd391575faa	vịnh Nha Trang
+nam-tay.jpg	https://images.unsplash.com/photo-1552028650-a96d3db96bfd	bé nắm tay mẹ đi học
+lego.jpg	https://images.unsplash.com/photo-1585588053728-f8477beb4a8b	bé chơi lắp ghép
+ve.jpg	https://images.unsplash.com/photo-1637195141546-2469a5312504	bé vẽ bút màu
+to-mau.jpg	https://images.unsplash.com/photo-1536221993589-9edbbca2c7fc	bé tô màu nước
+doc-sach.jpg	https://images.unsplash.com/photo-1586442454519-44e70bd51f82	các bé cùng xem sách
+ngu-trua.jpg	https://images.unsplash.com/photo-1589197029916-237ad3a39cb0	bé ngủ trưa
+danh-rang.jpg	https://images.unsplash.com/photo-1619642532128-30519b11291a	bé tự đánh răng
+cat-1.jpg	https://images.unsplash.com/photo-1717010213670-370ed3e2d810	bé chơi cát
+cat-2.jpg	https://images.unsplash.com/photo-1588575716903-d85c71322e9b	hai bé chơi cát
+don-be.jpg	https://images.unsplash.com/photo-1647565110431-abfbeedd25cd	bé nắm tay ba

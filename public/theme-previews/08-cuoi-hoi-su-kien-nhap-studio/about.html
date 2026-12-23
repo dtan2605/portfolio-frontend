@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Giới thiệu — Nháp Studio</title>
+  <meta name="description" content="Nháp Studio: nhóm chụp kỷ yếu và cặp đôi phong cách phim. Cách làm việc và đội ngũ.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Sriracha&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <script>if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('js-motion');</script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js" defer></script>
+  <script src="motion.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Bỏ qua đến nội dung chính</a>
+<header class="site-header">
+  <a class="wordmark" href="index.html" aria-label="Nháp Studio — Trang chủ">nháp<span>.</span></a>
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+  <nav class="nav" id="site-nav" aria-label="Menu chính">
+    <a href="index.html"><span class="roll"><span>Trang chủ</span><span aria-hidden="true">Trang chủ</span></span></a>
+    <a href="about.html" aria-current="page"><span class="roll"><span>Giới thiệu</span><span aria-hidden="true">Giới thiệu</span></span></a>
+    <a href="blog.html"><span class="roll"><span>Bài viết</span><span aria-hidden="true">Bài viết</span></span></a>
+  </nav>
+  <a class="btn btn--accent" href="index.html#dat-lich"><span class="roll"><span>Đặt lịch chụp</span><span aria-hidden="true">Đặt lịch chụp</span></span></a>
+</header>
+<main id="main">
+  <section class="page-head" aria-labelledby="about-title">
+    <div class="container">
+      <span class="eyebrow">Giới thiệu</span>
+      <h1 id="about-title" style="margin-top:1rem" data-fade>Mọi tấm ảnh đẹp<br>đều bắt đầu từ <span class="hand">bản nháp.</span></h1>
+      <p class="lead" data-fade>Nháp Studio là một nhóm nhỏ chụp kỷ yếu và cặp đôi. Chúng tôi tin ảnh đẹp không đến từ may mắn, mà từ một bản nháp được chuẩn bị kỹ.</p>
+      <span class="draft-note">Bản nháp: giới thiệu cần studio xác nhận</span>
+    </div>
+  </section>
+  <div class="wipe" data-wipe><div class="photo"><div class="sketch" aria-hidden="true"><img crossorigin="anonymous" src="https://images.unsplash.com/photo-1743329572562-79844608fd2a?w=1800&q=72&auto=format&fit=crop" alt=""><img crossorigin="anonymous" src="https://images.unsplash.com/photo-1743329572562-79844608fd2a?w=1800&q=72&auto=format&fit=crop" alt=""></div><img class="real" src="https://images.unsplash.com/photo-1743329572562-79844608fd2a?w=1800&q=72&auto=format&fit=crop" alt="Cả lớp mặc đồng phục ngồi chụp ảnh tập thể ở sân trường"></div></div>
+  <p class="credit container" style="text-align:center">Ảnh minh họa (Unsplash). Cuộn để xem bản nháp thành ảnh thật.</p>
+
+  <section class="section" aria-labelledby="story-title">
+    <div class="container story">
+      <h2 id="story-title" style="font-size:var(--heading-2)" data-fade>Vì sao <span class="hand" style="color:var(--color-safelight)">nháp</span>?</h2>
+      <div data-fade>
+        <p>Trước mỗi buổi chụp, chúng tôi vẽ — đôi khi là sơ đồ chỗ đứng cho 40 bạn, đôi khi là vài nét về ánh sáng chiều qua hàng cây. Bản nháp giúp buổi chụp nhanh hơn, tự nhiên hơn, và không ai phải đứng chờ.</p>
+        <p class="muted">Cái tên “nháp” nhắc chúng tôi rằng ảnh đẹp là kết quả của chuẩn bị, không phải của filter.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section dark" aria-labelledby="pr-title">
+    <div class="container">
+      <span class="eyebrow">Cách làm việc</span>
+      <h2 id="pr-title" style="font-size:var(--heading-2);margin:.8rem 0 2.5rem" data-fade>Ba điều chúng tôi giữ</h2>
+      <ol class="principles">
+        <li data-fade><h3>Chuẩn bị trước</h3><p class="muted">Kịch bản, chỗ đứng, trang phục được thống nhất trước ngày chụp.</p></li>
+        <li data-fade><h3>Tự nhiên trên ảnh</h3><p class="muted">Hướng dẫn tạo dáng vừa đủ — để nụ cười là của bạn.</p></li>
+        <li data-fade><h3>Màu phim, da thật</h3><p class="muted">Tông ấm như phim, nhưng không làm da trắng bệch hay mất chi tiết.</p></li>
+      </ol>
+      <span class="draft-note">Đề xuất — cần studio xác nhận</span>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="kit-title">
+    <div class="container">
+      <span class="eyebrow">Đồ nghề</span>
+      <h2 id="kit-title" style="font-size:var(--heading-2);margin:.8rem 0 2rem" data-fade>Máy số cho buổi chụp, <span class="hand" style="color:var(--color-safelight)">máy phim</span> cho kỷ niệm.</h2>
+      <div class="kit">
+        <figure data-fade><div class="photo"><div class="sketch" aria-hidden="true"><img crossorigin="anonymous" src="https://images.unsplash.com/photo-1495121553079-4c61bcce1894?w=900&q=72&auto=format&fit=crop" alt="" loading="lazy"><img crossorigin="anonymous" src="https://images.unsplash.com/photo-1495121553079-4c61bcce1894?w=900&q=72&auto=format&fit=crop" alt="" loading="lazy"></div><img class="real" src="https://images.unsplash.com/photo-1495121553079-4c61bcce1894?w=900&q=72&auto=format&fit=crop" alt="Máy ảnh phim hai ống kính kiểu cổ" loading="lazy"></div><figcaption>Máy phim cho vài khung hình đặc biệt</figcaption></figure>
+        <figure data-fade><div class="photo"><div class="sketch" aria-hidden="true"><img crossorigin="anonymous" src="https://images.unsplash.com/photo-1516961642265-531546e84af2?w=900&q=72&auto=format&fit=crop" alt="" loading="lazy"><img crossorigin="anonymous" src="https://images.unsplash.com/photo-1516961642265-531546e84af2?w=900&q=72&auto=format&fit=crop" alt="" loading="lazy"></div><img class="real" src="https://images.unsplash.com/photo-1516961642265-531546e84af2?w=900&q=72&auto=format&fit=crop" alt="Máy ảnh trên nền trắng" loading="lazy"></div><figcaption>Máy số cho cả buổi chụp</figcaption></figure>
+        <figure data-fade><div class="photo"><div class="sketch" aria-hidden="true"><img crossorigin="anonymous" src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?w=900&q=72&auto=format&fit=crop" alt="" loading="lazy"><img crossorigin="anonymous" src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?w=900&q=72&auto=format&fit=crop" alt="" loading="lazy"></div><img class="real" src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?w=900&q=72&auto=format&fit=crop" alt="Hai cuộn phim điện ảnh cũ" loading="lazy"></div><figcaption>Màu phim là cảm hứng chỉnh ảnh</figcaption></figure>
+      </div>
+      <p class="credit">Ảnh minh họa (Unsplash) — thiết bị thực tế cần studio cập nhật.</p>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="team-title" style="padding-top:0">
+    <div class="container">
+      <span class="eyebrow">Người cầm máy</span>
+      <h2 id="team-title" style="font-size:var(--heading-2);margin:.8rem 0 2rem" data-fade>Đội ngũ</h2>
+      <ul class="team">
+        <li><div class="slot">[Ảnh chân dung — cập nhật]</div><b>[Tên]</b><span class="muted">Nhiếp ảnh chính · kỷ yếu</span></li>
+        <li><div class="slot">[Ảnh chân dung — cập nhật]</div><b>[Tên]</b><span class="muted">Nhiếp ảnh · cặp đôi</span></li>
+        <li><div class="slot">[Ảnh chân dung — cập nhật]</div><b>[Tên]</b><span class="muted">Chỉnh màu &amp; bàn giao</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section dark cta" aria-labelledby="cta-title">
+    <div class="container">
+      <h2 id="cta-title" data-fade>Có ý tưởng rồi? <span class="hand">Gửi bản nháp</span> cho chúng tôi.</h2>
+      <a class="btn btn--accent" href="index.html#dat-lich"><span class="roll"><span>Đặt lịch chụp</span><span aria-hidden="true">Đặt lịch chụp</span></span></a>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <p class="footer__mark" aria-hidden="true">nháp<span>.</span></p>
+    <div class="footer__row">
+      <span>© 2026 Nháp Studio (tên tạm) · Chụp kỷ yếu &amp; cặp đôi</span>
+      <span><a href="index.html">Trang chủ</a> · <a href="about.html">Giới thiệu</a> · <a href="blog.html">Bài viết</a></span>
+      <span>Ảnh minh họa: Unsplash · Bản thiết kế nháp — chờ duyệt</span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

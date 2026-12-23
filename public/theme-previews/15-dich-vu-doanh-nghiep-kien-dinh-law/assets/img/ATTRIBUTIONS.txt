@@ -1,0 +1,15 @@
+ATTRIBUTIONS — kien-dinh-law (web/assets/img)
+Nguồn: Unsplash (Unsplash License), tải 2026-10-30, nén ≤1800px. Ảnh minh hoạ; người trong ảnh không phải nhân viên thật.
+thumb.jpg và screens/*.webp là ảnh chụp chính giao diện này.
+
+file	ảnh gốc	mô tả
+hero.jpg	https://images.unsplash.com/photo-1790845740207-b1f58b038dd9	người đàn ông mặc vest đứng bên cửa sổ tối
+ls-1.jpg	https://images.unsplash.com/photo-1603810229820-294023a73fa4	chân dung nam luật sư nền tối
+ls-2.jpg	https://images.unsplash.com/photo-1665224752136-4dbe2dfc8195	chân dung nữ luật sư nền tối
+ls-3.jpg	https://images.unsplash.com/photo-1733348137468-90b917d2ebf1	chân dung nam mặc vest xanh
+ls-4.jpg	https://images.unsplash.com/photo-1576078855245-301a0bf949cb	luật sư lớn tuổi trong văn phòng
+sg-dem.jpg	https://images.unsplash.com/photo-1571424161765-c4080147f74f	TP.HCM về đêm nhìn từ sông Sài Gòn
+ho-so.jpg	https://images.unsplash.com/photo-1642522029691-029b5a432954	tay trao đổi hồ sơ trên bàn
+tai-lieu.jpg	https://images.unsplash.com/photo-1635859890085-ec8cb5466806	tay xem tài liệu trên nền tối
+cot.jpg	https://images.unsplash.com/photo-1780445333332-3abb7dde9ad1	hàng cột đá đen trắng
+vp.jpg	https://images.unsplash.com/photo-1627330248289-cd404120b2bf	văn phòng tối

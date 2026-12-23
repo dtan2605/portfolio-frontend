@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sổ tay da — mát. lab</title>
+  <meta name="description" content="Bài viết về thành phần, chăm da cơ bản và hậu trường làm mỹ phẩm của mát. lab.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Be+Vietnam+Pro:wght@400;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="../styles.css">
+  <script src="../scripts.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Bỏ qua đến nội dung chính</a>
+
+<header class="site-header">
+  <div class="container site-header__inner">
+    <a class="wordmark" href="home.html" aria-label="mát lab — Trang chủ">mát<span>.</span><small>lab</small></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Mở menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
+    </button>
+    <nav class="nav" id="site-nav" aria-label="Menu chính">
+      <ul class="nav__list">
+        <li><a href="home.html">Trang chủ</a></li>
+        <li><a href="about.html">Giới thiệu</a></li>
+        <li><a href="blog.html" aria-current="page">Bài viết</a></li>
+      </ul>
+      <a class="btn" href="home.html#dang-ky">Nhận tin ra mắt</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- INTRO — REQ-BLOG-001 -->
+  <section class="intro" aria-labelledby="blog-title">
+    <div class="container">
+      <span class="launch-tag label">Bài viết</span>
+      <h1 id="blog-title">Sổ tay da</h1>
+      <p class="lead">Viết ngắn, nói rõ: thành phần là gì, chăm da cơ bản ra sao, và chuyện hậu trường của một brand đang chuẩn bị ra mắt.</p>
+      <span class="draft-note">Bài mẫu: tiêu đề và tóm tắt là nội dung minh họa</span>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:clamp(2.5rem,5vw,3.5rem)" aria-label="Danh sách bài viết">
+    <div class="container">
+      <!-- FILTER — REQ-BLOG-002 -->
+      <div class="filters" role="group" aria-label="Lọc theo chủ đề">
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">Tất cả</button>
+        <button class="chip" type="button" data-filter="thanh-phan" aria-pressed="false" style="--dot:var(--color-nghe)">Thành phần</button>
+        <button class="chip" type="button" data-filter="cham-da" aria-pressed="false" style="--dot:var(--color-mint)">Chăm da cơ bản</button>
+        <button class="chip" type="button" data-filter="hau-truong" aria-pressed="false" style="--dot:var(--color-sen)">Hậu trường</button>
+      </div>
+
+      <!-- BOARD — REQ-BLOG-003 -->
+      <div class="board">
+        <a class="teaser teaser--wide" href="#" data-topic="thanh-phan">
+          <figure class="media media--stock"><img src="https://images.unsplash.com/photo-1748543668646-e81cda0890f3?w=1000&q=70&auto=format&fit=crop" width="1000" height="800" alt="Các mẫu serum trên đĩa thủy tinh tròn, có một chiếc lá"></figure>
+          <div><span class="label">Thành phần · Nổi bật</span><h3>Đọc bảng INCI trong 3 phút</h3><p>Thứ tự trên nhãn, tên Latin, và vì sao “aqua” luôn đứng đầu.</p><p class="label post-meta">[Ngày] · 6 phút đọc</p></div>
+        </a>
+        <a class="teaser teaser--quote teaser--nghe" href="#" data-topic="cham-da">
+          <span class="label">Chăm da cơ bản</span>
+          <h3>“Da dầu có cần dưỡng ẩm không?”</h3>
+          <p class="label">[Ngày] · 4 phút đọc</p>
+        </a>
+        <a class="teaser" href="#" data-topic="thanh-phan">
+          <figure class="media media--stock"><img src="https://images.unsplash.com/photo-1750437527283-2958f14e15ce?w=700&q=70&auto=format&fit=crop" width="700" height="440" alt="Lá rau má" loading="lazy"></figure>
+          <span class="label">Thành phần</span><h3>Rau má trong mỹ phẩm: từ ruộng đến chai</h3><p>Chiết xuất rau má được làm ra như thế nào.</p>
+        </a>
+        <a class="teaser teaser--quote teaser--sen" href="#" data-topic="hau-truong">
+          <span class="label">Hậu trường</span>
+          <h3>Tuần thứ [—]: lần thử công thức thứ 12</h3>
+          <p class="label">[Ngày] · 5 phút đọc</p>
+        </a>
+        <a class="teaser" href="#" data-topic="cham-da">
+          <figure class="media media--stock"><img src="https://images.unsplash.com/photo-1608068811588-3a67006b7489?w=700&q=70&auto=format&fit=crop" width="700" height="440" alt="Vệt kem dưỡng trắng" loading="lazy"></figure>
+          <span class="label">Chăm da cơ bản</span><h3>3 bước tối giản cho buổi tối</h3><p>Làm sạch, cân bằng, dưỡng — và khi nào nên dừng lại.</p>
+        </a>
+        <a class="teaser teaser--rauma teaser--quote" href="#" data-topic="hau-truong">
+          <span class="label">Hậu trường</span>
+          <h3>Vì sao chúng tôi chọn công khai tiến độ</h3>
+          <p class="label">[Ngày] · 3 phút đọc</p>
+        </a>
+        <a class="teaser" href="#" data-topic="thanh-phan">
+          <figure class="media media--stock"><img src="https://images.unsplash.com/photo-1616435577207-ca90abc6b732?w=700&q=70&auto=format&fit=crop" width="700" height="440" alt="Hoa sen hồng" loading="lazy"></figure>
+          <span class="label">Thành phần</span><h3>Sen: hương dịu cho da cần nghỉ</h3><p>Những gì chiết xuất sen thường làm trong một công thức.</p>
+        </a>
+        <a class="teaser teaser--quote teaser--gao" href="#" data-topic="cham-da">
+          <span class="label">Chăm da cơ bản</span>
+          <h3>Kem chống nắng: bôi bao nhiêu là đủ?</h3>
+          <p class="label">[Ngày] · 4 phút đọc</p>
+        </a>
+      </div>
+      <p class="empty-state muted" id="empty-state" hidden>Chưa có bài viết trong chủ đề này.</p>
+    </div>
+  </section>
+
+  <!-- NEWSLETTER — REQ-GLOBAL-003 -->
+  <section class="section manifesto" aria-labelledby="nl-title">
+    <div class="container" style="display:grid;gap:1rem">
+      <h2 id="nl-title" style="font-size:var(--display-xl);max-width:14ch">Bài mới + ngày ra mắt, gửi thẳng vào email.</h2>
+      <form class="inline-form js-quick-form" novalidate aria-label="Đăng ký nhận bài viết và tin ra mắt">
+        <label for="nl-email" style="position:absolute;left:-9999px">Email</label>
+        <input id="nl-email" type="email" name="email" autocomplete="email" placeholder="Email của bạn" required aria-describedby="nl-msg">
+        <button class="btn btn--ink" type="submit">Đăng ký</button>
+      </form>
+      <p class="form-msg" id="nl-msg" role="status" style="font-weight:700"></p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="stripes" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  <div class="container">
+    <div class="footer__grid">
+      <div><a class="wordmark" href="home.html">mát<span>.</span></a><p style="margin-top:1rem;max-width:22rem">Skincare từ nguyên liệu quen thuộc của bếp Việt. Tên thương hiệu tạm.</p></div>
+      <div><span class="label">Trang</span><ul><li><a href="home.html">Trang chủ</a></li><li><a href="about.html">Giới thiệu</a></li><li><a href="blog.html">Bài viết</a></li></ul></div>
+      <div><span class="label">Theo dõi</span><ul><li>[Instagram — cập nhật]</li><li>[TikTok — cập nhật]</li><li>[Email — cập nhật]</li></ul></div>
+    </div>
+    <p class="footer__legal">© 2026 mát. lab (tên tạm) · Bản thiết kế nháp — chờ duyệt</p>
+  </div>
+</footer>
+</body>
+</html>

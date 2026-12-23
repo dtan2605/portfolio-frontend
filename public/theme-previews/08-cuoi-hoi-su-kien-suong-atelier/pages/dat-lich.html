@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Đặt lịch thử váy cưới | SƯƠNG atelier</title>
+<meta name="description" content="Chọn ngày, khung giờ và các mẫu váy muốn thử. Buổi thử riêng 90 phút tại showroom Quận 1.">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SƯƠNG atelier">
+<meta property="og:title" content="Đặt lịch thử váy cưới | SƯƠNG atelier">
+<meta property="og:description" content="Chọn ngày, khung giờ và các mẫu váy muốn thử. Buổi thử riêng 90 phút tại showroom Quận 1.">
+<meta property="og:image" content="../assets/img/hero-window.jpg">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/notoserifdisplay-n300-500-vietnamese.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../css/fonts.css">
+<link rel="stylesheet" href="../css/styles.css">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+<a class="skip" href="#main">Bỏ qua, tới nội dung chính</a>
+<p class="demo-note">Bản mẫu thiết kế — tên thương hiệu, giá, lịch hẹn và câu chuyện là nội dung mẫu. Ảnh: Unsplash.</p>
+<header class="site-header">
+  <div class="wrap hdr">
+    <div class="hdr__left">
+      <button class="tool menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav"><span class="bars" aria-hidden="true"></span><span class="sr-only">Menu</span></button>
+      <nav class="nav" aria-label="Chính"><ul><li><a href="bo-suu-tap.html">Bộ sưu tập</a></li><li><a href="may-do.html">May đo</a></li><li><a href="cau-chuyen.html">Câu chuyện</a></li><li><a href="lien-he.html">Hỏi đáp & Showroom</a></li></ul></nav>
+    </div>
+    <a class="logo" href="trang-chu.html" aria-label="SƯƠNG atelier — trang chủ"><span class="logo__mark">SƯƠNG</span><span class="logo__sub">atelier</span></a>
+    <div class="hdr__right">
+      <a class="tool" href="da-luu.html" aria-label="Mẫu đã lưu"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 4h10v16l-5-4-5 4z"/></svg><span class="tool__text">Đã lưu</span><span class="count" data-saved-count data-zero="true">0</span></a>
+      <a class="btn btn--solid hdr-book" href="dat-lich.html"><span class="long">Đặt lịch thử váy</span><span class="short">Đặt lịch</span></a>
+    </div>
+  </div>
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Chính (di động)"><ul class="wrap"><li><a href="bo-suu-tap.html">Bộ sưu tập</a></li><li><a href="may-do.html">May đo</a></li><li><a href="cau-chuyen.html">Câu chuyện</a></li><li><a href="lien-he.html">Hỏi đáp & Showroom</a></li><li><a href="da-luu.html">Mẫu đã lưu</a></li><li><a href="dat-lich.html" aria-current="page">Đặt lịch thử váy</a></li></ul></nav>
+</header>
+
+<main id="main">
+<nav class="crumbs wrap" aria-label="Đường dẫn"><ol><li><a href="trang-chu.html">Trang chủ</a></li><li aria-current="page">Đặt lịch thử váy</li></ol></nav>
+<header class="page-head wrap"><span class="label">Buổi thử riêng</span><h1>Đặt lịch <em>thử váy</em></h1><p class="lead muted">Chọn loại buổi hẹn, ngày và giờ. Chúng tôi gọi xác nhận trong giờ mở cửa.</p></header>
+<form class="wrap booking" data-booking novalidate>
+  <div>
+    <fieldset><legend class="step-title"><span>01</span>Loại buổi hẹn</legend>
+      <div class="tiles tiles--3">
+        <label class="tile"><input type="radio" name="type" value="ready" checked><span class="tile__box"><span class="tile__title">Thử váy may sẵn</span><span class="tile__meta">90 phút · thử 3–5 mẫu</span></span></label>
+        <label class="tile"><input type="radio" name="type" value="bespoke"><span class="tile__box"><span class="tile__title">Tư vấn may đo</span><span class="tile__meta">120 phút · phác thảo & số đo</span></span></label>
+        <label class="tile"><input type="radio" name="type" value="final"><span class="tile__box"><span class="tile__title">Thử lần cuối</span><span class="tile__meta">60 phút · khách đã đặt váy</span></span></label>
+      </div>
+    </fieldset>
+    <fieldset><legend class="step-title"><span>02</span>Ngày</legend>
+      <p class="muted" style="font-size:var(--fs-meta)">Showroom nghỉ Thứ Hai. Lịch hiển thị 3 tuần tới.</p>
+      <div class="days" data-days role="radiogroup" aria-label="Chọn ngày"></div>
+      <noscript><div class="field"><label for="date-fallback">Ngày mong muốn</label><input id="date-fallback" name="date" type="date" required></div></noscript>
+      <p class="err" id="date-err"></p>
+    </fieldset>
+    <fieldset><legend class="step-title"><span>03</span>Khung giờ</legend>
+      <div class="slots" data-slots><label class="tile slot"><input type="radio" name="time" value="09:30"><span class="tile__box"><span class="tile__title">09:30</span><span class="tile__meta" data-slot-state>Còn trống</span></span></label><label class="tile slot"><input type="radio" name="time" value="11:00"><span class="tile__box"><span class="tile__title">11:00</span><span class="tile__meta" data-slot-state>Còn trống</span></span></label><label class="tile slot"><input type="radio" name="time" value="13:30"><span class="tile__box"><span class="tile__title">13:30</span><span class="tile__meta" data-slot-state>Còn trống</span></span></label><label class="tile slot"><input type="radio" name="time" value="15:00"><span class="tile__box"><span class="tile__title">15:00</span><span class="tile__meta" data-slot-state>Còn trống</span></span></label><label class="tile slot"><input type="radio" name="time" value="16:30"><span class="tile__box"><span class="tile__title">16:30</span><span class="tile__meta" data-slot-state>Còn trống</span></span></label><label class="tile slot"><input type="radio" name="time" value="18:00"><span class="tile__box"><span class="tile__title">18:00</span><span class="tile__meta" data-slot-state>Còn trống</span></span></label></div>
+      <p class="muted" style="font-size:var(--fs-meta);margin-top:var(--s3)" data-slot-hint>Chọn ngày trước để xem khung giờ còn trống (dữ liệu mẫu).</p>
+      <p class="err" id="time-err"></p>
+    </fieldset>
+    <fieldset><legend class="step-title"><span>04</span>Mẫu muốn thử <small class="muted" style="font:400 var(--fs-meta)/1 var(--sans)">(không bắt buộc)</small></legend>
+      <div class="checks" data-picks><label class="look-pick"><input type="checkbox" name="looks" value="may"><img src="../assets/img/look01.jpg" alt="" width="1100" height="1841" loading="lazy" decoding="async"><span><b>N°01 Mây</b><span>Xoè công chúa</span></span><span class="tick">Đã chọn</span></label><label class="look-pick"><input type="checkbox" name="looks" value="suong"><img src="../assets/img/look02.jpg" alt="" width="1100" height="1650" loading="lazy" decoding="async"><span><b>N°02 Sương</b><span>Đuôi cá</span></span><span class="tick">Đã chọn</span></label><label class="look-pick"><input type="checkbox" name="looks" value="trang"><img src="../assets/img/look03.jpg" alt="" width="1100" height="1375" loading="lazy" decoding="async"><span><b>N°03 Trăng</b><span>Chữ A</span></span><span class="tick">Đã chọn</span></label><label class="look-pick"><input type="checkbox" name="looks" value="lua"><img src="../assets/img/look04.jpg" alt="" width="1100" height="1650" loading="lazy" decoding="async"><span><b>N°04 Lụa</b><span>Suông</span></span><span class="tick">Đã chọn</span></label><label class="look-pick"><input type="checkbox" name="looks" value="ngan"><img src="../assets/img/look05.jpg" alt="" width="1100" height="1650" loading="lazy" decoding="async"><span><b>N°05 Ngàn</b><span>Xoè công chúa</span></span><span class="tick">Đã chọn</span></label><label class="look-pick"><input type="checkbox" name="looks" value="ha"><img src="../assets/img/look06.jpg" alt="" width="1100" height="1650" loading="lazy" decoding="async"><span><b>N°06 Hạ</b><span>Chữ A</span></span><span class="tick">Đã chọn</span></label><label class="look-pick"><input type="checkbox" name="looks" value="van"><img src="../assets/img/look07.jpg" alt="" width="1100" height="1650" loading="lazy" decoding="async"><span><b>N°07 Vân</b><span>Chữ A</span></span><span class="tick">Đã chọn</span></label><label class="look-pick"><input type="checkbox" name="looks" value="dem"><img src="../assets/img/look08.jpg" alt="" width="1100" height="1650" loading="lazy" decoding="async"><span><b>N°08 Đêm</b><span>Suông</span></span><span class="tick">Đã chọn</span></label><label class="look-pick"><input type="checkbox" name="looks" value="thu"><img src="../assets/img/look09.jpg" alt="" width="1100" height="1547" loading="lazy" decoding="async"><span><b>N°09 Thu</b><span>Chữ A</span></span><span class="tick">Đã chọn</span></label><label class="look-pick"><input type="checkbox" name="looks" value="nguyet"><img src="../assets/img/look10.jpg" alt="" width="1100" height="1375" loading="lazy" decoding="async"><span><b>N°10 Nguyệt</b><span>Đuôi cá</span></span><span class="tick">Đã chọn</span></label></div>
+    </fieldset>
+    <fieldset><legend class="step-title"><span>05</span>Thông tin của bạn</legend>
+      <div class="grid-2">
+        <div class="field"><label for="b-name">Họ tên</label><input id="b-name" name="name" autocomplete="name" required data-error="Vui lòng nhập họ tên."><p class="err" id="b-name-err"></p></div>
+        <div class="field"><label for="b-phone">Số điện thoại</label><input id="b-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required pattern="(\+84|0)[0-9 ]{9,12}" data-error="Nhập số điện thoại Việt Nam, ví dụ 0901 234 567."><p class="err" id="b-phone-err"></p></div>
+        <div class="field"><label for="b-wedding">Ngày cưới dự kiến</label><input id="b-wedding" name="wedding" type="month"><p class="hint">Giúp chúng tôi biết còn đủ thời gian may đo không.</p></div>
+        <div class="field"><label for="b-guests">Người đi cùng</label><select id="b-guests" name="guests"><option value="0">Đi một mình</option><option value="1">1 người</option><option value="2" selected>2 người</option><option value="3">3 người</option><option value="4">4 người</option></select></div>
+      </div>
+      <div class="field"><label for="b-note">Điều bạn muốn chúng tôi biết <span class="muted">(không bắt buộc)</span></label><textarea id="b-note" name="note" placeholder="Địa điểm cưới, dáng váy bạn hình dung…"></textarea></div>
+    </fieldset>
+    <button class="btn btn--solid" type="submit">Gửi yêu cầu đặt lịch</button>
+    <div class="status" data-status hidden tabindex="-1"></div>
+  </div>
+  <aside class="summary" aria-labelledby="sum-title">
+    <h2 id="sum-title">Lịch hẹn của bạn</h2>
+    <dl>
+      <div><dt>Buổi hẹn</dt><dd data-sum="type">Thử váy may sẵn</dd></div>
+      <div><dt>Ngày</dt><dd data-sum="date">Chưa chọn</dd></div>
+      <div><dt>Giờ</dt><dd data-sum="time">Chưa chọn</dd></div>
+      <div><dt>Mẫu thử</dt><dd data-sum="looks">Chuyên viên gợi ý</dd></div>
+      <div><dt>Địa điểm</dt><dd>12 Phố Mẫu, Phường Bến Nghé, Quận 1, TP. Hồ Chí Minh</dd></div>
+    </dl>
+    <p class="muted" style="font-size:var(--fs-meta);margin-top:var(--s4)">Cần đổi lịch? Gọi 028 0000 1234 trước 24 giờ.</p>
+  </aside>
+</form>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-top">
+      <p class="foot-mark" aria-hidden="true">SƯƠNG</p>
+      <div class="foot-cols">
+        <div><h2>Showroom</h2><address>12 Phố Mẫu, Phường Bến Nghé, Quận 1, TP. Hồ Chí Minh</address></div>
+        <div><h2>Giờ mở cửa</h2><ul><li>Thứ Ba – Chủ nhật<br>9:30 – 19:00</li><li>Thứ Hai<br>Nghỉ — chỉ hẹn riêng</li></ul></div>
+        <div><h2>Liên hệ</h2><ul><li><a href="tel:+842800001234">028 0000 1234</a></li><li>Zalo 0900 001 234</li><li><a href="mailto:hen@suong.example">hen@suong.example</a></li></ul></div>
+        <div><h2>Khám phá</h2><ul><li><a href="bo-suu-tap.html">Bộ sưu tập</a></li><li><a href="may-do.html">May đo</a></li><li><a href="cau-chuyen.html">Câu chuyện</a></li><li><a href="lien-he.html">Hỏi đáp & Showroom</a></li><li><a href="dat-lich.html">Đặt lịch thử váy</a></li></ul></div>
+      </div>
+    </div>
+    <div class="foot-legal">
+      <p>© <span data-year>2026</span> SƯƠNG atelier — tên thương hiệu đề xuất, bản mẫu thiết kế. Giá, địa chỉ, số điện thoại, câu chuyện và số liệu là dữ liệu mẫu.</p>
+      <p>Ảnh: các tác giả trên Unsplash theo Unsplash License. Váy trong ảnh không phải sản phẩm của SƯƠNG; thay bằng ảnh bộ sưu tập thật trước khi ra mắt.</p>
+    </div>
+  </div>
+</footer>
+<script src="../js/data.js"></script>
+<script src="../js/main.js" defer></script>
+</body>
+</html>

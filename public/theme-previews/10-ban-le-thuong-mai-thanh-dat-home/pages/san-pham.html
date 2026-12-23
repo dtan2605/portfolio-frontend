@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chi tiết sản phẩm – Thành Đạt Home</title>
+<meta name="description" content="Chi tiết sản phẩm với bảng thông số kỹ thuật, bản vẽ kích thước, tài liệu lắp đặt và đánh giá.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%23f05a28'/%3E%3Ctext x='16' y='22' font-family='Arial' font-weight='700' font-size='15' fill='white' text-anchor='middle'%3ET%C4%90%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,500;0,700;0,900;1,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body data-page="product" data-base="../">
+<a class="skip" href="#main" data-en="Skip to content">Bỏ qua đến nội dung</a>
+<header class="site-header" id="site-header"></header>
+<main id="main">
+<div class="wrap">
+  <nav class="crumb" id="crumb" aria-label="Breadcrumb"></nav>
+  <div id="pd"></div>
+</div>
+<div id="showroom-wrap"></div>
+<dialog id="quote" aria-labelledby="quote-title">
+  <form novalidate>
+    <div class="dlg-head"><h2 id="quote-title" data-en="Request a quote">Yêu cầu báo giá</h2><button type="button" data-close aria-label="Đóng">×</button></div>
+    <div class="dlg-body">
+      <fieldset class="radios"><legend class="field" data-en="You are">Bạn là</legend>
+            <label><input type="radio" name="who" checked> <span data-en="Homeowner">Chủ nhà</span></label>
+            <label><input type="radio" name="who"> <span data-en="Contractor / architect">Nhà thầu / kiến trúc sư</span></label>
+            <label><input type="radio" name="who"> <span data-en="Dealer / project">Đại lý / dự án</span></label>
+          </fieldset>
+      <div class="two">
+        <div class="field"><label for="quote-model" data-en="Model">Mã sản phẩm</label><input id="quote-model" readonly></div>
+        <div class="field"><label for="qt-qty" data-en="Quantity">Số lượng</label><input id="qt-qty" type="number" min="1" value="10" inputmode="numeric"></div>
+      </div>
+      <div class="field"><label for="qt-phone"><span data-en="Phone">Số điện thoại</span> <span class="req">*</span></label><input id="qt-phone" type="tel" required pattern="0[0-9]{9,10}" autocomplete="tel" aria-describedby="qt-phone-err"><p class="err" id="qt-phone-err" hidden data-en="Enter a 10–11 digit number starting with 0.">Nhập số 10–11 chữ số, bắt đầu bằng 0.</p></div>
+      <div class="field"><label for="qt-note" data-en="Project notes">Ghi chú công trình</label><textarea id="qt-note" rows="3" data-en-ph="E.g. 12 bathrooms, delivery in Thu Duc" placeholder="Vd. 12 phòng tắm, giao tại Thủ Đức"></textarea></div>
+      <button class="btn btn-orange" type="submit" data-en="Send request">Gửi yêu cầu</button>
+      <p class="demo-note" data-en="Demo form: nothing is sent.">Form mẫu: không gửi dữ liệu đi đâu.</p>
+    </div>
+  </form>
+</dialog>
+</main>
+<footer class="site-footer" id="site-footer"></footer>
+<script src="../assets/js/data.js"></script>
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

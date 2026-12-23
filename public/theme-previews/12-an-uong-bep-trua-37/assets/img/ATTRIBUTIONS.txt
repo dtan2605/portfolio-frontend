@@ -1,0 +1,38 @@
+ATTRIBUTIONS — bep-trua-37 (web/assets/img)
+Nguồn: Unsplash (Unsplash License), tải 2026-10-22, nén ≤230 KB. Ảnh minh hoạ, không phải món/cơ sở thật.
+
+file	unsplash page	alt
+hero-table.jpg	https://unsplash.com/photos/a-table-topped-with-bowls-of-food-and-plates-of-food-Gi0zkknkwpg	a table topped with bowls of food and plates of food
+com-suon.jpg	https://unsplash.com/photos/a-plate-of-rice-with-grilled-chicken-and-fried-egg-g0Xbz3bVrSA	A plate of rice with grilled chicken and fried egg
+com-bowls.jpg	https://unsplash.com/photos/white-and-blue-ceramic-bowl-with-rice-dBO0Crt4qC8	white and blue ceramic bowl with rice
+mam-com.jpg	https://unsplash.com/photos/a-table-topped-with-lots-of-bowls-of-food-JtbOHAEz-_o	a table topped with lots of bowls of food
+bun-thit-nuong.jpg	https://unsplash.com/photos/a-white-plate-topped-with-meat-and-veggies-eOT9da81D_U	a white plate topped with meat and veggies
+hop-thit-quay.jpg	https://unsplash.com/photos/a-close-up-of-a-box-of-food-on-a-tray-CipK2bw9-o8	a close up of a box of food on a tray
+hop-ga.jpg	https://unsplash.com/photos/a-person-holding-a-box-of-food-with-a-chicken-in-it-bzrFfX0UFfs	a person holding a box of food with a chicken in it
+khay-com.jpg	https://unsplash.com/photos/a-partitioned-lunchbox-filled-with-rice-chicken-curry-and-fruit-FttWZx9-wCk	A partitioned lunchbox filled with rice, chicken, curry, and fruit
+hop-xep.jpg	https://unsplash.com/photos/assorted-cooked-food-on-black-plastic-container-2BN5MlnLbdU	assorted cooked food on black plastic container
+pho-bo.jpg	https://unsplash.com/photos/white-ceramic-bowl-with-soup-and-green-leaves-rcHHKG01IPY	white ceramic bowl with soup and green leaves
+bun-cha.jpg	https://unsplash.com/photos/white-noodles-with-meat-and-vegetables-on-white-ceramic-bowl-dq03aws4SmY	white noodles with meat and vegetables on white ceramic bowl
+pho-tai.jpg	https://unsplash.com/photos/white-noodle-soup-with-green-leaf-vegetable-in-white-ceramic-bowl-08aic3qPcag	white noodle soup with green leaf vegetable in white ceramic bowl
+bun-quan.jpg	https://unsplash.com/photos/pair-of-brown-chopsticks-on-white-ceramic-bowl-NhsaAc3SyXg	pair of brown chopsticks on white ceramic bowl
+salad-tom.jpg	https://unsplash.com/photos/vegetable-salad-in-white-ceramic-bowl-FtpgFeUQuAY	vegetable salad in white ceramic bowl
+rau-xao.jpg	https://unsplash.com/photos/green-and-orange-vegetable-salad-in-white-ceramic-bowl-XBWjfCsQP4c	green and orange vegetable salad in white ceramic bowl
+dau-xao.jpg	https://unsplash.com/photos/stir-fried-winged-beans-in-wok-vvB3IQMGNyM	Sliced winged beans stir-fried with chili in a metal wok with a spoon
+kho-to.jpg	https://unsplash.com/photos/a-bowl-of-food-with-a-spoon-in-it-DboPxDBeKBc	a bowl of food with a spoon in it
+ca-kho.jpg	https://unsplash.com/photos/red-and-black-ceramic-bowl-on-brown-wooden-table-LZif8aD_7x4	red and black ceramic bowl on brown wooden table
+canh-chua.jpg	https://unsplash.com/photos/hearty-stew-with-meat-and-vegetables-in-a-ceramic-pot-icRCFbPR0_0	Hearty stew with meat and vegetables in a ceramic pot
+thit-kho-chao.jpg	https://unsplash.com/photos/brown-wooden-chopsticks-on-black-round-bowl-0lCAQkSvFlY	brown wooden chopsticks on black round bowl
+thit-kho-trung.jpg	https://unsplash.com/photos/a-small-bowl-of-food-on-a-wooden-table-A8Umlowm_UI	A small bowl of food on a wooden table
+com-trung.jpg	https://unsplash.com/photos/a-plate-of-rice-eggs-tomatoes-and-meat-DQ8PdUBVMuQ	A plate of rice, eggs, tomatoes, and meat
+bep-quay.jpg	https://unsplash.com/photos/a-man-standing-in-a-kitchen-preparing-food-hM6MSq__M0Q	a man standing in a kitchen preparing food
+bep-lua.jpg	https://unsplash.com/photos/a-large-pot-on-a-stove-with-flames-in-it-TwGTnEwSawI	A large pot on a stove with flames in it
+bep-dau-bep.jpg	https://unsplash.com/photos/chef-chopping-vegetables-in-restaurant-kitchen-y-XZf_TNRms	A chef in a white coat chopping vegetables on a green board in a kitchen
+giao-dem.jpg	https://unsplash.com/photos/delivery-driver-on-red-scooter-clYlmCaQbzY	A delivery driver on a red scooter riding through a city at night
+giao-xe.jpg	https://unsplash.com/photos/man-in-black-jacket-riding-motorcycle-jm70AzcV5AQ	man in black jacket riding motorcycle
+an-cung.jpg	https://unsplash.com/photos/people-eating-at-the-table-eHoCOI9mbNc	people eating at the table
+an-ban.jpg	https://unsplash.com/photos/man-eats-salad-at-a-table-indoors-XUqZswd4Qls	Man eats salad at a table indoors
+hop-laptop.jpg	https://unsplash.com/photos/person-eating-snacks-at-laptop-lAsAxnvMH4I	A person eating dried fruit and nuts from yellow bowls near a laptop
+ca-phe-sua.jpg	https://unsplash.com/photos/a-glass-with-a-drink-in-it-blQLC6CT36Q	a glass with a drink in it
+tra-da.jpg	https://unsplash.com/photos/a-glass-of-iced-tea-with-a-blue-straw--dAJOiptIXk	a glass of iced tea with a blue straw
+cho-rau.jpg	https://unsplash.com/photos/people-sitting-on-brown-wooden-chair-surrounded-by-green-vegetables-during-daytime-0tLquA5qMrw	people sitting on brown wooden chair surrounded by green vegetables during daytime
+dia-rau.jpg	https://unsplash.com/photos/vegetables-on-cook-pot-zOlQ7lF-3vs	vegetables on cook pot

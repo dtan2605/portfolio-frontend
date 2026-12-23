@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bài viết — LỚP xưởng in 3D</title>
+  <meta name="description" content="Nhật ký xưởng: vật liệu, thiết kế cho in 3D, hoàn thiện bề mặt.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <script>if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('js-motion');</script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js" defer></script>
+  <script src="motion.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Bỏ qua đến nội dung chính</a>
+<header class="topbar">
+  <a class="wordmark" href="index.html" aria-label="LỚP — xưởng in 3D, trang chủ">LỚP</a>
+  <nav class="pages" aria-label="Trang"><a href="index.html"><span class="roll"><span>Trang chủ</span><span aria-hidden="true">Trang chủ</span></span></a><a href="about.html"><span class="roll"><span>Giới thiệu</span><span aria-hidden="true">Giới thiệu</span></span></a><a href="blog.html" aria-current="page"><span class="roll"><span>Bài viết</span><span aria-hidden="true">Bài viết</span></span></a><a href="index.html#bao-gia"><span class="roll"><span>Gửi file báo giá ↘</span><span aria-hidden="true">Gửi file báo giá ↘</span></span></a></nav>
+  <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu">Menu</button>
+</header>
+<nav class="mobile-menu" id="mobile-menu" aria-label="Menu"><a href="index.html">Trang chủ</a><a href="about.html">Giới thiệu</a><a href="blog.html" aria-current="page">Bài viết</a><a href="index.html#bao-gia">Báo giá</a></nav>
+<main id="main">
+  <section class="page-head" aria-labelledby="blog-title">
+    <h1 id="blog-title" class="display" data-print>Nhật ký<br>xưởng</h1>
+    <p class="lead" data-rise>Ghi chép về vật liệu, thiết kế cho in 3D và hoàn thiện bề mặt — viết cho người gửi file.</p>
+    <span class="draft-note">Bài mẫu: tiêu đề và tóm tắt là nội dung minh họa</span>
+  </section>
+  <section class="wrap" aria-label="Danh sách bài viết" style="padding-bottom:var(--space)">
+    <div class="filters" role="group" aria-label="Lọc theo chủ đề">
+      <button class="chip" type="button" data-filter="all" aria-pressed="true">Tất cả</button>
+      <button class="chip" type="button" data-filter="vat-lieu" aria-pressed="false">Vật liệu</button>
+      <button class="chip" type="button" data-filter="thiet-ke" aria-pressed="false">Thiết kế cho in 3D</button>
+      <button class="chip" type="button" data-filter="hoan-thien" aria-pressed="false">Hoàn thiện</button>
+    </div>
+    <ul class="posts">
+      <li class="post" data-topic="vat-lieu" data-rise><a href="#"><span class="num">01</span><div><h2>PLA, PETG hay ABS: chọn nhựa nào cho chi tiết của bạn?</h2><p>Vật liệu · Độ bền, chịu nhiệt và độ khó in của từng loại.</p></div><span class="thumb"><img src="https://images.unsplash.com/photo-1750069685731-84309e8eebb1?w=600&q=72&auto=format&fit=crop" alt="" loading="lazy"></span></a></li>
+      <li class="post" data-topic="thiet-ke" data-rise><a href="#"><span class="num">02</span><div><h2>Độ dày thành tối thiểu và năm lỗi file hay gặp</h2><p>Thiết kế cho in 3D · Kiểm trước khi gửi để tránh báo giá lại.</p></div><span class="thumb"><img src="https://images.unsplash.com/photo-1644936580583-91eb0c32c3db?w=600&q=72&auto=format&fit=crop" alt="" loading="lazy"></span></a></li>
+      <li class="post" data-topic="thiet-ke" data-rise><a href="#"><span class="num">03</span><div><h2>Dung sai lắp ghép: chừa bao nhiêu là đủ?</h2><p>Thiết kế cho in 3D · Lắp lỏng, lắp chặt và vì sao nên in thử một mẫu.</p></div><span class="thumb"><img src="https://images.unsplash.com/photo-1762579318096-8e9bc45b8feb?w=600&q=72&auto=format&fit=crop" alt="" loading="lazy"></span></a></li>
+      <li class="post" data-topic="hoan-thien" data-rise><a href="#"><span class="num">04</span><div><h2>Từ chi tiết thô đến bề mặt sơn: các bước hậu kỳ</h2><p>Hoàn thiện · Bóc support, chà nhám, sơn lót và sơn màu.</p></div><span class="thumb"><img src="https://images.unsplash.com/photo-1612886649869-cf57f41907ca?w=600&q=72&auto=format&fit=crop" alt="" loading="lazy"></span></a></li>
+      <li class="post" data-topic="vat-lieu" data-rise><a href="#"><span class="num">05</span><div><h2>Resin dai, resin đúc, resin tiêu chuẩn khác nhau thế nào?</h2><p>Vật liệu · Khi nào nên chọn resin thay vì FDM.</p></div><span class="thumb"><img src="https://images.unsplash.com/photo-1758387647847-5adec5462c84?w=600&q=72&auto=format&fit=crop" alt="" loading="lazy"></span></a></li>
+      <li class="post" data-topic="hoan-thien" data-rise><a href="#"><span class="num">06</span><div><h2>Cấy ren vào chi tiết in: khi nào cần?</h2><p>Hoàn thiện · Ren nhựa, ren cấy nhiệt và bu lông xuyên.</p></div><span class="thumb"><img src="https://images.unsplash.com/photo-1603974739154-7b055aeec101?w=600&q=72&auto=format&fit=crop" alt="" loading="lazy"></span></a></li>
+    </ul>
+    <p id="empty-state" hidden>Chưa có bài viết trong chủ đề này.</p>
+    <p class="credit">Ảnh minh họa (Unsplash). Rê chuột hoặc focus vào một dòng để xem ảnh.</p>
+  </section>
+  <section class="cta dark" aria-labelledby="cta-title">
+    <h2 id="cta-title" class="display" data-print>Đọc xong?<br>Gửi file.</h2>
+    <a class="btn btn--molten" href="index.html#bao-gia"><span class="roll"><span>Gửi file báo giá</span><span aria-hidden="true">Gửi file báo giá</span></span></a>
+  </section>
+</main>
+<footer class="footer">
+  <div class="footer__cols">
+    <span>LỚP<br>xưởng in 3D (tên tạm)</span>
+    <span><a href="index.html">Trang chủ</a><br><a href="about.html">Giới thiệu</a></span>
+    <span><a href="blog.html">Bài viết</a><br><a href="index.html#bao-gia">Báo giá</a></span>
+    <span>[Địa chỉ]<br>[Điện thoại]</span>
+  </div>
+  <a class="to-top" href="#main">Lên đầu trang ↑</a>
+  <p class="fine">© 2026 LỚP · Bản thiết kế nháp chờ duyệt · Ảnh minh họa: Unsplash</p>
+</footer>
+</body>
+</html>

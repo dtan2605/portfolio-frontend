@@ -1,0 +1,19 @@
+ATTRIBUTIONS — com-chung v6 / Khay Chuẩn (web/assets/img)
+Nguồn: Unsplash (Unsplash License), tải 2026-10-23, nén ≤230 KB. Ảnh minh hoạ, không phải nhà máy thật.
+
+file	unsplash page	alt
+xuong.jpg	https://unsplash.com/photos/commercial-kitchen-with-stainless-steel-equipment-rO6709B116E	A commercial kitchen with stainless steel dishwashing equipment and metal shelving units
+xuong-2.jpg	https://unsplash.com/photos/commercial-kitchen-with-stainless-steel-appliances-TSvGSPO_Kqk	A commercial kitchen with stainless steel appliances and a large ventilation hood
+chia-suat.jpg	https://unsplash.com/photos/worker-filling-food-trays-on-a-conveyor-belt-69xMOSSOgLI	Worker filling food trays on a conveyor belt
+noi-lon.jpg	https://unsplash.com/photos/gray-stainless-steel-cookwares-in-kitchen-W1BG159xt5Q	gray stainless steel cookwares in kitchen
+bep-lua.jpg	https://unsplash.com/photos/fire-on-pan-mcbSkZ3l0xc	fire on pan
+rua-rau.jpg	https://unsplash.com/photos/a-sink-filled-with-lots-of-different-types-of-vegetables-zfhmYU3NtUg	a sink filled with lots of different types of vegetables
+khay-hang.jpg	https://unsplash.com/photos/a-buffet-of-food-Hmhn6g_Owg4	a buffet of food
+suat-com.jpg	https://unsplash.com/photos/rice-and-rice-on-black-plastic-container-kiZKA2rZ8Y0	rice and rice on black plastic container
+suat-hop.jpg	https://unsplash.com/photos/rice-with-meat-and-vegetable-dish-zxPLJJz2o_c	rice with meat and vegetable dish
+nhiet-ke.jpg	https://unsplash.com/photos/a-black-and-white-photo-of-a-digital-watch-7pECwIa8Ruw	a black and white photo of a digital watch
+xe-giao.jpg	https://unsplash.com/photos/a-white-van-parked-on-the-side-of-the-road-OL84QWu3Ong	a white van parked on the side of the road
+van-phong.jpg	https://unsplash.com/photos/talking-people-sitting-beside-table-PTRzqc_h1r4	talking people sitting beside table
+nguyen-lieu.jpg	https://unsplash.com/photos/vegetables-and-fruits-s285sDw5Ikc	vegetables and fruits
+bep-nau.jpg	https://unsplash.com/photos/a-chef-cooking-in-a-commercial-kitchen-F9v4iq0RDZ0	A chef cooking in a commercial kitchen
+noi-bep.jpg	https://unsplash.com/photos/stainless-steel-stock-pots-on-stove-1AONQZKPk80	stainless steel stock pots on stove

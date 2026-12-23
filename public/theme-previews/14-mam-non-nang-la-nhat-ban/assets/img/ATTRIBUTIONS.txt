@@ -1,0 +1,28 @@
+ATTRIBUTIONS — nang-la-nhat-ban (web/assets/img)
+Nguồn: Unsplash (Unsplash License), tải 2026-10-29, nén ≤1800px. Ảnh minh hoạ, không phải trường thật.
+thumb.jpg và screens/*.webp là ảnh chụp chính giao diện này.
+
+file	ảnh gốc	mô tả
+khay-com.jpg	https://images.unsplash.com/photo-1547559101-69ffc8762cb2	khay cơm một canh ba món
+khay-tre.jpg	https://images.unsplash.com/photo-1505207957430-0378f105b2ba	khay ăn trưa của bé
+be-an.jpg	https://images.unsplash.com/photo-1537562947555-32dcdc48e23f	bé gái tự xúc cơm
+com-canh.jpg	https://images.unsplash.com/photo-1550077794-09c524079666	bát cơm và bát canh miso
+onigiri.jpg	https://images.unsplash.com/photo-1730595807087-497ef0a16e9c	đĩa cơm nắm
+mi-so.jpg	https://images.unsplash.com/photo-1763470260582-894ae15f43bb	bát súp miso trên khay
+origami.jpg	https://images.unsplash.com/photo-1563260797-cb5cd70254c8	hạc giấy nhiều màu
+ung-mua.jpg	https://images.unsplash.com/photo-1540479859555-17af45c78602	các bé đi ủng mưa xếp hàng
+vung-nuoc.jpg	https://images.unsplash.com/photo-1605796637388-0757a79c26cc	bé đi ủng giẫm vũng nước
+doi-thong.jpg	https://images.unsplash.com/photo-1695442043990-3426a8cfd364	đồi thông nhìn xuống thung lũng
+suong.jpg	https://images.unsplash.com/photo-1774081639594-0c4ab58afabb	rừng thông bên hồ sương sớm
+nang-thong.jpg	https://images.unsplash.com/photo-1770181305921-1f27b914141b	nắng chiều qua rừng thông
+vuon-1.jpg	https://images.unsplash.com/photo-1527863280617-15596f92e5c8	bé gái ngồi trong vườn rau
+vuon-2.jpg	https://images.unsplash.com/photo-1502673206812-b8cd58653c3a	bé ngắm cây non
+di-hang.jpg	https://images.unsplash.com/photo-1594608661623-aa0bd3a69d98	các bé đeo ba lô đi thành hàng
+rua-tay.jpg	https://images.unsplash.com/photo-1580377968109-634820edeb84	bé tự rửa tay ở bồn
+ngu-trua.jpg	https://images.unsplash.com/photo-1589197029916-237ad3a39cb0	bé ngủ trưa
+co-doc.jpg	https://images.unsplash.com/photo-1589104760192-ccab0ce0d90f	cô ngồi cùng các bé trên sàn
+co-ve.jpg	https://images.unsplash.com/photo-1589206946274-929e4da3996b	cô hướng dẫn bé vẽ ở bàn
+kimono.jpg	https://images.unsplash.com/photo-1554686481-1ab8432cdb44	bé gái mặc kimono đi lễ
+le-hoi.jpg	https://images.unsplash.com/photo-1788410616010-42269378a953	các bé mặc yukata đi hội
+ve-sap.jpg	https://images.unsplash.com/photo-1637195141546-2469a5312504	bé vẽ bằng sáp màu
+la-thu.jpg	https://images.unsplash.com/photo-1453342664588-b702c83fc822	bé tung lá thu

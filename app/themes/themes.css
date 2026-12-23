@@ -1,0 +1,126 @@
+.theme-gallery {
+  min-height: 100vh;
+  padding: clamp(2rem, 5vw, 5rem) clamp(1rem, 4vw, 4rem);
+  background: #f3f1eb;
+  color: #171716;
+}
+
+.theme-gallery__header {
+  display: flex;
+  justify-content: space-between;
+  gap: 2rem;
+  max-width: 1440px;
+  margin: 0 auto clamp(2rem, 5vw, 4rem);
+  border-bottom: 1px solid #c8c4ba;
+  padding-bottom: 2rem;
+}
+
+.theme-gallery__eyebrow,
+.theme-card__category {
+  margin: 0 0 .75rem;
+  color: #77746c;
+  font: 500 .72rem/1.4 var(--font-jetbrains), monospace;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+
+.theme-gallery h1 {
+  max-width: 760px;
+  margin: 0;
+  font: 500 clamp(3rem, 8vw, 7rem)/.9 var(--font-display), sans-serif;
+  letter-spacing: -.06em;
+}
+
+.theme-gallery__lede {
+  max-width: 500px;
+  margin: 1.5rem 0 0;
+  color: #65625b;
+  font-size: 1rem;
+}
+
+.theme-gallery__back {
+  align-self: flex-start;
+  color: inherit;
+  font: 500 .8rem/1 var(--font-jetbrains), monospace;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.theme-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr));
+  gap: 2rem 1.25rem;
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+.theme-card {
+  min-width: 0;
+}
+
+.theme-card__preview {
+  position: relative;
+  display: block;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background: #ddd9d0;
+  color: #fff;
+  text-decoration: none;
+}
+
+.theme-card__preview img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .5s ease;
+}
+
+.theme-card__preview::after {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(transparent 40%, rgba(0, 0, 0, .62));
+  content: "";
+}
+
+.theme-card__preview:hover img {
+  transform: scale(1.04);
+}
+
+.theme-card__open {
+  position: absolute;
+  z-index: 1;
+  right: 1rem;
+  bottom: 1rem;
+  font: 500 .75rem/1 var(--font-jetbrains), monospace;
+}
+
+.theme-card__body {
+  padding-top: 1rem;
+}
+
+.theme-card__body h2 {
+  margin: 0;
+  font: 500 clamp(1.25rem, 2vw, 1.7rem)/1.1 var(--font-display), sans-serif;
+  letter-spacing: -.03em;
+}
+
+.theme-card__body p:last-child {
+  display: -webkit-box;
+  overflow: hidden;
+  margin: .65rem 0 0;
+  color: #77746c;
+  font-size: .85rem;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
+@media (max-width: 640px) {
+  .theme-gallery__header {
+    display: block;
+  }
+
+  .theme-gallery__back {
+    display: inline-block;
+    margin-top: 1.5rem;
+  }
+}

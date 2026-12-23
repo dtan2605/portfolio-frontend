@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Khu vực &amp; giờ giao đêm — Bếp Khuya</title>
+<meta name="description" data-vi="Phí giao và giờ chốt đơn đêm của Bếp Khuya theo từng khu vực nội thành TP.HCM." data-en="Bep Khuya night delivery fees and cut-off times by area in central Saigon.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2315110E'/%3E%3Ctext x='16' y='23' text-anchor='middle' font-family='Arial Narrow,Arial' font-weight='700' font-size='17' fill='%23E2492C'%3EBK%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/css/fonts.css">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+
+<a class="skip" href="#main" data-vi="Tới nội dung chính" data-en="Skip to content">Tới nội dung chính</a>
+
+<div class="topbar">
+  <div class="wrap topbar__in">
+    <span class="topbar__now"><i class="dot" aria-hidden="true"></i><span data-top-status data-vi="Bếp còn lửa đến 02:00" data-en="Kitchen on till 02:00">Bếp còn lửa đến 02:00</span></span>
+    <a class="topbar__opt" href="tel:02838782334"><span data-vi="Hotline" data-en="Hotline">Hotline</span> <b>(028) 3878 2334</b></a>
+    <a class="topbar__opt topbar__opt--zalo" href="https://zalo.me/0907238234" target="_blank" rel="noopener">Zalo <b>0907 238 234</b></a>
+    <button class="lang" type="button" aria-label="Switch to English">EN</button>
+  </div>
+</div>
+
+<header class="head head--over">
+  <div class="wrap head__in">
+    <a class="brand" href="../index.html">Bếp Khuya</a>
+    <nav class="head__nav" aria-label="Chính">
+      <a href="../index.html" data-vi="Trang chủ" data-en="Home">Trang chủ</a>
+      <a href="thuc-don.html" data-vi="Thực đơn &amp; suất văn phòng" data-en="Menu &amp; office meals">Thực đơn &amp; suất văn phòng</a>
+      <a href="khu-vuc-giao.html" aria-current="page" data-vi="Khu vực giao" data-en="Delivery">Khu vực giao</a>
+      <a href="ve-bep.html" data-vi="Về bếp" data-en="Our kitchen">Về bếp</a>
+      <a href="lien-he.html" data-vi="Liên hệ" data-en="Contact">Liên hệ</a>
+    </nav>
+    <button type="button" class="btn head__order" data-order><span data-vi="Đặt món" data-en="Order">Đặt món</span> <span class="cartcount" aria-label="món trong giỏ">0</span></button>
+    <button class="burger" type="button" aria-label="Mở menu" aria-expanded="false"><span></span><span></span></button>
+  </div>
+</header>
+
+<div class="drawer" role="dialog" aria-modal="true" aria-label="Menu">
+  <button class="drawer__close" type="button" aria-label="Đóng menu">×</button>
+  <nav>
+    <a href="../index.html" data-vi="Trang chủ" data-en="Home">Trang chủ</a>
+    <a href="thuc-don.html" data-vi="Thực đơn &amp; suất văn phòng" data-en="Menu &amp; office meals">Thực đơn &amp; suất văn phòng</a>
+    <a href="khu-vuc-giao.html" aria-current="page" data-vi="Khu vực giao" data-en="Delivery">Khu vực giao</a>
+    <a href="ve-bep.html" data-vi="Về bếp" data-en="Our kitchen">Về bếp</a>
+    <a href="lien-he.html" data-vi="Liên hệ" data-en="Contact">Liên hệ</a>
+  </nav>
+  <p><a href="tel:02838782334">(028) 3878 2334</a><br><a href="https://zalo.me/0907238234">Zalo 0907 238 234</a></p>
+</div>
+
+<main id="main">
+<div class="pagehead pagehead--img">
+  <div class="cover" aria-hidden="true"><img src="../assets/img/hai-san-bia.webp" alt="" width="1200" height="900" fetchpriority="high"></div>
+  <div class="wrap">
+    <h1 data-vi="Khu vực &amp; giờ giao đêm" data-en="Night delivery areas">Khu vực &amp; giờ giao đêm</h1>
+    <p data-vi="Khu càng xa, giờ chốt càng sớm. Đặt sớm cho chắc." data-en="The further out, the earlier the cut-off. Order early.">Khu càng xa, giờ chốt càng sớm. Đặt sớm cho chắc.</p>
+  </div>
+</div>
+
+<section class="sec">
+  <div class="wrap">
+    <div class="finder">
+      <label for="finder-zone" data-vi="Bạn ở khu nào?" data-en="Where are you?">Bạn ở khu nào?</label>
+      <select id="finder-zone" name="finder-zone"><option data-vi="Chọn khu vực" data-en="Choose an area">Chọn khu vực</option><option data-vi="Quận 1, Quận 3" data-en="District 1, 3">Quận 1, Quận 3</option><option data-vi="Phú Nhuận, Bình Thạnh" data-en="Phu Nhuan, Binh Thanh">Phú Nhuận, Bình Thạnh</option><option data-vi="Tân Bình, Quận 10" data-en="Tan Binh, District 10">Tân Bình, Quận 10</option><option data-vi="Quận 4, Quận 5" data-en="District 4, 5">Quận 4, Quận 5</option><option data-vi="Thảo Điền, Thủ Đức" data-en="Thao Dien, Thu Duc">Thảo Điền, Thủ Đức</option><option data-vi="Khu vực khác" data-en="Other area">Khu vực khác</option></select>
+      <p data-zone-note aria-live="polite"></p>
+    </div>
+
+    <div class="table-wrap"><table class="ztable">
+      <thead><tr><th><span data-vi="Khu vực" data-en="Area">Khu vực</span></th><th><span data-vi="Phí giao" data-en="Fee">Phí giao</span></th><th><span data-vi="Chốt đơn" data-en="Cut-off">Chốt đơn</span></th><th><span data-vi="Giao muộn nhất" data-en="Latest arrival">Giao muộn nhất</span></th></tr></thead>
+      <tbody>
+        <tr><td><span data-vi="Quận 1, Quận 3" data-en="District 1, 3">Quận 1, Quận 3</span><em data-vi="Gồm toà nhà, co-working, khách sạn" data-en="Towers, co-working spaces, hotels">Gồm toà nhà, co-working, khách sạn</em></td><td><span class="free" data-vi="Miễn phí" data-en="Free">Miễn phí</span></td><td>00:30</td><td>01:30</td></tr>
+        <tr><td><span data-vi="Phú Nhuận, Bình Thạnh" data-en="Phu Nhuan, Binh Thanh">Phú Nhuận, Bình Thạnh</span></td><td>10.000₫</td><td>00:15</td><td>01:15</td></tr>
+        <tr><td><span data-vi="Tân Bình, Quận 10" data-en="Tan Binh, District 10">Tân Bình, Quận 10</span></td><td>15.000₫</td><td>23:30</td><td>00:45</td></tr>
+        <tr><td><span data-vi="Quận 4, Quận 5" data-en="District 4, 5">Quận 4, Quận 5</span></td><td>15.000₫</td><td>23:30</td><td>00:45</td></tr>
+        <tr><td><span data-vi="Thảo Điền, Thủ Đức" data-en="Thao Dien, Thu Duc">Thảo Điền, Thủ Đức</span><em data-vi="Dọc trục chính, xa hơn không giao" data-en="Main roads only">Dọc trục chính, xa hơn không giao</em></td><td>30.000₫</td><td>22:30</td><td>23:30</td></tr>
+        <tr><td><span data-vi="Khu vực khác" data-en="Other areas">Khu vực khác</span><em data-vi="Gọi hotline để hỏi" data-en="Call to check">Gọi hotline để hỏi</em></td><td data-vi="Theo đơn" data-en="Case by case">Theo đơn</td><td>—</td><td>—</td></tr>
+      </tbody>
+    </table></div>
+    <p class="muted note" data-vi="Suất tăng ca giao 18:00–21:00 cho mọi khu, chốt chung 16:30." data-en="Overtime boxes go out 18:00–21:00 to every zone, 16:30 cut-off.">Suất tăng ca giao 18:00–21:00 cho mọi khu, chốt chung 16:30.</p>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap split">
+    <img src="../assets/img/xien-la.webp" alt="Sạp nướng xiên lúc tối" width="1100" height="635" loading="lazy">
+    <div>
+      <h2 data-vi="Các phiên giao trong đêm" data-en="Delivery runs through the night">Các phiên giao trong đêm</h2>
+      <ol class="tl">
+        <li><time>18:00</time><span data-vi="Suất tăng ca ra trước, nhóm 10+ giao một lượt" data-en="Overtime boxes first, teams of 10+ in one drop">Suất tăng ca ra trước, nhóm 10+ giao một lượt</span></li>
+        <li><time>21:30</time><span data-vi="Phiên đồ đêm cho mọi khu" data-en="Night food run, all zones">Phiên đồ đêm cho mọi khu</span></li>
+        <li><time>00:30</time><span data-vi="Chốt đơn cuối cho Q.1, Q.3" data-en="Last orders for D.1, D.3">Chốt đơn cuối cho Q.1, Q.3</span></li>
+        <li><time>02:00</time><span data-vi="Đóng bếp, chỉ còn ăn tại quán đến lúc này" data-en="Kitchen closes; dine-in until then">Đóng bếp, chỉ còn ăn tại quán đến lúc này</span></li>
+      </ol>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot__order">
+      <p data-vi="Đói rồi? Bếp nhận đơn đến 01:30." data-en="Hungry? Orders taken until 01:30.">Đói rồi? Bếp nhận đơn đến 01:30.</p>
+      <button type="button" class="btn" data-order data-vi="Đặt món / giao hàng" data-en="Order / delivery">Đặt món / giao hàng</button>
+    </div>
+    <div class="foot__cols">
+      <div><a class="brand" href="../index.html">Bếp Khuya</a><p data-vi="Quán nướng than bình dân ở Bùi Viện." data-en="A no-frills charcoal grill on Bui Vien.">Quán nướng than bình dân ở Bùi Viện.</p></div>
+      <div><h3 data-vi="Quán" data-en="The spot">Quán</h3><p>89 Bùi Viện, P. Phạm Ngũ Lão, Q.1, TP.HCM</p></div>
+      <div><h3 data-vi="Đặt món" data-en="Orders">Đặt món</h3><p><a href="tel:02838782334">(028) 3878 2334</a><br><a href="https://zalo.me/0907238234">Zalo 0907 238 234</a><br><a href="mailto:order@bepkhuya.vn">order@bepkhuya.vn</a></p></div>
+      <div><h3 data-vi="Giờ" data-en="Hours">Giờ</h3><p data-vi="Mở 17:30 – 02:00<br>Giao 18:00 – 01:30<br>Tăng ca chốt 16:30" data-en="Open 17:30 – 02:00<br>Delivery 18:00 – 01:30<br>Overtime cut-off 16:30">Mở 17:30 – 02:00<br>Giao 18:00 – 01:30<br>Tăng ca chốt 16:30</p></div>
+    </div>
+    <p class="foot__legal">© <span data-year>2026</span> Bếp Khuya (mẫu) · <span data-vi="GCN ATTP mẫu số 111/2025/ATTP-CNĐK · Giá, khu vực, giờ là minh hoạ · Ảnh: Wikimedia Commons (CC BY / CC BY-SA / CC0)" data-en="Sample food-safety certificate 111/2025/ATTP-CNĐK · Prices, areas and hours are illustrative · Photos: Wikimedia Commons (CC BY / CC BY-SA / CC0)">GCN ATTP mẫu số 111/2025/ATTP-CNĐK · Giá, khu vực, giờ là minh hoạ · Ảnh: Wikimedia Commons (CC BY / CC BY-SA / CC0)</span></p>
+  </div>
+</footer>
+
+<div class="mobilebar">
+  <a href="tel:02838782334" data-vi="Gọi" data-en="Call">Gọi</a>
+  <button type="button" class="mobilebar__order" data-order><span data-vi="Đặt món" data-en="Order">Đặt món</span> <span class="cartcount">0</span></button>
+</div>
+
+<dialog class="sheet" aria-labelledby="sheet-title">
+  <form class="order-form" method="dialog" novalidate>
+    <div class="sheet__head">
+      <h2 id="sheet-title" data-vi="Đặt món / giao hàng" data-en="Order / delivery">Đặt món / giao hàng</h2>
+      <button type="button" class="sheet__close" aria-label="Đóng">×</button>
+    </div>
+    <fieldset class="seg">
+      <legend class="sr">Hình thức</legend>
+      <label><input type="radio" name="mode" value="ship" checked> <span data-vi="Giao tận nơi" data-en="Delivery">Giao tận nơi</span></label>
+      <label><input type="radio" name="mode" value="pick"> <span data-vi="Đến lấy / ăn tại quán" data-en="Pick-up / dine-in">Đến lấy / ăn tại quán</span></label>
+    </fieldset>
+    <div class="cart">
+      <ul class="cart__list"></ul>
+      <p class="cart__empty" data-vi="Chưa chọn món. Bấm + ở bảng món hoặc ghi món vào ô ghi chú." data-en="No dishes yet. Tap + on the menu or write them in the note.">Chưa chọn món. Bấm + ở bảng món hoặc ghi món vào ô ghi chú.</p>
+      <p class="cart__sum"><span data-vi="Tạm tính" data-en="Subtotal">Tạm tính</span> <b class="cart__total">0₫</b></p>
+    </div>
+    <div class="fgrid">
+      <label><span class="label" data-vi="Họ và tên *" data-en="Full name *">Họ và tên *</span><input name="name" type="text" autocomplete="name" required data-ph-vi="VD: Nguyễn Thành Danh" data-ph-en="e.g. Thanh Danh" placeholder="VD: Nguyễn Thành Danh"></label>
+      <label><span class="label" data-vi="Số điện thoại *" data-en="Phone *">Số điện thoại *</span><input name="phone" type="tel" autocomplete="tel" required data-ph-vi="VD: 0907 238 234" data-ph-en="e.g. 0907 238 234" placeholder="VD: 0907 238 234"></label>
+      <label><span class="label" data-vi="Khu vực" data-en="Area">Khu vực</span><select name="zone"><option data-vi="Chọn khu vực" data-en="Choose an area">Chọn khu vực</option><option data-vi="Quận 1, Quận 3" data-en="District 1, 3">Quận 1, Quận 3</option><option data-vi="Phú Nhuận, Bình Thạnh" data-en="Phu Nhuan, Binh Thanh">Phú Nhuận, Bình Thạnh</option><option data-vi="Tân Bình, Quận 10" data-en="Tan Binh, District 10">Tân Bình, Quận 10</option><option data-vi="Quận 4, Quận 5" data-en="District 4, 5">Quận 4, Quận 5</option><option data-vi="Thảo Điền, Thủ Đức" data-en="Thao Dien, Thu Duc">Thảo Điền, Thủ Đức</option><option data-vi="Khu vực khác (gọi hỏi)" data-en="Other area (call us)">Khu vực khác (gọi hỏi)</option></select></label>
+      <label><span class="label" data-vi="Khung giờ nhận" data-en="Delivery slot">Khung giờ nhận</span><select name="slot"><option>18:00–19:30</option><option>19:30–21:30</option><option>21:30–00:30</option><option data-vi="00:30–01:30 (chỉ Q.1, Q.3)" data-en="00:30–01:30 (D.1, D.3 only)">00:30–01:30 (chỉ Q.1, Q.3)</option></select></label>
+      <label class="span2"><span class="label" data-vi="Địa chỉ / toà nhà, tầng *" data-en="Address / building, floor *">Địa chỉ / toà nhà, tầng *</span><input name="address" type="text" required data-ph-vi="VD: Toà New Saigon, tầng 11" data-ph-en="e.g. New Saigon tower, floor 11" placeholder="VD: Toà New Saigon, tầng 11"></label>
+      <label class="span2"><span class="label" data-vi="Ghi chú (dị ứng, ít cay…)" data-en="Notes (allergies, less spicy…)">Ghi chú (dị ứng, ít cay…)</span><input name="note" type="text"></label>
+      <label class="check span2"><input type="checkbox" name="consent" required> <span data-vi="Tôi đồng ý để bếp gọi xác nhận đơn." data-en="I agree to be called to confirm the order.">Tôi đồng ý để bếp gọi xác nhận đơn.</span></label>
+    </div>
+    <button class="btn btn--full" type="submit" data-vi="Gửi đơn — trả tiền khi nhận" data-en="Send order — pay on delivery">Gửi đơn — trả tiền khi nhận</button>
+    <p class="formmsg" role="status" data-err-vi="Vui lòng điền tên, số điện thoại, địa chỉ và đánh dấu đồng ý." data-err-en="Please fill in name, phone, address and tick the consent box." data-ok-vi="Đã nhận đơn. Bếp gọi xác nhận trong 10 phút." data-ok-en="Order received. The kitchen will call to confirm within 10 minutes."></p>
+  </form>
+</dialog>
+
+<div class="toast" role="status" aria-live="polite"></div>
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+ATTRIBUTIONS — an-lap-law (web/assets/img)
+Nguồn: Unsplash (Unsplash License), tải 2026-10-30, nén ≤1800px. Ảnh minh hoạ; người trong ảnh không phải luật sư thật.
+thumb.jpg và screens/*.webp là ảnh chụp chính giao diện này.
+
+file	ảnh gốc	mô tả
+thanh-pho.jpg	https://images.unsplash.com/photo-1521019795854-14e15f600980	quận 1 TP.HCM nhìn từ trên cao
+ben-song.jpg	https://images.unsplash.com/photo-1592114631383-89cafc376ba5	bờ sông Sài Gòn
+cho-ben-thanh.jpg	https://images.unsplash.com/photo-1714013582501-6c221164a2e8	chợ Bến Thành
+hop-2.jpg	https://images.unsplash.com/photo-1758518731706-be5d5230e5a5	luật sư trao đổi với khách hàng
+ky-2.jpg	https://images.unsplash.com/photo-1681505504714-4ded1bc247e7	xem xét hồ sơ
+sanh.jpg	https://images.unsplash.com/photo-1774953037913-af0cf688491a	sảnh văn phòng
+video.jpg	https://images.unsplash.com/photo-1586985564150-11ee04838034	họp trực tuyến
+phong-hop.jpg	https://images.unsplash.com/photo-1573164574572-cb89e39749b4	phòng họp lớn
+ls-1.jpg	https://images.unsplash.com/photo-1581065178047-8ee15951ede6	luật sư nữ
+ls-2.jpg	https://images.unsplash.com/photo-1560250097-0b93528c311a	luật sư nam đeo kính
+ls-3.jpg	https://images.unsplash.com/photo-1758691737605-69a0e78bd193	chuyên viên nữ
+ls-4.jpg	https://images.unsplash.com/photo-1648474484044-bb82df2f5a1f	luật sư nam
+ls-5.jpg	https://images.unsplash.com/photo-1758600587839-56ba05596c69	chuyên viên nữ đeo kính
+ls-6.jpg	https://images.unsplash.com/photo-1622626426572-c268eb006092	chuyên viên nam

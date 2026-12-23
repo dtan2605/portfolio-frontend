@@ -1,0 +1,16 @@
+ATTRIBUTIONS — phu-sa-dat-dai (web/assets/img)
+Nguồn: Unsplash (Unsplash License), tải 2026-10-30, nén ≤1800px. Ảnh minh hoạ; người trong ảnh không phải nhân viên thật.
+thumb.jpg và screens/*.webp là ảnh chụp chính giao diện này.
+
+file	ảnh gốc	mô tả
+hero.jpg	https://images.unsplash.com/photo-1514864151880-d1bef4892f29	ruộng lúa nhìn từ trên cao chia thành nhiều thửa
+cho-noi.jpg	https://images.unsplash.com/photo-1705589244475-7ebbc0d3a842	chợ nổi trên sông ở Cần Thơ
+ruong.jpg	https://images.unsplash.com/photo-1659564455698-e60048f2d58a	đất nông nghiệp nhìn từ trên cao
+khao-sat.jpg	https://images.unsplash.com/photo-1628158088936-68ccaaa400dc	chân máy đo đạc trên bãi cỏ
+nha.jpg	https://images.unsplash.com/photo-1609832834412-6738bafdc302	ngôi nhà trắng giữa vườn dừa
+khoa.jpg	https://images.unsplash.com/photo-1560518883-ce09059eeffa	mô hình nhà và chùm chìa khoá
+gia-dinh.jpg	https://images.unsplash.com/photo-1576089073624-b5751a8f4de9	gia đình ăn cơm trong bếp
+tv-1.jpg	https://images.unsplash.com/photo-1543132220-4bf3de6e10ae	chân dung nam luật sư mặc vest
+tv-2.jpg	https://images.unsplash.com/photo-1581065178047-8ee15951ede6	chân dung nữ luật sư mặc vest
+tv-3.jpg	https://images.unsplash.com/photo-1758600431229-191932ccee81	chân dung người đàn ông lớn tuổi áo kẻ ca-rô
+tv-4.jpg	https://images.unsplash.com/photo-1762160687270-1602d25749b6	nữ chuyên viên làm việc với laptop giữa cây xanh

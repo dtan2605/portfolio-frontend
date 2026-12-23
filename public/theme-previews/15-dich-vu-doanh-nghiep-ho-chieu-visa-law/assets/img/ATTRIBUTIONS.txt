@@ -1,0 +1,17 @@
+ATTRIBUTIONS — ho-chieu-visa-law (web/assets/img)
+Nguồn: Unsplash (Unsplash License), tải 2026-10-30, nén ≤1800px. Ảnh minh hoạ; người trong ảnh không phải nhân viên thật.
+thumb.jpg và screens/*.webp là ảnh chụp chính giao diện này.
+
+file	ảnh gốc	mô tả
+hero.jpg	https://images.unsplash.com/photo-1581553673739-c4906b5d0de8	hộ chiếu mở ra các trang thị thực
+thi-thuc.jpg	https://images.unsplash.com/photo-1655722725332-9925c96dd627	trang thị thực và dấu nhập cảnh
+ho-so.jpg	https://images.unsplash.com/photo-1581553672347-95d9444c0d2c	hộ chiếu, máy ảnh và giấy tờ trên bàn gỗ
+bien.jpg	https://images.unsplash.com/photo-1674296067534-0f9769040781	bãi biển Đà Nẵng nhìn từ trên cao
+cau.jpg	https://images.unsplash.com/photo-1558002890-c0b30998d1e6	cầu Rồng và bờ sông Hàn
+dem.jpg	https://images.unsplash.com/photo-1732827503735-511f7ccd187e	cầu Rồng về đêm
+nomad.jpg	https://images.unsplash.com/photo-1649060718881-236572de3c7f	người làm việc với laptop tại quán cà phê
+cowork.jpg	https://images.unsplash.com/photo-1527192491265-7e15c55b1ed2	không gian làm việc chung
+tv-1.jpg	https://images.unsplash.com/photo-1758691737605-69a0e78bd193	chân dung nữ chuyên viên
+tv-2.jpg	https://images.unsplash.com/photo-1630939687530-241d630735df	chân dung nữ chuyên viên cười
+tv-3.jpg	https://images.unsplash.com/photo-1566753323558-f4e0952af115	chân dung nam chuyên viên đeo kính
+tv-4.jpg	https://images.unsplash.com/photo-1713947503689-d5e1d303bb4a	nam chuyên viên làm việc bên laptop

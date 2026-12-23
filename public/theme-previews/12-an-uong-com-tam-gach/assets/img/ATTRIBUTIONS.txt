@@ -1,0 +1,40 @@
+ATTRIBUTIONS — com-tam-gach (web/assets/img)
+Nguồn: Unsplash (Unsplash License), tải 2026-10-22, nén ≤230 KB. Ảnh minh hoạ, không phải quán/món thật.
+
+file	unsplash page	alt
+tam-tile.jpg	https://unsplash.com/photos/delicious-meal-served-in-a-skillet-with-rice-kK4FgaKFj6k	Delicious meal served in a skillet with rice
+tam-sauce.jpg	https://unsplash.com/photos/person-holding-stainless-steel-spoon-and-fork-on-white-ceramic-plate-vH544oTiiN0	person holding stainless steel spoon and fork on white ceramic plate
+tam-suon.jpg	https://unsplash.com/photos/a-plate-of-rice-with-grilled-chicken-and-fried-egg-g0Xbz3bVrSA	A plate of rice with grilled chicken and fried egg
+com-nghe.jpg	https://unsplash.com/photos/a-plate-of-biryani-with-meat-egg-and-cucumber-cLJa_074rcA	A plate of biryani with meat, egg, and cucumber
+heo-quay.jpg	https://unsplash.com/photos/a-close-up-of-a-plate-of-food-with-meat-and-cucumbers-LDMa0Zw4vvk	a close up of a plate of food with meat and cucumbers
+ga-nuong.jpg	https://unsplash.com/photos/a-plate-of-food-Ga4VTDyw_gE	a plate of food
+com-cha.jpg	https://unsplash.com/photos/cooked-rice-with-green-vegetable-on-white-ceramic-plate-aseI9y_OCHs	cooked rice with green vegetable on white ceramic plate
+bo-luc-lac.jpg	https://unsplash.com/photos/cooked-food-on-ceramic-plate-UgKVWZuCxCk	cooked food on ceramic plate
+com-ga-sot.jpg	https://unsplash.com/photos/rice-with-sliced-tomato-on-white-ceramic-plate-KHUHiR5fibI	rice with sliced tomato on white ceramic plate
+grill-woman.jpg	https://unsplash.com/photos/woman-grilling-chicken-SviaqfIkGVQ	woman grilling chicken
+spread-top.jpg	https://unsplash.com/photos/vegetable-salad-on-white-ceramic-plate-ozQi6EanRsA	vegetable salad on white ceramic plate
+grill-street.jpg	https://unsplash.com/photos/a-man-wearing-a-face-mask-cooking-food-on-a-grill-NJYK5PGWc5w	A man wearing a face mask cooking food on a grill
+grill-skewer.jpg	https://unsplash.com/photos/spring-rolls-grilling-on-a-barbecue-zdzCy123LgI	Spring rolls grilling on a barbecue
+trung-salad.jpg	https://unsplash.com/photos/cooked-food-on-white-ceramic-plate-2NFOOZ6Taug	cooked food on white ceramic plate
+trung-kho.jpg	https://unsplash.com/photos/round-cakes-with-syrup-and-egg-SCsexJD-Z0Q	round cakes with syrup and egg
+bun-cha.jpg	https://unsplash.com/photos/white-noodles-with-meat-and-vegetables-on-white-ceramic-bowl-dq03aws4SmY	white noodles with meat and vegetables on white ceramic bowl
+nuoc-cham.jpg	https://unsplash.com/photos/green-leaves-on-white-ceramic-bowl-Ai1VsaNOkRo	green leaves on white ceramic bowl
+canh-chopstick.jpg	https://unsplash.com/photos/white-ceramic-bowl-with-soup-PZI6QDxxpPg	white ceramic bowl with soup
+pho.jpg	https://unsplash.com/photos/white-noodle-soup-with-green-leaf-vegetable-in-white-ceramic-bowl-08aic3qPcag	white noodle soup with green leaf vegetable in white ceramic bowl
+pho-shop.jpg	https://unsplash.com/photos/a-couple-of-bowls-of-food-on-a-table-ygbULTajumg	a couple of bowls of food on a table
+tile-blue.jpg	https://unsplash.com/photos/a-close-up-of-a-wall-with-a-pattern-on-it--OQbUQce54k	a close up of a wall with a pattern on it
+tile-floor.jpg	https://unsplash.com/photos/brown-and-beige-floral-tiles-NUNCMVc6Bwg	brown and beige floral tiles
+tile-cafe.jpg	https://unsplash.com/photos/cozy-cafe-interior-with-natural-lighting-and-modern-furniture-XXhubcKDMeo	Cozy cafe interior with natural lighting and modern furniture
+tile-walk.jpg	https://unsplash.com/photos/balinese-style-hallway-with-beautiful-architecture-and-tile-JYGpUKbQUuo	Balinese-style hallway with beautiful architecture and tile
+stool-blue.jpg	https://unsplash.com/photos/plastic-stools-and-tables-outside-a-dark-building-Ggh2h8-HgFo	Plastic stools and tables outside a dark building
+stool-orange.jpg	https://unsplash.com/photos/two-women-chat-while-sitting-on-red-stools-_PFtKRa4KHE	Two women chat while sitting on red stools
+stool-street.jpg	https://unsplash.com/photos/young-man-sitting-at-a-street-cafe-table-j8xyYYEX3WI	Young man sitting at a street cafe table
+family-table.jpg	https://unsplash.com/photos/family-eating-at-the-table-BQPi8F_UON0	family eating at the table
+friends-eat.jpg	https://unsplash.com/photos/people-eating-noodles-at-a-table-vhmNuyQC_xM	People eating noodles at a table
+cook-smile.jpg	https://unsplash.com/photos/woman-handing-money-to-person-r284bGzyDm4	woman handing money to person
+old-kitchen.jpg	https://unsplash.com/photos/two-men-grilling-food-outdoors-at-night-OlFy3fxSDB8	Two men grilling food outdoors at night
+table-yard.jpg	https://unsplash.com/photos/golden-chinese-characters-on-a-glass-surface-fvTwgJS69hI	Golden chinese characters on a glass surface
+table-warm.jpg	https://unsplash.com/photos/empty-traditional-restaurant-with-wooden-tables-and-chairs-dij-Mm_BkV4	Empty traditional restaurant with wooden tables and chairs
+table-door.jpg	https://unsplash.com/photos/empty-traditional-room-with-wooden-chairs-and-red-lanterns-e98L4x8_Z74	Empty traditional room with wooden chairs and red lanterns
+shop-green.jpg	https://unsplash.com/photos/lush-plants-adorn-a-building-facade-with-awnings-iuwpkI3keb0	Lush plants adorn a building facade with awnings
+cart-night.jpg	https://unsplash.com/photos/a-bicycle-with-a-cart-of-food-on-the-back-of-it-7nLm3yghi8c	a bicycle with a cart of food on the back of it

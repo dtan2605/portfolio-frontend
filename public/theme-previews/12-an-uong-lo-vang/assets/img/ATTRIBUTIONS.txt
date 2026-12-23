@@ -1,0 +1,39 @@
+ATTRIBUTIONS — lo-vang (web/assets/img)
+Nguồn: Unsplash (Unsplash License), tải 2026-10-22, nén ≤230 KB. Ảnh minh hoạ, không phải món/cửa hàng thật.
+
+file	unsplash page	alt
+bm-toast.jpg	https://unsplash.com/photos/a-sandwich-on-a-plate-with-sesame-seeds-xzT7w8paUr4	a sandwich on a plate with sesame seeds
+bm-paper.jpg	https://unsplash.com/photos/green-vegetable-on-brown-bread-pTcexK1TB98	green vegetable on brown bread
+bm-plate.jpg	https://unsplash.com/photos/vegetable-salad-on-black-ceramic-plate-KsmkVW0Hsv0	vegetable salad on black ceramic plate
+bm-close.jpg	https://unsplash.com/photos/bread-with-green-vegetable-on-brown-wooden-table-ubBWnvrsARk	bread with green vegetable on brown wooden table
+bm-rows.jpg	https://unsplash.com/photos/a-close-up-of-a-tray-of-sandwiches-sCAN9M2uaS0	a close up of a tray of sandwiches
+bm-dark.jpg	https://unsplash.com/photos/a-sandwich-and-a-bowl-of-food-on-a-table-uLmnVdviV7c	a sandwich and a bowl of food on a table
+baguette.jpg	https://unsplash.com/photos/bread-cWXibBbXx44	bread
+bread-rack.jpg	https://unsplash.com/photos/a-bunch-of-breads-that-are-on-a-rack-UVNguozJOPE	A bunch of breads that are on a rack
+baguette-tray.jpg	https://unsplash.com/photos/brown-bread-on-black-tray-xi7jtWax8qI	brown bread on black tray
+oven.jpg	https://unsplash.com/photos/a-person-making-a-doughnut-_9UAGK9tNEk	a person making a doughnut
+phin.jpg	https://unsplash.com/photos/a-glass-of-water-on-a-table-h0QaLWVOOxA	a glass of water on a table
+phin-flower.jpg	https://unsplash.com/photos/a-glass-of-water-and-a-cup-of-coffee-on-a-table-RFKpgayllWQ	a glass of water and a cup of coffee on a table
+cafe-street.jpg	https://unsplash.com/photos/a-man-pouring-a-drink-into-a-cup-RHCfWk-4Nfw	a man pouring a drink into a cup
+phin-bm.jpg	https://unsplash.com/photos/silver-cup-on-tray-Ykkx9xudysE	silver cup on tray
+iced-coffee.jpg	https://unsplash.com/photos/glass-cup-filled-with-ice-latte-on-tabletop-L-sm1B4L1Ns	glass cup filled with ice latte on tabletop
+iced-latte.jpg	https://unsplash.com/photos/clear-glass-filled-ice-coffee-vZOZJH_xkUk	clear glass filled ice coffee
+milk-pour.jpg	https://unsplash.com/photos/iced-coffee-with-milk-pouring-02O1bXB_fgk	Milk pouring into a glass of iced coffee on a wooden coaster
+iced-black.jpg	https://unsplash.com/photos/liquid-in-clear-plastic-cup-mMI5sdLFoHM	liquid in clear plastic cup
+xoi.jpg	https://unsplash.com/photos/a-bowl-of-white-rice-with-black-sesame-seeds-ysxmxPaeiIc	a bowl of white rice with black sesame seeds
+op-la.jpg	https://unsplash.com/photos/egg-and-vegetable-salad-on-white-ceramic-plate-uTT5PK3mXc4	egg and vegetable salad on white ceramic plate
+breakfast-plate.jpg	https://unsplash.com/photos/french-bread-and-mashed-potato-on-white-ceramic-plate-hpZPl3cGOpE	French bread and mashed potato on white ceramic plate
+toast-egg.jpg	https://unsplash.com/photos/toasted-bread-with-fried-egg-and-tomato-uAm1CZMdPCw	toasted bread with fried egg and tomato
+counter.jpg	https://unsplash.com/photos/a-bakery-filled-with-lots-of-baked-goods-IYjXGUpJH74	a bakery filled with lots of baked goods
+shelves.jpg	https://unsplash.com/photos/a-bakery-filled-with-lots-of-different-types-of-pastries-oCC36PMyh2g	A bakery filled with lots of different types of pastries
+shelves-dark.jpg	https://unsplash.com/photos/a-bakery-filled-with-lots-of-different-types-of-bread-586PLCuMXeo	A bakery filled with lots of different types of bread
+store-bar.jpg	https://unsplash.com/photos/black-kitchen-appliance-on-kitchen-island-with-pendant-lights-Kwdp-0pok-I	black kitchen appliance on kitchen island with pendant lights
+store-hall.jpg	https://unsplash.com/photos/people-inside-cafe-qE1jxYXiwOA	people inside cafe
+store-bright.jpg	https://unsplash.com/photos/modern-cafe-interior-with-artwork-and-seating-6lpikFFzyd4	Modern cafe interior with artwork and seating
+knead.jpg	https://unsplash.com/photos/person-making-dough-beside-brown-wooden-rolling-pin-tOYiQxF9-Ys	person making dough beside brown wooden rolling pin
+dough.jpg	https://unsplash.com/photos/person-holding-dough-4yzEtTQLdL4	person holding dough
+saigon-tower.jpg	https://unsplash.com/photos/people-near-trees-during-daytime-WfE_QqDb-dM	people near trees during daytime
+saigon-street.jpg	https://unsplash.com/photos/people-ride-a-scooter-down-a-sunny-city-street-dupMjRLnSkU	People ride a scooter down a sunny city street
+team-room.jpg	https://unsplash.com/photos/talking-people-sitting-beside-table-PTRzqc_h1r4	talking people sitting beside table
+desk-breakfast.jpg	https://unsplash.com/photos/white-ceramic-plate-with-green-vegetable-and-egg-TaYU9Aj6WeY	white ceramic plate with green vegetable and egg
+herbs.jpg	https://unsplash.com/photos/green-vegetable-on-white-wooden-table-Z4SNAqR2M3E	green vegetable on white wooden table

@@ -1,0 +1,29 @@
+ATTRIBUTIONS — mau-indam-press (web/assets/img)
+Nguồn: Wikimedia Commons, truy xuất qua Special:FilePath/API 2026-10-21 (grayscale + autocontrast, crop PIL).
+
+1. press-room.webp (1600x1000, crop (0,900,1920,2100))
+   Source: File:Dental treatment room featuring equipment and a chair in a modern clinic.jpg
+   License: CC BY 2.0
+   Artist: Shixart1985 — https://commons.wikimedia.org/wiki/User:Shixart1985
+   Page: https://commons.wikimedia.org/wiki/File:Dental_treatment_room_featuring_equipment_and_a_chair_in_a_modern_clinic.jpg
+
+2. press-lab.webp (1200x800, crop (240,260,1680,1220))
+   Source: File:Dental technician 2.jpg
+   License: CC BY-SA 4.0
+   Page: https://commons.wikimedia.org/wiki/File:Dental_technician_2.jpg
+
+3. press-team.webp (1600x833, crop (0,240,1920,1240))
+   Source: File:LAMAT 2026 dental team brightens young smiles (9549683).jpg
+   License: Public domain (U.S. Air Force)
+   Artist: U.S. Air Force photo by Staff Sgt. Dakota Carter
+   Page: https://commons.wikimedia.org/wiki/File:LAMAT_2026_dental_team_brightens_young_smiles_(9549683).jpg
+
+4. press-smile.webp (900x1125, crop (120,400,1160,1700))
+   Source: File:Smiling woman 2.jpg (thay cho "Closeup of woman smiling (48576099182)" đã bị xoá khỏi Commons)
+   License: CC BY-SA 4.0
+   Artist: Alex Neman
+   Page: https://commons.wikimedia.org/wiki/File:Smiling_woman_2.jpg
+
+Ảnh chỉ dùng cho mục đích minh hoạ giao diện (layout template), không đại diện cho
+cơ sở/nhân sự thật của thương hiệu mẫu "Nha Khoa In Đậm". CC BY 2.0 / CC BY-SA 4.0
+yêu cầu giữ attribution khi triển khai thực tế.

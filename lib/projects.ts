@@ -9,6 +9,17 @@ export type ProjectLink = {
   placeholder?: boolean;
 };
 
+export type ProjectContactLink = {
+  label: string;
+  href: string;
+};
+
+export type ProjectNotice = {
+  title: LocalizedText;
+  body: LocalizedText;
+  contacts: ProjectContactLink[];
+};
+
 export type Project = {
   slug: string;
   index: string;
@@ -19,6 +30,7 @@ export type Project = {
   title: LocalizedText;
   summary: LocalizedText;
   description: LocalizedText;
+  notice?: ProjectNotice;
   role: LocalizedText;
   timeline: LocalizedText;
   stack: string[];

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tình huống lao động — Hòa Thuận</title>
+<meta name="description" content="Báo trước bao nhiêu ngày, tính trợ cấp thôi việc, và sáu tình huống lao động thường gặp kèm ba việc nên làm.">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/fonts.css">
+<link rel="stylesheet" href="../assets/css/style.css?v=1">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#main" data-vi="Bỏ qua tới nội dung" data-en="Skip to content">Bỏ qua tới nội dung</a>
+<header class="head">
+  <div class="wrap head__in">
+    <a class="logo" href="../index.html"><b>Hòa Thuận</b><small data-vi="Lao động &amp; nhân sự" data-en="Labour &amp; HR">Lao động & nhân sự</small></a>
+    <nav class="nav" aria-label="Chính"><a href="../pages/dich-vu-phi.html" data-vi="Dịch vụ &amp; phí" data-en="Services &amp; fees">Dịch vụ & phí</a><a href="../pages/tinh-huong.html" aria-current="page" data-vi="Tình huống" data-en="Situations">Tình huống</a><a href="../pages/nguoi-nuoc-ngoai.html" data-vi="Người nước ngoài" data-en="Foreign staff">Người nước ngoài</a><a href="../pages/lien-he.html" data-vi="Liên hệ" data-en="Contact">Liên hệ</a></nav>
+    <a class="head__tel" href="tel:+842343826100">(0234) 3826 100</a>
+    <button type="button" class="lang" aria-label="Switch to English">EN</button>
+    <button type="button" class="btn btn--pur head__cta" data-book><span data-vi="Đặt lịch tư vấn" data-en="Book a consultation">Đặt lịch tư vấn</span></button>
+    <button type="button" class="burger" aria-expanded="false" aria-controls="drawer" aria-label="Menu"><span></span><span></span></button>
+  </div>
+  <div class="drawer" id="drawer" hidden><nav class="wrap" aria-label="Menu"><a href="../index.html" data-vi="Trang chủ" data-en="Home">Trang chủ</a><a href="../pages/dich-vu-phi.html" data-vi="Dịch vụ &amp; phí" data-en="Services &amp; fees">Dịch vụ & phí</a><a href="../pages/tinh-huong.html" data-vi="Tình huống" data-en="Situations">Tình huống</a><a href="../pages/nguoi-nuoc-ngoai.html" data-vi="Người nước ngoài" data-en="Foreign staff">Người nước ngoài</a><a href="../pages/lien-he.html" data-vi="Liên hệ" data-en="Contact">Liên hệ</a><a href="tel:+842343826100">(0234) 3826 100</a><a href="https://zalo.me/0905444555" rel="noopener">Zalo 0905 444 555</a></nav></div>
+</header>
+<main id="main">
+<section class="phead">
+  <div class="wrap phead__in">
+    <div class="phead__t">
+      <p class="crumb"><a href="../index.html" data-vi="Trang chủ" data-en="Home">Trang chủ</a> / <span data-vi="Tình huống lao động thường gặp" data-en="Common labour situations">Tình huống lao động thường gặp</span></p>
+      <h1 data-vi="Tình huống lao động thường gặp" data-en="Common labour situations">Tình huống lao động thường gặp</h1>
+      <p class="lead" data-vi="Sáu chuyện hay gặp, mỗi chuyện ba việc nên làm." data-en="Six common cases, three steps each.">Sáu chuyện hay gặp, mỗi chuyện ba việc nên làm.</p>
+    </div>
+    <figure class="phead__img"><img src="../assets/img/xuong-b.jpg" width="1800" height="1200" alt="Dây chuyền sản xuất nhìn từ trên cao" data-alt-vi="Dây chuyền sản xuất nhìn từ trên cao" data-alt-en="A production line seen from above"></figure>
+  </div>
+</section>
+<section class="sec sec--lav">
+  <div class="wrap">
+    <div class="sec__h"><h2 data-vi="Hai phép tính nhanh" data-en="Two quick calculations">Hai phép tính nhanh</h2><p class="sec__sub" data-vi="Chỉ để tham khảo." data-en="For reference only.">Chỉ để tham khảo.</p></div>
+    <div class="tools">
+      <div class="tool" id="notice">
+        <h3><span data-vi="Báo trước bao nhiêu ngày?" data-en="How much notice?">Báo trước bao nhiêu ngày?</span></h3>
+        <label><span data-vi="Loại hợp đồng" data-en="Contract type">Loại hợp đồng</span><select id="notice-t"><option value="45" data-vi="Không xác định thời hạn" data-en="Open-ended">Không xác định thời hạn</option><option value="30" data-vi="Từ 12 đến 36 tháng" data-en="12 to 36 months">Từ 12 đến 36 tháng</option><option value="3" data-vi="Dưới 12 tháng" data-en="Under 12 months">Dưới 12 tháng</option></select></label>
+        <p class="tool__r"><b id="notice-r">45</b><span id="notice-u"></span></p>
+      </div>
+      <div class="tool" id="sev">
+        <h3><span data-vi="Trợ cấp thôi việc" data-en="Severance pay">Trợ cấp thôi việc</span></h3>
+        <div class="tool__f"><label><span data-vi="Lương bình quân 6 tháng (₫)" data-en="Average monthly pay, last 6 months (₫)">Lương bình quân 6 tháng (₫)</span><input type="number" id="sev-s" min="0" step="500000" value="12000000" inputmode="numeric"></label>
+        <label><span data-vi="Số năm làm việc" data-en="Years worked">Số năm làm việc</span><input type="number" id="sev-y" min="0" max="40" step="0.5" value="4" inputmode="decimal"></label></div>
+        <p class="tool__r"><b id="sev-r"></b></p>
+        <p class="tool__n" data-vi="Nửa tháng lương cho mỗi năm làm việc. Chưa trừ thời gian đã đóng bảo hiểm thất nghiệp." data-en="Half a month’s pay per year worked. Years covered by unemployment insurance are not deducted here.">Nửa tháng lương cho mỗi năm làm việc. Chưa trừ thời gian đã đóng bảo hiểm thất nghiệp.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="sec ">
+  <div class="wrap">
+    <div class="sec__h"><h2 data-vi="Sáu tình huống" data-en="Six situations">Sáu tình huống</h2></div>
+    <ol class="tts"><li class="tt"><span class="tt__n" aria-hidden="true">1</span><div><h3 data-vi="Bị cho nghỉ việc đột ngột" data-en="Dismissed without warning">Bị cho nghỉ việc đột ngột</h3><ol><li><span data-vi="Yêu cầu quyết định bằng văn bản nêu lý do." data-en="Ask for a written decision stating the reason.">Yêu cầu quyết định bằng văn bản nêu lý do.</span></li><li><span data-vi="Kiểm tra công ty đã báo trước 30 hoặc 45 ngày chưa." data-en="Check whether 30 or 45 days’ notice was given.">Kiểm tra công ty đã báo trước 30 hoặc 45 ngày chưa.</span></li><li><span data-vi="Trái luật thì yêu cầu nhận lại làm việc và bồi thường." data-en="If unlawful, ask to be reinstated and compensated.">Trái luật thì yêu cầu nhận lại làm việc và bồi thường.</span></li></ol></div></li><li class="tt"><span class="tt__n" aria-hidden="true">2</span><div><h3 data-vi="Công ty nợ lương" data-en="The company owes wages">Công ty nợ lương</h3><ol><li><span data-vi="Ghi lại các kỳ lương còn nợ, giữ bảng lương." data-en="List the unpaid periods and keep payslips.">Ghi lại các kỳ lương còn nợ, giữ bảng lương.</span></li><li><span data-vi="Gửi văn bản yêu cầu trả trong 5 ngày." data-en="Send a written demand to pay within 5 days.">Gửi văn bản yêu cầu trả trong 5 ngày.</span></li><li><span data-vi="Chậm từ 15 ngày: công ty phải trả thêm tiền lãi; báo thanh tra lao động." data-en="Late by 15 days: the company owes interest; tell the labour inspectorate.">Chậm từ 15 ngày: công ty phải trả thêm tiền lãi; báo thanh tra lao động.</span></li></ol></div></li><li class="tt"><span class="tt__n" aria-hidden="true">3</span><div><h3 data-vi="Muốn nghỉ khi hợp đồng chưa hết hạn" data-en="Resigning before the contract ends">Muốn nghỉ khi hợp đồng chưa hết hạn</h3><ol><li><span data-vi="Xem loại hợp đồng để biết số ngày báo trước." data-en="Check the contract type for the notice period.">Xem loại hợp đồng để biết số ngày báo trước.</span></li><li><span data-vi="Báo bằng văn bản, giữ bản có ký nhận." data-en="Give written notice and keep a signed copy.">Báo bằng văn bản, giữ bản có ký nhận.</span></li><li><span data-vi="Bàn giao đúng hạn và nhận lại sổ BHXH." data-en="Hand over on time and collect your insurance book.">Bàn giao đúng hạn và nhận lại sổ BHXH.</span></li></ol></div></li><li class="tt"><span class="tt__n" aria-hidden="true">4</span><div><h3 data-vi="Nhân viên vi phạm nội quy" data-en="An employee breaks the rules">Nhân viên vi phạm nội quy</h3><ol><li><span data-vi="Đối chiếu hành vi với nội quy đã đăng ký." data-en="Match the conduct to the registered rules.">Đối chiếu hành vi với nội quy đã đăng ký.</span></li><li><span data-vi="Họp xử lý có đại diện người lao động, lập biên bản." data-en="Hold a meeting with a representative and take minutes.">Họp xử lý có đại diện người lao động, lập biên bản.</span></li><li><span data-vi="Ra quyết định trong thời hiệu, thường 6 tháng." data-en="Decide within the limitation period, usually 6 months.">Ra quyết định trong thời hiệu, thường 6 tháng.</span></li></ol></div></li><li class="tt"><span class="tt__n" aria-hidden="true">5</span><div><h3 data-vi="Tai nạn khi đang làm việc" data-en="An accident at work">Tai nạn khi đang làm việc</h3><ol><li><span data-vi="Sơ cứu, đưa đến cơ sở y tế, giữ nguyên hiện trường." data-en="Give first aid, get to a clinic, keep the scene.">Sơ cứu, đưa đến cơ sở y tế, giữ nguyên hiện trường.</span></li><li><span data-vi="Báo cơ quan bảo hiểm và cơ quan lao động." data-en="Report to the insurer and the labour office.">Báo cơ quan bảo hiểm và cơ quan lao động.</span></li><li><span data-vi="Công ty trả chi phí y tế và lương trong thời gian điều trị." data-en="The company pays medical costs and wages during treatment.">Công ty trả chi phí y tế và lương trong thời gian điều trị.</span></li></ol></div></li><li class="tt"><span class="tt__n" aria-hidden="true">6</span><div><h3 data-vi="Hết thử việc mà chưa ký hợp đồng" data-en="Probation over, no contract yet">Hết thử việc mà chưa ký hợp đồng</h3><ol><li><span data-vi="Tính số ngày thử việc đã dùng." data-en="Count the probation days used.">Tính số ngày thử việc đã dùng.</span></li><li><span data-vi="Công ty phải báo kết quả; đạt thì ký hợp đồng." data-en="The company must report the result; if passed, sign.">Công ty phải báo kết quả; đạt thì ký hợp đồng.</span></li><li><span data-vi="Vẫn đi làm mà chưa ký: yêu cầu ký bằng văn bản." data-en="Still working unsigned: ask for it in writing.">Vẫn đi làm mà chưa ký: yêu cầu ký bằng văn bản.</span></li></ol></div></li></ol>
+  </div>
+</section>
+</main>
+<section class="cta">
+  <div class="wrap cta__in">
+    <div><h2 data-vi="Tình huống của bạn khác?" data-en="Your case is different?">Tình huống của bạn khác?</h2><p data-vi="Kể cho chúng tôi nghe trong buổi tư vấn đầu." data-en="Tell us in the first session.">Kể cho chúng tôi nghe trong buổi tư vấn đầu.</p></div>
+    <div class="cta__b"><button type="button" class="btn btn--gold btn--lg" data-book><span data-vi="Đặt lịch tư vấn" data-en="Book a consultation">Đặt lịch tư vấn</span></button><a class="btn btn--line btn--lg" href="https://zalo.me/0905444555" rel="noopener">Zalo</a></div>
+  </div>
+</section>
+<footer class="foot">
+  <div class="wrap foot__in">
+    <div><p class="logo logo--light"><b>Hòa Thuận</b><small data-vi="Lao động &amp; nhân sự" data-en="Labour &amp; HR">Lao động & nhân sự</small></p><p class="foot__cred" data-vi="Công ty TNHH Tư vấn Lao động Hòa Thuận (mẫu), Huế." data-en="Hoa Thuan Labour Advisory Co., Ltd (sample), Hue.">Công ty TNHH Tư vấn Lao động Hòa Thuận (mẫu), Huế.</p></div>
+    <div><h3 data-vi="Trang" data-en="Pages">Trang</h3><ul><li><a href="../index.html" data-vi="Trang chủ" data-en="Home">Trang chủ</a></li><li><a href="../pages/dich-vu-phi.html" data-vi="Dịch vụ &amp; phí" data-en="Services &amp; fees">Dịch vụ & phí</a></li><li><a href="../pages/tinh-huong.html" data-vi="Tình huống" data-en="Situations">Tình huống</a></li><li><a href="../pages/nguoi-nuoc-ngoai.html" data-vi="Người nước ngoài" data-en="Foreign staff">Người nước ngoài</a></li><li><a href="../pages/lien-he.html" data-vi="Liên hệ" data-en="Contact">Liên hệ</a></li></ul></div>
+    <div><h3 data-vi="Văn phòng" data-en="Office">Văn phòng</h3><ul><li data-vi="Tầng 2, 36 Lê Lợi, Huế (dữ liệu mẫu)" data-en="2nd floor, 36 Le Loi, Hue (sample data)">Tầng 2, 36 Lê Lợi, Huế (dữ liệu mẫu)</li><li data-vi="8:00 – 17:00, thứ 2 – thứ 6" data-en="8 am – 5 pm, Mon – Fri">8:00 – 17:00, thứ 2 – thứ 6</li></ul></div>
+    <div><h3 data-vi="Liên hệ" data-en="Contact">Liên hệ</h3><ul><li><a href="tel:+842343826100">(0234) 3826 100</a></li><li><a href="https://zalo.me/0905444555" rel="noopener">Zalo 0905 444 555</a></li><li><a href="mailto:lienhe@hoathuan.vn">lienhe@hoathuan.vn</a></li></ul></div>
+  </div>
+  <div class="wrap foot__legal"><p data-vi="© &lt;span data-year&gt;&lt;/span&gt; Hòa Thuận (mẫu) · Chứng chỉ hành nghề luật sư số 00 (mẫu) · Nội dung là thông tin chung, không thay thế tư vấn pháp lý · Ảnh Unsplash" data-en="© &lt;span data-year&gt;&lt;/span&gt; Hoa Thuan (sample) · Lawyer practising certificate no. 00 (sample) · General information, not legal advice · Photos Unsplash">© <span data-year></span> Hòa Thuận (mẫu) · Chứng chỉ hành nghề luật sư số 00 (mẫu) · Nội dung là thông tin chung, không thay thế tư vấn pháp lý · Ảnh Unsplash</p></div>
+</footer>
+<nav class="mobilebar" aria-label="Liên hệ nhanh">
+  <a href="tel:+842343826100" data-vi="Gọi" data-en="Call">Gọi</a>
+  <a href="https://zalo.me/0905444555" rel="noopener">Zalo</a>
+  <button type="button" class="mobilebar__book" data-book data-vi="Đặt lịch tư vấn" data-en="Book a consultation">Đặt lịch tư vấn</button>
+</nav>
+<dialog class="book" aria-labelledby="book-title">
+  <form method="dialog" novalidate>
+    <div class="book__head"><h2 id="book-title" data-vi="Đặt lịch tư vấn" data-en="Book a consultation">Đặt lịch tư vấn</h2><button type="button" class="book__close" aria-label="Đóng">×</button></div>
+    <div class="book__body"><div class="fgrid">
+        <label><span data-vi="Tên công ty *" data-en="Company name *">Tên công ty *</span><input name="cty" type="text" autocomplete="organization" required></label>
+        <label><span data-vi="Người liên hệ *" data-en="Contact person *">Người liên hệ *</span><input name="ten" type="text" autocomplete="name" required></label>
+        <label><span data-vi="Email *" data-en="Email *">Email *</span><input name="mail" type="email" autocomplete="email" required></label>
+        <label><span data-vi="Điện thoại / Zalo *" data-en="Phone / Zalo *">Điện thoại / Zalo *</span><input name="dt" type="tel" autocomplete="tel" required></label>
+        <label><span data-vi="Bạn cần gì?" data-en="What do you need?">Bạn cần gì?</span><select name="nhu"><option data-vi="Soạn hợp đồng, nội quy" data-en="Contracts and work rules">Soạn hợp đồng, nội quy</option><option data-vi="Xử lý kỷ luật, chấm dứt hợp đồng" data-en="Discipline or termination">Xử lý kỷ luật, chấm dứt hợp đồng</option><option data-vi="Giấy phép lao động cho người nước ngoài" data-en="Work permit for a foreigner">Giấy phép lao động cho người nước ngoài</option><option data-vi="Gói đồng hành hằng tháng" data-en="Monthly retainer">Gói đồng hành hằng tháng</option><option data-vi="Việc khác" data-en="Something else">Việc khác</option></select></label>
+        <label><span data-vi="Quy mô nhân sự" data-en="Headcount">Quy mô nhân sự</span><select name="quymo"><option data-vi="Dưới 20 người" data-en="Under 20 people">Dưới 20 người</option><option data-vi="20 – 50 người" data-en="20 – 50 people">20 – 50 người</option><option data-vi="50 – 150 người" data-en="50 – 150 people">50 – 150 người</option><option data-vi="Trên 150 người" data-en="Over 150 people">Trên 150 người</option></select></label>
+        <label><span data-vi="Hình thức" data-en="How">Hình thức</span><select name="hinhthuc"><option data-vi="Tại văn phòng" data-en="At our office">Tại văn phòng</option><option data-vi="Chúng tôi đến công ty bạn" data-en="We visit you">Chúng tôi đến công ty bạn</option><option data-vi="Gọi video" data-en="Video call">Gọi video</option></select></label>
+        <label><span data-vi="Ngày mong muốn *" data-en="Preferred date *">Ngày mong muốn *</span><input name="ngay" type="date" required></label>
+      </div>
+      <button type="submit" class="btn btn--pur btn--full"><span data-vi="Gửi yêu cầu" data-en="Send request">Gửi yêu cầu</span></button>
+      <p class="form__fine"><span data-vi="Buổi đầu 30 phút miễn phí. Thông tin của bạn được giữ kín." data-en="The first 30 minutes are free. Your information stays confidential.">Buổi đầu 30 phút miễn phí. Thông tin của bạn được giữ kín.</span></p>
+      <p class="formmsg" role="status" data-err-vi="Vui lòng điền các ô có dấu * và email đúng dạng." data-err-en="Please fill in the fields marked * with a valid email." data-ok-vi="Bản mẫu: yêu cầu chưa được gửi đi. Văn phòng thật sẽ gọi lại trong 2 giờ làm việc." data-ok-en="Demo only: nothing was sent. A real office would call back within 2 working hours."></p></div>
+  </form>
+</dialog>
+<script src="../assets/js/main.js?v=1"></script>
+</body>
+</html>

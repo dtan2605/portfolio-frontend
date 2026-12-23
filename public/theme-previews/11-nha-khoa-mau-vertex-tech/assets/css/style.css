@@ -1,0 +1,882 @@
+/* ==========================================================================
+   VERTEX DENTAL CLINIC - FLAT PREMIUM DESIGN (CLEAN & SPACIOUS)
+   ========================================================================== */
+
+:root {
+  --primary: #006699;            /* Xanh Y Tế Nhã Nhặn */
+  --primary-dark: #004466;       /* Xanh Đậm Tiêu Đề */
+  --accent: #E65100;             /* Cam Nhấn */
+  
+  --bg-main: #FFFFFF;          
+  --bg-light: #F4F7F9;         /* Xám Sáng Sang Trọng */
+  
+  --text-main: #2C3E50;        /* Chữ Tối Rõ Dễ Đọc */
+  --text-muted: #627D98;       /* Chữ Môt Tả */
+  --border-color: #D9E2EC;     /* Viền Tinh Tế */
+  
+  --font-main: 'Roboto', sans-serif;
+  --font-heading: 'Montserrat', sans-serif;
+  --container-width: min(1200px, calc(100% - 40px));
+}
+
+/* 1. RESET & BASE (BỎ BO TRÒN TOÀN BỘ) */
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-main);
+  background-color: var(--bg-main);
+  color: var(--text-main);
+  font-size: 15px;
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+}
+
+img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+a { color: inherit; text-decoration: none; transition: all 0.2s ease; }
+button { cursor: pointer; border: none; background: none; }
+ul { list-style: none; }
+
+.container {
+  width: var(--container-width);
+  margin-inline: auto;
+}
+
+.text-center { text-align: center; }
+.bg-light { background-color: var(--bg-light); }
+.text-highlight { color: var(--primary); }
+
+/* 2. NÚT BẤM (BUTTONS) */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 0.88rem;
+  padding: 14px 28px;
+  border: 1px solid transparent;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  transition: all 0.2s ease;
+}
+
+.btn-primary {
+  background-color: var(--primary);
+  color: #FFFFFF;
+  border-color: var(--primary);
+}
+
+.btn-primary:hover {
+  background-color: var(--primary-dark);
+  border-color: var(--primary-dark);
+}
+
+.btn-outline {
+  border-color: var(--primary);
+  color: var(--primary);
+  background: transparent;
+}
+
+.btn-outline:hover {
+  background-color: var(--primary);
+  color: #FFFFFF;
+}
+
+.btn-light {
+  background-color: #FFFFFF;
+  color: var(--primary-dark);
+  border-color: #FFFFFF;
+}
+
+.btn-light:hover {
+  background-color: #E2E8F0;
+}
+
+.btn-lg {
+  padding: 16px 32px;
+  font-size: 0.95rem;
+}
+
+.btn-sm {
+  padding: 8px 18px;
+  font-size: 0.82rem;
+}
+
+.btn-block {
+  width: 100%;
+}
+
+/* 3. TOPBAR */
+.wp-topbar {
+  background-color: var(--primary-dark);
+  color: #FFFFFF;
+  font-size: 0.85rem;
+  padding: 10px 0;
+}
+
+.wp-topbar__inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.wp-topbar__info {
+  display: flex;
+  gap: 24px;
+}
+
+.wp-topbar__info span {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  opacity: 0.95;
+}
+
+.wp-topbar__actions {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.topbar-hotline {
+  color: #FFD54F;
+  font-weight: 700;
+}
+
+.lang-switcher button {
+  color: #FFFFFF;
+  opacity: 0.7;
+  font-weight: 700;
+  font-size: 0.8rem;
+}
+
+.lang-switcher button.active {
+  opacity: 1;
+  color: #FFD54F;
+}
+
+/* 4. HEADER */
+.wp-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: #FFFFFF;
+  border-bottom: 2px solid var(--primary);
+  padding: 16px 0;
+}
+
+.wp-header__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.wp-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.wp-brand__logo {
+  width: 44px;
+  height: 44px;
+  background-color: var(--primary);
+  color: #FFFFFF;
+  display: grid;
+  place-items: center;
+  font-size: 1.4rem;
+}
+
+.wp-brand__text {
+  display: flex;
+  flex-direction: column;
+}
+
+.brand-name {
+  font-family: var(--font-heading);
+  font-weight: 800;
+  font-size: 1.3rem;
+  color: var(--primary-dark);
+  line-height: 1;
+}
+
+.brand-sub {
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: var(--text-muted);
+  margin-top: 3px;
+}
+
+.wp-nav ul {
+  display: flex;
+  gap: 28px;
+  align-items: center;
+}
+
+.wp-nav a {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 0.88rem;
+  color: var(--text-main);
+  padding: 8px 0;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.wp-nav a:hover,
+.wp-nav a.active {
+  color: var(--primary);
+  border-bottom: 2px solid var(--primary);
+}
+
+.has-dropdown {
+  position: relative;
+}
+
+.dropdown-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 230px;
+  background: #FFFFFF;
+  border: 1px solid var(--border-color);
+  padding: 0;
+  opacity: 0;
+  visibility: hidden;
+  display: block !important;
+  transition: all 0.2s ease;
+}
+
+.has-dropdown:hover .dropdown-menu {
+  opacity: 1;
+  visibility: visible;
+}
+
+.dropdown-menu a {
+  display: block;
+  padding: 12px 18px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  border-bottom: 1px solid var(--border-color);
+  text-transform: none;
+}
+
+.dropdown-menu a:hover {
+  background-color: var(--bg-light);
+  color: var(--primary);
+}
+
+/* 5. HERO BANNER */
+.wp-hero {
+  padding: 60px 0;
+  background-color: #EBF3F7;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.wp-hero__grid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 48px;
+  align-items: center;
+}
+
+.wp-badge {
+  display: inline-block;
+  background-color: var(--primary-dark);
+  color: #FFFFFF;
+  font-weight: 700;
+  font-size: 0.75rem;
+  padding: 5px 14px;
+  margin-bottom: 18px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.wp-hero__title {
+  font-family: var(--font-heading);
+  font-size: clamp(2rem, 3.5vw, 2.6rem);
+  font-weight: 800;
+  line-height: 1.25;
+  color: var(--primary-dark);
+  margin-bottom: 18px;
+}
+
+.wp-hero__desc {
+  font-size: 1.05rem;
+  color: var(--text-muted);
+  margin-bottom: 28px;
+  line-height: 1.7;
+}
+
+.wp-hero__btns {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 32px;
+  flex-wrap: wrap;
+}
+
+.wp-hero__trust {
+  display: flex;
+  gap: 24px;
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--text-main);
+  border-top: 1px solid var(--border-color);
+  padding-top: 20px;
+}
+
+.trust-item i {
+  color: var(--primary);
+  margin-right: 6px;
+}
+
+.hero-img-frame {
+  border: 2px solid var(--primary);
+  position: relative;
+  background-color: #FFFFFF;
+}
+
+.hero-img-frame img {
+  height: 380px;
+}
+
+.hero-img-caption {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background-color: var(--primary-dark);
+  color: #FFFFFF;
+  text-align: center;
+  padding: 10px;
+  font-family: var(--font-heading);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+/* 6. CÁC PHÂN ĐOẠN NỘI DUNG (SECTIONS) */
+.wp-section {
+  padding: 80px 0;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.section-title {
+  margin-bottom: 48px;
+}
+
+.section-title .sub-title {
+  font-family: var(--font-heading);
+  font-size: 0.8rem;
+  color: var(--primary);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.section-title h2 {
+  font-family: var(--font-heading);
+  font-size: clamp(1.6rem, 2.8vw, 2.1rem);
+  font-weight: 800;
+  color: var(--primary-dark);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.title-line {
+  width: 60px;
+  height: 3px;
+  background-color: var(--primary);
+  margin: 12px auto 0;
+}
+
+/* 7. THẺ NGUYÊN TẮC / DỊCH VỤ (SERVICE & RULE CARDS) - ĐÃ CẢI THIỆN PADDING */
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr));
+  gap: 28px;
+}
+
+.service-card {
+  background-color: #FFFFFF;
+  padding: 32px 28px; /* Tăng padding tạo độ thoáng rộng rãi */
+  border: 1px solid var(--border-color);
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  height: 100%;
+}
+
+.service-card:hover {
+  border-color: var(--primary);
+}
+
+.service-card.highlight {
+  border: 2px solid var(--primary);
+}
+
+.badge-hot {
+  position: absolute;
+  top: 0;
+  right: 0;
+  background-color: var(--accent);
+  color: #FFFFFF;
+  font-size: 0.65rem;
+  font-weight: 700;
+  padding: 5px 10px;
+  letter-spacing: 0.5px;
+}
+
+.service-card h3 {
+  font-family: var(--font-heading);
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--primary-dark);
+  margin-bottom: 14px;
+  line-height: 1.4;
+}
+
+.service-card p {
+  font-size: 0.95rem;
+  color: var(--text-muted);
+  line-height: 1.7;
+}
+
+/* THẺ CÓ HÌNH ẢNH */
+.service-card__thumb {
+  height: 200px;
+  margin: -32px -28px 24px -28px; /* Offset tràn viền thẻ */
+  border-bottom: 1px solid var(--border-color);
+  overflow: hidden;
+}
+
+.service-card__thumb img {
+  height: 100%;
+}
+
+.service-card__features {
+  border-top: 1px dashed var(--border-color);
+  padding-top: 16px;
+  margin-top: auto;
+  margin-bottom: 20px;
+}
+
+.service-card__features li {
+  font-size: 0.88rem;
+  margin-bottom: 6px;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.service-card__features i {
+  color: var(--primary);
+}
+
+.service-card__link {
+  font-weight: 700;
+  font-size: 0.88rem;
+  color: var(--primary);
+  text-transform: uppercase;
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+
+/* 8. GALLERY GRID (THƯ VIỆN ẢNH) */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.gallery-item {
+  position: relative;
+  border: 1px solid var(--border-color);
+  height: 240px;
+  overflow: hidden;
+  background-color: #E2E8F0;
+}
+
+.gallery-item.large {
+  grid-column: span 2;
+  grid-row: span 2;
+  height: 100%;
+  min-height: 500px;
+}
+
+.gallery-item img {
+  height: 100%;
+  width: 100%;
+}
+
+.gallery-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background-color: rgba(0, 68, 102, 0.92);
+  color: #FFFFFF;
+  padding: 12px;
+  text-align: center;
+  font-family: var(--font-heading);
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* 9. ĐỘI NGŨ BÁC SĨ */
+.doctors-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
+  gap: 28px;
+}
+
+.doctor-card {
+  border: 1px solid var(--border-color);
+  background-color: #FFFFFF;
+}
+
+.doctor-thumb {
+  height: 320px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.doctor-thumb img {
+  height: 100%;
+}
+
+.doctor-info {
+  padding: 24px;
+  text-align: center;
+}
+
+.doctor-info h3 {
+  font-family: var(--font-heading);
+  font-size: 1.1rem;
+  font-weight: 800;
+  color: var(--primary-dark);
+}
+
+.doc-spec {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--primary);
+  margin: 6px 0 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.doctor-info p {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  line-height: 1.6;
+}
+
+/* 10. BẢNG GIÁ PHẲNG */
+.pricing-table-wrap {
+  border: 1px solid var(--border-color);
+  background-color: #FFFFFF;
+}
+
+.wp-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.wp-table th {
+  background-color: var(--primary-dark);
+  color: #FFFFFF;
+  font-family: var(--font-heading);
+  font-weight: 700;
+  padding: 16px 20px;
+  font-size: 0.88rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.wp-table td {
+  padding: 18px 20px;
+  border-bottom: 1px solid var(--border-color);
+  font-size: 0.92rem;
+}
+
+.price-free {
+  color: #2E7D32;
+  font-weight: 700;
+}
+
+.price {
+  color: var(--primary);
+  font-weight: 700;
+}
+
+.style-margin-top {
+  margin-top: 32px;
+}
+
+/* 11. BANNER ĐẶT LỊCH */
+.wp-cta-banner {
+  background-color: var(--primary-dark);
+  color: #FFFFFF;
+  padding: 48px 0;
+}
+
+.wp-cta-banner__inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.cta-text h2 {
+  font-family: var(--font-heading);
+  font-size: 1.6rem;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  margin-bottom: 6px;
+}
+
+.cta-text p {
+  opacity: 0.9;
+  font-size: 1rem;
+}
+
+/* 12. FOOTER PHẲNG */
+.wp-footer {
+  background-color: #1A202C;
+  color: #CBD5E0;
+  padding-top: 60px;
+  font-size: 0.9rem;
+}
+
+.wp-footer__grid {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr 1.2fr;
+  gap: 48px;
+  padding-bottom: 48px;
+  border-bottom: 1px solid #2D3748;
+}
+
+.brand-col p {
+  margin: 16px 0;
+  line-height: 1.6;
+}
+
+.wp-footer .brand-name {
+  color: #FFFFFF;
+}
+
+.social-links {
+  display: flex;
+  gap: 10px;
+}
+
+.social-links a {
+  width: 36px;
+  height: 36px;
+  background-color: #2D3748;
+  color: #FFFFFF;
+  display: grid;
+  place-items: center;
+  font-size: 0.9rem;
+}
+
+.social-links a:hover {
+  background-color: var(--primary);
+}
+
+.footer-col h4 {
+  font-family: var(--font-heading);
+  color: #FFFFFF;
+  font-size: 0.95rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.footer-col ul li {
+  margin-bottom: 10px;
+}
+
+.footer-col ul a:hover {
+  color: #FFFFFF;
+}
+
+.contact-info li {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.contact-info i {
+  color: var(--primary);
+  margin-top: 4px;
+}
+
+.wp-footer__bottom {
+  padding: 20px 0;
+  font-size: 0.82rem;
+  color: #718096;
+}
+
+.wp-sticky-bar { display: none; }
+
+/* 13. MODAL PHẲNG */
+.modal {
+  border: none;
+  padding: 0;
+  background: transparent;
+  max-width: 520px;
+  width: calc(100% - 32px);
+  margin: auto;
+}
+
+.modal::backdrop {
+  background: rgba(0, 0, 0, 0.7);
+}
+
+.modal__frame {
+  background: #FFFFFF;
+  border: 2px solid var(--primary-dark);
+  padding: 28px;
+}
+
+.modal__head h2 {
+  font-family: var(--font-heading);
+  font-size: 1.3rem;
+  color: var(--primary-dark);
+  font-weight: 800;
+}
+
+.modal__sub {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  margin-bottom: 18px;
+}
+
+.form-body {
+  display: grid;
+  gap: 14px;
+}
+
+.field label {
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  display: block;
+  margin-bottom: 6px;
+}
+
+.field .req {
+  color: var(--accent);
+}
+
+.field input, .field select, .field textarea {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1px solid var(--border-color);
+  font-size: 0.9rem;
+  background-color: #FFFFFF;
+}
+
+.field input:focus, .field select:focus, .field textarea:focus {
+  outline: none;
+  border-color: var(--primary);
+}
+
+.field textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+
+/* 14. RESPONSIVE MOBILE */
+@media (max-width: 992px) {
+  .wp-hero__grid { grid-template-columns: 1fr; }
+  .gallery-grid { grid-template-columns: repeat(2, 1fr); }
+  .gallery-item.large { grid-column: span 2; height: 300px; }
+  .wp-footer__grid { grid-template-columns: 1fr 1fr; }
+}
+
+@media (max-width: 768px) {
+  .wp-nav { display: none; }
+  .wp-topbar__info { display: none; }
+  .wp-topbar__actions { width: 100%; justify-content: space-between; }
+  .wp-footer__grid { grid-template-columns: 1fr; }
+  .gallery-grid { grid-template-columns: 1fr; }
+  .gallery-item.large { grid-column: span 1; height: 240px; }
+  .services-grid { grid-template-columns: 1fr; }
+  .wp-table thead { display: none; }
+  .wp-table, .wp-table tbody, .wp-table tr, .wp-table td { display: block; width: 100%; }
+  .wp-table tr { border-bottom: 1px solid var(--border-color); padding: 10px 0; }
+  .wp-table td { border-bottom: 0; padding: 4px 16px; }
+  
+  body { padding-bottom: 50px; }
+  .wp-sticky-bar {
+    display: flex;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: #FFFFFF;
+    border-top: 2px solid var(--primary);
+    z-index: 999;
+  }
+  .wp-sticky-bar .sticky-item {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 8px 0;
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    border-right: 1px solid var(--border-color);
+  }
+  .wp-sticky-bar .call { color: #2E7D32; }
+  .wp-sticky-bar .zalo { color: #006699; }
+  .wp-sticky-bar .book { background: var(--primary); color: #FFFFFF; }
+}
+/* 15. MENU DI ĐỘNG */
+.wp-header__cta { display: flex; align-items: center; gap: 10px; }
+.nav-burger { display: none; width: 44px; height: 44px; border: 1px solid var(--border-color); background: #FFFFFF; flex-direction: column; justify-content: center; align-items: center; gap: 5px; cursor: pointer; }
+.nav-burger span { display: block; width: 20px; height: 2px; background: var(--primary-dark); }
+
+@media (max-width: 768px) {
+  .wp-header__inner { position: relative; }
+  .nav-burger { display: flex; }
+  .wp-nav.open { display: block; position: absolute; top: calc(100% + 18px); left: 0; right: 0; background: #FFFFFF; border-bottom: 2px solid var(--primary); max-height: calc(100vh - 80px); overflow-y: auto; }
+  .wp-nav.open ul { flex-direction: column; align-items: stretch; gap: 0; }
+  .wp-nav.open a { display: block; padding: 14px 20px; border-top: 1px solid var(--border-color); }
+  .wp-nav.open a:hover, .wp-nav.open a.active { border-bottom: 0; }
+  .wp-nav.open .dropdown-menu { position: static; width: auto; border: 0; opacity: 1; visibility: visible; transform: none; display: block; box-shadow: none; }
+  .wp-nav.open .dropdown-menu a { padding-left: 36px; text-transform: none; font-weight: 500; }
+}
+@media (max-width: 480px) {
+  .wp-header__cta .btn { display: none; }
+}

@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-i18n="meta.title.services">Chuyên khoa & Dịch vụ — EliteCare International</title>
+  <meta name="description" data-i18n-content="meta.desc.services" content="Danh mục 8 chuyên khoa mũi nhọn và dịch vụ tầm soát sức khỏe chuẩn quốc tế tại Bệnh viện EliteCare International.">
+  <link rel="icon" type="image/svg+xml" href="../assets/img/favicon.svg">
+  <link rel="stylesheet" href="../assets/css/main.css">
+</head>
+<body data-page="services">
+  <!-- Accessibility Skip Link -->
+  <a href="#main-content" class="skip-link">Chuyển đến nội dung chính</a>
+
+  <!-- Header -->
+  <header class="site-header site-header--solid" role="banner">
+    <div class="container header-inner">
+      <a href="../index.html" class="brand" aria-label="EliteCare International Home">
+        <span class="brand-logo-mark" aria-hidden="true">
+          <svg width="32" height="32" viewBox="0 0 48 48" fill="none">
+            <rect width="48" height="48" rx="8" fill="#0D1925"/>
+            <path d="M24 10v28M10 24h28" stroke="#C3A77E" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="24" cy="24" r="14" fill="none" stroke="#C3A77E" stroke-width="1.5" stroke-dasharray="2 3"/>
+            <circle cx="24" cy="24" r="3" fill="#C3A77E"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-title" data-i18n="brand.name">EliteCare</span>
+          <span class="brand-sub" data-i18n="brand.sub">INTERNATIONAL HOSPITAL</span>
+        </span>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="nav-desktop" aria-label="Main Navigation">
+        <a href="../index.html" class="nav-link" data-i18n="nav.home">Trang chủ</a>
+        <a href="about.html" class="nav-link" data-i18n="nav.about">Giới thiệu</a>
+        <a href="services.html" class="nav-link active" data-i18n="nav.services">Chuyên khoa & Dịch vụ</a>
+        <a href="patient-guide.html" class="nav-link" data-i18n="nav.guide">Hướng dẫn bệnh nhân</a>
+      </nav>
+
+      <!-- Header Actions -->
+      <div class="header-actions">
+        <div class="lang-switcher" role="group" aria-label="Language selection">
+          <button type="button" class="lang-btn active" data-lang="vi" aria-pressed="true">VI</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+
+        <button type="button" class="btn btn-primary" data-booking-open data-booking-placement="header">
+          <span data-i18n="nav.book">Đặt lịch khám</span>
+        </button>
+
+        <button type="button" class="menu-toggle" data-menu-toggle aria-expanded="false" data-i18n-aria-label="nav.menu.toggle" aria-label="Mở trình đơn">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="7" x2="21" y2="7"/>
+            <line x1="3" y1="12" x2="21" y2="12"/>
+            <line x1="3" y1="17" x2="21" y2="17"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <nav class="mobile-menu" data-mobile-menu hidden aria-label="Mobile Navigation">
+    <div class="mobile-nav-links">
+      <a href="../index.html" class="mobile-nav-link" data-i18n="nav.home">Trang chủ</a>
+      <a href="about.html" class="mobile-nav-link" data-i18n="nav.about">Giới thiệu</a>
+      <a href="services.html" class="mobile-nav-link active" data-i18n="nav.services">Chuyên khoa & Dịch vụ</a>
+      <a href="patient-guide.html" class="mobile-nav-link" data-i18n="nav.guide">Hướng dẫn bệnh nhân</a>
+    </div>
+
+    <div class="mobile-menu-actions">
+      <div class="lang-switcher" role="group" aria-label="Language selection">
+        <button type="button" class="lang-btn active" data-lang="vi" aria-pressed="true">VI</button>
+        <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <button type="button" class="btn btn-primary" data-booking-open>
+        <span data-i18n="nav.book">Đặt lịch khám</span>
+      </button>
+    </div>
+  </nav>
+
+  <main id="main-content">
+    <!-- Distinct Page Hero -->
+    <section class="page-hero" aria-label="Services Page Hero">
+      <div class="container page-hero-inner">
+        <span class="eyebrow" data-i18n="services.hero.eyebrow">CHUYÊN KHOA & DỊCH VỤ</span>
+        <h1 data-i18n="services.hero.title">Danh mục dịch vụ y tế chuẩn mực quốc tế</h1>
+        <p class="section-subtitle" data-i18n="services.hero.subtitle">Hệ thống 8 chuyên khoa nòng cốt được trang bị máy móc hiện đại và vận hành bởi đội ngũ y bác sĩ giàu kinh nghiệm lâm sàng.</p>
+      </div>
+    </section>
+
+    <!-- Services Directory & Filter Toolbar -->
+    <section class="section" data-services-section aria-label="Specialties Directory">
+      <div class="container">
+        <!-- Toolbar: Filters + Real-time Search -->
+        <div class="services-toolbar">
+          <div class="filter-group" role="tablist" aria-label="Lọc theo nhóm chuyên khoa">
+            <button type="button" class="filter-btn active" data-service-filter="all" aria-pressed="true">
+              <span data-i18n="services.filter.all">Tất cả chuyên khoa</span>
+            </button>
+            <button type="button" class="filter-btn" data-service-filter="clinical" aria-pressed="false">
+              <span data-i18n="services.filter.clinical">Lâm sàng & Đa khoa</span>
+            </button>
+            <button type="button" class="filter-btn" data-service-filter="specialized" aria-pressed="false">
+              <span data-i18n="services.filter.specialized">Chuyên sâu & Can thiệp</span>
+            </button>
+            <button type="button" class="filter-btn" data-service-filter="wellness" aria-pressed="false">
+              <span data-i18n="services.filter.wellness">Dự phòng & Tầm soát</span>
+            </button>
+          </div>
+
+          <div class="search-box">
+            <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"/>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+            </svg>
+            <label for="service-search-input" class="visually-hidden" style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0);" data-i18n="services.search.label">Tìm kiếm chuyên khoa</label>
+            <input type="search" id="service-search-input" class="search-input" data-service-search data-i18n-placeholder="services.search.placeholder" placeholder="Tìm kiếm chuyên khoa hoặc dịch vụ..." aria-label="Tìm kiếm chuyên khoa">
+          </div>
+        </div>
+
+        <!-- 8 Detailed Specialties List -->
+        <div class="services-list" id="services-grid">
+          <!-- 1. Internal Medicine (clinical) -->
+          <article class="service-card" data-service-card data-service-category="clinical" id="spec-general">
+            <div class="service-card-media">
+              <img src="../assets/img/specialty-general.jpg" alt="Khoa Nội tổng quát EliteCare" loading="lazy">
+            </div>
+            <div class="service-card-body">
+              <div class="service-card-header">
+                <span class="service-tag" data-i18n="spec.general.tag">Lâm sàng & Đa khoa</span>
+                <h2 class="service-name" data-i18n="spec.general.name">Nội tổng quát</h2>
+              </div>
+              <p class="service-short" data-i18n="spec.general.short">Thăm khám, chẩn đoán ban đầu và điều trị toàn diện các bệnh lý nội khoa mạn tính.</p>
+              <p class="service-desc" data-i18n="spec.general.desc">Khoa Nội tổng quát là cửa ngõ đầu tiên giúp nhận diện sớm các bất thường trong cơ thể, quản lý bệnh mạn tính như tăng huyết áp, đái tháo đường, rối loạn chuyển hóa và phối hợp chuyển tuyến chuyên sâu khi cần.</p>
+              <div class="service-meta-block">
+                <div class="meta-heading" data-i18n="services.card.includes">Dịch vụ liên quan:</div>
+                <div class="meta-content" data-i18n="spec.general.items">Khám nội tổng quát; Quản lý đái tháo đường & chuyển hóa; Điều trị tăng huyết áp; Thăm khám sức khỏe người cao tuổi.</div>
+              </div>
+              <div class="service-meta-block" style="border-left-color: var(--color-champagne-dark);">
+                <div class="meta-heading" data-i18n="services.card.prep">Lưu ý chuẩn bị trước khám:</div>
+                <div class="meta-content" data-i18n="spec.general.prep">Nên nhịn ăn ít nhất 8 tiếng nếu có chỉ định xét nghiệm máu hoặc đường huyết.</div>
+              </div>
+              <div class="service-card-footer">
+                <button type="button" class="btn btn-primary" data-booking-open data-specialty="general">
+                  <span data-i18n="services.card.book">Đặt lịch chuyên khoa này</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2. Cardiology (specialized) -->
+          <article class="service-card" data-service-card data-service-category="specialized" id="spec-cardiology">
+            <div class="service-card-media">
+              <img src="../assets/img/specialty-cardiology.jpg" alt="Khoa Tim mạch EliteCare" loading="lazy">
+            </div>
+            <div class="service-card-body">
+              <div class="service-card-header">
+                <span class="service-tag" data-i18n="spec.cardiology.tag">Chuyên sâu & Can thiệp</span>
+                <h2 class="service-name" data-i18n="spec.cardiology.name">Tim mạch</h2>
+              </div>
+              <p class="service-short" data-i18n="spec.cardiology.short">Chẩn đoán và theo dõi bệnh lý tim mạch bằng công nghệ siêu âm tim màu và đo điện tim gắng sức.</p>
+              <p class="service-desc" data-i18n="spec.cardiology.desc">Chuyên khoa Tim mạch tập trung tầm soát nguy cơ nhồi máu cơ tim, đột quỵ, rối loạn nhịp tim và bệnh mạch vành. Hệ thống điện tim Holter 24h và siêu âm Doppler mạch máu giúp phát hiện tổn thương vi mô sớm nhất.</p>
+              <div class="service-meta-block">
+                <div class="meta-heading" data-i18n="services.card.includes">Dịch vụ liên quan:</div>
+                <div class="meta-content" data-i18n="spec.cardiology.items">Siêu âm tim Doppler màu; Điện tâm đồ gắng sức; Theo dõi Holter điện tim & huyết áp 24h; Tầm soát nguy cơ đột quỵ.</div>
+              </div>
+              <div class="service-meta-block" style="border-left-color: var(--color-champagne-dark);">
+                <div class="meta-heading" data-i18n="services.card.prep">Lưu ý chuẩn bị trước khám:</div>
+                <div class="meta-content" data-i18n="spec.cardiology.prep">Mang theo hồ sơ điện tâm đồ cũ (nếu có), mặc quần áo thoải mái khi làm nghiệm pháp gắng sức.</div>
+              </div>
+              <div class="service-card-footer">
+                <button type="button" class="btn btn-primary" data-booking-open data-specialty="cardiology">
+                  <span data-i18n="services.card.book">Đặt lịch chuyên khoa này</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3. Gastroenterology (specialized) -->
+          <article class="service-card" data-service-card data-service-category="specialized" id="spec-gastroenterology">
+            <div class="service-card-media">
+              <img src="../assets/img/specialty-gastroenterology.jpg" alt="Khoa Tiêu hóa EliteCare" loading="lazy">
+            </div>
+            <div class="service-card-body">
+              <div class="service-card-header">
+                <span class="service-tag" data-i18n="spec.gastroenterology.tag">Chuyên sâu & Can thiệp</span>
+                <h2 class="service-name" data-i18n="spec.gastroenterology.name">Tiêu hóa & Gan mật</h2>
+              </div>
+              <p class="service-short" data-i18n="spec.gastroenterology.short">Thăm khám các bệnh lý dạ dày, đại tràng, gan mật và nội soi không đau chuẩn quốc tế.</p>
+              <p class="service-desc" data-i18n="spec.gastroenterology.desc">Áp dụng công nghệ nội soi phóng đại dải tần hẹp (NBI) giúp tầm soát ung thư sớm đường tiêu hóa ở giai đoạn tiền ung thư. Quá trình nội soi tiền mê diễn ra nhẹ nhàng, êm dịu và tuyệt đối vô trùng.</p>
+              <div class="service-meta-block">
+                <div class="meta-heading" data-i18n="services.card.includes">Dịch vụ liên quan:</div>
+                <div class="meta-content" data-i18n="spec.gastroenterology.items">Nội soi dạ dày - đại tràng tiền mê không đau; Tầm soát ung thư đường tiêu hóa; Điều trị viêm loét HP; Khảo sát chức năng gan mật.</div>
+              </div>
+              <div class="service-meta-block" style="border-left-color: var(--color-champagne-dark);">
+                <div class="meta-heading" data-i18n="services.card.prep">Lưu ý chuẩn bị trước khám:</div>
+                <div class="meta-content" data-i18n="spec.gastroenterology.prep">Nhịn ăn hoàn toàn 6-8 tiếng trước nội soi dạ dày; thực hiện làm sạch ruột theo hướng dẫn khi soi đại tràng.</div>
+              </div>
+              <div class="service-card-footer">
+                <button type="button" class="btn btn-primary" data-booking-open data-specialty="gastroenterology">
+                  <span data-i18n="services.card.book">Đặt lịch chuyên khoa này</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4. Orthopedics (clinical) -->
+          <article class="service-card" data-service-card data-service-category="clinical" id="spec-orthopedics">
+            <div class="service-card-media">
+              <img src="../assets/img/specialty-orthopedics.jpg" alt="Khoa Cơ xương khớp EliteCare" loading="lazy">
+            </div>
+            <div class="service-card-body">
+              <div class="service-card-header">
+                <span class="service-tag" data-i18n="spec.orthopedics.tag">Lâm sàng & Đa khoa</span>
+                <h2 class="service-name" data-i18n="spec.orthopedics.name">Cơ xương khớp & Cột sống</h2>
+              </div>
+              <p class="service-short" data-i18n="spec.orthopedics.short">Chẩn đoán, phục hồi chức năng và điều trị bảo tồn các bệnh lý cột sống, khớp gối và chấn thương thể thao.</p>
+              <p class="service-desc" data-i18n="spec.orthopedics.desc">Khoa Cơ xương khớp áp dụng các phương pháp can thiệp tối thiểu kết hợp vật lý trị liệu công nghệ cao, giúp bệnh nhân giảm đau hiệu quả, hồi phục biên độ vận động mà hạn chế tối đa việc lạm dụng thuốc kháng viêm.</p>
+              <div class="service-meta-block">
+                <div class="meta-heading" data-i18n="services.card.includes">Dịch vụ liên quan:</div>
+                <div class="meta-content" data-i18n="spec.orthopedics.items">Tầm soát thoái hóa khớp & loãng xương; Điều trị thoát vị đĩa đệm; Phục hồi chức năng chấn thương thể thao; Tiêm nội khớp dưới hướng dẫn siêu âm.</div>
+              </div>
+              <div class="service-meta-block" style="border-left-color: var(--color-champagne-dark);">
+                <div class="meta-heading" data-i18n="services.card.prep">Lưu ý chuẩn bị trước khám:</div>
+                <div class="meta-content" data-i18n="spec.orthopedics.prep">Mang theo phim chụp X-quang hoặc MRI gần nhất để bác sĩ đối chiếu diễn tiến tổn thương.</div>
+              </div>
+              <div class="service-card-footer">
+                <button type="button" class="btn btn-primary" data-booking-open data-specialty="orthopedics">
+                  <span data-i18n="services.card.book">Đặt lịch chuyên khoa này</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 5. Neurology (specialized) -->
+          <article class="service-card" data-service-card data-service-category="specialized" id="spec-neurology">
+            <div class="service-card-media">
+              <img src="../assets/img/specialty-neurology.jpg" alt="Khoa Thần kinh EliteCare" loading="lazy">
+            </div>
+            <div class="service-card-body">
+              <div class="service-card-header">
+                <span class="service-tag" data-i18n="spec.neurology.tag">Chuyên sâu & Can thiệp</span>
+                <h2 class="service-name" data-i18n="spec.neurology.name">Thần kinh & Giấc ngủ</h2>
+              </div>
+              <p class="service-short" data-i18n="spec.neurology.short">Điều trị chuyên sâu chứng đau đầu mãn tính, mất ngủ, rối loạn tiền đình và thoái hóa thần kinh.</p>
+              <p class="service-desc" data-i18n="spec.neurology.desc">Kết hợp điện não đồ vi tính (EEG) và hình ảnh cộng hưởng từ não bộ phân giải cao, chuyên khoa Thần kinh giúp tìm ra căn nguyên của các chứng chóng mặt, suy giảm trí nhớ, đau nửa đầu Migraine và rối loạn lo âu.</p>
+              <div class="service-meta-block">
+                <div class="meta-heading" data-i18n="services.card.includes">Dịch vụ liên quan:</div>
+                <div class="meta-content" data-i18n="spec.neurology.items">Đo điện não đồ EEG; Đo đa ký giấc ngủ (Polysomnography); Điều trị đau nửa đầu & đau dây thần kinh; Thăm khám suy giảm trí nhớ.</div>
+              </div>
+              <div class="service-meta-block" style="border-left-color: var(--color-champagne-dark);">
+                <div class="meta-heading" data-i18n="services.card.prep">Lưu ý chuẩn bị trước khám:</div>
+                <div class="meta-content" data-i18n="spec.neurology.prep">Gội đầu sạch trước khi đo điện não; không dùng chất kích thích như cà phê, trà đậm trước buổi khám.</div>
+              </div>
+              <div class="service-card-footer">
+                <button type="button" class="btn btn-primary" data-booking-open data-specialty="neurology">
+                  <span data-i18n="services.card.book">Đặt lịch chuyên khoa này</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 6. Obgyn (clinical) -->
+          <article class="service-card" data-service-card data-service-category="clinical" id="spec-obgyn">
+            <div class="service-card-media">
+              <img src="../assets/img/specialty-obgyn.jpg" alt="Khoa Sản phụ khoa EliteCare" loading="lazy">
+            </div>
+            <div class="service-card-body">
+              <div class="service-card-header">
+                <span class="service-tag" data-i18n="spec.obgyn.tag">Lâm sàng & Đa khoa</span>
+                <h2 class="service-name" data-i18n="spec.obgyn.name">Sản phụ khoa</h2>
+              </div>
+              <p class="service-short" data-i18n="spec.obgyn.short">Chăm sóc thai kỳ toàn diện, sức khỏe sinh sản nữ giới và tầm soát ung thư cổ tử cung.</p>
+              <p class="service-desc" data-i18n="spec.obgyn.desc">Không gian khám kín đáo, trang nhã mang lại sự thoải mái tối đa cho phái đẹp. Đội ngũ bác sĩ nữ tâm lý, giàu kinh nghiệm đồng hành cùng sản phụ từ những tuần đầu thai kỳ đến thời kỳ hậu sản.</p>
+              <div class="service-meta-block">
+                <div class="meta-heading" data-i18n="services.card.includes">Dịch vụ liên quan:</div>
+                <div class="meta-content" data-i18n="spec.obgyn.items">Siêu âm thai 4D/5D thế hệ mới; Tầm soát ung thư cổ tử cung ThinPrep & HPV DNA; Khám phụ khoa định kỳ; Tư vấn tiền hôn nhân & mãn kinh.</div>
+              </div>
+              <div class="service-meta-block" style="border-left-color: var(--color-champagne-dark);">
+                <div class="meta-heading" data-i18n="services.card.prep">Lưu ý chuẩn bị trước khám:</div>
+                <div class="meta-content" data-i18n="spec.obgyn.prep">Khám phụ khoa nên thực hiện sau khi sạch kinh 3-5 ngày; kiêng quan hệ tình dục 24 giờ trước khi làm xét nghiệm cổ tử cung.</div>
+              </div>
+              <div class="service-card-footer">
+                <button type="button" class="btn btn-primary" data-booking-open data-specialty="obgyn">
+                  <span data-i18n="services.card.book">Đặt lịch chuyên khoa này</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 7. Pediatrics (clinical) -->
+          <article class="service-card" data-service-card data-service-category="clinical" id="spec-pediatrics">
+            <div class="service-card-media">
+              <img src="../assets/img/specialty-pediatrics.jpg" alt="Khoa Nhi khoa EliteCare" loading="lazy">
+            </div>
+            <div class="service-card-body">
+              <div class="service-card-header">
+                <span class="service-tag" data-i18n="spec.pediatrics.tag">Lâm sàng & Đa khoa</span>
+                <h2 class="service-name" data-i18n="spec.pediatrics.name">Nhi khoa & Tiêm chủng</h2>
+              </div>
+              <p class="service-short" data-i18n="spec.pediatrics.short">Thăm khám nhi khoa thân thiện, theo dõi phát triển thể chất và trung tâm tiêm chủng an toàn.</p>
+              <p class="service-desc" data-i18n="spec.pediatrics.desc">Khu vực khám nhi được bài trí sinh động, xóa tan nỗi sợ hãi của trẻ nhỏ. Bác sĩ hạn chế tối đa việc lạm dụng kháng sinh, ưu tiên tăng cường miễn dịch tự nhiên và tư vấn dinh dưỡng khoa học theo từng giai đoạn phát triển.</p>
+              <div class="service-meta-block">
+                <div class="meta-heading" data-i18n="services.card.includes">Dịch vụ liên quan:</div>
+                <div class="meta-content" data-i18n="spec.pediatrics.items">Khám và điều trị bệnh nhi hô hấp, tiêu hóa; Đánh giá mốc tăng trưởng thể chất; Tư vấn dinh dưỡng và giấc ngủ trẻ em; Tiêm phòng vắc-xin trọn gói.</div>
+              </div>
+              <div class="service-meta-block" style="border-left-color: var(--color-champagne-dark);">
+                <div class="meta-heading" data-i18n="services.card.prep">Lưu ý chuẩn bị trước khám:</div>
+                <div class="meta-content" data-i18n="spec.pediatrics.prep">Mang theo sổ tiêm chủng và ghi chú các loại thức ăn, triệu chứng khác thường của bé nếu có.</div>
+              </div>
+              <div class="service-card-footer">
+                <button type="button" class="btn btn-primary" data-booking-open data-specialty="pediatrics">
+                  <span data-i18n="services.card.book">Đặt lịch chuyên khoa này</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 8. Preventive Medicine (wellness) -->
+          <article class="service-card" data-service-card data-service-category="wellness" id="spec-preventive">
+            <div class="service-card-media">
+              <img src="../assets/img/specialty-preventive.jpg" alt="Khoa Y học dự phòng EliteCare" loading="lazy">
+            </div>
+            <div class="service-card-body">
+              <div class="service-card-header">
+                <span class="service-tag" data-i18n="spec.preventive.tag">Dự phòng & Tầm soát</span>
+                <h2 class="service-name" data-i18n="spec.preventive.name">Y học dự phòng & Tầm soát</h2>
+              </div>
+              <p class="service-short" data-i18n="spec.preventive.short">Chiến lược quản trị sức khỏe chủ động, tầm soát sớm nguy cơ ung thư và bệnh lý mạn tính lối sống.</p>
+              <p class="service-desc" data-i18n="spec.preventive.desc">Khoa Y học dự phòng thiết lập hồ sơ quản lý sức khỏe trọn đời cho từng cá nhân và gia đình. Dựa trên phân tích bộ gene và dấu ấn sinh học, bác sĩ đề xuất chế độ dinh dưỡng, vận động tối ưu hóa tuổi thọ khỏe mạnh (Healthspan).</p>
+              <div class="service-meta-block">
+                <div class="meta-heading" data-i18n="services.card.includes">Dịch vụ liên quan:</div>
+                <div class="meta-content" data-i18n="spec.preventive.items">Hồ sơ sức khỏe cá nhân hóa; Tầm soát ung thư sớm đa cơ quan; Đánh giá nguy cơ tim mạch & chuyển hóa 10 năm; Tư vấn dinh dưỡng nâng cao tuổi thọ.</div>
+              </div>
+              <div class="service-meta-block" style="border-left-color: var(--color-champagne-dark);">
+                <div class="meta-heading" data-i18n="services.card.prep">Lưu ý chuẩn bị trước khám:</div>
+                <div class="meta-content" data-i18n="spec.preventive.prep">Nhịn ăn sáng và không uống các loại nước có đường; có thể uống nước lọc thông thường trước giờ lấy mẫu.</div>
+              </div>
+              <div class="service-card-footer">
+                <button type="button" class="btn btn-primary" data-booking-open data-specialty="preventive">
+                  <span data-i18n="services.card.book">Đặt lịch chuyên khoa này</span>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Empty State (Shown when search/filter has zero matches) -->
+        <div class="services-empty" data-services-empty hidden>
+          <h3 data-i18n="services.empty.title">Không tìm thấy chuyên khoa phù hợp</h3>
+          <p data-i18n="services.empty.desc">Vui lòng thử lại với từ khóa khác hoặc nhấn vào danh mục bộ lọc phía trên để xem toàn bộ danh sách.</p>
+          <button type="button" class="btn btn-primary" data-service-reset>
+            <span data-i18n="services.empty.reset">Đặt lại tìm kiếm</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Editorial Callout -->
+    <section class="editorial-cta" aria-label="Booking Call to Action">
+      <div class="container editorial-cta-inner">
+        <span class="eyebrow" data-i18n="cta.banner.eyebrow">SỨC KHỎE LÀ TÀI SẢN QUÝ GIÁ NHẤT</span>
+        <h2 class="editorial-cta-title" data-i18n="cta.banner.title">Khởi đầu hành trình chăm sóc sức khỏe chuẩn mực</h2>
+        <p class="editorial-cta-desc" data-i18n="cta.banner.desc">Đội ngũ chuyên viên y tế EliteCare International sẵn sàng lắng nghe và tư vấn lịch hẹn phù hợp nhất với quỹ thời gian của bạn.</p>
+        <button type="button" class="btn btn-primary" data-booking-open>
+          <span data-i18n="cta.banner.btn">Đặt lịch khám trực tuyến</span>
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand-col">
+          <div class="brand">
+            <span class="brand-title" data-i18n="brand.name">EliteCare</span>
+            <span class="brand-sub" data-i18n="brand.sub">INTERNATIONAL HOSPITAL</span>
+          </div>
+          <p data-i18n="footer.desc">EliteCare International là bệnh viện tư nhân cao cấp giả định thuộc dự án LASA 1000 Themes. Website được thiết kế với mục đích trình diễn giao diện và công nghệ web.</p>
+          <p class="footer-disclaimer-notice" data-i18n="footer.disclaimer">Lưu ý y tế: Nội dung trên website chỉ mang tính chất minh họa trải nghiệm người dùng, không cấu thành lời khuyên y khoa, chỉ định chẩn đoán hay điều trị thực tế.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-i18n="footer.nav.title">Khám phá EliteCare</h4>
+          <ul class="footer-links">
+            <li><a href="../index.html" data-i18n="nav.home">Trang chủ</a></li>
+            <li><a href="about.html" data-i18n="nav.about">Giới thiệu</a></li>
+            <li><a href="services.html" data-i18n="nav.services">Chuyên khoa & Dịch vụ</a></li>
+            <li><a href="patient-guide.html" data-i18n="nav.guide">Hướng dẫn bệnh nhân</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-i18n="footer.service.title">Chuyên khoa mũi nhọn</h4>
+          <ul class="footer-links">
+            <li><a href="services.html" data-i18n="spec.cardiology.name">Tim mạch</a></li>
+            <li><a href="services.html" data-i18n="spec.gastroenterology.name">Tiêu hóa & Gan mật</a></li>
+            <li><a href="services.html" data-i18n="spec.neurology.name">Thần kinh & Giấc ngủ</a></li>
+            <li><a href="services.html" data-i18n="spec.preventive.name">Y học dự phòng & Tầm soát</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-i18n="footer.contact.title">Địa chỉ & Liên hệ</h4>
+          <div class="footer-contact-info">
+            <p data-i18n="footer.address">Khu đô thị Y tế Quốc tế, Quận 1, TP. Hồ Chí Minh (Địa chỉ mô phỏng minh họa)</p>
+            <p data-i18n="footer.tel">Hotline đặt hẹn: +84 (0) 28 3822 9999</p>
+            <p data-i18n="footer.email">Email: concierge@elitecare-hospital.vn</p>
+          </div>
+          <button type="button" class="btn btn-primary" data-booking-open data-booking-placement="footer">
+            <span data-i18n="nav.book">Đặt lịch khám</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p data-i18n="footer.rights">© 2026 EliteCare International Hospital. Mã giao diện LASA: MED-02. Bản quyền thuộc dự án LASA 1000 Themes.</p>
+        <a href="#main-content" class="btn-link" data-i18n="footer.backtotop">Về đầu trang</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Sticky Bar -->
+  <div class="mobile-sticky-bar" aria-label="Mobile Sticky Action">
+    <button type="button" class="btn btn-primary" data-booking-open data-booking-placement="mobile">
+      <span data-i18n="nav.book">Đặt lịch khám</span>
+    </button>
+  </div>
+
+  <!-- Shared Booking Dialog Modal -->
+  <dialog class="booking-dialog" data-booking-modal aria-labelledby="modal-booking-title">
+    <div class="modal-header">
+      <span class="eyebrow" data-i18n="modal.eyebrow">ĐẶT LỊCH HẸN TRỰC TUYẾN</span>
+      <h2 id="modal-booking-title" data-i18n="modal.title">Hành trình chăm sóc sức khỏe thượng lưu</h2>
+      <p class="modal-intro" data-i18n="modal.intro">Vui lòng hoàn tất thông tin bên dưới. Chuyên viên chăm sóc khách hàng EliteCare sẽ liên hệ xác nhận lịch khám phù hợp nhất.</p>
+      <button type="button" class="modal-close-btn" data-booking-close data-i18n-aria-label="modal.close" aria-label="Đóng cửa sổ">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"/>
+          <line x1="6" y1="6" x2="18" y2="18"/>
+        </svg>
+      </button>
+    </div>
+
+    <div class="modal-body">
+      <form data-booking-form novalidate>
+        <div class="form-grid">
+          <div class="form-group">
+            <label class="form-label" for="booking-name" data-i18n="form.name">Họ và tên</label>
+            <input type="text" id="booking-name" name="name" required class="form-input" data-i18n-placeholder="form.name.placeholder" placeholder="Ví dụ: Nguyễn Văn An" aria-describedby="error-name" autocomplete="off">
+            <p class="field-error" id="error-name" hidden></p>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="booking-phone" data-i18n="form.phone">Số điện thoại liên hệ</label>
+            <input type="tel" id="booking-phone" name="phone" required class="form-input" data-i18n-placeholder="form.phone.placeholder" placeholder="Ví dụ: 0901 234 567" aria-describedby="error-phone" autocomplete="off">
+            <p class="field-error" id="error-phone" hidden></p>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="booking-email" data-i18n="form.email">Email liên hệ</label>
+            <input type="email" id="booking-email" name="email" class="form-input" data-i18n-placeholder="form.email.placeholder" placeholder="Ví dụ: an.nguyen@example.com" aria-describedby="error-email" autocomplete="off">
+            <p class="field-error" id="error-email" hidden></p>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="booking-service" data-i18n="form.service">Chuyên khoa mong muốn</label>
+            <select id="booking-service" name="service" required class="form-select" aria-describedby="error-service">
+              <option value="" data-i18n="form.service.placeholder">Chọn chuyên khoa phù hợp</option>
+              <option value="general" data-i18n="spec.general.name">Nội tổng quát</option>
+              <option value="cardiology" data-i18n="spec.cardiology.name">Tim mạch</option>
+              <option value="gastroenterology" data-i18n="spec.gastroenterology.name">Tiêu hóa & Gan mật</option>
+              <option value="orthopedics" data-i18n="spec.orthopedics.name">Cơ xương khớp & Cột sống</option>
+              <option value="neurology" data-i18n="spec.neurology.name">Thần kinh & Giấc ngủ</option>
+              <option value="obgyn" data-i18n="spec.obgyn.name">Sản phụ khoa</option>
+              <option value="pediatrics" data-i18n="spec.pediatrics.name">Nhi khoa & Tiêm chủng</option>
+              <option value="preventive" data-i18n="spec.preventive.name">Y học dự phòng & Tầm soát</option>
+            </select>
+            <p class="field-error" id="error-service" hidden></p>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="booking-date" data-i18n="form.date">Ngày khám mong muốn</label>
+            <input type="date" id="booking-date" name="date" required class="form-input" aria-describedby="error-date">
+            <p class="field-error" id="error-date" hidden></p>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="booking-time" data-i18n="form.time">Khung giờ ưu tiên</label>
+            <select id="booking-time" name="time" required class="form-select" aria-describedby="error-time">
+              <option value="" data-i18n="form.time.placeholder">Chọn khung giờ thăm khám</option>
+              <option value="morning" data-i18n="form.time.morning">Buổi sáng — 08:00 – 12:00</option>
+              <option value="afternoon" data-i18n="form.time.afternoon">Buổi chiều — 13:30 – 17:30</option>
+            </select>
+            <p class="field-error" id="error-time" hidden></p>
+          </div>
+
+          <div class="form-group full-width">
+            <label class="form-label" for="booking-lang" data-i18n="form.language">Ngôn ngữ giao tiếp ưu tiên</label>
+            <select id="booking-lang" name="preferred_language" class="form-select">
+              <option value="vi" data-i18n="form.lang.vi">Tiếng Việt (Vietnamese)</option>
+              <option value="en" data-i18n="form.lang.en">Tiếng Anh (English)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-consent">
+          <input type="checkbox" id="booking-consent" name="consent" required aria-describedby="error-consent">
+          <label for="booking-consent" data-i18n="form.consent">Tôi hiểu đây là bản demo minh họa giao diện; thông tin cá nhân chỉ được kiểm tra tạm thời, không được gửi qua mạng hay lưu trữ.</label>
+        </div>
+        <p class="field-error" id="error-consent" hidden style="margin-top: -1rem; margin-bottom: 1rem;"></p>
+
+        <div class="form-submit-row">
+          <button type="submit" class="btn btn-primary">
+            <span data-i18n="form.submit">Gửi yêu cầu đặt lịch demo</span>
+          </button>
+        </div>
+      </form>
+
+      <div data-booking-status role="status" aria-live="polite" class="demo-status"></div>
+    </div>
+  </dialog>
+
+  <!-- Scripts -->
+  <script src="../assets/js/content.js"></script>
+  <script src="../assets/js/app.js"></script>
+</body>
+</html>

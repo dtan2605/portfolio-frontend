@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Đặt lịch spa — Lụa Pet Spa &amp; Shop</title>
+<meta name="description" content="Gửi yêu cầu đặt lịch tắm, cắt tỉa, spa cho chó mèo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Fraunces:opsz,wght@9..144,500&display=swap">
+<link rel="stylesheet" href="../assets/css/tokens.css">
+<link rel="stylesheet" href="../css/styles.css">
+<link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip-link" href="#main">Bỏ qua, tới nội dung chính</a>
+<p class="proto-notice">Bản nháp thiết kế (prototype) — ảnh, giá và thông tin liên hệ là chỗ trống chờ bổ sung; các form chưa kết nối hệ thống.</p>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="trang-chu.html"><span class="brand__name">Lụa</span><span class="brand__tag">Pet spa &amp; shop</span></a>
+    <nav id="site-nav" class="site-nav" aria-label="Menu chính"><ul><li><a href="dich-vu.html">Dịch vụ</a></li><li><a href="cua-hang.html">Cửa hàng</a></li><li><a href="gioi-thieu.html">Giới thiệu</a></li><li><a href="lien-he.html">Liên hệ</a></li></ul></nav>
+    <div class="header-actions">
+      <a class="cart-link" href="gio-hang.html" aria-label="Giỏ hàng: 2 sản phẩm"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-cart"/></svg><span class="cart-count" aria-hidden="true">2</span></a>
+      <a class="btn header-cta" href="dat-lich.html"><svg class="icon icon--sm" aria-hidden="true" focusable="false"><use href="#i-calendar"/></svg>Đặt lịch<span class="header-cta__long"> spa</span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><svg class="icon icon--sm icon-open" aria-hidden="true" focusable="false"><use href="#i-menu"/></svg><svg class="icon icon--sm icon-close" aria-hidden="true" focusable="false"><use href="#i-close"/></svg><span class="nav-toggle__label">Menu</span></button>
+    </div>
+  </div>
+</header>
+<main id="main">
+
+<section class="section section--tight"><div class="container">
+  <nav class="breadcrumb" aria-label="Đường dẫn"><ol><li><a href="trang-chu.html">Trang chủ</a></li><li aria-current="page">Đặt lịch spa</li></ol></nav>
+  <h1>Đặt lịch spa cho bé</h1>
+  <p class="lead">Điền 4 phần dưới đây. Cửa hàng sẽ gọi hoặc nhắn Zalo để xác nhận lịch. <span class="tag-pending">quy trình cần xác nhận</span></p>
+  <div class="layout-aside" style="margin-top:2rem">
+    <form data-proto action="#" method="post" aria-describedby="req-note">
+      <p id="req-note" class="small muted">Mục có dấu <span class="req">*</span> là bắt buộc.</p>
+      <fieldset class="group"><legend><span class="legend-num">1</span>Về bé</legend>
+        <div class="form-grid form-grid--2">
+          <fieldset class="field span-2" style="border:0;padding:0;margin:0"><legend>Bé là <span class="req" aria-hidden="true">*</span></legend>
+            <div class="options" style="margin-top:.5rem">
+              <label class="option"><input type="radio" name="species" value="cho" data-label="Chó" required data-error="Vui lòng chọn chó hoặc mèo." aria-describedby="species-error"><span><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-dog"/></svg><strong>Chó</strong></span></label>
+              <label class="option"><input type="radio" name="species" value="meo" data-label="Mèo" aria-describedby="species-error"><span><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-cat"/></svg><strong>Mèo</strong></span></label>
+            </div><span class="field-error" id="species-error"></span></fieldset>
+          <div class="field"><label for="weight">Cân nặng <span class="req" aria-hidden="true">*</span></label><select id="weight" name="weight" required data-error="Vui lòng chọn nhóm cân nặng." aria-describedby="weight-error"><option value="">Chọn cân nặng</option><option>Dưới 5 kg</option><option>5 – 10 kg</option><option>10 – 20 kg</option><option>20 – 30 kg</option><option>Trên 30 kg</option></select><span class="field-error" id="weight-error"></span></div>
+          <div class="field"><label for="breed">Giống  <span class="muted">(không bắt buộc)</span></label><input id="breed" name="breed" type="text" aria-describedby="breed-error" placeholder="VD: Poodle, mèo Anh lông ngắn"><span class="field-error" id="breed-error"></span></div>
+        </div>
+      </fieldset>
+      <fieldset class="group"><legend><span class="legend-num">2</span>Dịch vụ</legend>
+        <div class="options"><label class="option"><input type="radio" name="service" value="tam-say" data-label="Tắm & sấy khô" required data-error="Vui lòng chọn một dịch vụ."><span><strong>Tắm &amp; sấy khô</strong><span class="muted">Tắm bằng sữa tắm theo loại lông, sấy khô, chải gỡ rối, vệ sinh tai.</span></span></label><label class="option"><input type="radio" name="service" value="cat-tia" data-label="Tắm & cắt tỉa trọn gói"><span><strong>Tắm &amp; cắt tỉa trọn gói</strong><span class="muted">Bao gồm tắm sấy và cắt tỉa tạo kiểu theo giống hoặc theo yêu cầu.</span></span></label><label class="option"><input type="radio" name="service" value="spa-long" data-label="Spa dưỡng lông"><span><strong>Spa dưỡng lông</strong><span class="muted">Ủ dưỡng, chải mượt cho bé lông dài hoặc lông dễ rối.</span></span></label><label class="option"><input type="radio" name="service" value="le" data-label="Chăm sóc lẻ"><span><strong>Chăm sóc lẻ</strong><span class="muted">Cắt móng, vệ sinh tai, cạo lông bàn chân — làm riêng, không cần tắm.</span></span></label></div><span class="field-error" id="service-error"></span>
+      </fieldset>
+      <fieldset class="group"><legend><span class="legend-num">3</span>Ngày &amp; giờ</legend>
+        <div class="form-grid form-grid--2">
+          <div class="field"><label for="date">Ngày mong muốn <span class="req" aria-hidden="true">*</span></label><input id="date" name="date" type="date" aria-describedby="date-error" required data-error="Vui lòng chọn ngày từ hôm nay trở đi." data-min-today><span class="field-error" id="date-error"></span></div>
+          <div class="field"><label for="slot">Khung giờ <span class="req" aria-hidden="true">*</span></label><select id="slot" name="slot" required data-error="Vui lòng chọn khung giờ." aria-describedby="slot-error slot-help"><option value="">Chọn khung giờ</option><option>[08:00 – 10:00]</option><option>[10:00 – 12:00]</option><option>[13:30 – 15:30]</option><option>[15:30 – 17:30]</option></select><span class="help" id="slot-help">Khung giờ thật sẽ lấy từ hệ thống đặt lịch.</span><span class="field-error" id="slot-error"></span></div>
+          <label class="check span-2"><input type="checkbox" name="pickup" id="pickup"><span><svg class="icon icon--sm" aria-hidden="true" focusable="false"><use href="#i-car"/></svg> Tôi muốn được đưa đón bé tận nhà (nội thành) <span class="tag-pending">dịch vụ cần xác nhận</span></span></label>
+        </div>
+      </fieldset>
+      <fieldset class="group"><legend><span class="legend-num">4</span>Liên hệ</legend>
+        <div class="form-grid form-grid--2">
+          <div class="field"><label for="name">Họ tên <span class="req" aria-hidden="true">*</span></label><input id="name" name="name" type="text" aria-describedby="name-error" required data-error="Vui lòng nhập họ tên." autocomplete="name"><span class="field-error" id="name-error"></span></div>
+          <div class="field"><label for="phone">Số điện thoại / Zalo <span class="req" aria-hidden="true">*</span></label><input id="phone" name="phone" type="tel" aria-describedby="phone-error phone-help" required data-error="Số điện thoại cần 10 số, bắt đầu bằng 0." autocomplete="tel" inputmode="tel" pattern="0[0-9]{9}"><span class="help" id="phone-help">10 số, bắt đầu bằng 0</span><span class="field-error" id="phone-error"></span></div>
+          <div class="span-2"><div class="field"><label for="note">Ghi chú cho nhân viên  <span class="muted">(không bắt buộc)</span></label><textarea id="note" name="note" aria-describedby="note-error" placeholder="VD: bé sợ máy sấy, muốn cắt kiểu teddy"></textarea><span class="field-error" id="note-error"></span></div></div>
+        </div>
+      </fieldset>
+      <button class="btn" type="submit"><svg class="icon icon--sm" aria-hidden="true" focusable="false"><use href="#i-calendar"/></svg>Gửi yêu cầu đặt lịch</button>
+      <div class="status" data-proto-status role="status" tabindex="-1" hidden><strong>Bản prototype — yêu cầu đặt lịch chưa được gửi.</strong> Thông tin đã hợp lệ, nhưng trang này chưa kết nối hệ thống. Khi dựng WordPress, bước này sẽ gửi tới plugin đặt lịch.</div>
+    </form>
+    <aside class="aside-sticky" aria-label="Tóm tắt lịch hẹn">
+      <div class="panel panel--shadow" data-booking-summary>
+        <h2 style="font-size:var(--text-xl)">Tóm tắt</h2>
+        <ul class="summary">
+          <li><span>Bé</span><span data-sum="species"></span></li>
+          <li><span>Cân nặng</span><span data-sum="weight"></span></li>
+          <li><span>Dịch vụ</span><span data-sum="service"></span></li>
+          <li><span>Ngày</span><span data-sum="date"></span></li>
+          <li><span>Khung giờ</span><span data-sum="slot"></span></li>
+          <li><span>Đưa đón</span><span data-sum="pickup"></span></li>
+        </ul>
+        <div class="summary-total"><span>Giá dự kiến</span><span>[Giá]</span></div>
+        <p class="small muted">Giá cuối cùng xác nhận khi nhân viên xem tình trạng lông.</p>
+      </div>
+      <div class="panel" style="margin-top:1rem">
+        <ul class="info-list small"><li><svg class="icon icon--sm" aria-hidden="true" focusable="false"><use href="#i-clock"/></svg><span>Giờ mở cửa: [cần bổ sung]</span></li><li><svg class="icon icon--sm" aria-hidden="true" focusable="false"><use href="#i-pin"/></svg><span>[Địa chỉ cửa hàng]</span></li><li><svg class="icon icon--sm" aria-hidden="true" focusable="false"><use href="#i-calendar"/></svg><span>Chính sách đổi/hủy lịch: [cần bổ sung]</span></li></ul>
+      </div>
+    </aside>
+  </div>
+</div></section>
+
+</main>
+<footer class="site-footer on-dark">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="trang-chu.html"><span class="brand__name">Lụa</span><span class="brand__tag" style="color:inherit">Pet spa &amp; shop</span></a>
+        <p class="small" style="margin-top:1rem">Spa, grooming và đồ dùng chăm sóc cho chó mèo nội thành. <span class="tag-pending" style="color:inherit;border-color:currentColor">Tên tạm</span></p>
+      </div>
+      <div><h2>Dịch vụ</h2><ul><li><a href="dich-vu.html">Dịch vụ &amp; bảng giá</a></li><li><a href="dat-lich.html">Đặt lịch spa</a></li></ul></div>
+      <div><h2>Cửa hàng</h2><ul><li><a href="cua-hang.html">Tất cả sản phẩm</a></li><li><a href="gio-hang.html">Giỏ hàng</a></li></ul></div>
+      <div><h2>Liên hệ</h2><ul><li>[Địa chỉ cửa hàng]</li><li>[Số điện thoại]</li><li>[Giờ mở cửa]</li><li><a href="lien-he.html">Tất cả kênh liên hệ</a></li></ul></div>
+    </div>
+    <p class="footer-bottom">© [Năm] [Tên pháp lý của cửa hàng]. Trang chính sách đổi trả, giao hàng, bảo mật sẽ bổ sung trước khi bán online.</p>
+  </div>
+</footer>
+<nav class="quick-contact on-dark" aria-label="Liên hệ nhanh">
+  <a href="lien-he.html#kenh"><svg class="icon icon--sm" aria-hidden="true" focusable="false"><use href="#i-phone"/></svg>Gọi</a>
+  <a href="lien-he.html#kenh"><svg class="icon icon--sm" aria-hidden="true" focusable="false"><use href="#i-chat"/></svg>Zalo</a>
+  <a href="lien-he.html#kenh"><svg class="icon icon--sm" aria-hidden="true" focusable="false"><use href="#i-chat"/></svg>Messenger</a>
+</nav>
+<script src="../js/icons.js"></script>
+<script src="../js/main.js"></script>
+</body>
+</html>

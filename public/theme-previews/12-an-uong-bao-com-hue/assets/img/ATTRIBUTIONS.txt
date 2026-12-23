@@ -1,0 +1,32 @@
+ATTRIBUTIONS — bao-com-hue (web/assets/img)
+Nguồn: Unsplash (Unsplash License), tải 2026-10-23, nén ≤230 KB. Ảnh minh hoạ, không phải quán/món thật.
+
+file	unsplash page	alt
+bun-bo-ot.jpg	https://unsplash.com/photos/white-ceramic-bowl-with-soup-and-green-leaves-rcHHKG01IPY	white ceramic bowl with soup and green leaves
+bun-bo-to.jpg	https://unsplash.com/photos/a-bowl-of-vietnamese-noodle-soup-with-tofu-and-herbs-5DQpeAZfVUE	A bowl of vietnamese noodle soup with tofu and herbs
+bun-bo-thit.jpg	https://unsplash.com/photos/a-bowl-of-food-on-a-table--DK8xQ74plc	a bowl of food on a table
+bun-tom.jpg	https://unsplash.com/photos/pasta-with-green-leaf-vegetable-in-white-ceramic-bowl-OGxO48Zuf8w	pasta with green leaf vegetable in white ceramic bowl
+hen-xao.jpg	https://unsplash.com/photos/a-bowl-of-food-MkbonQLHzFU	a bowl of food
+hen-dia.jpg	https://unsplash.com/photos/a-white-plate-topped-with-clams-and-parsley-D3O4wRPbIyE	a white plate topped with clams and parsley
+mam-hue.jpg	https://unsplash.com/photos/a-table-full-of-food-M5p7rFcwjls	a table full of food
+canh-chua-hue.jpg	https://unsplash.com/photos/a-spoonful-of-fish-stew-with-vegetables-Zgl2ERr7yj4	A spoonful of fish stew with vegetables
+rau-song.jpg	https://unsplash.com/photos/cooked-food-on-white-ceramic-plate-bi0JxH6W6Xg	cooked food on white ceramic plate
+mi-to.jpg	https://unsplash.com/photos/mi-quang-noodle-bowl-with-chicken-q9y5Qy672YE	A bowl of mi quang noodles with chicken, egg, and rice cracker
+nem-lui.jpg	https://unsplash.com/photos/green-and-white-plastic-pack-D2a22ip5iSI	green and white plastic pack
+banh-da-lon.jpg	https://unsplash.com/photos/green-and-white-round-plastic-container-y2F7Pr6ok8M	green and white round plastic container
+che-ly.jpg	https://unsplash.com/photos/a-refreshing-mango-dessert-topped-with-strawberry-yWXWetOtEbc	A refreshing mango dessert topped with strawberry
+hue-dien.jpg	https://unsplash.com/photos/a-large-building-with-a-long-walkway-in-front-of-it-HYeF2tme2fU	A large building with a long walkway in front of it
+hue-truong-lang.jpg	https://unsplash.com/photos/a-large-building-with-a-green-lawn-in-front-of-it-KdnnRHEc9VQ	a large building with a green lawn in front of it
+ngo-mon.jpg	https://unsplash.com/photos/a-couple-of-people-standing-next-to-a-tall-building-r1JY7UkGMec	a couple of people standing next to a tall building
+mai-ngoi.jpg	https://unsplash.com/photos/a-building-with-a-large-roof-e1dYy_k8vNI	a building with a large roof
+cua-son.jpg	https://unsplash.com/photos/a-person-walking-through-a-doorway-Jx-RTey4fQE	a person walking through a doorway
+thuyen-rong.jpg	https://unsplash.com/photos/a-boat-that-is-sitting-on-the-side-of-the-water-U8SOCzoAoAs	a boat that is sitting on the side of the water
+song-huong.jpg	https://unsplash.com/photos/boats-on-a-river-with-mountains-under-a-cloudy-sky-2PG-8njI0Qc	Boats on a river with mountains under a cloudy sky
+do-song.jpg	https://unsplash.com/photos/dragon-boat-on-river-with-mountain-4IRxTQwSWAo	A dragon boat on a river with a mountain in the background
+pho-non-la.jpg	https://unsplash.com/photos/woman-wearing-conical-hat-walking-down-street-wVvwlanu8Ls	Woman wearing conical hat walking down street
+cho-mau.jpg	https://unsplash.com/photos/a-colorful-display-of-conical-hats-at-an-outdoor-market-kz-CNdzG9OA	A colorful display of conical hats at an outdoor market
+xe-dap.jpg	https://unsplash.com/photos/person-cycling-on-city-street-2qZolH6Oq_k	A person wearing a conical hat cycling past motorbikes on a city street
+com-dia.jpg	https://unsplash.com/photos/a-plate-of-rice-with-grilled-chicken-and-fried-egg-g0Xbz3bVrSA	A plate of rice with grilled chicken and fried egg
+to-com.jpg	https://unsplash.com/photos/a-black-bowl-filled-with-meat-and-vegetables-LndA2Thz58c	a black bowl filled with meat and vegetables
+quan-sang.jpg	https://unsplash.com/photos/a-restaurant-with-yellow-walls-and-wooden-tables-6BO-DVSBtqs	a restaurant with yellow walls and wooden tables
+ban-an.jpg	https://unsplash.com/photos/ramen-on-bowl-0BhsN70JVA8	ramen on bowl

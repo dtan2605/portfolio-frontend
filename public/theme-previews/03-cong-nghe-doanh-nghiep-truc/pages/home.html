@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TRỤC Kiến trúc &amp; Xây dựng — Hồ sơ năng lực</title>
+  <meta name="description" content="Thiết kế kiến trúc, thi công xây dựng, hoàn thiện và quản lý dự án cho nhà ở, văn phòng và nhà xưởng. Gửi yêu cầu báo giá.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=JetBrains+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="../styles.css">
+  <script src="../scripts.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Bỏ qua đến nội dung chính</a>
+
+<!-- Structural axes A–E (decorative drawing grid) -->
+<div class="axes" aria-hidden="true"><div class="axes__frame"></div></div>
+
+<!-- Rail navigation — REQ-NAV-001 -->
+<header class="rail">
+  <a class="rail__brand" href="#a-00" aria-label="TRỤC Kiến trúc và Xây dựng — về đầu trang"><b>TRỤC</b></a>
+  <button class="rail__toggle" type="button" aria-expanded="false" aria-controls="rail-panel">
+    Mục lục
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
+  </button>
+  <div class="rail__panel" id="rail-panel">
+    <nav class="rail__nav" aria-label="Mục lục hồ sơ">
+      <ol>
+        <li><a href="#a-01"><span>A-01</span><strong>Hồ sơ</strong></a></li>
+        <li><a href="#a-02"><span>A-02</span><strong>Năng lực</strong></a></li>
+        <li><a href="#a-03"><span>A-03</span><strong>Tiến độ</strong></a></li>
+        <li><a href="#a-04"><span>A-04</span><strong>Công trình</strong></a></li>
+        <li><a href="#a-05"><span>A-05</span><strong>Cao độ</strong></a></li>
+        <li><a href="#a-06"><span>A-06</span><strong>Liên hệ</strong></a></li>
+      </ol>
+    </nav>
+    <a class="rail__cta" href="#a-06">Yêu cầu báo giá</a>
+  </div>
+</header>
+
+<div class="page">
+<main id="main">
+
+  <!-- A-00 COVER — REQ-HERO-001 -->
+  <section class="cover" id="a-00" aria-labelledby="cover-title">
+    <div class="container">
+      <div class="axis-labels" aria-hidden="true"><span>A</span><span>B</span><span>C</span><span>D</span><span>E</span></div>
+      <div class="cover__grid">
+        <div class="cover__text">
+          <p class="mono muted">A-00 · Hồ sơ năng lực · Kiến trúc &amp; Xây dựng</p>
+          <h1 id="cover-title">Xây đúng bản vẽ. <span class="hl">Giữ đúng lời hứa.</span></h1>
+          <p class="cover__lead">TRỤC thiết kế và thi công nhà ở, văn phòng, nhà xưởng — một đầu mối từ nét vẽ đầu tiên đến ngày bàn giao, với tiến độ và chi phí được ghi rõ trên giấy.</p>
+          <div class="cover__actions">
+            <a class="btn" href="#a-06">Yêu cầu báo giá</a>
+            <a class="link-line" href="#a-04">Xem công trình</a>
+          </div>
+        </div>
+        <div class="cover__visual">
+          <div class="dim dim--h" aria-hidden="true"><span>12 000</span></div>
+          <div class="dim dim--v" aria-hidden="true"><span>15 000</span></div>
+          <figure class="media media--stock">
+            <img src="https://images.unsplash.com/photo-1533378890784-b2a5b0a59d40?w=1000&q=75&auto=format&fit=crop" width="800" height="1000" alt="Ảnh chụp từ trên cao: công nhân đặt lưới thép sàn trên công trường">
+          </figure>
+        </div>
+        <dl class="title-block" aria-label="Khung tên hồ sơ">
+          <div class="title-block__brand"><dt>Đơn vị</dt><dd>TRỤC Kiến trúc &amp; Xây dựng</dd></div>
+          <div><dt>Lĩnh vực</dt><dd>Thiết kế · Thi công · Hoàn thiện</dd></div>
+          <div><dt>Chứng chỉ năng lực</dt><dd>[Hạng — cập nhật]</dd></div>
+          <div><dt>Trụ sở</dt><dd>[Địa chỉ — cập nhật]</dd></div>
+          <div><dt>Bản vẽ</dt><dd>A-00 / 06</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- A-01 PROFILE — REQ-PROFILE-001 -->
+  <section class="section" id="a-01" aria-labelledby="profile-title">
+    <div class="container">
+      <div class="sheet-head">
+        <div class="sheet-head__code">Bản vẽ <b>A-01</b></div>
+        <h2 id="profile-title">Hồ sơ doanh nghiệp</h2>
+      </div>
+      <div class="profile">
+        <p class="profile__statement">Mỗi công trình bắt đầu bằng một <em>trục</em> — đường thẳng mọi thứ khác căn theo. Với chúng tôi, trục ấy là <em>bản vẽ đúng</em> và <em>cam kết rõ ràng</em>.</p>
+        <div class="profile__body">
+          <p>TRỤC là đơn vị thiết kế – thi công trọn gói. Kiến trúc sư, kỹ sư kết cấu và đội thi công làm việc trên cùng một bộ hồ sơ, nên điều được vẽ ra là điều được xây lên.</p>
+          <p>Chúng tôi nhận công trình nhà ở phố, biệt thự, văn phòng và nhà xưởng quy mô vừa, cho cả chủ nhà và doanh nghiệp.</p>
+          <span class="draft-note">Bản nháp: giới thiệu và loại công trình cần doanh nghiệp xác nhận</span>
+        </div>
+        <aside class="notes" aria-labelledby="notes-title">
+          <h3 id="notes-title">Ghi chú chung</h3>
+          <ol>
+            <li><strong>Một bộ hồ sơ.</strong>Thiết kế, dự toán và thi công dùng chung số liệu.</li>
+            <li><strong>Chi phí trên giấy.</strong>Dự toán theo hạng mục; phát sinh được báo trước khi làm.</li>
+            <li><strong>Tiến độ công khai.</strong>Chủ đầu tư nhận báo cáo tiến độ và ảnh công trường định kỳ.</li>
+          </ol>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- A-02 CAPABILITY SCHEDULE — REQ-SERV-001 -->
+  <section class="section" id="a-02" aria-labelledby="serv-title" style="padding-top:0">
+    <div class="container">
+      <div class="sheet-head">
+        <div class="sheet-head__code">Bản vẽ <b>A-02</b></div>
+        <h2 id="serv-title">Bảng thống kê năng lực</h2>
+        <p>Năm hạng mục có thể nhận riêng lẻ hoặc trọn gói. Mỗi hạng mục có sản phẩm bàn giao cụ thể.</p>
+      </div>
+      <div class="schedule-wrap">
+        <div>
+        <table class="schedule">
+          <thead><tr><th scope="col">Mã</th><th scope="col">Hạng mục</th><th scope="col">Phạm vi</th><th scope="col">Bàn giao</th></tr></thead>
+          <tbody>
+            <tr data-img="1503387762-592deb58ef4e" data-alt="Kiến trúc sư vẽ phác thảo bằng bút chì và thước">
+              <td>TK-01</td><td>Thiết kế kiến trúc</td><td data-label="Phạm vi">Khảo sát hiện trạng, ý tưởng mặt bằng – mặt đứng, phối cảnh</td><td data-label="Bàn giao">Hồ sơ thiết kế cơ sở, phối cảnh 3D</td>
+            </tr>
+            <tr data-img="1603901622056-0a5bee231395" data-alt="Bản vẽ kỹ thuật cùng bút chì và thước kim loại">
+              <td>KC-02</td><td>Kết cấu &amp; M&amp;E</td><td data-label="Phạm vi">Tính toán kết cấu, điện, cấp thoát nước, điều hòa</td><td data-label="Bàn giao">Hồ sơ thiết kế kỹ thuật, dự toán</td>
+            </tr>
+            <tr data-img="1587582423116-ec07293f0395" data-alt="Công nhân đội mũ bảo hộ làm việc trên khung công trình">
+              <td>TC-03</td><td>Thi công xây dựng</td><td data-label="Phạm vi">Móng, khung, tường, mái — theo hồ sơ và tiến độ đã duyệt</td><td data-label="Bàn giao">Phần thô nghiệm thu, nhật ký công trình</td>
+            </tr>
+            <tr data-img="1791763259248-dc41a1e9f84c" data-alt="Không gian bên trong nhà xưởng với cửa sổ lưới lớn">
+              <td>HT-04</td><td>Hoàn thiện &amp; nội thất</td><td data-label="Phạm vi">Trát, sơn, ốp lát, trần, cửa, nội thất cố định</td><td data-label="Bàn giao">Công trình hoàn thiện, bản vẽ hoàn công</td>
+            </tr>
+            <tr data-img="1536895058696-a69b1c7ba34f" data-alt="Công trường cao tầng với cần cẩu lúc chiều tối">
+              <td>QL-05</td><td>Quản lý dự án</td><td data-label="Phạm vi">Giám sát chất lượng, an toàn, tiến độ và chi phí</td><td data-label="Bàn giao">Báo cáo định kỳ, hồ sơ quyết toán</td>
+            </tr>
+          </tbody>
+        </table>
+        <span class="draft-note">Phạm vi đề xuất — cần doanh nghiệp xác nhận</span>
+        </div>
+        <figure class="schedule-preview" aria-hidden="true">
+          <div class="media media--stock"><img id="schedule-img" src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=700&q=75&auto=format&fit=crop" width="528" height="704" alt=""></div>
+          <figcaption class="mono muted" id="schedule-cap">TK-01 · Thiết kế kiến trúc</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- A-03 SCHEDULE OF WORKS (GANTT) — REQ-PROC-001 -->
+  <section class="section dark" id="a-03" aria-labelledby="proc-title">
+    <div class="container">
+      <div class="sheet-head">
+        <div class="sheet-head__code">Bản vẽ <b>A-03</b></div>
+        <h2 id="proc-title">Tiến độ một công trình</h2>
+        <p>Bảy giai đoạn, từ buổi khảo sát đầu tiên đến ngày bàn giao chìa khóa. Biểu đồ dưới đây là ví dụ cho một nhà ở khoảng 300 m² sàn — mỗi công trình sẽ có tiến độ riêng.</p>
+      </div>
+      <div class="gantt" role="table" aria-label="Tiến độ ví dụ theo tháng">
+        <div class="gantt__row gantt__head" role="row">
+          <div class="gantt__name" role="columnheader">Giai đoạn</div>
+          <div class="gantt__track" role="columnheader" aria-label="Tháng 1 đến tháng 10"><span>T1</span><span>T2</span><span>T3</span><span>T4</span><span>T5</span><span>T6</span><span>T7</span><span>T8</span><span>T9</span><span>T10</span></div>
+        </div>
+        <div class="gantt__row" role="row"><div class="gantt__name" role="cell"><span>01</span>Khảo sát &amp; tư vấn</div><div class="gantt__track" role="cell" aria-label="Tháng 1"><i class="gantt__bar" style="--s:1;--e:2"></i></div></div>
+        <div class="gantt__row" role="row"><div class="gantt__name" role="cell"><span>02</span>Thiết kế ý tưởng</div><div class="gantt__track" role="cell" aria-label="Tháng 1 đến tháng 2"><i class="gantt__bar" style="--s:1;--e:3"></i></div></div>
+        <div class="gantt__row" role="row"><div class="gantt__name" role="cell"><span>03</span>Thiết kế kỹ thuật &amp; dự toán</div><div class="gantt__track" role="cell" aria-label="Tháng 2 đến tháng 3"><i class="gantt__bar" style="--s:2;--e:4"></i></div></div>
+        <div class="gantt__row" role="row"><div class="gantt__name" role="cell"><span>04</span>Xin phép xây dựng</div><div class="gantt__track" role="cell" aria-label="Tháng 3 đến tháng 4"><i class="gantt__bar" style="--s:3;--e:5"></i></div></div>
+        <div class="gantt__row" role="row"><div class="gantt__name" role="cell"><span>05</span>Thi công phần thô</div><div class="gantt__track" role="cell" aria-label="Tháng 4 đến tháng 7"><i class="gantt__bar" style="--s:4;--e:8"></i></div></div>
+        <div class="gantt__row" role="row"><div class="gantt__name" role="cell"><span>06</span>Hoàn thiện &amp; nội thất</div><div class="gantt__track" role="cell" aria-label="Tháng 7 đến tháng 9"><i class="gantt__bar" style="--s:7;--e:10"></i></div></div>
+        <div class="gantt__row" role="row"><div class="gantt__name" role="cell"><span>07</span>Nghiệm thu &amp; bàn giao</div><div class="gantt__track" role="cell" aria-label="Tháng 10, sau đó bảo hành"><i class="gantt__bar gantt__bar--ongoing" style="--s:10;--e:11"></i></div></div>
+      </div>
+      <div class="gantt__legend"><span><i></i>Thời gian thực hiện</span><span><i class="ongoing"></i>Bàn giao, tiếp nối bảo hành</span></div>
+      <span class="draft-note">Ví dụ minh họa — không phải cam kết tiến độ</span>
+    </div>
+  </section>
+
+  <!-- A-04 WORKS — REQ-WORK-001 -->
+  <section class="section" id="a-04" aria-labelledby="works-title">
+    <div class="container">
+      <div class="sheet-head">
+        <div class="sheet-head__code">Bản vẽ <b>A-04</b></div>
+        <h2 id="works-title">Công trình tiêu biểu</h2>
+        <p>Bốn loại công trình chúng tôi nhận. Ảnh và thông số dưới đây là mẫu, sẽ thay bằng công trình thật của doanh nghiệp.</p>
+      </div>
+      <div class="works">
+        <article class="work">
+          <figure class="media media--stock"><img src="https://images.unsplash.com/photo-1722421492323-eaf9c401befe?w=1100&q=75&auto=format&fit=crop" width="880" height="1100" alt="Nhà phố ba tầng ốp đá, ban công kính, chụp lúc chiều tối" loading="lazy"></figure>
+          <div class="work__plate"><span class="mono">CT-01</span><h3>Nhà ở phố</h3><p>[Địa điểm] · [Năm] · [Diện tích sàn] m²</p></div>
+        </article>
+        <article class="work">
+          <figure class="media media--stock"><img src="https://images.unsplash.com/photo-1613977257363-707ba9348227?w=800&q=75&auto=format&fit=crop" width="800" height="600" alt="Biệt thự trắng hiện đại có hồ bơi" loading="lazy"></figure>
+          <div class="work__plate"><span class="mono">CT-02</span><h3>Biệt thự</h3><p>[Địa điểm] · [Năm] · [Diện tích sàn] m²</p></div>
+        </article>
+        <article class="work">
+          <figure class="media media--stock"><img src="https://images.unsplash.com/photo-1619985730446-20b8ba0cb436?w=800&q=75&auto=format&fit=crop" width="800" height="800" alt="Ảnh đen trắng góc tòa nhà văn phòng ốp gạch" loading="lazy"></figure>
+          <div class="work__plate"><span class="mono">CT-03</span><h3>Văn phòng</h3><p>[Địa điểm] · [Năm] · [Diện tích sàn] m²</p></div>
+        </article>
+        <article class="work">
+          <figure class="media media--stock"><img src="https://images.unsplash.com/photo-1771530789155-b1f03fbf82b5?w=1600&q=75&auto=format&fit=crop" width="1600" height="700" alt="Nội thất nhà xưởng trống với sàn bê tông đánh bóng và khung thép" loading="lazy"></figure>
+          <div class="work__plate"><span class="mono">CT-04</span><h3>Nhà xưởng</h3><p>[Địa điểm] · [Năm] · [Diện tích sàn] m²</p></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- A-05 HISTORY AS BUILDING SECTION — REQ-HIST-001 -->
+  <section class="section" id="a-05" aria-labelledby="hist-title" style="padding-top:0">
+    <div class="container">
+      <div class="sheet-head">
+        <div class="sheet-head__code">Mặt cắt <b>A-05</b></div>
+        <h2 id="hist-title">Mỗi năm, thêm một tầng</h2>
+        <p>Lịch sử doanh nghiệp đọc như một mặt cắt công trình: từ nền móng ở dưới cùng đến tầng đang xây hôm nay.</p>
+      </div>
+      <ol class="section-cut" reversed>
+        <li class="level level--now"><div class="level__elev">+14.400</div><div class="level__year">Nay</div><div><h3>Thiết kế – thi công trọn gói</h3><p>Nhận nhà ở, văn phòng và nhà xưởng với một đầu mối duy nhất.</p></div></li>
+        <li class="level"><div class="level__elev">+10.800</div><div class="level__year">[Năm]</div><div><h3>Mở rộng sang nhà xưởng</h3><p>Bổ sung năng lực thi công kết cấu thép và nền công nghiệp.</p></div></li>
+        <li class="level"><div class="level__elev">+7.200</div><div class="level__year">[Năm]</div><div><h3>Thành lập đội thi công riêng</h3><p>Chủ động nhân lực, thiết bị và chất lượng tại công trường.</p></div></li>
+        <li class="level"><div class="level__elev">+3.600</div><div class="level__year">[Năm]</div><div><h3>Công trình đầu tiên được bàn giao</h3><p>[Mô tả ngắn về công trình — cập nhật]</p></div></li>
+        <li class="level"><div class="level__elev">±0.000</div><div class="level__year">[Năm]</div><div><h3>Nền móng: văn phòng thiết kế</h3><p>Khởi đầu từ một nhóm kiến trúc sư.</p></div></li>
+      </ol>
+      <div class="ground" aria-hidden="true"></div>
+      <span class="draft-note">Mốc mẫu — thay bằng lịch sử thật của doanh nghiệp</span>
+    </div>
+  </section>
+
+  <!-- A-06 REQUEST FOR QUOTATION — REQ-CONTACT-001 -->
+  <section class="section section--solid" id="a-06" aria-labelledby="req-title" style="background:var(--color-surface)">
+    <div class="container">
+      <div class="sheet-head">
+        <div class="sheet-head__code">Phiếu <b>A-06</b></div>
+        <h2 id="req-title">Phiếu yêu cầu báo giá</h2>
+        <p>Cho chúng tôi biết về công trình. Kỹ sư phụ trách sẽ liên hệ để hẹn khảo sát và gửi báo giá sơ bộ.</p>
+      </div>
+      <div class="request">
+        <div class="request__info">
+          <p class="muted">Thông tin càng cụ thể, báo giá sơ bộ càng sát. Chưa có bản vẽ? Không sao — chúng tôi bắt đầu từ khảo sát.</p>
+          <dl>
+            <div><dt>Điện thoại</dt><dd>[cập nhật]</dd></div>
+            <div><dt>Email</dt><dd>[cập nhật]</dd></div>
+            <div><dt>Trụ sở</dt><dd>[Địa chỉ — cập nhật]</dd></div>
+            <div><dt>Giờ làm việc</dt><dd>[cập nhật]</dd></div>
+          </dl>
+        </div>
+        <form class="sheet" id="quote-form" novalidate aria-describedby="form-note">
+          <div class="sheet__body">
+            <div class="field">
+              <label for="name">Người liên hệ <span class="req" aria-hidden="true">*</span></label>
+              <input id="name" name="name" autocomplete="name" required aria-describedby="name-error">
+              <span class="field__error" id="name-error" aria-live="polite"></span>
+            </div>
+            <div class="field">
+              <label for="company">Công ty / Chủ đầu tư</label>
+              <input id="company" name="company" autocomplete="organization">
+            </div>
+            <div class="field">
+              <label for="phone">Điện thoại <span class="req" aria-hidden="true">*</span></label>
+              <input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required aria-describedby="phone-error">
+              <span class="field__error" id="phone-error" aria-live="polite"></span>
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" autocomplete="email" aria-describedby="email-error">
+              <span class="field__error" id="email-error" aria-live="polite"></span>
+            </div>
+            <fieldset class="field field--full">
+              <legend>Loại công trình</legend>
+              <div class="tiles">
+                <label><input type="radio" name="type" value="nha-o"> Nhà ở</label>
+                <label><input type="radio" name="type" value="biet-thu"> Biệt thự</label>
+                <label><input type="radio" name="type" value="van-phong"> Văn phòng</label>
+                <label><input type="radio" name="type" value="nha-xuong"> Nhà xưởng</label>
+              </div>
+            </fieldset>
+            <fieldset class="field field--full">
+              <legend>Hạng mục cần báo giá</legend>
+              <div class="tiles tiles--3">
+                <label><input type="checkbox" name="scope" value="thiet-ke"> Thiết kế</label>
+                <label><input type="checkbox" name="scope" value="thi-cong"> Thi công</label>
+                <label><input type="checkbox" name="scope" value="hoan-thien"> Hoàn thiện</label>
+              </div>
+            </fieldset>
+            <div class="field">
+              <label for="location">Địa điểm xây dựng</label>
+              <input id="location" name="location" placeholder="Quận/huyện, tỉnh/thành">
+            </div>
+            <div class="field">
+              <label for="area">Diện tích sàn dự kiến (m²)</label>
+              <input id="area" name="area" type="number" min="0" inputmode="numeric">
+            </div>
+            <div class="field field--full">
+              <label for="start">Dự kiến khởi công</label>
+              <select id="start" name="start">
+                <option value="">Chưa xác định</option>
+                <option>Trong 3 tháng tới</option>
+                <option>3 – 6 tháng tới</option>
+                <option>Sau 6 tháng</option>
+              </select>
+            </div>
+            <div class="field field--full">
+              <label for="brief">Mô tả công trình</label>
+              <textarea id="brief" name="brief" placeholder="Số tầng, công năng, hiện trạng khu đất, ngân sách dự kiến…"></textarea>
+            </div>
+          </div>
+          <div class="form__status" id="form-status" role="status" tabindex="-1" hidden>Đã nhận phiếu yêu cầu (bản mẫu). Kỹ sư phụ trách sẽ liên hệ lại để hẹn khảo sát.</div>
+          <div class="sheet__foot">
+            <span class="mono" id="form-note">Bản mẫu: phiếu chỉ kiểm tra thông tin, chưa gửi đi</span>
+            <button class="btn" type="submit">Gửi phiếu yêu cầu</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer__row">
+      <div><span class="mono">Đơn vị</span>TRỤC Kiến trúc &amp; Xây dựng<br>(tên tạm)</div>
+      <div><span class="mono">Trụ sở</span>[Địa chỉ — cập nhật]</div>
+      <div><span class="mono">Liên hệ</span>[Điện thoại]<br>[Email]</div>
+      <div><span class="mono">Hồ sơ</span><a href="#a-00">Về đầu trang ↑</a></div>
+    </div>
+    <p class="footer__mark" aria-hidden="true">TRỤC</p>
+    <p class="footer__legal">© 2026 · Bản thiết kế nháp — chờ duyệt · Mã số thuế: [cập nhật]</p>
+  </div>
+</footer>
+</div>
+</body>
+</html>

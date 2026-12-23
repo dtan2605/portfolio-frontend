@@ -1,0 +1,28 @@
+ATTRIBUTIONS — mau-binhminh-fresh (web/assets/img)
+Nguồn: Wikimedia Commons, truy xuất qua API 2026-10-20 (iiurlwidth=1920, crop PIL):
+crop chi tiết: docs/research/reference-audit.md.
+
+1. hero-clinic.webp  (1920x1080, crop (0,170,1920,1250))
+   Source: File:Dental treatment room featuring equipment and a chair in a modern clinic.jpg
+   License: CC BY 2.0
+   Artist: Shixart1985 — https://commons.wikimedia.org/wiki/User:Shixart1985
+   Page: https://commons.wikimedia.org/wiki/File:Dental_treatment_room_featuring_equipment_and_a_chair_in_a_modern_clinic.jpg
+
+2. detail-tray.webp  (1160x560, crop (260,420,1420,980)) — cùng file nguồn với (1)
+   License: CC BY 2.0 — Artist: Shixart1985
+
+3. kid-care.webp  (740x740, crop (520,60,1260,800))
+   Source: File:LAMAT 2026 dental team brightens young smiles (9549683).jpg
+   License: Public domain (U.S. Air Force)
+   Artist: U.S. Air Force photo by Staff Sgt. Dakota Carter
+   Page: https://commons.wikimedia.org/wiki/File:LAMAT_2026_dental_team_brightens_young_smiles_(9549683).jpg
+
+4. smile-community.webp  (700x1191, crop (430,90,1130,1281))
+   Source: File:Pacific Friendship 2025- Vietnamese, US Army Dentists all smiles at Dentistry Exchange (9311999).jpg
+   License: Public domain (U.S. Army)
+   Artist: U.S. Army photo by Sgt. 1st Class Timothy Hughes
+   Page: https://commons.wikimedia.org/wiki/File:Pacific_Friendship_2025-_Vietnamese,_US_Army_Dentists_all_smiles_at_Dentistry_Exchange_(9311999).jpg
+
+Tải về nhưng KHÔNG dùng (đã xoá khỏi web/): chair-room.webp (crop trùng hero), team-group.webp (crop có cờ/context chính trị — không dùng cho demo thương mại), invisalign.jpg, belize-*.jpg, treatingoldman.jpg, assistant.jpg, hygienist.jpg, waiting-room.jpg, nara-office.jpg, belfast-dentist.jpg, karvc-office.jpg, mannheim-room.jpg, office-visit.jpg, peterson-*.jpg, navy-award-*.jpg, pacific-friendship-9312005.jpg (meta giữ trong reference-audit.md).
+
+Ghi honest: ảnh người thật trên site chỉ dùng làm "ảnh minh hoạ" (băng story/cộng đồng) — KHÔNG giả danh nhân viên phòng khám. CC BY 2.0 yêu cầu giữ attribution khi triển khai thật.

@@ -1,0 +1,47 @@
+/* Trầu Cau Wedding — design tokens (DRAFT, awaiting approval).
+   Contrast values calculated in design/color-typography-spec.md. */
+:root {
+  /* Color */
+  --color-canvas: #F8F3EA;        /* ngà — page background */
+  --color-surface: #FFFDF8;       /* giấy — forms, raised areas */
+  --color-sand: #EFE5D4;          /* alternate section */
+  --color-text: #2B201C;
+  --color-text-muted: #5E504A;
+  --color-primary: #8A2C22;       /* đỏ son trầm — CTA, links */
+  --color-primary-dark: #6E2219;  /* bands, footer, hover */
+  --color-on-primary: #FBF4E8;
+  --color-accent: #B48A45;        /* vàng đồng — decoration only, never body text */
+  --color-accent-text: #7A5A22;   /* vàng đồng đậm — small labels */
+  --color-accent-on-dark: #E0C58F; /* vàng nhạt — small labels on red/dark */
+  --color-border: #D9CBB4;
+  --color-focus: #8A2C22;
+  --color-error: #A3241A;
+  --color-success: #2F6B3A;
+
+  /* Typography */
+  --font-heading: "Cormorant Garamond", "Times New Roman", serif;
+  --font-body: "Be Vietnam Pro", "Segoe UI", Arial, sans-serif;
+  --text-sm: 0.875rem;
+  --text-base: 1.0625rem;
+  --text-lg: 1.25rem;
+  --heading-1: clamp(2.6rem, 6vw, 4.75rem);
+  --heading-2: clamp(2rem, 3.6vw, 3rem);
+  --heading-3: clamp(1.4rem, 2vw, 1.75rem);
+  --line-height-body: 1.7;
+  --line-height-heading: 1.08;
+
+  /* Layout */
+  --container-max: 76rem;
+  --page-gutter: clamp(1rem, 4vw, 2.5rem);
+  --space-section: clamp(4rem, 9vw, 7.5rem);
+  --gap: clamp(1.25rem, 3vw, 2.5rem);
+
+  /* Shape — stance: square-leaning mixed (see icon-and-shape-restraint.md).
+     Sections, hero, photos, cards: square. Buttons/inputs: 2px. Pill: filter chips only. */
+  --radius-none: 0;
+  --radius-xs: 2px;
+  --radius-full: 999px;
+  --radius-button: var(--radius-xs);
+  --radius-input: var(--radius-xs);
+  --radius-media: var(--radius-none);
+}

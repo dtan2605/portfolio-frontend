@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>mát. lab — Skincare từ rau má, nghệ, sen, gạo · Sắp ra mắt</title>
+  <meta name="description" content="Thương hiệu chăm sóc da mới với nguyên liệu quen thuộc của bếp Việt. Đăng ký để nhận tin ngày ra mắt.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Be+Vietnam+Pro:wght@400;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="../styles.css">
+  <script src="../scripts.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Bỏ qua đến nội dung chính</a>
+
+<header class="site-header">
+  <div class="container site-header__inner">
+    <a class="wordmark" href="home.html" aria-label="mát lab — Trang chủ">mát<span>.</span><small>lab</small></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Mở menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
+    </button>
+    <nav class="nav" id="site-nav" aria-label="Menu chính">
+      <ul class="nav__list">
+        <li><a href="home.html" aria-current="page">Trang chủ</a></li>
+        <li><a href="about.html">Giới thiệu</a></li>
+        <li><a href="blog.html">Bài viết</a></li>
+      </ul>
+      <a class="btn" href="#dang-ky">Nhận tin ra mắt</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- HERO — REQ-HOME-001 -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero__grid">
+      <div>
+        <span class="launch-tag label">Sắp ra mắt · [Tháng/Năm]</span>
+        <h1 id="hero-title">Da mát lành từ <span class="hl hl--rauma">rau má</span>, <span class="hl hl--nghe">nghệ</span>, <span class="hl hl--sen">sen</span> &amp; <span class="hl hl--gao">gạo</span>.</h1>
+        <p class="hero__lead">Một thương hiệu chăm sóc da mới, bắt đầu từ những nguyên liệu quen thuộc trong bếp Việt — ít thành phần, nhãn dễ đọc, công thức nói rõ.</p>
+        <form class="inline-form js-quick-form" novalidate aria-label="Đăng ký nhanh nhận tin ra mắt">
+          <label class="label" for="quick-email" style="position:absolute;left:-9999px">Email</label>
+          <input id="quick-email" type="email" name="email" autocomplete="email" placeholder="Email của bạn" required aria-describedby="quick-msg">
+          <button class="btn" type="submit">Giữ chỗ</button>
+        </form>
+        <p class="form-msg" id="quick-msg" role="status"></p>
+      </div>
+      <div class="rack" aria-label="Bốn nguyên liệu chính">
+        <figure class="tube">
+          <div class="tube__glass"><div class="tube__fill"><img src="https://images.unsplash.com/photo-1750437527283-2958f14e15ce?w=400&q=70&auto=format&fit=crop" width="200" height="400" alt="Lá rau má xanh"></div></div>
+          <figcaption><b>Rau má</b><span class="label">Centella</span></figcaption>
+        </figure>
+        <figure class="tube">
+          <div class="tube__glass"><div class="tube__fill"><img src="https://images.unsplash.com/photo-1615485500834-bc10199bc727?w=400&q=70&auto=format&fit=crop" width="200" height="400" alt="Bột nghệ vàng"></div></div>
+          <figcaption><b>Nghệ</b><span class="label">Turmeric</span></figcaption>
+        </figure>
+        <figure class="tube">
+          <div class="tube__glass"><div class="tube__fill"><img src="https://images.unsplash.com/photo-1616435577207-ca90abc6b732?w=400&q=70&auto=format&fit=crop" width="200" height="400" alt="Hoa sen hồng"></div></div>
+          <figcaption><b>Sen</b><span class="label">Lotus</span></figcaption>
+        </figure>
+        <figure class="tube">
+          <div class="tube__glass"><div class="tube__fill"><img src="https://images.unsplash.com/photo-1586201375761-83865001e31c?w=400&q=70&auto=format&fit=crop" width="200" height="400" alt="Hạt gạo trắng"></div></div>
+          <figcaption><b>Gạo</b><span class="label">Rice</span></figcaption>
+        </figure>
+        <p class="label muted rack__note">Ảnh minh họa trong ống nghiệm</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="ticker" aria-hidden="true">
+    <p><i style="--dot:var(--color-rauma)">Centella Asiatica</i><i style="--dot:var(--color-nghe)">Curcuma Longa</i><i style="--dot:var(--color-sen)">Nelumbo Nucifera</i><i style="--dot:var(--color-gao)">Oryza Sativa</i><i style="--dot:var(--color-rauma)">Ít thành phần</i><i style="--dot:var(--color-nghe)">Nhãn dễ đọc</i></p>
+  </div>
+
+  <!-- INGREDIENT LABELS — REQ-HOME-002 -->
+  <section class="section" id="thanh-phan" aria-labelledby="ing-title">
+    <div class="container">
+      <div class="sec-head">
+        <h2 id="ing-title">Đọc nhãn như đọc thực đơn</h2>
+        <p>Mỗi nguyên liệu có một màu, một nhãn và một lý do. Bạn sẽ gặp lại những màu này trên bao bì.</p>
+      </div>
+      <div class="labels">
+        <article class="pack pack--rauma">
+          <figure class="media media--stock"><img src="https://images.unsplash.com/photo-1750437527283-2958f14e15ce?w=600&q=70&auto=format&fit=crop" width="600" height="600" alt="Lá rau má tròn có mép răng cưa" loading="lazy"></figure>
+          <div class="pack__body">
+            <h3>Rau má</h3>
+            <dl>
+              <div><dt>INCI</dt><dd>Centella Asiatica Extract</dd></div>
+              <div><dt>Thường dùng để</dt><dd>Làm dịu da</dd></div>
+              <div><dt>Có trong</dt><dd>SP 03 (dự kiến)</dd></div>
+            </dl>
+            <p>Rau quen của bữa cơm, cũng là thành phần làm dịu phổ biến trong mỹ phẩm.</p>
+          </div>
+        </article>
+        <article class="pack pack--nghe">
+          <figure class="media media--stock"><img src="https://images.unsplash.com/photo-1615485500834-bc10199bc727?w=600&q=70&auto=format&fit=crop" width="600" height="600" alt="Chén bột nghệ vàng" loading="lazy"></figure>
+          <div class="pack__body">
+            <h3>Nghệ</h3>
+            <dl>
+              <div><dt>INCI</dt><dd>Curcuma Longa Root Extract</dd></div>
+              <div><dt>Thường dùng để</dt><dd>Làm sáng da</dd></div>
+              <div><dt>Có trong</dt><dd>SP 01 (dự kiến)</dd></div>
+            </dl>
+            <p>Màu vàng của nghệ được xử lý để không bám màu lên da.</p>
+          </div>
+        </article>
+        <article class="pack pack--sen">
+          <figure class="media media--stock"><img src="https://images.unsplash.com/photo-1616435577207-ca90abc6b732?w=600&q=70&auto=format&fit=crop" width="600" height="600" alt="Hoa sen hồng đang nở" loading="lazy"></figure>
+          <div class="pack__body">
+            <h3>Sen</h3>
+            <dl>
+              <div><dt>INCI</dt><dd>Nelumbo Nucifera Flower Extract</dd></div>
+              <div><dt>Thường dùng để</dt><dd>Cấp ẩm nhẹ</dd></div>
+              <div><dt>Có trong</dt><dd>SP 03 (dự kiến)</dd></div>
+            </dl>
+            <p>Hương nhẹ, dịu — hợp với những ngày da cần nghỉ ngơi.</p>
+          </div>
+        </article>
+        <article class="pack pack--gao">
+          <figure class="media media--stock"><img src="https://images.unsplash.com/photo-1586201375761-83865001e31c?w=600&q=70&auto=format&fit=crop" width="600" height="600" alt="Cận cảnh hạt gạo" loading="lazy"></figure>
+          <div class="pack__body">
+            <h3>Gạo</h3>
+            <dl>
+              <div><dt>INCI</dt><dd>Oryza Sativa Bran Extract</dd></div>
+              <div><dt>Thường dùng để</dt><dd>Dưỡng ẩm, làm mềm</dd></div>
+              <div><dt>Có trong</dt><dd>SP 02 (dự kiến)</dd></div>
+            </dl>
+            <p>Nước vo gạo của bà, phiên bản có công thức và kiểm nghiệm.</p>
+          </div>
+        </article>
+      </div>
+      <span class="draft-note">Thông tin tham khảo — cần chuyên gia công thức và hồ sơ công bố mỹ phẩm xác nhận trước khi đăng</span>
+    </div>
+  </section>
+
+  <!-- MANIFESTO — REQ-HOME-003 -->
+  <section class="section manifesto" aria-label="Tuyên ngôn">
+    <div class="container">
+      <p class="big"><span>Ít thành phần hơn.</span><span>Nhãn dễ đọc hơn.</span><span>Da mát hơn.</span></p>
+    </div>
+  </section>
+
+  <!-- UPCOMING PRODUCTS — REQ-HOME-004 -->
+  <section class="section" id="san-pham" aria-labelledby="prod-title">
+    <div class="container">
+      <div class="sec-head">
+        <h2 id="prod-title">Ba sản phẩm đầu tiên đang được hoàn thiện</h2>
+        <p>Chúng tôi công khai tiến độ — vì một brand mới nên được theo dõi từ ngày đầu.</p>
+      </div>
+      <div class="products">
+        <article class="product">
+          <div class="product__art" style="--bg:var(--color-nghe)">
+            <svg viewBox="0 0 80 170" aria-hidden="true" fill="none" stroke="#1C2A20" stroke-width="3"><rect x="30" y="2" width="20" height="26" rx="10" fill="#1C2A20"/><rect x="24" y="28" width="32" height="18" rx="2" fill="#1C2A20"/><rect x="8" y="46" width="64" height="120" rx="10" fill="#FFF8EC"/><rect x="18" y="82" width="44" height="50" rx="3" fill="#F4A417"/></svg>
+          </div>
+          <span class="label">SP 01 · Serum</span>
+          <h3>Serum nghệ</h3>
+          <ul class="status" aria-label="Tiến độ">
+            <li class="done">Công thức <span>Xong</span></li>
+            <li class="doing">Kiểm nghiệm <span>Đang làm</span></li>
+            <li>Công bố mỹ phẩm <span>Chưa</span></li>
+          </ul>
+        </article>
+        <article class="product">
+          <div class="product__art" style="--bg:var(--color-gao)">
+            <svg viewBox="0 0 70 170" aria-hidden="true" fill="none" stroke="#1C2A20" stroke-width="3"><path d="M8 6H62L55 138H15Z" fill="#FFF8EC"/><rect x="8" y="4" width="54" height="10" fill="#1C2A20"/><rect x="20" y="138" width="30" height="28" rx="3" fill="#1C2A20"/><rect x="18" y="50" width="34" height="48" rx="3" fill="#F3E4C4"/></svg>
+          </div>
+          <span class="label">SP 02 · Sữa rửa mặt</span>
+          <h3>Sữa rửa mặt gạo</h3>
+          <ul class="status" aria-label="Tiến độ">
+            <li class="done">Công thức <span>Xong</span></li>
+            <li class="done">Kiểm nghiệm <span>Xong</span></li>
+            <li class="doing">Công bố mỹ phẩm <span>Đang làm</span></li>
+          </ul>
+        </article>
+        <article class="product">
+          <div class="product__art" style="--bg:var(--color-mint)">
+            <svg viewBox="0 0 120 110" aria-hidden="true" fill="none" stroke="#1C2A20" stroke-width="3" style="height:120px"><rect x="12" y="8" width="96" height="26" rx="6" fill="#1C2A20"/><rect x="6" y="34" width="108" height="72" rx="12" fill="#FFF8EC"/><rect x="22" y="52" width="76" height="36" rx="4" fill="#E5457A"/></svg>
+          </div>
+          <span class="label">SP 03 · Kem dưỡng</span>
+          <h3>Kem dưỡng rau má &amp; sen</h3>
+          <ul class="status" aria-label="Tiến độ">
+            <li class="doing">Công thức <span>Đang làm</span></li>
+            <li>Kiểm nghiệm <span>Chưa</span></li>
+            <li>Công bố mỹ phẩm <span>Chưa</span></li>
+          </ul>
+        </article>
+      </div>
+      <span class="draft-note">Tên sản phẩm và trạng thái là ví dụ — cập nhật theo tiến độ thật</span>
+    </div>
+  </section>
+
+  <!-- JOURNAL TEASER — REQ-HOME-005 -->
+  <section class="section" style="padding-top:0" aria-labelledby="j-title">
+    <div class="container">
+      <div class="sec-head">
+        <h2 id="j-title">Sổ tay da</h2>
+        <a class="link-u" href="blog.html">Xem tất cả bài viết →</a>
+      </div>
+      <div class="journal-list">
+        <a class="teaser" href="#"><figure class="media media--stock"><img src="https://images.unsplash.com/photo-1748543668646-e81cda0890f3?w=800&q=70&auto=format&fit=crop" width="800" height="500" alt="Các mẫu serum trên đĩa thủy tinh tròn" loading="lazy"></figure><span class="label">Thành phần</span><h3>Đọc bảng INCI trong 3 phút</h3><p>Thứ tự trên nhãn nói gì về lượng thành phần?</p></a>
+        <a class="teaser teaser--nghe" href="#"><span class="label">Chăm da cơ bản</span><h3>Da dầu có cần dưỡng ẩm không?</h3><p>Câu hỏi chúng tôi nhận nhiều nhất — và câu trả lời ngắn gọn.</p></a>
+        <a class="teaser teaser--mint" href="#"><span class="label">Hậu trường</span><h3>Vì sao serum nghệ không làm vàng da</h3><p>Nhật ký phòng công thức, tuần thứ [—].</p></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- WAITLIST TICKET — REQ-HOME-006 -->
+  <section class="section ticket-wrap on-ink" id="dang-ky" aria-labelledby="wait-title">
+    <div class="container">
+      <div class="ticket">
+        <div class="ticket__stub">
+          <span class="label">Vé vào danh sách chờ</span>
+          <h2 id="wait-title">Biết trước ngày ra mắt</h2>
+          <p>Người trong danh sách chờ nhận tin đầu tiên và được mời dùng thử mẫu (số lượng có hạn).</p>
+          <p class="ticket__no" aria-hidden="true">№ —</p>
+          <span class="draft-note">Quyền lợi dùng thử cần thương hiệu xác nhận</span>
+        </div>
+        <form class="ticket__form" id="waitlist-form" novalidate>
+          <div class="field">
+            <label for="w-email">Email <span aria-hidden="true">*</span></label>
+            <input id="w-email" name="email" type="email" autocomplete="email" required aria-describedby="w-email-error">
+            <span class="field__error" id="w-email-error" aria-live="polite"></span>
+          </div>
+          <div class="field">
+            <label for="w-name">Tên gọi</label>
+            <input id="w-name" name="name" type="text" autocomplete="given-name">
+          </div>
+          <fieldset class="field">
+            <legend>Da bạn thường</legend>
+            <div class="chips">
+              <label><input type="radio" name="skin" value="dau"> Dầu</label>
+              <label><input type="radio" name="skin" value="kho"> Khô</label>
+              <label><input type="radio" name="skin" value="hon-hop"> Hỗn hợp</label>
+              <label><input type="radio" name="skin" value="nhay-cam"> Nhạy cảm</label>
+              <label><input type="radio" name="skin" value="chua-ro"> Chưa rõ</label>
+            </div>
+          </fieldset>
+          <div class="field">
+            <label class="consent"><input type="checkbox" name="consent" id="w-consent" aria-describedby="w-consent-error"> Tôi đồng ý nhận email về ngày ra mắt và có thể hủy bất cứ lúc nào.</label>
+            <span class="field__error" id="w-consent-error" aria-live="polite"></span>
+          </div>
+          <div><button class="btn" type="submit">Vào danh sách chờ</button></div>
+          <div class="form-status" id="w-status" role="status" tabindex="-1" hidden>Bạn đã có tên trong danh sách chờ (bản mẫu — chưa gửi dữ liệu). Hẹn gặp ngày ra mắt!</div>
+          <p class="draft-note" style="margin:0">Bản mẫu: form chỉ kiểm tra thông tin, chưa gửi đi</p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="stripes" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  <div class="container">
+    <div class="footer__grid">
+      <div><a class="wordmark" href="home.html">mát<span>.</span></a><p style="margin-top:1rem;max-width:22rem">Skincare từ nguyên liệu quen thuộc của bếp Việt. Tên thương hiệu tạm.</p></div>
+      <div><span class="label">Trang</span><ul><li><a href="home.html">Trang chủ</a></li><li><a href="about.html">Giới thiệu</a></li><li><a href="blog.html">Bài viết</a></li></ul></div>
+      <div><span class="label">Theo dõi</span><ul><li>[Instagram — cập nhật]</li><li>[TikTok — cập nhật]</li><li>[Email — cập nhật]</li></ul></div>
+    </div>
+    <p class="footer__legal">© 2026 mát. lab (tên tạm) · Bản thiết kế nháp — chờ duyệt</p>
+  </div>
+</footer>
+</body>
+</html>

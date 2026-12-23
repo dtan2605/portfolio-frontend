@@ -18,6 +18,10 @@ export function proxy(request: NextRequest) {
   if (
     pathname.startsWith("/_next") ||
     pathname.startsWith("/api") ||
+    pathname === "/themes" ||
+    pathname.startsWith("/themes/") ||
+    pathname === "/theme-previews" ||
+    pathname.startsWith("/theme-previews/") ||
     pathname === "/traffic" ||
     pathname.startsWith("/traffic/") ||
     pathname === "/favicon.ico" ||

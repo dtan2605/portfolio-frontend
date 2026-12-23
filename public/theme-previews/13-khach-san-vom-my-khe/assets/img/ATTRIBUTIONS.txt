@@ -1,0 +1,28 @@
+ATTRIBUTIONS — vom-my-khe (web/assets/img)
+Nguồn: Unsplash (Unsplash License, lọc license=free), tải 2026-10-26, nén ≤1800px. Ảnh minh hoạ, không phải khách sạn thật.
+thumb.jpg và screens/*.webp là ảnh chụp chính giao diện này.
+
+file	size	unsplash page	alt
+vom-tho.jpg	1800x1800	https://unsplash.com/photos/a-blue-and-white-building-with-a-cross-on-top-P7mJ5aj1qDQ	a blue and white building with a cross on top
+cua-xanh.jpg	1350x1800	https://unsplash.com/photos/blue-wooden-6-panel-door-Gbgid8-6WEQ	blue wooden 6 panel door
+cua-xanh-2.jpg	1350x1800	https://unsplash.com/photos/a-blue-door-and-some-purple-flowers-on-a-white-building-h6G4Eaq65M8	a blue door and some purple flowers on a white building
+ho-boi.jpg	1800x1200	https://unsplash.com/photos/white-and-brown-concrete-house-near-swimming-pool-under-blue-sky-during-daytime-7jXvvEMNTkc	white and brown concrete house near swimming pool under blue sky durin
+ho-boi-2.jpg	1800x1200	https://unsplash.com/photos/white-and-brown-concrete-house-near-swimming-pool-under-blue-sky-during-daytime-7jXvvEMNTkc	white and brown concrete house near swimming pool under blue sky durin
+ho-boi-dem.jpg	1800x1200	https://unsplash.com/photos/elegant-cliffside-restaurant-and-glowing-infinity-pool-at-twilight-i9W7YYotEGw	Elegant cliffside restaurant and glowing infinity pool at twilight
+phong-bien.jpg	1800x1198	https://unsplash.com/photos/lamp-on-table-with-ocean-view-at-sunset-QStrN6Pr4wM	Lamp on table with ocean view at sunset
+phong-vuon.jpg	1200x1800	https://unsplash.com/photos/hotel-bedroom-with-stone-wall-JQPdhYRLR24	A hotel bedroom with a stone wall, round mirror, and white bed linens
+hien.jpg	1583x1800	https://unsplash.com/photos/round-black-and-white-patio-table-and-chairs-set-H8SjIhV6rzM	round black and white patio table and chairs set
+suite-hien.jpg	1800x1200	https://unsplash.com/photos/patio-with-white-sofas-and-pool-Pc2SvS4ujCA	A covered patio with white sofas overlooking an infinity pool and the 
+bon-tam.jpg	1800x1200	https://unsplash.com/photos/white-ceramic-bathtub-PibraWHb4h8	white ceramic bathtub
+cau-thang.jpg	1800x1197	https://unsplash.com/photos/black-metal-chair-beside-white-concrete-wall-a90_fsqe9-M	black metal chair beside white concrete wall
+hai-san.jpg	1440x1800	https://unsplash.com/photos/a-plate-of-clams-and-a-glass-of-wine-on-a-table-fAIO-gwtkEc	a plate of clams and a glass of wine on a table
+salad.jpg	1800x1253	https://unsplash.com/photos/a-plate-of-food-M-vcrIftFZs	a plate of food
+hoa-giay.jpg	1197x1800	https://unsplash.com/photos/pink-bougainvillea-flowers-cascade-over-a-white-wall--1Hkxi8kUWU	Pink bougainvillea flowers cascade over a white wall
+hem-trang.jpg	1800x1200	https://unsplash.com/photos/narrow-alleyway-between-white-buildings-with-lush-green-plants-5-5Eg6ABSXM	Narrow alleyway between white buildings with lush green plants
+hoang-hon-doi.jpg	1800x1013	https://unsplash.com/photos/couple-enjoying-a-vibrant-sunset-by-the-ocean-RUsPqfMFT7g	Couple enjoying a vibrant sunset by the ocean
+gia-dinh.jpg	1800x1200	https://unsplash.com/photos/man-woman-and-child-holding-hands-on-seashore-SIOdjcYotms	man, woman and child holding hands on seashore
+an-sang.jpg	1800x1200	https://unsplash.com/photos/a-delicious-plate-of-food-with-bread-rA43tSXMnQc	A delicious plate of food with bread
+thuyen-buom.jpg	1800x1350	https://unsplash.com/photos/a-white-sailboat-floating-on-top-of-a-body-of-water-tT9oVxaNR8E	A white sailboat floating on top of a body of water
+my-khe.jpg	1350x1800	https://unsplash.com/photos/a-beach-with-a-city-in-the-background-qvAyg0KW8DI	A beach with a city in the background
+my-khe-cao.jpg	1800x1012	https://unsplash.com/photos/an-aerial-view-of-a-beach-and-a-city-w_0Dk0_JN3A	an aerial view of a beach and a city
+son-tra.jpg	1800x1011	https://unsplash.com/photos/an-aerial-view-of-a-beach-with-a-boat-in-the-water-dxT7riEFsRg	An aerial view of a beach with a boat in the water

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 48" fill="none" stroke="#B48A45" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Self-drawn for this project: betel leaf (trầu) + areca nuts (cau) divider -->
+  <path d="M2 24H26M92 24H118"/>
+  <path d="M50 24C46 16 54 10 62 13C70 16 78 20 87 24C78 28 70 32 62 35C54 38 46 32 50 24Z"/>
+  <path d="M50 24H85M58 24Q63 18 69 17M58 24Q63 30 69 31M67 24Q71 20 76 20M67 24Q71 28 76 28"/>
+  <path d="M50 24Q44 24 40 20"/>
+  <ellipse cx="36" cy="16.5" rx="3.6" ry="5"/>
+  <ellipse cx="31" cy="22" rx="3.6" ry="5" transform="rotate(-20 31 22)"/>
+</svg>

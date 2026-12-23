@@ -1,0 +1,28 @@
+ATTRIBUTIONS — doi-suong-mang-den (web/assets/img)
+Nguồn: Unsplash (Unsplash License, lọc license=free), tải 2026-10-26, nén ≤1800px. Ảnh minh hoạ, không phải khách sạn thật.
+thumb.jpg và screens/*.webp là ảnh chụp chính giao diện này.
+
+file	ảnh gốc	mô tả
+an-sang.jpg	https://images.unsplash.com/photo-1769638913559-c8c6984428fe	quầy buffet sáng
+bar-lo-suoi.jpg	https://images.unsplash.com/photo-1644040881021-109220b1412a	quầy bar ấm ánh lửa
+hero-cua-so.jpg	https://images.unsplash.com/photo-1689729739836-7fcc2c84d788	giường cạnh vách kính nhìn ra rừng
+ho-boi.jpg	https://images.unsplash.com/photo-1776763019081-dd0b07a19846	hồ bơi trong nhà cạnh vách kính
+ho-dak-ke.jpg	https://images.unsplash.com/photo-1762251477949-36ea3a770780	hồ có rừng thông trong sương
+mon-dia.jpg	https://images.unsplash.com/photo-1746973645769-c11eb0a81025	đĩa món xào
+mon-nuong.jpg	https://images.unsplash.com/photo-1562565652-a0d8f0c59eb4	mâm món nướng và rau
+mon-pho.jpg	https://images.unsplash.com/photo-1582878826629-29b7ad1cdc43	bát phở bò
+nha-hang.jpg	https://images.unsplash.com/photo-1703565426315-4209c2e88eea	nhà hàng sàn gỗ, cửa kính lớn
+p-deluxe-2.jpg	https://images.unsplash.com/photo-1689729739836-7fcc2c84d788	giường quay ra vách kính rừng tre
+p-deluxe.jpg	https://images.unsplash.com/photo-1689729738817-fb1f4256769d	phòng gỗ, đèn bàn, kính nhìn rừng
+p-family.jpg	https://images.unsplash.com/photo-1689729771136-46e2ee831b83	phòng rộng gỗ ấm
+p-premier-2.jpg	https://images.unsplash.com/photo-1689729855420-d8dde176bf91	ban công kính nhìn đồi
+p-premier.jpg	https://images.unsplash.com/photo-1689729803819-6e0f12f973bc	phòng có ban công nhìn đồi
+p-suite-2.jpg	https://images.unsplash.com/photo-1643494847699-149c403ac576	giường gỗ sáng cạnh cửa sổ
+p-suite.jpg	https://images.unsplash.com/photo-1629707669424-c3980d79b0fc	suite tối ấm nhìn ra rừng
+p-superior-2.jpg	https://images.unsplash.com/photo-1595161695996-f746349f4945	phòng gỗ sáng
+p-superior.jpg	https://images.unsplash.com/photo-1776500587875-8a0653e9c10e	phòng ngủ sáng, cửa sổ lớn
+rung-suong.jpg	https://images.unsplash.com/photo-1551120738-c3fcea8d0cf8	đồi thông trong sương
+san-thuong.jpg	https://images.unsplash.com/photo-1689729830269-0ea04c62ecce	hiên gỗ nhìn xuống thung lũng rừng
+sanh-lo-suoi.jpg	https://images.unsplash.com/photo-1785899598657-3ac9ee405358	sảnh có lò sưởi giữa và vách kính nhìn rừng
+spa.jpg	https://images.unsplash.com/photo-1773924093206-9a433a14bb44	phòng thư giãn spa ghế gỗ
+toa-nha.jpg	https://images.unsplash.com/photo-1789523381306-0b7d0c427207	tòa khách sạn mái dốc, vách kính, đồi thông trong sương

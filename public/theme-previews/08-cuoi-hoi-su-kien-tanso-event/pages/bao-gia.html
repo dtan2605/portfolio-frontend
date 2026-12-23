@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nhận báo giá sự kiện trong 2 giờ | TẦN SỐ</title>
+<meta name="description" content="Gửi thông tin sự kiện để nhận báo giá âm thanh, ánh sáng, màn LED, sân khấu trọn gói. Hotline, Zalo, email.">
+<meta name="theme-color" content="#0e0f12">
+<meta property="og:type" content="website"><meta property="og:site_name" content="TẦN SỐ">
+<meta property="og:title" content="Nhận báo giá sự kiện trong 2 giờ | TẦN SỐ"><meta property="og:description" content="Gửi thông tin sự kiện để nhận báo giá âm thanh, ánh sáng, màn LED, sân khấu trọn gói. Hotline, Zalo, email."><meta property="og:image" content="../assets/img/hero-rig.jpg">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/bevietnampro-800-vietnamese.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../css/fonts.css"><link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Bỏ qua, tới nội dung chính</a>
+<div class="demo-bar"><div class="wrap"><b>Bản mẫu thiết kế.</b> Tên TẦN SỐ, giá thuê, kho thiết bị và dự án là dữ liệu mẫu; chưa nhận đơn thật.</div></div>
+<header class="site-header"><div class="wrap hdr">
+  <a class="logo" href="trang-chu.html" aria-label="TẦN SỐ — trang chủ"><svg class="logo__wave" viewBox="0 0 30 18" aria-hidden="true"><path d="M1 9h4l3-7 4 14 4-12 3 9 3-4h7"/></svg><span class="logo__mark">TẦN SỐ</span><span class="logo__sub">Âm thanh · Ánh sáng · Sân khấu</span></a>
+  <nav class="nav" aria-label="Chính"><ul><li><a href="danh-muc.html">Thiết bị</a></li><li><a href="goi-su-kien.html">Gói sự kiện</a></li><li><a href="du-an.html">Dự án</a></li><li><a href="chinh-sach.html">Chính sách & hỏi đáp</a></li><li><a href="bao-gia.html" aria-current="page">Báo giá</a></li></ul></nav>
+  <a class="tool" href="danh-muc.html" aria-label="Tìm thiết bị"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg></a>
+  <a class="tool" href="gio-thue.html" aria-label="Giỏ thuê"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 6h2l2 10h10l2-7H7"/><circle cx="9" cy="20" r="1.3"/><circle cx="17" cy="20" r="1.3"/></svg><span class="tool__text">Giỏ thuê</span><span class="badge" data-cart-count data-zero="true">0</span></a>
+  <a class="btn btn--amber btn--sm hdr-quote" href="bao-gia.html">Nhận báo giá</a>
+  <button class="tool menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Menu"><svg class="icon icon-open" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="icon icon-close" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+</div>
+<nav class="mobile-nav" id="mobile-nav" aria-label="Chính (di động)"><ul class="wrap"><li><a href="danh-muc.html">Thiết bị</a></li><li><a href="goi-su-kien.html">Gói sự kiện</a></li><li><a href="du-an.html">Dự án</a></li><li><a href="chinh-sach.html">Chính sách & hỏi đáp</a></li><li><a href="bao-gia.html" aria-current="page">Báo giá</a></li><li><a href="gio-thue.html">Giỏ thuê</a></li></ul></nav>
+</header>
+
+<main id="main">
+<nav class="crumbs wrap" aria-label="Đường dẫn"><ol><li><a href="trang-chu.html">Trang chủ</a></li><li aria-current="page">Báo giá</li></ol></nav>
+<header class="page-head wrap"><h1>Nhận báo giá</h1><p>Cho sự kiện lớn, nhiều hạng mục hoặc khi bạn chưa chắc cần thiết bị gì.</p></header>
+<div class="wrap info-grid">
+  <form data-quote novalidate>
+    <fieldset><legend class="legend" style="font-size:var(--fs-h4)">Sự kiện</legend>
+      <div class="grid-2">
+        <div class="field"><label for="q-type">Loại sự kiện</label><select id="q-type" required data-error="Chọn loại sự kiện."><option value="">Chọn…</option><option value="cuoi">Tiệc cưới</option><option value="hoi-nghi">Hội nghị – hội thảo</option><option value="tat-nien">Tất niên – year-end party</option><option value="khai-truong">Khai trương – ra mắt</option><option value="concert">Concert – lễ hội</option><option value="khac">Khác</option></select><p class="err" id="q-type-err"></p></div>
+        <div class="field"><label for="q-date">Ngày tổ chức</label><input id="q-date" type="date" required data-error="Chọn ngày tổ chức."><p class="err" id="q-date-err"></p></div>
+        <div class="field"><label for="q-guests">Số khách dự kiến</label><select id="q-guests"><option>Dưới 100</option><option>100 – 300</option><option>300 – 800</option><option>800 – 3.000</option><option>Trên 3.000</option></select></div>
+        <div class="field"><label for="q-place">Trong nhà / ngoài trời</label><select id="q-place"><option>Trong nhà</option><option>Ngoài trời (cần phương án mưa)</option><option>Chưa chốt</option></select></div>
+      </div>
+      <div class="field"><label for="q-venue">Địa điểm</label><input id="q-venue" placeholder="Tên địa điểm hoặc quận/huyện"></div>
+      <div class="field"><label for="q-pkg">Gói quan tâm</label><input id="q-pkg" readonly placeholder="Chưa chọn — chúng tôi sẽ đề xuất" data-q-pkg></div>
+      <div class="field"><label for="q-need">Bạn cần những gì?</label><textarea id="q-need" placeholder="Ví dụ: 2 micro cho MC, chiếu slide, nhạc nền, ánh sáng sân khấu cho tiết mục văn nghệ…"></textarea></div>
+    </fieldset>
+    <fieldset><legend class="legend" style="font-size:var(--fs-h4)">Liên hệ</legend>
+      <div class="grid-2">
+        <div class="field"><label for="q-name">Họ tên</label><input id="q-name" autocomplete="name" required data-error="Nhập họ tên."><p class="err" id="q-name-err"></p></div>
+        <div class="field"><label for="q-phone">Số điện thoại / Zalo</label><input id="q-phone" type="tel" inputmode="tel" autocomplete="tel" required pattern="(\+84|0)[0-9 ]{9,12}" data-error="Nhập số điện thoại Việt Nam, ví dụ 0901 234 567."><p class="err" id="q-phone-err"></p></div>
+        <div class="field"><label for="q-company">Công ty <span class="muted">(nếu cần hoá đơn)</span></label><input id="q-company" autocomplete="organization"></div>
+        <div class="field"><label for="q-email">Email</label><input id="q-email" type="email" autocomplete="email" data-error="Email chưa đúng định dạng."><p class="err" id="q-email-err"></p></div>
+      </div>
+    </fieldset>
+    <button class="btn btn--amber" type="submit">Gửi yêu cầu báo giá</button>
+    <div class="status" data-status hidden tabindex="-1"></div>
+  </form>
+  <aside class="aside"><div class="contact-card"><h2 style="font-size:var(--fs-h3)">Cần nhanh hơn?</h2><p class="muted" style="color:var(--on-dark-muted)">Trong giờ làm việc 8:00 – 21:00, cả cuối tuần (mẫu).</p>
+    <ul><li><span>Hotline</span><a href="tel:+842800005678">028 0000 5678</a></li><li><span>Zalo</span><a href="https://zalo.me/0900005678" rel="noopener" target="_blank">0900 005 678</a></li><li><span>Email</span><a href="mailto:baogia@tanso.example">baogia@tanso.example</a></li><li><span>Kho & văn phòng</span>Kho 7, Đường Mẫu, Phường Thạnh Mỹ Lợi, TP. Thủ Đức, TP.HCM</li></ul></div></aside>
+</div>
+</main>
+<footer class="site-footer"><div class="wrap">
+  <div class="foot-grid">
+    <div><span class="logo__mark" style="color:var(--on-dark)">TẦN SỐ</span><p style="margin-top:var(--s3)">Cho thuê âm thanh, ánh sáng, màn LED, sân khấu và kỹ thuật viên cho sự kiện tại TP.HCM, Bình Dương, Đồng Nai, Long An.</p></div>
+    <div><h2>Thuê</h2><ul><li><a href="danh-muc.html">Thiết bị lẻ</a></li><li><a href="goi-su-kien.html">Gói theo sự kiện</a></li><li><a href="gio-thue.html">Giỏ thuê</a></li><li><a href="bao-gia.html">Báo giá</a></li></ul></div>
+    <div><h2>Thông tin</h2><ul><li><a href="du-an.html">Dự án</a></li><li><a href="chinh-sach.html">Điều khoản thuê</a></li><li><a href="chinh-sach.html#hoi-dap">Hỏi đáp</a></li></ul></div>
+    <div><h2>Liên hệ</h2><ul><li><a href="tel:+842800005678">028 0000 5678</a></li><li><a href="https://zalo.me/0900005678" rel="noopener" target="_blank">Zalo 0900 005 678</a></li><li><a href="mailto:baogia@tanso.example">baogia@tanso.example</a></li><li>Kho 7, Đường Mẫu, Phường Thạnh Mỹ Lợi, TP. Thủ Đức, TP.HCM</li></ul></div>
+  </div>
+  <div class="foot-legal"><p>© <span data-year>2026</span> TẦN SỐ — tên thương hiệu đề xuất, bản mẫu thiết kế. Số điện thoại, Zalo, địa chỉ kho, giá và dự án là dữ liệu mẫu.</p><p>Ảnh: các tác giả trên Unsplash (Unsplash License). Thiết bị trong ảnh là minh hoạ, không phải kho thật của TẦN SỐ.</p></div>
+</div></footer>
+<script src="../js/data.js"></script>
+<script src="../js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+ATTRIBUTIONS — nha-hien-saigon (web/assets/img)
+Nguồn: Unsplash (Unsplash License, lọc license=free), tải 2026-10-24, nén ≤1600px. Ảnh minh hoạ, không phải khách sạn thật.
+thumb.jpg và screens/*.webp là ảnh chụp chính giao diện này.
+
+file	unsplash page	alt
+hero-facade.jpg	https://unsplash.com/photos/colonial-hotel-building-at-night-F2c3XKv5sWE	A grand colonial style hotel building illuminated by warm golden light
+biet-thu.jpg	https://unsplash.com/photos/old-yellow-mansion-with-overgrown-gardens-under-blue-sky-ng5YpvjR0wo	Old yellow mansion with overgrown gardens under blue sky
+cua-chop.jpg	https://unsplash.com/photos/closed-doors-SnTNzdWn-kE	closed doors
+phong-deluxe.jpg	https://unsplash.com/photos/a-bed-with-blue-and-white-pillows-and-a-painting-on-the-wall-5P7uJOTy_b8	a bed with blue and white pillows and a painting on the wall
+phong-heritage.jpg	https://unsplash.com/photos/hotel-bedroom-with-wooden-furniture-KWHv0zE85vw	A hotel bedroom with a tufted headboard, wooden wardrobe, and abstract
+phong-twin.jpg	https://unsplash.com/photos/a-hotel-room-with-two-beds-and-a-desk-gdJpDTU85ek	a hotel room with two beds and a desk
+ban-cong.jpg	https://unsplash.com/photos/a-couple-of-chairs-sitting-on-top-of-a-balcony-3Xw3fAIVFQQ	a couple of chairs sitting on top of a balcony
+phong-garden.jpg	https://unsplash.com/photos/a-bed-sitting-next-to-a-window-in-a-bedroom-GbYmKICa4H4	a bed sitting next to a window in a bedroom
+bon-tam.jpg	https://unsplash.com/photos/a-bathtub-in-a-bathroom-with-a-wooden-stand-iXtriAA5HWk	A bathtub in a bathroom with a wooden stand
+sanh-bar.jpg	https://unsplash.com/photos/a-room-with-a-checkered-floor-and-a-bar-1CcryZiF2PA	a room with a checkered floor and a bar
+chuong.jpg	https://unsplash.com/photos/a-vintage-brass-service-bell-on-a-wooden-desk-ZiMY3tT7y5Q	A vintage brass service bell on a wooden desk
+ho-boi.jpg	https://unsplash.com/photos/rooftop-pool-overlooking-city-buildings-on-a-sunny-day-GoQjOQ69V5Q	Rooftop pool overlooking city buildings on a sunny day
+ca-phe-phin.jpg	https://unsplash.com/photos/vietnamese-coffee-filter-on-wooden-table-AVAmQIvR_C0	A metal Vietnamese coffee filter dripping dark coffee into a glass on 
+nha-hang.jpg	https://unsplash.com/photos/brown-wooden-dining-set-inside-room-0uAVsDcyD0M	brown wooden dining set inside room
+bar.jpg	https://unsplash.com/photos/clear-martini-glass-on-brown-wooden-table-QjUY7auDzUQ	clear martini glass on brown wooden table
+spa.jpg	https://unsplash.com/photos/hot-stone-massage-in-spa-SMwCQZWayj0	A person receiving a hot stone massage with white flowers on a table
+pho-xe-may.jpg	https://unsplash.com/photos/a-group-of-people-riding-motorcycles-down-a-street-5fxgpuOdaZo	A group of people riding motorcycles down a street
+toa-nha-dong-ho.jpg	https://unsplash.com/photos/a-large-building-with-a-clock-on-the-front-of-it-q4C3PUMiNN4	a large building with a clock on the front of it
+gach-bong.jpg	https://unsplash.com/photos/green-and-white-tile-flooring-AtUTJiKaFxo	green and white tile flooring
+an-sang.jpg	https://unsplash.com/photos/a-wooden-table-topped-with-plates-of-food-DnZiQ0hSk6M	A wooden table topped with plates of food
+san-bay.jpg	https://unsplash.com/photos/airplane-at-airport-gate-viewed-through-window-GsVO12cQrzA	Airplane at airport gate viewed through window
+sanh.jpg	https://unsplash.com/photos/elegant-hotel-lobby-with-modern-seating-and-wood-paneling-clYssEhptao	Elegant hotel lobby with modern seating and wood paneling

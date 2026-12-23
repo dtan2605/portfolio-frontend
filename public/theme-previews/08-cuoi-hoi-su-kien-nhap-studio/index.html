@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nháp Studio — Chụp kỷ yếu & cặp đôi</title>
+  <meta name="description" content="Studio chụp ảnh kỷ yếu và cặp đôi phong cách phim. Từ bản nháp ý tưởng đến ảnh in. Đặt lịch chụp.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Sriracha&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <script>if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('js-motion');</script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js" defer></script>
+  <script src="motion.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Bỏ qua đến nội dung chính</a>
+<header class="site-header">
+  <a class="wordmark" href="index.html" aria-label="Nháp Studio — Trang chủ">nháp<span>.</span></a>
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+  <nav class="nav" id="site-nav" aria-label="Menu chính">
+    <a href="index.html" aria-current="page"><span class="roll"><span>Trang chủ</span><span aria-hidden="true">Trang chủ</span></span></a>
+    <a href="about.html"><span class="roll"><span>Giới thiệu</span><span aria-hidden="true">Giới thiệu</span></span></a>
+    <a href="blog.html"><span class="roll"><span>Bài viết</span><span aria-hidden="true">Bài viết</span></span></a>
+  </nav>
+  <a class="btn btn--accent" href="index.html#dat-lich"><span class="roll"><span>Đặt lịch chụp</span><span aria-hidden="true">Đặt lịch chụp</span></span></a>
+</header>
+<main id="main">
+  <!-- HERO — sketch → photo (REQ-HOME-001) -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero__sticky">
+      <h1 id="hero-title" class="hero__title"><span class="hand">Nháp</span> thành thật.</h1>
+      <div class="hero__stage">
+        <div class="grid-paper" aria-hidden="true"></div>
+        <div class="peek peek--l" aria-hidden="true"><div class="photo"><div class="sketch" aria-hidden="true"><img crossorigin="anonymous" src="https://images.unsplash.com/photo-1743329518799-b8a2c0975a72?w=500&q=72&auto=format&fit=crop" alt=""><img crossorigin="anonymous" src="https://images.unsplash.com/photo-1743329518799-b8a2c0975a72?w=500&q=72&auto=format&fit=crop" alt=""></div><img class="real" src="https://images.unsplash.com/photo-1743329518799-b8a2c0975a72?w=500&q=72&auto=format&fit=crop" alt=""></div></div>
+        <div class="peek peek--r" aria-hidden="true"><div class="photo"><div class="sketch" aria-hidden="true"><img crossorigin="anonymous" src="https://images.unsplash.com/photo-1776266100868-4c2fd439bda9?w=500&q=72&auto=format&fit=crop" alt=""><img crossorigin="anonymous" src="https://images.unsplash.com/photo-1776266100868-4c2fd439bda9?w=500&q=72&auto=format&fit=crop" alt=""></div><img class="real" src="https://images.unsplash.com/photo-1776266100868-4c2fd439bda9?w=500&q=72&auto=format&fit=crop" alt=""></div></div>
+        <div class="slides" aria-live="polite">
+          <figure class="slide is-active" data-label="Kỷ yếu"><div class="photo"><div class="sketch" aria-hidden="true"><img crossorigin="anonymous" src="https://images.unsplash.com/photo-1743329468860-478b1a5ae547?w=1600&q=72&auto=format&fit=crop" alt=""><img crossorigin="anonymous" src="https://images.unsplash.com/photo-1743329468860-478b1a5ae547?w=1600&q=72&auto=format&fit=crop" alt=""></div><img class="real" src="https://images.unsplash.com/photo-1743329468860-478b1a5ae547?w=1600&q=72&auto=format&fit=crop" alt="Nhóm nữ sinh mặc áo dài trắng đứng khoanh tay trước sân trường"></div></figure>
+          <figure class="slide" data-label="Cặp đôi"><div class="photo"><div class="sketch" aria-hidden="true"><img crossorigin="anonymous" src="https://images.unsplash.com/photo-1763739906235-7a0612174ac8?w=1600&q=72&auto=format&fit=crop" alt="" loading="lazy"><img crossorigin="anonymous" src="https://images.unsplash.com/photo-1763739906235-7a0612174ac8?w=1600&q=72&auto=format&fit=crop" alt="" loading="lazy"></div><img class="real" src="https://images.unsplash.com/photo-1763739906235-7a0612174ac8?w=1600&q=72&auto=format&fit=crop" alt="Cặp đôi trẻ ôm nhau giữa vườn cây xanh" loading="lazy"></div></figure>
+          <figure class="slide" data-label="Kỷ yếu lớp"><div class="photo"><div class="sketch" aria-hidden="true"><img crossorigin="anonymous" src="https://images.unsplash.com/photo-1743329572562-79844608fd2a?w=1600&q=72&auto=format&fit=crop" alt="" loading="lazy"><img crossorigin="anonymous" src="https://images.unsplash.com/photo-1743329572562-79844608fd2a?w=1600&q=72&auto=format&fit=crop" alt="" loading="lazy"></div><img class="real" src="https://images.unsplash.com/photo-1743329572562-79844608fd2a?w=1600&q=72&auto=format&fit=crop" alt="Cả lớp mặc đồng phục ngồi chụp ảnh tập thể ở sân trường" loading="lazy"></div></figure>
+        </div>
+        <span class="slide-label" aria-hidden="true">Kỷ yếu</span>
+        <button class="arrow arrow--prev" type="button" aria-label="Ảnh trước">←</button>
+        <button class="arrow arrow--next" type="button" aria-label="Ảnh tiếp theo">→</button>
+      </div>
+      <div class="hero__foot">
+        <p>Studio chụp kỷ yếu &amp; cặp đôi · [Thành phố]</p>
+        <div class="hero__actions">
+          <a class="btn btn--accent" href="#dat-lich"><span class="roll"><span>Đặt lịch chụp</span><span aria-hidden="true">Đặt lịch chụp</span></span></a>
+          <a class="btn" href="#quy-trinh"><span class="roll"><span>Xem quy trình</span><span aria-hidden="true">Xem quy trình</span></span></a>
+        </div>
+      </div>
+      <span class="scroll-hint" aria-hidden="true">Cuộn</span>
+    </div>
+  </section>
+
+  <!-- DEMO — one shoot in four steps (REQ-HOME-002) -->
+  <section class="section dark demo" id="quy-trinh" aria-labelledby="demo-title">
+    <div class="demo__pin container">
+      <div class="demo__head">
+        <h2 id="demo-title">Một buổi chụp, <span class="hand">bốn bước</span></h2>
+        <p class="muted">Từ bản nháp ý tưởng đến tấm ảnh in trên tay — chúng tôi làm cùng bạn từng bước.</p>
+      </div>
+      <ol class="demo__tabs" aria-hidden="true">
+        <li>Phác thảo<i></i></li><li>Chụp<i></i></li><li>Màu phim<i></i></li><li>Bàn giao<i></i></li>
+      </ol>
+      <div class="demo__stage" aria-hidden="true">
+        <aside class="panel">
+          <h3>Lớp</h3>
+          <ul class="layers">
+            <li data-at="0"><span class="thumb" style="background-image:url(https://images.unsplash.com/photo-1743327595893-f9eb22e04c01?w=120&q=72&auto=format&fit=crop);filter:grayscale(1) contrast(1.4)"></span><span>Phác thảo<small>Bố cục · 100%</small></span></li>
+            <li data-at=".3"><span class="thumb" style="background-image:url(https://images.unsplash.com/photo-1743327595893-f9eb22e04c01?w=120&q=72&auto=format&fit=crop);filter:saturate(.55)"></span><span>Ảnh gốc<small>RAW · 100%</small></span></li>
+            <li data-at=".55"><span class="thumb" style="background-image:url(https://images.unsplash.com/photo-1743327595893-f9eb22e04c01?w=120&q=72&auto=format&fit=crop);filter:sepia(.2) saturate(1.15)"></span><span>Màu phim<small>Tông ấm · 100%</small></span></li>
+            <li data-at=".8"><span class="thumb" style="background:#fff"></span><span>Bản in<small>13×18 · giấy mờ</small></span></li>
+          </ul>
+        </aside>
+        <div class="canvas">
+          <div class="layer layer--sketch"><div class="photo"><div class="sketch" aria-hidden="true"><img crossorigin="anonymous" src="https://images.unsplash.com/photo-1743327595893-f9eb22e04c01?w=1400&q=72&auto=format&fit=crop" alt="" loading="lazy"><img crossorigin="anonymous" src="https://images.unsplash.com/photo-1743327595893-f9eb22e04c01?w=1400&q=72&auto=format&fit=crop" alt="" loading="lazy"></div><img class="real" src="https://images.unsplash.com/photo-1743327595893-f9eb22e04c01?w=1400&q=72&auto=format&fit=crop" alt="" loading="lazy"></div></div>
+          <div class="layer layer--raw"><img crossorigin="anonymous" src="https://images.unsplash.com/photo-1743327595893-f9eb22e04c01?w=1400&q=72&auto=format&fit=crop" alt="" loading="lazy"></div>
+          <div class="layer layer--film"><img crossorigin="anonymous" src="https://images.unsplash.com/photo-1743327595893-f9eb22e04c01?w=1400&q=72&auto=format&fit=crop" alt="" loading="lazy"><span class="grain"></span></div>
+          <div class="layer layer--print"><figure class="print"><img crossorigin="anonymous" src="https://images.unsplash.com/photo-1743327595893-f9eb22e04c01?w=900&q=72&auto=format&fit=crop" alt="" loading="lazy"><figcaption>Lớp 12A · mùa hè</figcaption></figure></div>
+        </div>
+        <aside class="panel notes">
+          <h3>Ghi chú buổi chụp</h3>
+          <p class="prompt">Áo cử nhân, hoa hướng dương, sân trường lúc 4 giờ chiều. Hai bạn thân, cười tự nhiên.</p>
+          <div class="chips"><span>Nắng chiều</span><span>Màu film ấm</span><span>Tự nhiên</span></div>
+          <div class="results"><span>Kết quả <b class="results__n">0</b>/4</span><div class="results__bar"><i></i></div>
+            <div class="results__thumbs"><img crossorigin="anonymous" src="https://images.unsplash.com/photo-1743327608361-698da1c56900?w=160&q=72&auto=format&fit=crop" alt="" loading="lazy"><img crossorigin="anonymous" src="https://images.unsplash.com/photo-1743329518799-b8a2c0975a72?w=160&q=72&auto=format&fit=crop" alt="" loading="lazy"><img crossorigin="anonymous" src="https://images.unsplash.com/photo-1743329557386-d761e3134d91?w=160&q=72&auto=format&fit=crop" alt="" loading="lazy"><img crossorigin="anonymous" src="https://images.unsplash.com/photo-1619425192533-4ae6ae039af4?w=160&q=72&auto=format&fit=crop" alt="" loading="lazy"></div></div>
+        </aside>
+      </div>
+      <p class="step-copy" aria-hidden="true"><b>Phác thảo.</b> Gặp nhau, chọn concept, địa điểm, trang phục — vẽ ra bố cục trước khi bấm máy.</p>
+      <ol class="demo__static">
+        <li><figure><div class="photo sketch-only"><div class="sketch" aria-hidden="true"><img crossorigin="anonymous" src="https://images.unsplash.com/photo-1743327595893-f9eb22e04c01?w=900&q=72&auto=format&fit=crop" alt="" loading="lazy"><img crossorigin="anonymous" src="https://images.unsplash.com/photo-1743327595893-f9eb22e04c01?w=900&q=72&auto=format&fit=crop" alt="" loading="lazy"></div><img class="real" src="https://images.unsplash.com/photo-1743327595893-f9eb22e04c01?w=900&q=72&auto=format&fit=crop" alt="Bản phác thảo bố cục buổi chụp hai bạn tốt nghiệp" loading="lazy"></div></figure><h3>1. Phác thảo</h3><p class="muted">Gặp nhau, chọn concept, địa điểm, trang phục — vẽ ra bố cục trước khi bấm máy.</p></li>
+        <li><figure><img crossorigin="anonymous" src="https://images.unsplash.com/photo-1743327595893-f9eb22e04c01?w=900&q=72&auto=format&fit=crop" alt="Ảnh gốc chưa chỉnh màu" style="filter:saturate(.55) contrast(.86) brightness(1.06);width:100%;height:100%;object-fit:cover" loading="lazy"></figure><h3>2. Chụp</h3><p class="muted">Một buổi chụp có kịch bản nhưng không gượng: chúng tôi hướng dẫn tạo dáng, để bạn chỉ việc vui.</p></li>
+        <li><figure><img crossorigin="anonymous" src="https://images.unsplash.com/photo-1743327595893-f9eb22e04c01?w=900&q=72&auto=format&fit=crop" alt="Ảnh đã chỉnh màu phim ấm" style="filter:sepia(.18) saturate(1.15) contrast(1.06) hue-rotate(-6deg);width:100%;height:100%;object-fit:cover" loading="lazy"></figure><h3>3. Màu phim</h3><p class="muted">Chỉnh màu tông phim ấm, giữ da tự nhiên, không làm mặt quá trắng.</p></li>
+        <li><figure style="display:grid;place-items:center;background:#E6E0D8"><img crossorigin="anonymous" src="https://images.unsplash.com/photo-1743327595893-f9eb22e04c01?w=600&q=72&auto=format&fit=crop" alt="Ảnh in có viền trắng" style="width:60%;padding:3%;background:#fff;transform:rotate(-2deg)" loading="lazy"></figure><h3>4. Bàn giao</h3><p class="muted">File online trong [số ngày — cập nhật] và bản in / album theo gói.</p></li>
+      </ol>
+      <p class="credit" style="text-align:center">Ảnh minh họa (Unsplash). Bản phác thảo được tạo bằng CSS từ chính bức ảnh.</p>
+    </div>
+  </section>
+
+  <!-- SERVICES — two lines of work (REQ-HOME-003) -->
+  <section class="section" aria-labelledby="svc-title">
+    <div class="container">
+      <span class="eyebrow">Dịch vụ</span>
+      <h2 id="svc-title" class="visually-hidden">Hai dòng ảnh</h2>
+      <div class="lines-of-work" style="margin-top:2rem">
+        <article class="line" data-fade>
+          <div class="line__media">
+            <figure><div class="photo"><div class="sketch" aria-hidden="true"><img crossorigin="anonymous" src="https://images.unsplash.com/photo-1743329557386-d761e3134d91?w=900&q=72&auto=format&fit=crop" alt="" loading="lazy"><img crossorigin="anonymous" src="https://images.unsplash.com/photo-1743329557386-d761e3134d91?w=900&q=72&auto=format&fit=crop" alt="" loading="lazy"></div><img class="real" src="https://images.unsplash.com/photo-1743329557386-d761e3134d91?w=900&q=72&auto=format&fit=crop" alt="Ảnh tập thể cả lớp mặc đồng phục ở sân trường" loading="lazy"></div></figure>
+            <figure><div class="photo"><div class="sketch" aria-hidden="true"><img crossorigin="anonymous" src="https://images.unsplash.com/photo-1743329518799-b8a2c0975a72?w=900&q=72&auto=format&fit=crop" alt="" loading="lazy"><img crossorigin="anonymous" src="https://images.unsplash.com/photo-1743329518799-b8a2c0975a72?w=900&q=72&auto=format&fit=crop" alt="" loading="lazy"></div><img class="real" src="https://images.unsplash.com/photo-1743329518799-b8a2c0975a72?w=900&q=72&auto=format&fit=crop" alt="Nữ sinh áo dài nhảy lên trên bậc thềm trường" loading="lazy"></div></figure>
+          </div>
+          <div>
+            <h2><span class="hand">Kỷ yếu</span> — cả lớp, một khung hình.</h2>
+            <p class="muted">Cho lớp 12, sinh viên năm cuối và nhóm bạn thân. Chúng tôi lo kịch bản, đạo cụ và cách để 40 người cùng cười đúng lúc.</p>
+            <ul>
+              <li><b>Phù hợp</b><span>Lớp, nhóm bạn, câu lạc bộ</span></li>
+              <li><b>Địa điểm</b><span>Sân trường, studio, ngoại cảnh</span></li>
+              <li><b>Bàn giao</b><span>File chỉnh màu + ảnh in tập thể</span></li>
+            </ul>
+            <p class="price">Từ [giá — cập nhật] / người</p>
+          </div>
+        </article>
+        <article class="line" data-fade>
+          <div class="line__media">
+            <figure><div class="photo"><div class="sketch" aria-hidden="true"><img crossorigin="anonymous" src="https://images.unsplash.com/photo-1763739906424-757c3635e3e9?w=900&q=72&auto=format&fit=crop" alt="" loading="lazy"><img crossorigin="anonymous" src="https://images.unsplash.com/photo-1763739906424-757c3635e3e9?w=900&q=72&auto=format&fit=crop" alt="" loading="lazy"></div><img class="real" src="https://images.unsplash.com/photo-1763739906424-757c3635e3e9?w=900&q=72&auto=format&fit=crop" alt="Cặp đôi trẻ cười rạng rỡ giữa vườn hoa" loading="lazy"></div></figure>
+            <figure><div class="photo"><div class="sketch" aria-hidden="true"><img crossorigin="anonymous" src="https://images.unsplash.com/photo-1565288971009-a6db8844c687?w=900&q=72&auto=format&fit=crop" alt="" loading="lazy"><img crossorigin="anonymous" src="https://images.unsplash.com/photo-1565288971009-a6db8844c687?w=900&q=72&auto=format&fit=crop" alt="" loading="lazy"></div><img class="real" src="https://images.unsplash.com/photo-1565288971009-a6db8844c687?w=900&q=72&auto=format&fit=crop" alt="Cô gái tựa vai bạn trai trước bức tường màu cam" loading="lazy"></div></figure>
+          </div>
+          <div>
+            <h2><span class="hand">Cặp đôi</span> — là chính hai bạn.</h2>
+            <p class="muted">Kỷ niệm, chụp cùng nhau trước khi đi xa, hay chỉ vì muốn có ảnh đẹp của hai người. Không tạo dáng cứng — chúng tôi bắt khoảnh khắc thật.</p>
+            <ul>
+              <li><b>Phù hợp</b><span>Kỷ niệm, cầu hôn, pre-wedding nhẹ</span></li>
+              <li><b>Thời lượng</b><span>[Số giờ — cập nhật]</span></li>
+              <li><b>Bàn giao</b><span>File chỉnh màu phim + video ngắn (tuỳ gói)</span></li>
+            </ul>
+            <p class="price">Từ [giá — cập nhật] / buổi</p>
+          </div>
+        </article>
+      </div>
+      <span class="draft-note">Giá, thời lượng và nội dung gói cần studio xác nhận</span>
+    </div>
+  </section>
+
+  <!-- GALLERY — hover reveals the sketch (REQ-HOME-004) -->
+  <section class="section dark" aria-labelledby="gal-title">
+    <div class="container">
+      <div class="gallery__head">
+        <h2 id="gal-title" data-fade>Khung hình <span class="hand">gần đây</span></h2>
+        <p class="muted" style="max-width:26rem;margin:0" data-fade>Rê chuột (hoặc chạm) lên bản nháp để xem ảnh chụp thật.</p>
+      </div>
+      <ul class="gallery">
+        <li><figure tabindex="0"><div class="photo"><div class="sketch" aria-hidden="true"><img crossorigin="anonymous" src="https://images.unsplash.com/photo-1743329468860-478b1a5ae547?w=1200&q=72&auto=format&fit=crop" alt="" loading="lazy"><img crossorigin="anonymous" src="https://images.unsplash.com/photo-1743329468860-478b1a5ae547?w=1200&q=72&auto=format&fit=crop" alt="" loading="lazy"></div><img class="real" src="https://images.unsplash.com/photo-1743329468860-478b1a5ae547?w=1200&q=72&auto=format&fit=crop" alt="Nhóm nữ sinh áo dài trắng trước sân trường" loading="lazy"></div><figcaption><span>Kỷ yếu áo dài</span><span>12A1</span></figcaption></figure></li>
+        <li><figure tabindex="0"><div class="photo"><div class="sketch" aria-hidden="true"><img crossorigin="anonymous" src="https://images.unsplash.com/photo-1776266100868-4c2fd439bda9?w=900&q=72&auto=format&fit=crop" alt="" loading="lazy"><img crossorigin="anonymous" src="https://images.unsplash.com/photo-1776266100868-4c2fd439bda9?w=900&q=72&auto=format&fit=crop" alt="" loading="lazy"></div><img class="real" src="https://images.unsplash.com/photo-1776266100868-4c2fd439bda9?w=900&q=72&auto=format&fit=crop" alt="Cặp đôi đứng tựa lưng nhau ngoài trời" loading="lazy"></div><figcaption><span>Cặp đôi</span><span>chiều thu</span></figcaption></figure></li>
+        <li><figure tabindex="0"><div class="photo"><div class="sketch" aria-hidden="true"><img crossorigin="anonymous" src="https://images.unsplash.com/photo-1619425192533-4ae6ae039af4?w=900&q=72&auto=format&fit=crop" alt="" loading="lazy"><img crossorigin="anonymous" src="https://images.unsplash.com/photo-1619425192533-4ae6ae039af4?w=900&q=72&auto=format&fit=crop" alt="" loading="lazy"></div><img class="real" src="https://images.unsplash.com/photo-1619425192533-4ae6ae039af4?w=900&q=72&auto=format&fit=crop" alt="Nhóm bạn mặc áo tốt nghiệp cầm hoa" loading="lazy"></div><figcaption><span>Tốt nghiệp</span><span>nhóm bạn</span></figcaption></figure></li>
+        <li><figure tabindex="0"><div class="photo"><div class="sketch" aria-hidden="true"><img crossorigin="anonymous" src="https://images.unsplash.com/photo-1763739906235-7a0612174ac8?w=900&q=72&auto=format&fit=crop" alt="" loading="lazy"><img crossorigin="anonymous" src="https://images.unsplash.com/photo-1763739906235-7a0612174ac8?w=900&q=72&auto=format&fit=crop" alt="" loading="lazy"></div><img class="real" src="https://images.unsplash.com/photo-1763739906235-7a0612174ac8?w=900&q=72&auto=format&fit=crop" alt="Cặp đôi ôm nhau giữa vườn cây" loading="lazy"></div><figcaption><span>Cặp đôi</span><span>vườn xanh</span></figcaption></figure></li>
+        <li><figure tabindex="0"><div class="photo"><div class="sketch" aria-hidden="true"><img crossorigin="anonymous" src="https://images.unsplash.com/photo-1693129551108-c1e0ab10f10e?w=900&q=72&auto=format&fit=crop" alt="" loading="lazy"><img crossorigin="anonymous" src="https://images.unsplash.com/photo-1693129551108-c1e0ab10f10e?w=900&q=72&auto=format&fit=crop" alt="" loading="lazy"></div><img class="real" src="https://images.unsplash.com/photo-1693129551108-c1e0ab10f10e?w=900&q=72&auto=format&fit=crop" alt="Ảnh đen trắng cặp đôi ôm nhau trên đồi" loading="lazy"></div><figcaption><span>Cặp đôi</span><span>đen trắng</span></figcaption></figure></li>
+        <li><figure tabindex="0"><div class="photo"><div class="sketch" aria-hidden="true"><img crossorigin="anonymous" src="https://images.unsplash.com/photo-1747509228690-8f1fef36d0bf?w=900&q=72&auto=format&fit=crop" alt="" loading="lazy"><img crossorigin="anonymous" src="https://images.unsplash.com/photo-1747509228690-8f1fef36d0bf?w=900&q=72&auto=format&fit=crop" alt="" loading="lazy"></div><img class="real" src="https://images.unsplash.com/photo-1747509228690-8f1fef36d0bf?w=900&q=72&auto=format&fit=crop" alt="Sinh viên tung mũ tốt nghiệp lên trời" loading="lazy"></div><figcaption><span>Tốt nghiệp</span><span>tung mũ</span></figcaption></figure></li>
+      </ul>
+      <p class="credit">Ảnh minh họa (Unsplash) — sẽ thay bằng ảnh do studio chụp, khi khách hàng đồng ý.</p>
+    </div>
+  </section>
+
+  <!-- BOOKING (REQ-HOME-005) -->
+  <section class="section dark booking" id="dat-lich" aria-labelledby="book-title" style="border-top:1px solid #2c2c2c">
+    <div class="container booking__grid">
+      <div>
+        <span class="eyebrow">Đặt lịch</span>
+        <h2 id="book-title" style="margin-top:.8rem">Gửi chúng tôi <span class="hand">bản nháp</span> của bạn.</h2>
+        <p class="muted" style="margin-top:1rem">Kể ý tưởng, số người, ngày dự kiến — chúng tôi gọi lại để lên kịch bản cùng bạn.</p>
+        <dl class="contact-list">
+          <div><dt>Điện thoại</dt><dd>[cập nhật]</dd></div>
+          <div><dt>Zalo / Instagram</dt><dd>[cập nhật]</dd></div>
+          <div><dt>Studio</dt><dd>[Địa chỉ — cập nhật]</dd></div>
+        </dl>
+      </div>
+      <form class="form" id="booking-form" novalidate>
+        <fieldset class="field field--full"><legend>Loại buổi chụp</legend>
+          <div class="seg"><label><input type="radio" name="type" value="ky-yeu-lop"> Kỷ yếu lớp</label><label><input type="radio" name="type" value="ky-yeu-nhom"> Kỷ yếu nhóm</label><label><input type="radio" name="type" value="cap-doi"> Cặp đôi</label><label><input type="radio" name="type" value="khac"> Khác</label></div>
+        </fieldset>
+        <div class="field"><label for="name">Họ tên *</label><input id="name" name="name" autocomplete="name" required aria-describedby="name-error"><span class="field__error" id="name-error" aria-live="polite"></span></div>
+        <div class="field"><label for="phone">Điện thoại *</label><input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required aria-describedby="phone-error"><span class="field__error" id="phone-error" aria-live="polite"></span></div>
+        <div class="field"><label for="people">Số người</label><input id="people" name="people" type="number" min="1" inputmode="numeric"></div>
+        <div class="field"><label for="date">Ngày dự kiến</label><input id="date" name="date" type="date"></div>
+        <div class="field field--full"><label for="idea">Ý tưởng / bản nháp của bạn</label><textarea id="idea" name="idea" placeholder="Ví dụ: lớp 12A, 38 bạn, muốn chụp áo dài trắng ở sân trường và một bộ ngoại cảnh…"></textarea></div>
+        <div class="field--full"><button class="btn btn--accent" type="submit">Gửi yêu cầu</button></div>
+        <div class="form__status" id="form-status" role="status" tabindex="-1" hidden>Đã nhận (bản mẫu — chưa gửi dữ liệu). Studio sẽ gọi lại để hẹn lịch.</div>
+        <p class="draft-note field--full" style="margin:0">Bản mẫu: form chỉ kiểm tra thông tin, chưa gửi đi</p>
+      </form>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <p class="footer__mark" aria-hidden="true">nháp<span>.</span></p>
+    <div class="footer__row">
+      <span>© 2026 Nháp Studio (tên tạm) · Chụp kỷ yếu &amp; cặp đôi</span>
+      <span><a href="index.html">Trang chủ</a> · <a href="about.html">Giới thiệu</a> · <a href="blog.html">Bài viết</a></span>
+      <span>Ảnh minh họa: Unsplash · Bản thiết kế nháp — chờ duyệt</span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,35 @@
+ATTRIBUTIONS — mau-vertex-tech (web/assets/img)
+
+Tất cả ảnh là minh họa demo cho layout template, KHÔNG đại diện cơ sở/nhân sự thật của thương hiệu giả định "Vertex Dental".
+Nguồn: Wikimedia Commons + pool ảnh đã tải lời phép trong repo (2026-10-21). Nha sĩ/ảnh người được xử lý màu tự nhiên qua PIL (autocontrast, brightness 1.07, color 1.10) — R6 reskin bỏ grayscale/duotone để theo art direction sáng ấm "daylight lab" của template.
+
+Ảnh tự tải mới về (batch 1, 2026-10-21, UA "layout-demo/1.0"):
+1. hero-chair.webp — File:USVI IMG 5333 - Modern dental chair in a serene clinic adorned with whimsical face masks on the walls.jpg (Wikimedia, duotone grayscale→đổi tên pre-process; page: https://commons.wikimedia.org/wiki/File:USVI_IMG_5333_-_.) — dùng ảnh 1920px thumb từ thumburl API.
+   License: CC BY-SA 4.0
+   Ghi chú: crop/resize 1600x1100.
+2. hero-pano.webp — File:Mixed dentition pan.jpg — License: CC BY 3.0 (giữ attribution)
+   Page: https://commons.wikimedia.org/wiki/File:Mixed_dentition_pan.jpg
+3. implants.jpg → index-implant.webp — File:Dental implants (Unsplash).jpg — License: Unsplash-do upload Commons; page: https://commons.wikimedia.org/wiki/File:Dental_implants_(Unsplash).jpg
+4. microscope.jpg → tech-scanner.webp — File:SYNCA CJ-Optik Flexion Twin microscope and A-dec 500 LED lights.jpg — License: CC BY-SA 4.0
+   Page: https://commons.wikimedia.org/wiki/File:SYNCA_CJ-Optik_Flexion_Twin_microscope_and_A-dec_500_LED_lights.jpg
+5. pano.jpg → hero-pano.webp (như mục 2)
+6. dentist-mentors.jpg → team-a.webp — File:Papua New Guinea dentist mentors local, US medics (5754404).jpg — Public domain (US military)
+   Page: https://commons.wikimedia.org/wiki/File:Papua_New_Guinea_dentist_mentors_local,_US_medics_(5754404).jpg
+7. team-lamat.jpg → team-b.webp — File:LAMAT 2026 Dental Team Supports Lasting Smiles in Guyana (9576914).jpg — Public domain (US military)
+8. team-kadena.jpg → team-c.webp — File:Mission-Ready Smiles- Kadena Dental keeps Airmen fit to fight (9372922).jpg — Public domain (US military)
+9. tooth-model.jpg → tooth-model.webp — File:Tooth model.jpg — License ghi tại trang Commons (xem lesson trang gốc trước khi triển khai thật).
+
+Ảnh tái sử dụng từ pool Wikimedia đã tải sẵn trong repo `nha-khoa/` (license gốc đã được liệt kê trong ATTRIBUTIONS.txt của từng sibling):
+10. index-smile.webp ← mau-annhien-serene/smile-woman.webp (File:Closeup of woman smiling (48576099182).jpg, CC BY 2.0)
+11. index-lab.webp ← mau-annhien-serene/lab-detail.webp (File:Dental technician 2.jpg, CC BY-SA 4.0)
+12. clinic-room.webp ← mau-annhien-serene/room-wide.webp (File:Dental treatment room featuring equipment and chair in a modern dental office.jpg, CC BY 2.0)
+13. index-ortho.webp ← mau-lumen-digital/hero-scan.jpg (File:US Navy 081114-N-7526R-091 ..., Public domain)
+14. index-mva.webp + tech-micro.webp ← mau-lumen-digital/tile-equipment.jpg (File:SYNCA CJ-Optik Flexion Twin microscope and A-dec 500 LED lights.jpg, CC BY-SA 4.0)
+15. index-hygiene.webp ← mau-binhminh-fresh/detail-tray.webp (cùng nguồn với hero-clinic, CC BY 2.0, Artist: Shixart1985)
+16. room-2.webp ← mau-indam-press/press-room.webp (cùng nguồn mục 12, CC BY 2.0)
+
+Ghi chú bản quyền khi triển khai thật:
+- CC BY/CC BY-SA yêu cầu attribution giữ nguyên nguồn ở trang thật.
+- Ảnh người minh họa chỉ dùng làm mockup: KHÔNG gắn tên nha sĩ thật.
+- Fonts: Google Fonts CDN — Sora (OFL), JetBrains Mono (OFL); demo dùng CDN, triển khai thật nên self-host.
+- 6 file Wikimedia chụp thêm đã thử tải nhưng bị 429 rate-limit: scanner-01/02, smile gốc, hygiene gốc, clinic-room gốc, scanner-02 — thay bằng pool tái sử dụng từ sibling (mục 10–16). Sibling optics: hết 429 kẹt 400 chiều.

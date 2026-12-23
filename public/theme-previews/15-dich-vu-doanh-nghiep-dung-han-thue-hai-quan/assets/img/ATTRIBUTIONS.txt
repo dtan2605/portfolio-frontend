@@ -1,0 +1,16 @@
+ATTRIBUTIONS — dung-han-thue-hai-quan (web/assets/img)
+Nguồn: Unsplash (Unsplash License), tải 2026-11-02, nén ≤1800px. Ảnh minh hoạ; người trong ảnh không phải nhân viên thật.
+thumb.jpg và screens/*.webp là ảnh chụp chính giao diện này.
+
+file	ảnh gốc	mô tả
+cang-b.jpg	https://images.unsplash.com/photo-1493946740644-2d8a1f1a6aff	chồng container vàng dưới trời quang
+cang-c.jpg	https://images.unsplash.com/photo-1578575437130-527eed3abbec	tàu hàng cập cầu cảng
+hq-1.jpg	https://images.unsplash.com/photo-1759272548449-7b689a81c8fb	hai nhân viên áo phản quang kiểm tra hàng ở bãi
+hq-2.jpg	https://images.unsplash.com/photo-1759272548457-12b8580bfca7	cảng container lúc hoàng hôn nhìn từ trên
+lich-1.jpg	https://images.unsplash.com/photo-1718815628185-2ff0f9332b32	lịch để bàn màu xanh lục đậm
+lich-2.jpg	https://images.unsplash.com/photo-1611302457661-d24c21494f2a	lịch để bàn trên kệ gỗ cạnh chậu cây
+giay-2.jpg	https://images.unsplash.com/photo-1631557777232-a2632ae3c67d	bàn gỗ có laptop, sổ và giấy tờ
+hop.jpg	https://images.unsplash.com/photo-1758873268528-af4613d099b6	nữ nhân viên gọi điện bên laptop trong văn phòng nhỏ
+tv-1.jpg	https://images.unsplash.com/photo-1713947506170-f9c01bcf7be7	chân dung nữ tư vấn viên đeo kính
+tv-2.jpg	https://images.unsplash.com/photo-1758518727984-17b37f2f0562	chân dung nam tư vấn viên mặc vest
+tv-3.jpg	https://images.unsplash.com/photo-1758691737605-69a0e78bd193	chân dung nữ tư vấn viên trong văn phòng

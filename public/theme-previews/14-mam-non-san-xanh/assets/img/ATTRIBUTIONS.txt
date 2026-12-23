@@ -1,0 +1,24 @@
+ATTRIBUTIONS — san-xanh (web/assets/img)
+Nguồn: Unsplash (Unsplash License), tải 2026-10-29, nén ≤1800px. Ảnh minh hoạ, không phải trường thật.
+thumb.jpg và screens/*.webp là ảnh chụp chính giao diện này.
+
+file	ảnh gốc	mô tả
+chay-co.jpg	https://images.unsplash.com/photo-1657049011923-7f9cbf670d10	hai bé chạy trên đồng cỏ
+chay-nhom.jpg	https://images.unsplash.com/photo-1717584146940-118a65525da8	nhóm bé chạy trên sân cỏ
+leo-luoi.jpg	https://images.unsplash.com/photo-1655555086913-8e8e6b242005	bé leo lưới dây
+leo-tuong.jpg	https://images.unsplash.com/photo-1727212116110-18ae3fd78c6c	bé leo tường leo màu vàng
+xe-thang-bang.jpg	https://images.unsplash.com/photo-1711762730779-e1b161cbbba6	bé đội mũ đi xe thăng bằng
+tap-di.jpg	https://images.unsplash.com/photo-1600880291319-1a7499c191e8	bé tập đi trong phòng
+thang-bang.jpg	https://images.unsplash.com/photo-1602986572360-e66ab76b2bdb	bàn chân bé đi trên khúc gỗ
+bong-da.jpg	https://images.unsplash.com/photo-1622659097972-68f1d8c1829f	các bé đá bóng trên sân cỏ
+bat-nhay.jpg	https://images.unsplash.com/photo-1611596534346-94839c5622ab	bé trai bật nhảy
+the-duc.jpg	https://images.unsplash.com/photo-1655842556550-6809c404ce9c	các bé chơi trong phòng thể dục mềm
+vong.jpg	https://images.unsplash.com/photo-1784302479734-4be9b95173ea	các bé tập với vòng
+boi.jpg	https://images.unsplash.com/photo-1711637819811-f63b37b9594f	hai bé tập bơi với phao
+cat-bien.jpg	https://images.unsplash.com/photo-1717010213670-370ed3e2d810	bé chơi cát trên bãi biển
+bien.jpg	https://images.unsplash.com/photo-1676724658906-6c5925dea40e	các bé chạy dọc bờ biển
+vuot-rao.jpg	https://images.unsplash.com/photo-1763639700458-38a0fd25335d	bé chạy qua đường vượt chướng ngại
+bo-co.jpg	https://images.unsplash.com/photo-1772310206870-71f00322f15d	bé bò trên cỏ
+xe-ba-banh.jpg	https://images.unsplash.com/photo-1777480285971-b8c2291aae43	hai bé đội mũ đạp xe ba bánh
+nhay-bao.jpg	https://images.unsplash.com/photo-1582545075759-1e0021ecbf3c	các bé chơi nhảy bao bố
+chay-mua.jpg	https://images.unsplash.com/photo-1623604407437-d8fce3bc61de	các bé mặc áo mưa chạy trên đường đất
