@@ -44,7 +44,7 @@ export function Header({ locale, dict }: Props) {
 
   const nav = [
     { href: `/${locale}/projects`, label: dict.nav.work, current: active === "work" },
-    { href: "/themes", label: "Frontend themes", current: active === "themes" },
+    { href: "/themes", label: "Theme", current: active === "themes" },
     { href: `/${locale}#about`, label: dict.nav.about, current: false },
     { href: `/${locale}#contact`, label: dict.nav.contact, current: false },
   ];

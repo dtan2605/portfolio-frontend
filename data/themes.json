@@ -1,734 +1,734 @@
 {
-  "updated": "2026-12-23T06:51:40.038Z",
+  "updated": "2026-12-23T07:02:18.976Z",
   "themes": [
     {
-      "slug": "02-thu-cung-dich-vu-lua-pet-spa",
-      "name": "Lụa Pet Spa & Shop",
-      "category": "02-thu-cung-dich-vu",
-      "description": "Layout demo Lụa Pet Spa & Shop — chuyển sang cấu trúc v6.4 (web/, docs/, info.json); nội dung gốc giữ nguyên.",
+      "slug": "an-uong-bao-com-hue",
+      "name": "Nhà O — Quán cơm Huế",
+      "category": "an-uong",
+      "description": "Giao diện quán cơm Huế với hướng sắp xếp trang báo: header gọn + măng-sét (tên quán cỡ lớn, ngày ra số tự cập nhật theo ngôn ngữ, kẻ đôi), trang nhất chia cột bằng đường kẻ mực — tin chính bún bò có ảnh lớn và chú thích nghiêng, cột phải 'Giá hôm nay' + 'Suất văn phòng', hàng ba cột (món của tuần, từ bếp, giao hàng), ảnh trong số, chuyện món với chữ cái đầu bài lớn + mục 'Bạn đọc hỏi'. Hướng báo xưa Việt Nam (kiểu Tiếng Dân, Huế): giấy dó ngà, tai báo hai bên măng-sét (giá bán / toà soạn), ngày âm lịch can chi tự tính, dòng 'Chủ nhiệm', dải hồi văn vàng đồng, nhãn mục đỏ gạch, ca dao Huế dưới ảnh trong số, 'Hộp thư bạn đọc'. Đỏ gạch #A63A24 cho nút, chữ cái đầu, nhãn mục và khối CTA. Lora + Be Vietnam Pro tự host; góc vuông, không bóng. 5 trang: trang nhất, thực đơn & suất văn phòng (bảng giá chảy 2 cột báo có kẻ cột, nhãn cay, ghi chú dị ứng, bảng suất), chuyện món Huế (3 bài ngắn, trích dẫn lớn, dải ảnh Huế), giao hàng & giờ mở, liên hệ (thư gửi quán). Đặt món qua 'phiếu đặt món' viền nét đứt (giao / đến lấy, độ cay, tăng giảm món). Song ngữ đầy đủ (localStorage nhao-lang). Mobile: cột xếp dọc, đường kẻ dọc thành kẻ ngang, thanh nổi Gọi / Thực đơn / Đặt món. 28 ảnh Unsplash. Dữ liệu mẫu.",
       "author": "Duy Tân",
-      "previewUrl": "/theme-previews/02-thu-cung-dich-vu-lua-pet-spa/index.html",
-      "thumbnailUrl": "/theme-previews/02-thu-cung-dich-vu-lua-pet-spa/assets/img/thumb.jpg"
+      "previewUrl": "/theme-previews/an-uong-bao-com-hue/index.html",
+      "thumbnailUrl": "/theme-previews/an-uong-bao-com-hue/assets/img/thumb.jpg"
     },
     {
-      "slug": "03-cong-nghe-doanh-nghiep-che-tao-may",
-      "name": "KHỚP Automation",
-      "category": "03-cong-nghe-doanh-nghiep",
-      "description": "Layout demo KHỚP Automation — chuyển sang cấu trúc v6.4 (web/, docs/, info.json); nội dung gốc giữ nguyên.",
+      "slug": "an-uong-bep-khuya",
+      "name": "Bếp Khuya — Quán nướng đêm, giao đêm, suất tăng ca",
+      "category": "an-uong",
+      "description": "Giao diện quán ăn đêm theo ẩn dụ bảng món treo tường: nền than ấm #15110E, chữ phấn kem, một màu nhấn đỏ đèn lồng #E2492C cho nút. Tiêu đề Barlow Condensed + nội dung Be Vietnam Pro (tự host), góc vuông, đường kẻ mảnh, không bóng đổ. Hero ảnh nền xiên nướng toàn khổ, header trong suốt đặc màu khi lăn; tiêu đề bên trái, bảng “Tối nay” (tên món, chấm dẫn, giá, nút +) bên phải với trạng thái mở/đóng theo giờ thật. Bảng món theo tab có ảnh nhỏ từng món, khối giờ chốt 16:30 cỡ lớn kèm bảng 3 kiểu suất tăng ca, dòng thời gian một đêm của bếp kèm cụm ảnh, bảng khu vực giao, FAQ. Đầu mỗi trang con có ảnh nền riêng. 5 trang: trang chủ, thực đơn & suất văn phòng (4 nhóm món, thực đơn tuần), khu vực giao (ô tra khu → phí + giờ chốt), về bếp (quy chuẩn dạng danh sách kẻ), liên hệ. Song ngữ VI–EN, giỏ món trong <dialog>, nút đặt món ở header, footer và thanh nổi mobile. 21 ảnh Wikimedia Commons (CC BY / CC BY-SA / CC0). Dữ liệu mẫu.",
       "author": "Duy Tân",
-      "previewUrl": "/theme-previews/03-cong-nghe-doanh-nghiep-che-tao-may/index.html",
-      "thumbnailUrl": "/theme-previews/03-cong-nghe-doanh-nghiep-che-tao-may/assets/img/thumb.jpg"
+      "previewUrl": "/theme-previews/an-uong-bep-khuya/index.html",
+      "thumbnailUrl": "/theme-previews/an-uong-bep-khuya/assets/img/thumb.jpg"
     },
     {
-      "slug": "03-cong-nghe-doanh-nghiep-gia-cong-cnc",
-      "name": "TINH",
-      "category": "03-cong-nghe-doanh-nghiep",
-      "description": "Layout demo TINH — chuyển sang cấu trúc v6.4 (web/, docs/, info.json); nội dung gốc giữ nguyên.",
+      "slug": "an-uong-bep-trua-37",
+      "name": "Bếp Trưa 37 — Cơm văn phòng giao tận nơi",
+      "category": "an-uong",
+      "description": "Giao diện bếp cơm văn phòng + giao tận nơi theo khảo sát 7 trang đặt đồ ăn (Jollibee, KFC, Lotteria, PITO, ShopeeFood, GrabFood, Pizza Hut): nền trắng, một màu cam đất #C2551F cho nút/giá, dải đen trên cùng báo giờ chốt đơn, khối CTA cam đậm cuối trang, footer than. Inter tự host, góc 2px, không bóng đổ. Bố cục kiểu app: hero có dòng “Hôm nay + còn bao lâu tới 10:30”, ô chọn khu vực + giờ nhận hiện phí giao, tab Thứ Hai–Thứ Sáu (tự mở đúng thứ hôm nay), món dạng danh sách có ảnh, nhãn Chay/Cay/Hải sản/Đậu phộng và nút “+ Thêm”, đơn hàng trong <dialog> (giao tận nơi / đến lấy, tăng giảm số lượng, tạm tính), bảng suất văn phòng 3 cột. 5 trang: trang chủ, thực đơn & suất văn phòng (bảng cả tuần, đồ uống, thẻ 20 suất), khu vực & phí giao (bảng phí, sơ đồ vòng giao, khung giờ), về bếp (dòng thời gian 6:00–11:00 có ảnh, ăn tại quán), liên hệ (form báo giá văn phòng). Song ngữ đầy đủ (localStorage bt37-lang), tên món tiếng Việt kèm tên + mô tả tiếng Anh. Nút “Đặt món / giao hàng” ở header, cuối trang, thanh nổi mobile. 34 ảnh Unsplash. Dữ liệu mẫu.",
       "author": "Duy Tân",
-      "previewUrl": "/theme-previews/03-cong-nghe-doanh-nghiep-gia-cong-cnc/index.html",
-      "thumbnailUrl": "/theme-previews/03-cong-nghe-doanh-nghiep-gia-cong-cnc/assets/img/thumb.jpg"
+      "previewUrl": "/theme-previews/an-uong-bep-trua-37/index.html",
+      "thumbnailUrl": "/theme-previews/an-uong-bep-trua-37/assets/img/thumb.jpg"
     },
     {
-      "slug": "03-cong-nghe-doanh-nghiep-lop-3d",
-      "name": "LỚP",
-      "category": "03-cong-nghe-doanh-nghiep",
-      "description": "Layout demo LỚP — chuyển sang cấu trúc v6.4 (web/, docs/, info.json); nội dung gốc giữ nguyên.",
+      "slug": "an-uong-bep-xanh-catering",
+      "name": "Bếp Xanh Catering — Suất ăn công ty, cơm văn phòng",
+      "category": "an-uong",
+      "description": "Giao diện suất ăn công ty B2B theo khảo sát nhà cung cấp suất ăn (NK Food, Khang Võ, PITO, Sodexo): nền trắng, hotline + email báo giá ở đầu trang, một màu nút, nội dung kiểu hồ sơ năng lực, footer tối. Màu riêng: xanh lá đậm #2E6B3A, một khối xanh đậm cho phần an toàn thực phẩm, footer xanh gần đen. Open Sans tự host, góc 2px, không bóng đổ, motion tối thiểu. Bố cục riêng: hero có máy tính chi phí (số suất/ngày, loại suất, số ngày → giá mỗi suất có chiết khấu và ước tính tháng, chuyển số liệu sang form báo giá), ảnh nhà ăn rộng với thanh số liệu nổi, bảng so sánh 3 hình thức có ảnh ở đầu cột, khay chuẩn 5 ngăn với định lượng gram/kcal, quy trình 5 bước tới bữa đầu tiên, CTA dạng khung viền 'ăn thử miễn phí'. 5 trang: trang chủ, thực đơn & suất văn phòng (bảng 3 loại suất, tuần mẫu có ảnh món, khẩu phần riêng), giải pháp doanh nghiệp (văn phòng, nhà máy/KCN, hội nghị; bảng chiết khấu theo số suất), bếp & ATTP (dòng thời gian 4:00–10:30, bảng kiểm soát, giấy tờ mẫu), liên hệ/báo giá. Nút 'Đặt món / giao hàng' ở header, CTA cuối trang, thanh nổi mobile mở hộp thoại 2 bước (đặt suất lẻ có tạm tính / báo giá hợp đồng). Song ngữ đầy đủ (localStorage bepxanh-lang). 41 ảnh Unsplash. Dữ liệu và chứng nhận là mẫu.",
       "author": "Duy Tân",
-      "previewUrl": "/theme-previews/03-cong-nghe-doanh-nghiep-lop-3d/index.html",
-      "thumbnailUrl": "/theme-previews/03-cong-nghe-doanh-nghiep-lop-3d/assets/img/thumb.jpg"
+      "previewUrl": "/theme-previews/an-uong-bep-xanh-catering/index.html",
+      "thumbnailUrl": "/theme-previews/an-uong-bep-xanh-catering/assets/img/thumb.jpg"
     },
     {
-      "slug": "03-cong-nghe-doanh-nghiep-thiet-bi",
-      "name": "NHỊP Industrial Supply",
-      "category": "03-cong-nghe-doanh-nghiep",
-      "description": "Layout demo NHỊP Industrial Supply — chuyển sang cấu trúc v6.4 (web/, docs/, info.json); nội dung gốc giữ nguyên.",
+      "slug": "an-uong-com-chung",
+      "name": "Khay Chuẩn — Nhà máy suất ăn văn phòng",
+      "category": "an-uong",
+      "description": "Giao diện nhà máy suất ăn văn phòng theo dây chuyền một chiều, bảo đảm an toàn vệ sinh thực phẩm. Trắng + xanh an toàn #1F7A4D + xám thép, IBM Plex Sans + IBM Plex Mono (số liệu, mã trạm, mã lô) tự host có tiếng Việt. Góc 2px, không bóng, một khối màu là CTA cuối trang. 5 trang: trang chủ (dây chuyền 6 trạm), thực đơn & suất ăn văn phòng (thực đơn tuần tô hôm nay, 4 loại suất có kcal, quy tắc đặt), dây chuyền & ATVSTP (sơ đồ mặt bằng khu bẩn → nóng → sạch, bảng điểm kiểm soát giới hạn / hành động khắc phục, kiểm thực ba bước, con người, đặt lịch tham quan), giao hàng & hợp đồng (lịch xe theo tuyến, dùng thử / hợp đồng tháng / toà nhà, 4 bước bắt đầu), liên hệ (form yêu cầu báo giá). Form 'Đặt suất ăn / giao hàng': hình thức, loại suất, số suất (≥20), tạm tính mỗi ngày, công ty, ngày bắt đầu, địa chỉ. Số liệu, giấy tờ là mẫu.",
       "author": "Duy Tân",
-      "previewUrl": "/theme-previews/03-cong-nghe-doanh-nghiep-thiet-bi/index.html",
-      "thumbnailUrl": "/theme-previews/03-cong-nghe-doanh-nghiep-thiet-bi/assets/img/thumb.jpg"
+      "previewUrl": "/theme-previews/an-uong-com-chung/index.html",
+      "thumbnailUrl": "/theme-previews/an-uong-com-chung/assets/img/thumb.jpg"
     },
     {
-      "slug": "03-cong-nghe-doanh-nghiep-truc",
-      "name": "TRỤC Kiến trúc & Xây dựng",
-      "category": "03-cong-nghe-doanh-nghiep",
-      "description": "Layout demo TRỤC Kiến trúc & Xây dựng — chuyển sang cấu trúc v6.4 (web/, docs/, info.json); nội dung gốc giữ nguyên.",
+      "slug": "an-uong-com-nha-song",
+      "name": "Cơm Nhà Sông — Quán cơm trưa văn phòng, hộp giao tận phòng",
+      "category": "an-uong",
+      "description": "Giao diện quán cơm trưa văn phòng (mẫu #05 nhóm Ăn uống) theo khảo sát nhà hàng/cơm văn phòng KV Nam. Nền giấy kem #F7F1E4, chữ serif Lora cho tiêu đề, Quicksand cho nội dung, một màu nút xanh cổ vịt #0E5C50, đường kẻ hairline, góc 3px, không bóng đổ. Bố cục riêng: hero kiểu bài báo với ảnh xếp lệch và bảng giờ dạng thời khoá biểu, thực đơn 'thực đơn in' hai cột leader chấm, bốn hộp hôm nay dạng thẻ, combo tuần bảng lịch T2–T6 có tab thường/chay, footer sáng khi các mẫu khác footer tối. 5 trang: trang chủ, thực đơn & suất văn phòng, khu vực giao & giờ, quán & người nấu, liên hệ. Nút 'Đặt món / giao hàng' ở header, CTA cuối trang, thanh nổi mobile mở hộp thoại 2 bước với tạm tính (hộp 55.000₫, hộp cá 65.000₫, combo tuần 250.000₫ + cước khu 10–15k). Song ngữ đầy đủ (localStorage cnhs-lang). 14 ảnh tái dùng từ bộ Bếp Xanh Catering. Dữ liệu, giá và giấy tờ là mẫu.",
       "author": "Duy Tân",
-      "previewUrl": "/theme-previews/03-cong-nghe-doanh-nghiep-truc/index.html",
-      "thumbnailUrl": "/theme-previews/03-cong-nghe-doanh-nghiep-truc/assets/img/thumb.jpg"
+      "previewUrl": "/theme-previews/an-uong-com-nha-song/index.html",
+      "thumbnailUrl": "/theme-previews/an-uong-com-nha-song/assets/img/thumb.jpg"
     },
     {
-      "slug": "03-cong-nghe-doanh-nghiep-truc-precision",
-      "name": "TRỤC Precision",
-      "category": "03-cong-nghe-doanh-nghiep",
-      "description": "Layout demo TRỤC Precision — chuyển sang cấu trúc v6.4 (web/, docs/, info.json); nội dung gốc giữ nguyên.",
+      "slug": "an-uong-com-phan-36",
+      "name": "Cơm Phần 36 — Quán cơm phần tự chọn",
+      "category": "an-uong",
+      "description": "Giao diện quán cơm bình dân / cơm phần tự chọn với hướng sắp xếp mới: trang chủ là bộ ghép suất theo bước thay cho các khối giới thiệu xếp chồng. Header gọn quen thuộc (nút đơn hàng hiện số suất + tổng tiền, nút Đặt món luôn ở góc phải). Bộ ghép: thanh 5 bước (Cơm → Món mặn chọn 1–2 → Rau → Canh → Nước, mỗi bước hiện món đã chọn), ô món có ảnh, tên tiếng Anh, giá cộng thêm, dấu ✓ khi chọn; bên cạnh là “khay” chia ngăn tự điền tên món, số suất, giá; thêm nhiều suất vào một đơn. Dưới là suất làm sẵn một chạm, quầy 36 món, hỏi đáp. Màu trắng + đỏ cà chua #D63B2F (nút đặt, giá) + xanh lá #2F7A34 (đã chọn, bước tiếp); Nunito Sans tự host; góc 4px, không bóng đổ; motion tối thiểu. 5 trang: ghép suất (trang chủ), thực đơn & suất văn phòng (giá từng món theo bước, link 'Ghép với món này' mở bộ ghép đã chọn sẵn món, suất làm sẵn, quy định văn phòng), đặt nhóm văn phòng (bảng mỗi dòng một người, tự giảm 10% từ 10 suất), về quán, liên hệ. Thanh nổi mobile Gọi / Ghép suất / Đặt món; trên điện thoại nút Lùi / Tiếp + giá suất dính cuối màn hình. Song ngữ đầy đủ (localStorage comphan-lang). 27 ảnh Unsplash. Dữ liệu mẫu.",
       "author": "Duy Tân",
-      "previewUrl": "/theme-previews/03-cong-nghe-doanh-nghiep-truc-precision/index.html",
-      "thumbnailUrl": "/theme-previews/03-cong-nghe-doanh-nghiep-truc-precision/assets/img/thumb.jpg"
+      "previewUrl": "/theme-previews/an-uong-com-phan-36/index.html",
+      "thumbnailUrl": "/theme-previews/an-uong-com-phan-36/assets/img/thumb.jpg"
     },
     {
-      "slug": "03-cong-nghe-doanh-nghiep-vung-steel",
-      "name": "VỮNG Steel",
-      "category": "03-cong-nghe-doanh-nghiep",
-      "description": "Layout demo VỮNG Steel — chuyển sang cấu trúc v6.4 (web/, docs/, info.json); nội dung gốc giữ nguyên.",
+      "slug": "an-uong-com-tam-gach",
+      "name": "Cơm Tấm Nhà Gạch — Quán cơm tấm gia đình",
+      "category": "an-uong",
+      "description": "Giao diện quán cơm tấm gia đình theo phong cách bảng thực đơn quán Việt. Nền trắng, một màu đỏ gạch #A63A2B cho nút và giá, nền phụ xám trung tính (không be/kem), footer nâu than. Noto Serif cho tên món và tiêu đề + Noto Sans, tự host; góc 2px, không bóng đổ, motion tối thiểu. Bố cục riêng: tên quán canh giữa như bảng hiệu với menu ngang bên dưới, hero là bảng món viền đôi có chấm dẫn tới giá và nút “+” cạnh cụm 3 ảnh, hàng số liệu chia ô, 'Ăn kiểu nào cũng được' (tại quán / giao / suất trưa), dải 3 ảnh 'một buổi ở bếp than' có mốc giờ, hộp giá suất văn phòng viền đôi, giờ mở cửa + hỏi đáp, CTA viền nét đứt như phiếu. 5 trang: trang chủ, thực đơn & suất văn phòng (2 cột thực đơn in + cột ảnh, bảng 3 loại suất), đặt bàn (sơ đồ quán 3 khu bấm chọn, đồng bộ với form giữ bàn), câu chuyện quán (mốc 1989–2024), liên hệ & chỉ đường (bản đồ minh hoạ, giờ, cách đi). Nút “Đặt món / giao hàng” ở header, CTA cuối trang, thanh nổi mobile mở “phiếu gọi món” kẻ dòng (giao / mang đi, tăng giảm món, cộng tiền). Song ngữ đầy đủ (localStorage nhagach-lang). 36 ảnh Unsplash. Dữ liệu mẫu.",
       "author": "Duy Tân",
-      "previewUrl": "/theme-previews/03-cong-nghe-doanh-nghiep-vung-steel/index.html",
-      "thumbnailUrl": "/theme-previews/03-cong-nghe-doanh-nghiep-vung-steel/assets/img/thumb.jpg"
+      "previewUrl": "/theme-previews/an-uong-com-tam-gach/index.html",
+      "thumbnailUrl": "/theme-previews/an-uong-com-tam-gach/assets/img/thumb.jpg"
     },
     {
-      "slug": "06-giao-duc-dao-tao-bac-ielts",
-      "name": "Bậc",
-      "category": "06-giao-duc-dao-tao",
-      "description": "Giao diện trung tâm IELTS kiểu phiếu điểm in: lộ trình theo band có công cụ tính bậc, bảng sổ khoá học, lịch khai giảng có lọc và giữ chỗ, giáo viên và kết quả học viên. Dữ liệu mẫu.",
+      "slug": "an-uong-lo-vang",
+      "name": "Lò Vàng — Chuỗi bánh mì, cà phê, đồ ăn sáng",
+      "category": "an-uong",
+      "description": "Giao diện chuỗi bánh mì – cà phê theo khảo sát 6 chuỗi F&B Việt (Highlands, Phúc Long, The Coffee House, Katinat, Cộng, Bánh mì 362): nền trắng, ảnh món lớn, một màu thương hiệu, cửa hàng trên menu chính, footer tối. Màu riêng: vàng nghệ #E3A21A cho khối hero và CTA cuối, nút đen #141414, footer đen. Montserrat (tiêu đề) + Roboto, tự host. Góc 2px, không bóng đổ; chuyển động vừa phải: hiện dần khi cuộn, đếm số, panel trượt từ phải. Bố cục riêng: hero dải vàng có ảnh tràn xuống hàng số liệu, 3 món ký hiệu dạng hàng xen kẽ ảnh lớn – chữ, hàng danh mục 1 ô rộng + 3, khối 'Mỗi cửa hàng là một lò bánh' nền ảnh tối với mốc giờ 3:30–6:00, ảnh ghép chồng cho bữa sáng văn phòng, danh sách khu vực có số cửa hàng. 6 trang: trang chủ, thực đơn & suất văn phòng (menu dọc dính, lưới món có ô nổi bật, bảng ưu đãi theo số phần), cửa hàng (lọc theo khu vực, danh sách + sơ đồ đánh số, nút 'Đặt từ đây' chọn sẵn cửa hàng), doanh nghiệp (bảng 3 hình thức, form báo giá có VAT), câu chuyện (mốc 2014–2026), liên hệ. Đơn hàng trong panel bên phải: giao tận nơi / lấy tại cửa hàng, tăng giảm món, tạm tính. Song ngữ đầy đủ (localStorage lovang-lang). Nút 'Đặt món / giao hàng' ở header, CTA cuối trang, thanh nổi mobile. 35 ảnh Unsplash. Dữ liệu mẫu.",
       "author": "Duy Tân",
-      "previewUrl": "/theme-previews/06-giao-duc-dao-tao-bac-ielts/index.html",
-      "thumbnailUrl": "/theme-previews/06-giao-duc-dao-tao-bac-ielts/assets/img/thumb.jpg"
+      "previewUrl": "/theme-previews/an-uong-lo-vang/index.html",
+      "thumbnailUrl": "/theme-previews/an-uong-lo-vang/assets/img/thumb.jpg"
     },
     {
-      "slug": "06-giao-duc-dao-tao-brightpath",
-      "name": "BrightPath - Học viện Anh ngữ",
-      "category": "06-giao-duc-dao-tao",
-      "description": "Giao diện học viện Anh ngữ cho học sinh, sinh viên, người đi làm và người học định hướng IELTS: chọn mục tiêu, lọc khóa theo trình độ, xem chương trình theo học phần, lộ trình CEFR và form nhận tư vấn có validation.",
-      "author": "Chưa cập nhật",
-      "previewUrl": "/theme-previews/06-giao-duc-dao-tao-brightpath/index.html",
-      "thumbnailUrl": "/theme-previews/06-giao-duc-dao-tao-brightpath/assets/img/thumb.jpg"
-    },
-    {
-      "slug": "06-giao-duc-dao-tao-gian-bep-viet",
-      "name": "Trường dạy nghề bếp Gian Bếp Việt",
-      "category": "06-giao-duc-dao-tao",
-      "description": "Giao diện trường dạy nghề bếp theo khảo sát các trường dạy nấu ăn Việt Nam: nền trắng chủ đạo như các trang Việt Nam (tiêu đề đen có vạch xanh, một màu xanh cho nút và giá, một khối xanh cho form đăng ký, footer xám than), Roboto Slab + Roboto, 4 ô lối tắt, lộ trình nghề 3 bậc, thực đơn món theo từng bếp, lịch khai giảng dạng phiếu order treo trên thanh, form đăng ký chọn khoá → lớp, thanh tổng đài ghim cuối màn hình. Logo chữ (không vẽ biểu tượng). 9 trang. Dữ liệu mẫu.",
+      "slug": "an-uong-ma-xanh",
+      "name": "Mạ Xanh — Cơm chay có số liệu dinh dưỡng",
+      "category": "an-uong",
+      "description": "Giao diện quán cơm chay / healthy bố cục lưới bento (thay bản chia đôi màn hình theo góp ý). Header gọn: menu, nút giỏ món hiện số món + tổng kcal, nút Đặt món luôn ở góc phải. Trang chủ là lưới 12 cột nhiều kích thước ô: giới thiệu + nút đặt, ảnh bowl lớn, ô đen giờ mở cửa (tự hiện Đang mở / Đã đóng theo giờ thật), ô xanh số liệu đạm, ô món có ảnh + kcal/đạm/xơ + nút thêm, ô suất văn phòng 3 mức, ô nguyên liệu, ô đặt bàn, ô hỏi đáp, ô CTA. Màu trắng + xanh lá mạ #7FA650 (nền ô, chữ đen) + đen #111, nền trang xám rất nhạt. Lexend tự host; góc 4px, không bóng đổ. 5 trang: trang chủ, thực đơn & suất văn phòng (lọc <450 kcal / ≥20 g đạm / không hành tỏi, sắp xếp calo/đạm, bảng 3 mức suất), đặt bàn (ô form + ô số chỗ), nguyên liệu (nhà cung cấp, cách tính số liệu), liên hệ (các ô thông tin + bản đồ minh hoạ). Form đặt món hai cột: giỏ món (cộng tiền + kcal) | thông tin giao. Thanh nổi mobile Gọi / Đặt bàn / Đặt món; trên điện thoại ô món chuyển thành ảnh nhỏ bên trái. Song ngữ đầy đủ. 34 ảnh Unsplash chỉ món chay. Số liệu là ước tính mẫu.",
       "author": "Duy Tân",
-      "previewUrl": "/theme-previews/06-giao-duc-dao-tao-gian-bep-viet/index.html",
-      "thumbnailUrl": "/theme-previews/06-giao-duc-dao-tao-gian-bep-viet/assets/img/thumb.jpg"
+      "previewUrl": "/theme-previews/an-uong-ma-xanh/index.html",
+      "thumbnailUrl": "/theme-previews/an-uong-ma-xanh/assets/img/thumb.jpg"
     },
     {
-      "slug": "06-giao-duc-dao-tao-hieu-khach",
-      "name": "Trung tâm đào tạo nghiệp vụ Nhà hàng – Khách sạn Hiếu Khách",
-      "category": "06-giao-duc-dao-tao",
-      "description": "Giao diện trung tâm đào tạo ngắn hạn ngành nhà hàng – khách sạn, dựng theo khảo sát 6 website đào tạo Việt Nam: xanh than + vàng đồng, Be Vietnam Pro + Fraunces, thanh thông báo – tổng đài, banner ảnh kèm hàng icon lối tắt khoá học, hai khối ngành, hành trình học tập, phòng thực hành mô phỏng, cơ hội nghề nghiệp có điều kiện, bảng thông báo khai giảng lọc theo ca cạnh form tư vấn, hỏi đáp, tin tức, nút Zalo/Gọi. 10 trang: trang chủ, khoá học, 6 trang chi tiết khoá, giới thiệu, liên hệ. Dữ liệu mẫu.",
-      "author": "Duy Tân",
-      "previewUrl": "/theme-previews/06-giao-duc-dao-tao-hieu-khach/index.html",
-      "thumbnailUrl": "/theme-previews/06-giao-duc-dao-tao-hieu-khach/assets/img/thumb.jpg"
-    },
-    {
-      "slug": "06-giao-duc-dao-tao-hoa-am",
-      "name": "Hoà Âm",
-      "category": "06-giao-duc-dao-tao",
-      "description": "Giao diện trung tâm âm nhạc ấm áp kiểu tạp chí: khoá học theo môn, giáo viên, lịch học & học phí có lọc, đăng ký học thử và tự kiểm tra trình độ. Dữ liệu mẫu.",
-      "author": "Duy Tân",
-      "previewUrl": "/theme-previews/06-giao-duc-dao-tao-hoa-am/index.html",
-      "thumbnailUrl": "/theme-previews/06-giao-duc-dao-tao-hoa-am/assets/img/thumb.jpg"
-    },
-    {
-      "slug": "06-giao-duc-dao-tao-khung-hinh",
-      "name": "Trung tâm đào tạo dựng phim Khung Hình",
-      "category": "06-giao-duc-dao-tao",
-      "description": "Giao diện trung tâm đào tạo theo khảo sát 7 website giáo dục Việt Nam: nền trắng, đỏ thương hiệu cho mọi nút đăng ký, Be Vietnam Pro + Roboto, thanh hotline, banner kèm form nhanh, khoá học có học phí, lịch khai giảng dạng lịch tháng + danh sách có tab, ưu điểm, sản phẩm cuối khoá (minh hoạ), cam kết, hỏi đáp, workshop, form đăng ký cuối trang, nút Zalo/Gọi nổi. 3 trang: Trang chủ, Giới thiệu (lộ trình, khoá học, lịch khai giảng), Liên hệ. Dữ liệu mẫu.",
-      "author": "Duy Tân",
-      "previewUrl": "/theme-previews/06-giao-duc-dao-tao-khung-hinh/index.html",
-      "thumbnailUrl": "/theme-previews/06-giao-duc-dao-tao-khung-hinh/assets/img/thumb.jpg"
-    },
-    {
-      "slug": "06-giao-duc-dao-tao-little-garden",
-      "name": "Little Garden - Mầm non Montessori",
-      "category": "06-giao-duc-dao-tao",
-      "description": "Giao diện trường mầm non định hướng Montessori dành cho phụ huynh Việt Nam: chọn độ tuổi của bé, chương trình theo nhóm lớp kèm thời khóa biểu minh họa, gallery hoạt động, hỏi đáp và form đăng ký tham quan có validation.",
-      "author": "Chưa cập nhật",
-      "previewUrl": "/theme-previews/06-giao-duc-dao-tao-little-garden/index.html",
-      "thumbnailUrl": "/theme-previews/06-giao-duc-dao-tao-little-garden/assets/img/thumb.jpg"
-    },
-    {
-      "slug": "06-giao-duc-dao-tao-tho-co-khi",
-      "name": "Trường nghề cơ khí Thợ",
-      "category": "06-giao-duc-dao-tao",
-      "description": "Giao diện trường nghề theo quy ước tuyển sinh Việt Nam: hotline, thông báo tuyển sinh kèm form tư vấn, ngành đào tạo, lịch khai giảng có lọc, học phí & chính sách hỗ trợ, hồ sơ, hỏi đáp phụ huynh, tin tức. Dữ liệu mẫu.",
-      "author": "Duy Tân",
-      "previewUrl": "/theme-previews/06-giao-duc-dao-tao-tho-co-khi/index.html",
-      "thumbnailUrl": "/theme-previews/06-giao-duc-dao-tao-tho-co-khi/assets/img/thumb.jpg"
-    },
-    {
-      "slug": "06-giao-duc-dao-tao-to-mo-stem",
-      "name": "Trung tâm STEM Tò Mò",
-      "category": "06-giao-duc-dao-tao",
-      "description": "Giao diện trung tâm STEM theo ngôn ngữ vở ô li – mực tím: thước tuổi chọn khoá, thời khoá biểu tuần, phiếu học thử kiểu nhãn vở, sổ liên lạc phụ huynh, hỏi – đáp, bảng tin; hotline/Zalo, lọc lớp và gợi ý khoá theo lớp. Dữ liệu mẫu.",
-      "author": "Duy Tân",
-      "previewUrl": "/theme-previews/06-giao-duc-dao-tao-to-mo-stem/index.html",
-      "thumbnailUrl": "/theme-previews/06-giao-duc-dao-tao-to-mo-stem/assets/img/thumb.jpg"
-    },
-    {
-      "slug": "06-giao-duc-dao-tao-vien-du",
-      "name": "Tư vấn du học Viễn Du",
-      "category": "06-giao-duc-dao-tao",
-      "description": "Giao diện trung tâm tư vấn du học theo ngôn ngữ hồ sơ du học: phiếu tư vấn kiểu thẻ lên máy bay, bảng điểm đến so sánh 5 nước, lộ trình 12 tháng dạng đường bay, công cụ ước tính chi phí, điều khoản cam kết minh bạch, vé hội thảo; trang từng nước có danh sách giấy tờ tự đánh dấu; đặt lịch tư vấn 1-1. Song ngữ VI | EN, dữ liệu mẫu.",
-      "author": "Duy Tân",
-      "previewUrl": "/theme-previews/06-giao-duc-dao-tao-vien-du/index.html",
-      "thumbnailUrl": "/theme-previews/06-giao-duc-dao-tao-vien-du/assets/img/thumb.jpg"
-    },
-    {
-      "slug": "07-phu-kien-xe-garage-phuot",
-      "name": "garage-phuot",
-      "category": "07-phu-kien-xe",
-      "description": "",
-      "author": "",
-      "previewUrl": "/theme-previews/07-phu-kien-xe-garage-phuot/index.html",
-      "thumbnailUrl": "/theme-previews/07-phu-kien-xe-garage-phuot/assets/img/thumb.jpg"
-    },
-    {
-      "slug": "08-cuoi-hoi-su-kien-nga-wedding-atelier",
-      "name": "NGÀ Wedding Atelier",
-      "category": "08-cuoi-hoi-su-kien",
-      "description": "Layout demo NGÀ Wedding Atelier — chuyển sang cấu trúc v6.4 (web/, docs/, info.json); nội dung gốc giữ nguyên.",
-      "author": "Duy Tân",
-      "previewUrl": "/theme-previews/08-cuoi-hoi-su-kien-nga-wedding-atelier/index.html",
-      "thumbnailUrl": "/theme-previews/08-cuoi-hoi-su-kien-nga-wedding-atelier/assets/img/thumb.jpg"
-    },
-    {
-      "slug": "08-cuoi-hoi-su-kien-nhap-studio",
-      "name": "Nháp Studio",
-      "category": "08-cuoi-hoi-su-kien",
-      "description": "Layout demo Nháp Studio — chuyển sang cấu trúc v6.4 (web/, docs/, info.json); nội dung gốc giữ nguyên.",
-      "author": "Duy Tân",
-      "previewUrl": "/theme-previews/08-cuoi-hoi-su-kien-nhap-studio/index.html",
-      "thumbnailUrl": "/theme-previews/08-cuoi-hoi-su-kien-nhap-studio/assets/img/thumb.jpg"
-    },
-    {
-      "slug": "08-cuoi-hoi-su-kien-song-wedding-studio",
-      "name": "SONG Wedding Studio",
-      "category": "08-cuoi-hoi-su-kien",
-      "description": "Layout demo SONG Wedding Studio — chuyển sang cấu trúc v6.4 (web/, docs/, info.json); nội dung gốc giữ nguyên.",
-      "author": "Duy Tân",
-      "previewUrl": "/theme-previews/08-cuoi-hoi-su-kien-song-wedding-studio/index.html",
-      "thumbnailUrl": "/theme-previews/08-cuoi-hoi-su-kien-song-wedding-studio/assets/img/thumb.jpg"
-    },
-    {
-      "slug": "08-cuoi-hoi-su-kien-suong-atelier",
-      "name": "suong-atelier",
-      "category": "08-cuoi-hoi-su-kien",
-      "description": "Layout demo suong-atelier — chuyển sang cấu trúc v6.4 (web/, docs/, info.json); nội dung gốc giữ nguyên.",
-      "author": "Duy Tân",
-      "previewUrl": "/theme-previews/08-cuoi-hoi-su-kien-suong-atelier/index.html",
-      "thumbnailUrl": "/theme-previews/08-cuoi-hoi-su-kien-suong-atelier/assets/img/thumb.jpg"
-    },
-    {
-      "slug": "08-cuoi-hoi-su-kien-tanso-event",
-      "name": "TẦN SỐ",
-      "category": "08-cuoi-hoi-su-kien",
-      "description": "Layout demo TẦN SỐ — chuyển sang cấu trúc v6.4 (web/, docs/, info.json); nội dung gốc giữ nguyên.",
-      "author": "Duy Tân",
-      "previewUrl": "/theme-previews/08-cuoi-hoi-su-kien-tanso-event/index.html",
-      "thumbnailUrl": "/theme-previews/08-cuoi-hoi-su-kien-tanso-event/assets/img/thumb.jpg"
-    },
-    {
-      "slug": "08-cuoi-hoi-su-kien-trau-cau-wedding",
-      "name": "Trầu Cau Wedding Planner",
-      "category": "08-cuoi-hoi-su-kien",
-      "description": "Layout demo Trầu Cau Wedding Planner — chuyển sang cấu trúc v6.4 (web/, docs/, info.json); nội dung gốc giữ nguyên.",
-      "author": "Duy Tân",
-      "previewUrl": "/theme-previews/08-cuoi-hoi-su-kien-trau-cau-wedding/index.html",
-      "thumbnailUrl": "/theme-previews/08-cuoi-hoi-su-kien-trau-cau-wedding/assets/img/thumb.jpg"
-    },
-    {
-      "slug": "09-lam-dep-my-pham-mat-lab",
-      "name": "mát. lab",
-      "category": "09-lam-dep-my-pham",
-      "description": "Layout demo mát. lab — chuyển sang cấu trúc v6.4 (web/, docs/, info.json); nội dung gốc giữ nguyên.",
-      "author": "Duy Tân",
-      "previewUrl": "/theme-previews/09-lam-dep-my-pham-mat-lab/index.html",
-      "thumbnailUrl": "/theme-previews/09-lam-dep-my-pham-mat-lab/assets/img/thumb.jpg"
-    },
-    {
-      "slug": "10-ban-le-thuong-mai-hangar0079",
+      "slug": "ban-le-thuong-mai-hangar0079",
       "name": "HANGAR 0079",
-      "category": "10-ban-le-thuong-mai",
+      "category": "ban-le-thuong-mai",
       "description": "Layout demo HANGAR 0079 — chuyển sang cấu trúc v6.4 (web/, docs/, info.json); nội dung gốc giữ nguyên.",
       "author": "Duy Tân",
-      "previewUrl": "/theme-previews/10-ban-le-thuong-mai-hangar0079/index.html",
-      "thumbnailUrl": "/theme-previews/10-ban-le-thuong-mai-hangar0079/assets/img/thumb.jpg"
+      "previewUrl": "/theme-previews/ban-le-thuong-mai-hangar0079/index.html",
+      "thumbnailUrl": "/theme-previews/ban-le-thuong-mai-hangar0079/assets/img/thumb.jpg"
     },
     {
-      "slug": "10-ban-le-thuong-mai-thanh-dat-home",
+      "slug": "ban-le-thuong-mai-thanh-dat-home",
       "name": "Thành Đạt Home",
-      "category": "10-ban-le-thuong-mai",
+      "category": "ban-le-thuong-mai",
       "description": "Layout demo bám bố cục tdm.vn: mega menu 5 mảng, banner tab, ô danh mục nền tối, lưới sản phẩm kẻ viền; bảng thông số nhóm theo mục, bản vẽ kích thước, so sánh 4 sản phẩm, giỏ hàng và báo giá cho nhà thầu; song ngữ VI/EN.",
       "author": "Duy Tân",
-      "previewUrl": "/theme-previews/10-ban-le-thuong-mai-thanh-dat-home/index.html",
-      "thumbnailUrl": "/theme-previews/10-ban-le-thuong-mai-thanh-dat-home/assets/img/thumb.jpg"
+      "previewUrl": "/theme-previews/ban-le-thuong-mai-thanh-dat-home/index.html",
+      "thumbnailUrl": "/theme-previews/ban-le-thuong-mai-thanh-dat-home/assets/img/thumb.jpg"
     },
     {
-      "slug": "10-ban-le-thuong-mai-tieucu-lumix",
+      "slug": "ban-le-thuong-mai-tieucu-lumix",
       "name": "tieucu-lumix",
-      "category": "10-ban-le-thuong-mai",
+      "category": "ban-le-thuong-mai",
       "description": "Layout demo tieucu-lumix — chuyển sang cấu trúc v6.4 (web/, docs/, info.json); nội dung gốc giữ nguyên.",
       "author": "Duy Tân",
-      "previewUrl": "/theme-previews/10-ban-le-thuong-mai-tieucu-lumix/index.html",
-      "thumbnailUrl": "/theme-previews/10-ban-le-thuong-mai-tieucu-lumix/assets/img/thumb.jpg"
+      "previewUrl": "/theme-previews/ban-le-thuong-mai-tieucu-lumix/index.html",
+      "thumbnailUrl": "/theme-previews/ban-le-thuong-mai-tieucu-lumix/assets/img/thumb.jpg"
     },
     {
-      "slug": "11-nha-khoa-coi-implant",
+      "slug": "cong-nghe-doanh-nghiep-che-tao-may",
+      "name": "KHỚP Automation",
+      "category": "cong-nghe-doanh-nghiep",
+      "description": "Layout demo KHỚP Automation — chuyển sang cấu trúc v6.4 (web/, docs/, info.json); nội dung gốc giữ nguyên.",
+      "author": "Duy Tân",
+      "previewUrl": "/theme-previews/cong-nghe-doanh-nghiep-che-tao-may/index.html",
+      "thumbnailUrl": "/theme-previews/cong-nghe-doanh-nghiep-che-tao-may/assets/img/thumb.jpg"
+    },
+    {
+      "slug": "cong-nghe-doanh-nghiep-gia-cong-cnc",
+      "name": "TINH",
+      "category": "cong-nghe-doanh-nghiep",
+      "description": "Layout demo TINH — chuyển sang cấu trúc v6.4 (web/, docs/, info.json); nội dung gốc giữ nguyên.",
+      "author": "Duy Tân",
+      "previewUrl": "/theme-previews/cong-nghe-doanh-nghiep-gia-cong-cnc/index.html",
+      "thumbnailUrl": "/theme-previews/cong-nghe-doanh-nghiep-gia-cong-cnc/assets/img/thumb.jpg"
+    },
+    {
+      "slug": "cong-nghe-doanh-nghiep-lop-3d",
+      "name": "LỚP",
+      "category": "cong-nghe-doanh-nghiep",
+      "description": "Layout demo LỚP — chuyển sang cấu trúc v6.4 (web/, docs/, info.json); nội dung gốc giữ nguyên.",
+      "author": "Duy Tân",
+      "previewUrl": "/theme-previews/cong-nghe-doanh-nghiep-lop-3d/index.html",
+      "thumbnailUrl": "/theme-previews/cong-nghe-doanh-nghiep-lop-3d/assets/img/thumb.jpg"
+    },
+    {
+      "slug": "cong-nghe-doanh-nghiep-thiet-bi",
+      "name": "NHỊP Industrial Supply",
+      "category": "cong-nghe-doanh-nghiep",
+      "description": "Layout demo NHỊP Industrial Supply — chuyển sang cấu trúc v6.4 (web/, docs/, info.json); nội dung gốc giữ nguyên.",
+      "author": "Duy Tân",
+      "previewUrl": "/theme-previews/cong-nghe-doanh-nghiep-thiet-bi/index.html",
+      "thumbnailUrl": "/theme-previews/cong-nghe-doanh-nghiep-thiet-bi/assets/img/thumb.jpg"
+    },
+    {
+      "slug": "cong-nghe-doanh-nghiep-truc",
+      "name": "TRỤC Kiến trúc & Xây dựng",
+      "category": "cong-nghe-doanh-nghiep",
+      "description": "Layout demo TRỤC Kiến trúc & Xây dựng — chuyển sang cấu trúc v6.4 (web/, docs/, info.json); nội dung gốc giữ nguyên.",
+      "author": "Duy Tân",
+      "previewUrl": "/theme-previews/cong-nghe-doanh-nghiep-truc/index.html",
+      "thumbnailUrl": "/theme-previews/cong-nghe-doanh-nghiep-truc/assets/img/thumb.jpg"
+    },
+    {
+      "slug": "cong-nghe-doanh-nghiep-truc-precision",
+      "name": "TRỤC Precision",
+      "category": "cong-nghe-doanh-nghiep",
+      "description": "Layout demo TRỤC Precision — chuyển sang cấu trúc v6.4 (web/, docs/, info.json); nội dung gốc giữ nguyên.",
+      "author": "Duy Tân",
+      "previewUrl": "/theme-previews/cong-nghe-doanh-nghiep-truc-precision/index.html",
+      "thumbnailUrl": "/theme-previews/cong-nghe-doanh-nghiep-truc-precision/assets/img/thumb.jpg"
+    },
+    {
+      "slug": "cong-nghe-doanh-nghiep-vung-steel",
+      "name": "VỮNG Steel",
+      "category": "cong-nghe-doanh-nghiep",
+      "description": "Layout demo VỮNG Steel — chuyển sang cấu trúc v6.4 (web/, docs/, info.json); nội dung gốc giữ nguyên.",
+      "author": "Duy Tân",
+      "previewUrl": "/theme-previews/cong-nghe-doanh-nghiep-vung-steel/index.html",
+      "thumbnailUrl": "/theme-previews/cong-nghe-doanh-nghiep-vung-steel/assets/img/thumb.jpg"
+    },
+    {
+      "slug": "cuoi-hoi-su-kien-nga-wedding-atelier",
+      "name": "NGÀ Wedding Atelier",
+      "category": "cuoi-hoi-su-kien",
+      "description": "Layout demo NGÀ Wedding Atelier — chuyển sang cấu trúc v6.4 (web/, docs/, info.json); nội dung gốc giữ nguyên.",
+      "author": "Duy Tân",
+      "previewUrl": "/theme-previews/cuoi-hoi-su-kien-nga-wedding-atelier/index.html",
+      "thumbnailUrl": "/theme-previews/cuoi-hoi-su-kien-nga-wedding-atelier/assets/img/thumb.jpg"
+    },
+    {
+      "slug": "cuoi-hoi-su-kien-nhap-studio",
+      "name": "Nháp Studio",
+      "category": "cuoi-hoi-su-kien",
+      "description": "Layout demo Nháp Studio — chuyển sang cấu trúc v6.4 (web/, docs/, info.json); nội dung gốc giữ nguyên.",
+      "author": "Duy Tân",
+      "previewUrl": "/theme-previews/cuoi-hoi-su-kien-nhap-studio/index.html",
+      "thumbnailUrl": "/theme-previews/cuoi-hoi-su-kien-nhap-studio/assets/img/thumb.jpg"
+    },
+    {
+      "slug": "cuoi-hoi-su-kien-song-wedding-studio",
+      "name": "SONG Wedding Studio",
+      "category": "cuoi-hoi-su-kien",
+      "description": "Layout demo SONG Wedding Studio — chuyển sang cấu trúc v6.4 (web/, docs/, info.json); nội dung gốc giữ nguyên.",
+      "author": "Duy Tân",
+      "previewUrl": "/theme-previews/cuoi-hoi-su-kien-song-wedding-studio/index.html",
+      "thumbnailUrl": "/theme-previews/cuoi-hoi-su-kien-song-wedding-studio/assets/img/thumb.jpg"
+    },
+    {
+      "slug": "cuoi-hoi-su-kien-suong-atelier",
+      "name": "suong-atelier",
+      "category": "cuoi-hoi-su-kien",
+      "description": "Layout demo suong-atelier — chuyển sang cấu trúc v6.4 (web/, docs/, info.json); nội dung gốc giữ nguyên.",
+      "author": "Duy Tân",
+      "previewUrl": "/theme-previews/cuoi-hoi-su-kien-suong-atelier/index.html",
+      "thumbnailUrl": "/theme-previews/cuoi-hoi-su-kien-suong-atelier/assets/img/thumb.jpg"
+    },
+    {
+      "slug": "cuoi-hoi-su-kien-tanso-event",
+      "name": "TẦN SỐ",
+      "category": "cuoi-hoi-su-kien",
+      "description": "Layout demo TẦN SỐ — chuyển sang cấu trúc v6.4 (web/, docs/, info.json); nội dung gốc giữ nguyên.",
+      "author": "Duy Tân",
+      "previewUrl": "/theme-previews/cuoi-hoi-su-kien-tanso-event/index.html",
+      "thumbnailUrl": "/theme-previews/cuoi-hoi-su-kien-tanso-event/assets/img/thumb.jpg"
+    },
+    {
+      "slug": "cuoi-hoi-su-kien-trau-cau-wedding",
+      "name": "Trầu Cau Wedding Planner",
+      "category": "cuoi-hoi-su-kien",
+      "description": "Layout demo Trầu Cau Wedding Planner — chuyển sang cấu trúc v6.4 (web/, docs/, info.json); nội dung gốc giữ nguyên.",
+      "author": "Duy Tân",
+      "previewUrl": "/theme-previews/cuoi-hoi-su-kien-trau-cau-wedding/index.html",
+      "thumbnailUrl": "/theme-previews/cuoi-hoi-su-kien-trau-cau-wedding/assets/img/thumb.jpg"
+    },
+    {
+      "slug": "dich-vu-doanh-nghiep-an-lap-law",
+      "name": "An Lập Law — Công ty luật doanh nghiệp, Quận 1 TP.HCM",
+      "category": "dich-vu-doanh-nghiep",
+      "description": "Mẫu công ty luật doanh nghiệp tạm gọi An Lập Law, Tầng 9, 65 Lê Lợi, Quận 1, TP.HCM (dữ liệu mẫu), khách là nhà đầu tư nước ngoài và doanh nghiệp vừa và nhỏ. Phong cách biên tập hiện đại: lưới cột, đường kẻ mảnh, số thứ tự lớn kiểu mục lục, sổ số liệu; ảnh thành phố, văn phòng, chân dung, không dùng cán cân hay búa. Màu trắng, xanh mực #16233F, đỏ rượu #8E2A2A, xám đá #F3F2EF; góc vuông, không bóng, không chữ nhỏ trên tiêu đề. Chữ Source Serif 4 (tiêu đề) + IBM Plex Sans (nội dung), tự host; không dùng Playfair. Trang chủ: tiêu đề rộng + ảnh quận 1 toàn bề ngang + sổ 4 số liệu; mục lục 6 lĩnh vực kèm phí; băng mực hướng dẫn đầu tư; 3 việc gần đây; 4 luật sư; câu hỏi thường gặp; CTA đỏ rượu. 5 trang: Trang chủ, Lĩnh vực dịch vụ & phí (6 lĩnh vực: đầu tư nước ngoài trọn gói 38 triệu, doanh nghiệp từ 4,5 triệu, hợp đồng từ 6 triệu, giấy phép lao động 12 triệu / người, nhãn hiệu từ 3,5 triệu / nhóm, tranh chấp theo vụ việc; phí giờ 3,6 / 2,2 / 1,2 triệu; pháp chế thuê ngoài 15 / 28 / 45 triệu / tháng), Đầu tư vào Việt Nam (6 bước IRC – ERC – con dấu – tài khoản vốn – góp vốn – thuế, giấy tờ, vốn điều lệ), Luật sư & đội ngũ (6 hồ sơ, ngôn ngữ VI / EN / JA / KO), Liên hệ & đặt lịch. Hộp đặt lịch <dialog> dùng chung: lĩnh vực, hình thức (văn phòng / video / điện thoại), ngôn ngữ, ngày. Song ngữ VI/EN (localStorage anlap-lang). Mobile: thanh nổi Gọi / Zalo / Đặt lịch tư vấn. Ảnh Unsplash.",
+      "author": "Duy Tân",
+      "previewUrl": "/theme-previews/dich-vu-doanh-nghiep-an-lap-law/index.html",
+      "thumbnailUrl": "/theme-previews/dich-vu-doanh-nghiep-an-lap-law/assets/img/thumb.jpg"
+    },
+    {
+      "slug": "dich-vu-doanh-nghiep-can-tin-ke-toan",
+      "name": "Cẩn Tín — Dịch vụ kế toán – thuế trọn gói, Hà Nội",
+      "category": "dich-vu-doanh-nghiep",
+      "description": "Mẫu dịch vụ kế toán – thuế tạm gọi Cẩn Tín, Tầng 6, 75 Trần Thái Tông, Cầu Giấy, Hà Nội (dữ liệu mẫu), khách là startup và doanh nghiệp vừa và nhỏ. Phong cách nghiêm túc, truyền thống kiểu trang sổ cái: giấy kem kẻ dòng, xanh sổ cái #0F5B3F, vàng bút dạ quang #F2D54A đánh dấu ý chính, dòng tổng gạch đôi kiểu kế toán, đường kẻ đôi; header hai tầng logo giữa; góc vuông, không bóng, không chữ nhỏ trên tiêu đề; không dùng ảnh máy tính cầm tay, đồng xu. Chữ Spectral (tiêu đề) + Source Sans 3 (nội dung), tự host; không Playfair. Trang chủ: băng xanh kẻ dòng với tiêu đề tô vàng + phiếu báo giá mẫu có dòng cộng gạch đôi; 3 gói theo số hoá đơn (1,2 / 2,2 / 3,8 triệu / tháng); hạn nộp sắp tới; 4 số liệu gạch đôi; 3 kế toán; lời khách; hỏi đáp. 5 trang: Trang chủ, Dịch vụ & phí (3 gói, 6 dịch vụ lẻ có chấm dẫn, cam kết hợp đồng), Lịch thuế & hạn nộp (6 mốc theo tháng / quý / năm, chi phí chậm nộp), Đội ngũ kế toán (5 hồ sơ, quy trình bốn mắt), Liên hệ & đặt lịch. Hộp đặt lịch <dialog> dùng chung: loại hình, số hoá đơn / tháng, dịch vụ, hình thức (tại văn phòng / kế toán đến công ty / video), ngày. Song ngữ VI/EN (localStorage cantin-lang). Mobile: thanh nổi Gọi / Zalo / Đặt lịch tư vấn. Ảnh Unsplash.",
+      "author": "Duy Tân",
+      "previewUrl": "/theme-previews/dich-vu-doanh-nghiep-can-tin-ke-toan/index.html",
+      "thumbnailUrl": "/theme-previews/dich-vu-doanh-nghiep-can-tin-ke-toan/assets/img/thumb.jpg"
+    },
+    {
+      "slug": "dich-vu-doanh-nghiep-dau-an-ip",
+      "name": "Dấu Ấn IP — Sở hữu trí tuệ & nhãn hiệu, Hà Nội + TP.HCM",
+      "category": "dich-vu-doanh-nghiep",
+      "description": "Mẫu công ty luật – tổ chức đại diện sở hữu công nghiệp tạm gọi Dấu Ấn IP, văn phòng 22 Tràng Tiền (Hà Nội) và 120 Võ Văn Tần (TP.HCM) (dữ liệu mẫu); khách là doanh nghiệp Việt (đăng ký trong nước, Madrid ra nước ngoài) và doanh nghiệp nước ngoài (bảo hộ tại Việt Nam, chống hàng giả). Phong cách tối giản Thụy Sĩ kiểu công ty luật: lưới 12 cột, tiêu đề serif lớn, cột số thứ tự 01 / 02 / 03 bên trái mỗi khối, đen than #141414 trên trắng, tím đậm #3B1F8C và đỏ son #C8361E (màu con dấu) làm điểm nhấn, logo chữ có dấu ®; ảnh con dấu, văn bản, ký kết, chân dung đen trắng; không cán cân, búa; góc vuông, không bóng, không chữ nhỏ trên tiêu đề. Chữ Newsreader (tiêu đề) + Inter (nội dung), tự host; không Playfair. Trang chủ: tiêu đề cực lớn; 3 cột: giới thiệu + nút, ô tra cứu nhanh (bản mẫu: tên nhãn hiệu + ngành → nhóm Nice gợi ý và phí dự kiến = 1,5 triệu tra cứu + 3,2 triệu mỗi nhóm), ảnh; dòng chứng nhận hành nghề; 4 số liệu; dịch vụ chính; quy trình 5 bước theo luật (nộp đơn, thẩm định hình thức 1 tháng, công bố 2 tháng, thẩm định nội dung 9 tháng, văn bằng 10 năm); văn bằng bảo hộ mẫu có dấu 'Bản mẫu' (nền đen); sổ hồ sơ có số hồ sơ. 5 trang: Trang chủ, Dịch vụ & phí (7 thủ tục có phí, thời gian, nhóm khách; lưu ý phí; căn cứ pháp lý: Luật SHTT, NĐ 65/2023, TT 23/2023, TT 263/2016, Madrid), Vụ việc & khách hàng (4 vụ: số hồ sơ, vấn đề, cơ quan xử lý, kết quả, thời gian), Đội ngũ (4 hồ sơ có đoàn luật sư / chứng chỉ hành nghề, ngôn ngữ VI / EN / 中文 / 한국어), Liên hệ (2 văn phòng cạnh nhau, form). Hộp đặt lịch <dialog> dùng chung: văn phòng (Hà Nội / TP.HCM / video), dịch vụ, tên nhãn hiệu, ngày. Song ngữ VI/EN (localStorage dauan-lang), cả placeholder. Mobile: thanh nổi HN / HCM / Đặt lịch tư vấn. Ảnh Unsplash.",
+      "author": "Duy Tân",
+      "previewUrl": "/theme-previews/dich-vu-doanh-nghiep-dau-an-ip/index.html",
+      "thumbnailUrl": "/theme-previews/dich-vu-doanh-nghiep-dau-an-ip/assets/img/thumb.jpg"
+    },
+    {
+      "slug": "dich-vu-doanh-nghiep-dung-han-thue-hai-quan",
+      "name": "Đúng Hạn — Thuế và hải quan cho doanh nghiệp, Biên Hòa",
+      "category": "dich-vu-doanh-nghiep",
+      "description": "Mẫu công ty dịch vụ thuế và hải quan tạm gọi Đúng Hạn, Tầng 3, 118 Phạm Văn Thuận, Biên Hòa, Đồng Nai (dữ liệu mẫu); khách là doanh nghiệp vừa và nhỏ trong nước. Phong cách lịch hạn nộp: xanh biển #17476A, xanh da trời nhạt #EAF3FA, trắng, cam container #F26B1D (ngày hạn, nút), đỏ #B3261E cho hạn gấp và hải quan; góc vuông, nét kẻ, số ngày to. Trang chủ: bìa có tờ lịch tháng hiện tại do JS dựng từ ngày thật (đánh dấu ngày hạn và ngày hôm nay, chọn khai theo tháng hoặc quý, 3 hạn sắp tới có đếm ngược, hạn rơi cuối tuần dời sang ngày làm việc), sổ ba dòng dịch vụ kèm phí, dải 12 ô số hạn mỗi tháng (một màu xanh biển đậm dần, nhãn số trực tiếp), khối hải quan nền xanh với 5 bước và ba luồng xanh / vàng / đỏ, ba người nhắc hạn, 3 câu hỏi nhanh. 5 trang: Trang chủ, Dịch vụ & phí (ba gói Gọn / Đều / Vững xếp bậc thang theo số hoá đơn, thanh kéo ước tính phí hằng tháng quy ra USD, bảng phí 14 việc có đường chấm nối giá), Lịch thuế (12 khối tháng, lọc theo kỳ khai và loại thuế, hạn sắp tới theo bộ lọc, in lịch, 4 mốc theo lô hàng: 15 ngày, 30 ngày, 60 ngày, 5 năm), Hỏi đáp (12 câu trong 3 nhóm, nút mở / đóng tất cả, công cụ tính tiền chậm nộp 0,03% mỗi ngày), Liên hệ & đặt lịch. Hộp đặt lịch <dialog> dùng chung: tên công ty, bạn cần gì, kỳ kê khai, số hoá đơn mỗi tháng, hình thức. Song ngữ VI/EN (localStorage dunghan-lang), kể cả lịch và công cụ. Mobile: thanh nổi Gọi / Zalo / Đặt lịch tư vấn. Chữ Fraunces (tiêu đề, số ngày) + Source Sans 3 (nội dung) + Space Mono (nhãn), tự host; không Playfair. Ảnh Unsplash (cảng, container, lịch để bàn, bàn làm việc, chân dung); không ảnh cán cân, búa.",
+      "author": "Duy Tân",
+      "previewUrl": "/theme-previews/dich-vu-doanh-nghiep-dung-han-thue-hai-quan/index.html",
+      "thumbnailUrl": "/theme-previews/dich-vu-doanh-nghiep-dung-han-thue-hai-quan/assets/img/thumb.jpg"
+    },
+    {
+      "slug": "dich-vu-doanh-nghiep-ho-chieu-visa-law",
+      "name": "Hải Vân Visa — Visa & giấy phép lao động cho người nước ngoài, Đà Nẵng",
+      "category": "dich-vu-doanh-nghiep",
+      "description": "Mẫu dịch vụ visa và giấy phép lao động tạm gọi Hải Vân Visa, Tầng 5, 58 Bạch Đằng, Hải Châu, Đà Nẵng (dữ liệu mẫu); khách là cá nhân người nước ngoài (chuyên gia, người làm việc từ xa, gia đình) sống ở Đà Nẵng và Hội An. Phong cách cảm hứng hộ chiếu: bìa xanh hộ chiếu #14264C + vàng ánh kim #C9A24A, nền giấy kem #F6F0E1 có hoa văn bảo an kẻ chéo; hero là cuốn sổ mở hai trang (ảnh trang thị thực | ước tính nhanh), thẻ dịch vụ như tem thị thực cắt góc có mã VS-01, TRC-02…, bốn con dấu mộc đánh số, ảnh ghép như ảnh dán trong sổ, thẻ đội ngũ như trang dữ liệu có dòng mã máy đọc, chân trang có dòng mã; không cờ, quốc huy; góc vuông, không bóng, không chữ nhỏ trên tiêu đề. Chữ Lora (tiêu đề) + Nunito Sans (nội dung) + JetBrains Mono (dòng mã), tự host; không Playfair. Trang chủ: ước tính nhanh (giấy tờ × số người, từ người thứ hai giảm 10%); 4 số liệu; 6 tem dịch vụ; bốn con dấu; dải ảnh cầu Rồng; hỏi đáp 4 câu. 6 trang: Trang chủ, Dịch vụ & phí (9 dịch vụ chia 3 nhóm, có mã, phí, thời gian; lưu ý phí gồm phụ phí hồ sơ gấp), Hồ sơ cần chuẩn bị (4 tab, checklist tick được kèm thanh tiến độ, nhãn Bản gốc / Bản sao / Dịch công chứng / Chúng tôi lo), Tra tiến độ (bản mẫu 3 mã HV-2026-0142 / 0150 / 0163, dòng 5 bước, hỗ trợ ?code=), Đội ngũ (4 thẻ, ngôn ngữ VI EN RU DE 中文), Liên hệ & đặt lịch. Hộp đặt lịch <dialog> dùng chung: quốc tịch, dịch vụ, ngày hết hạn visa, hình thức (văn phòng / video / tới khách sạn). Song ngữ VI/EN (localStorage haivan-lang). Mobile: thanh nổi Gọi / WhatsApp / Đặt lịch tư vấn. Ảnh Unsplash.",
+      "author": "Duy Tân",
+      "previewUrl": "/theme-previews/dich-vu-doanh-nghiep-ho-chieu-visa-law/index.html",
+      "thumbnailUrl": "/theme-previews/dich-vu-doanh-nghiep-ho-chieu-visa-law/assets/img/thumb.jpg"
+    },
+    {
+      "slug": "dich-vu-doanh-nghiep-hoa-thuan-lao-dong",
+      "name": "Hòa Thuận — Tư vấn luật lao động và nhân sự, Huế",
+      "category": "dich-vu-doanh-nghiep",
+      "description": "Mẫu công ty tư vấn luật lao động và nhân sự tạm gọi Hòa Thuận, Tầng 2, 36 Lê Lợi, Huế (dữ liệu mẫu); khách là doanh nghiệp vừa và nhỏ trong nước (xưởng may, khách sạn, cửa hàng). Phong cách sổ tay nội quy: tím Huế #4B2A73, kem #F8F2E4, vàng nhạt #E6D08A và #F4EAC4 cho ghi chú lề; đầu trang kem viền đôi; bìa là cuốn sổ tím có khung vàng và ruy băng đánh dấu. Trang chủ: mục lục dính bên trái (đánh dấu chương đang đọc khi cuộn), 5 chương gồm 15 điều đánh số liên tục (Điều 1 – 15) kèm ghi chú lề (hợp đồng, lương – làm thêm – bảo hiểm, kỷ luật – chấm dứt, nội quy, người nước ngoài), phụ lục A / B / C dạng bảng, 3 người biên soạn, 3 câu hỏi nhanh. 5 trang: Trang chủ, Dịch vụ & phí (3 tab gói đồng hành theo quy mô: dưới 20 / 20 – 50 / 50 – 150 người từ 1,8 đến 6,5 triệu mỗi tháng; bảng phí 12 việc theo 4 phụ lục A – D, xếp dọc trên điện thoại), Tình huống (báo trước bao nhiêu ngày theo loại hợp đồng, tính trợ cấp thôi việc nửa tháng lương mỗi năm, 6 tình huống mỗi chuyện 3 việc nên làm), Người nước ngoài (5 bước xin giấy phép lao động kèm số ngày, hồ sơ từ người lao động và từ công ty, 3 trường hợp được miễn), Liên hệ & đặt lịch. Hộp đặt lịch <dialog> dùng chung: tên công ty, bạn cần gì, quy mô nhân sự, hình thức. Song ngữ VI/EN (localStorage hoathuan-lang), kể cả kết quả hai phép tính. Mobile: thanh nổi Gọi / Zalo / Đặt lịch tư vấn. Chữ Newsreader (tiêu đề, số chương) + Lexend (nội dung), tự host; không Playfair. Ảnh Unsplash (nhà xưởng, phỏng vấn, ký giấy tờ, cổng thành Huế, chân dung); không ảnh cán cân, búa.",
+      "author": "Duy Tân",
+      "previewUrl": "/theme-previews/dich-vu-doanh-nghiep-hoa-thuan-lao-dong/index.html",
+      "thumbnailUrl": "/theme-previews/dich-vu-doanh-nghiep-hoa-thuan-lao-dong/assets/img/thumb.jpg"
+    },
+    {
+      "slug": "dich-vu-doanh-nghiep-kien-dinh-law",
+      "name": "Kiên Định & Cộng sự — Luật sư tranh tụng, TP.HCM",
+      "category": "dich-vu-doanh-nghiep",
+      "description": "Mẫu văn phòng luật sư tranh tụng tạm gọi Kiên Định & Cộng sự, Tầng 9, 76 Lê Lai, Quận 1, TP.HCM (dữ liệu mẫu); khách là cá nhân (ly hôn, đất đai, hình sự, lao động) và doanh nghiệp (đòi nợ, trọng tài, lao động, thi hành án). Phong cách tối, vững chãi: nền đen than #111, chữ kem, đỏ thẫm #A3161F cho nút và thanh trực 24/7, đỏ sáng #E86A6A cho chữ nhấn trên nền tối; một khối sáng màu giấy cho bảng phí và hỏi đáp; chân dung luật sư đen trắng; góc vuông, không bóng, không chữ nhỏ trên tiêu đề; không cán cân, búa. Chữ Roboto Slab (tiêu đề) + Be Vietnam Pro (nội dung), tự host; không Playfair. Trang chủ: thanh đỏ 'Người thân bị tạm giữ? Luật sư trực 24/7'; hero ảnh hồ sơ tràn nền tối với tiêu đề 'Khi phải ra toà, bạn cần người đứng cùng.', hai nút (đặt lịch, gọi 24/7), 3 số liệu; tab 'Bạn đang gặp chuyện gì?' 6 tình huống, mỗi tình huống 3 việc nên làm ngay, thời gian thường gặp, phí từ; bốn giai đoạn đánh số La Mã; 4 luật sư; 3 vụ án; hỏi đáp 4 câu. 5 trang: Trang chủ, Lĩnh vực dịch vụ & phí (5 dịch vụ cá nhân, 5 doanh nghiệp, ba cách tính phí, lưu ý án phí, không thù lao theo kết quả trong vụ hình sự, trợ giúp pháp lý), Vụ án tiêu biểu (6 vụ, lọc cá nhân / doanh nghiệp), Luật sư (4 hồ sơ xen kẽ ảnh – chữ, thẻ luật sư mẫu, cam kết), Liên hệ & đặt lịch. Hộp đặt lịch <dialog> dùng chung: bạn là, vấn đề, giai đoạn hiện tại, hình thức, ngày, tóm tắt. Song ngữ VI/EN (localStorage kiendinh-lang), cả placeholder. Mobile: thanh nổi Gọi 24/7 / Zalo / Đặt lịch tư vấn. Ảnh Unsplash.",
+      "author": "Duy Tân",
+      "previewUrl": "/theme-previews/dich-vu-doanh-nghiep-kien-dinh-law/index.html",
+      "thumbnailUrl": "/theme-previews/dich-vu-doanh-nghiep-kien-dinh-law/assets/img/thumb.jpg"
+    },
+    {
+      "slug": "dich-vu-doanh-nghiep-mo-loi-thanh-lap",
+      "name": "Mở Lối — Thành lập doanh nghiệp & tư vấn đầu tư, Hà Nội",
+      "category": "dich-vu-doanh-nghiep",
+      "description": "Mẫu dịch vụ thành lập doanh nghiệp tạm gọi Mở Lối, Tầng 7, 66 Nguyễn Du, Hai Bà Trưng, Hà Nội (dữ liệu mẫu); khách là SME và doanh nghiệp gia đình. Phong cách startup kiểu bảng lộ trình: nền trắng, xanh ngọc #0B7A68 làm màu chính, cam đất #F2692B cho hành động, mint #E3F3EE cho khối phụ; hero ảnh ghép lệch với khối màu phẳng và nhãn 'Mã số thuế sau 3 ngày'; dải lộ trình 5 trạm nằm ngang (chấm tròn nối nét đứt); ba gói giá (gói giữa tô xanh); dải ảnh + số 3 / 0 / 7; đội 3 người; hỏi đáp 4 câu. Phẳng, không bóng, không chữ nhỏ trên tiêu đề. Chữ Space Grotesk (tiêu đề) + Manrope (nội dung), tự host; không Playfair. 4 trang: Trang chủ, Dịch vụ & phí (3 gói đầy đủ 10 mục có gạch mục không gồm, 8 dịch vụ lẻ, lưu ý phí), Lộ trình thành lập (6 bước dọc, mỗi bước có 'Bạn đưa' / 'Chúng tôi làm', bảng so sánh hộ kinh doanh – TNHH – cổ phần, chuyển thành thẻ xếp dọc trên điện thoại), Liên hệ & đặt lịch. Hộp đặt lịch <dialog> dùng chung: nút 'Chọn gói' mở hộp với gói đã chọn sẵn; có giai đoạn hiện tại, ngành nghề dự định. Song ngữ VI/EN (localStorage moloi-lang). Mobile: thanh nổi Gọi / Zalo / Đặt lịch tư vấn. Ảnh Unsplash.",
+      "author": "Duy Tân",
+      "previewUrl": "/theme-previews/dich-vu-doanh-nghiep-mo-loi-thanh-lap/index.html",
+      "thumbnailUrl": "/theme-previews/dich-vu-doanh-nghiep-mo-loi-thanh-lap/assets/img/thumb.jpg"
+    },
+    {
+      "slug": "dich-vu-doanh-nghiep-phu-sa-dat-dai",
+      "name": "Phù Sa — Luật sư đất đai & nhà ở, Cần Thơ",
+      "category": "dich-vu-doanh-nghiep",
+      "description": "Mẫu văn phòng luật đất đai tạm gọi Phù Sa, Tầng 3, 22 Hoà Bình, Ninh Kiều, Cần Thơ (dữ liệu mẫu); khách là cá nhân và gia đình (mua bán, sang tên, thừa kế, tranh chấp ranh giới). Phong cách bản đồ địa chính: nền kem kẻ ô như giấy bản đồ, đường ranh nâu đất #6B4A2B, thửa đất tô theo nhóm việc (xanh rêu nhạt, vàng đất, đất nung), header viền đôi như lề bản đồ, khung bản đồ có toạ độ 10°02′B 105°47′Đ, tờ bản đồ số 07, tỷ lệ 1 : 2.000 và thước tỷ lệ; chú giải làm menu nhanh; nút đất nung #B5532E; đầu trang con xanh rêu; chân trang nâu đất. Phẳng, không bóng, không cán cân, búa; không chữ nhỏ trên tiêu đề. Chữ Bitter (tiêu đề) + Mulish (nội dung) + IBM Plex Mono (nhãn thửa), tự host; không Playfair. Trang chủ: tiêu đề 'Giấy tờ đất rõ ràng, nhà mới yên tâm.', ảnh ruộng nhìn từ trên cao như tờ bản đồ kèm chú giải; 6 ô dịch vụ kích thước lệch nhau; dải 'Đặt cọc rồi mới biết đất dính quy hoạch thì đã muộn' dẫn tới trang kiểm tra; khu vực phục vụ 8 địa bàn có thời gian có mặt; 3 luật sư; hỏi đáp 4 câu. 5 trang: Trang chủ, Dịch vụ & phí (11 dịch vụ chia 3 nhóm, mỗi dịch vụ là một ô thửa có số thửa, phí, thời gian; lưu ý phí), Kiểm tra giấy tờ đất trước khi mua (8 mục tick được chia 4 lớp bản đồ; bảng đèn tín hiệu đỏ / vàng / xanh đổi theo số mục, có thanh tiến độ), Luật sư (4 phiếu thông tin xen màu thửa), Liên hệ & đặt lịch. Hộp đặt lịch <dialog> dùng chung: việc cần giúp, vị trí thửa đất, giấy tờ đất hiện có, hình thức (văn phòng / ra thửa đất / video / điện thoại). Song ngữ VI/EN (localStorage phusa-lang), cả chữ gợi ý. Mobile: thanh nổi Gọi / Zalo / Đặt lịch tư vấn. Ảnh Unsplash.",
+      "author": "Duy Tân",
+      "previewUrl": "/theme-previews/dich-vu-doanh-nghiep-phu-sa-dat-dai/index.html",
+      "thumbnailUrl": "/theme-previews/dich-vu-doanh-nghiep-phu-sa-dat-dai/assets/img/thumb.jpg"
+    },
+    {
+      "slug": "dich-vu-doanh-nghiep-xac-tin-kiem-toan",
+      "name": "Xác Tín — Kiểm toán độc lập cho doanh nghiệp FDI, Hải Phòng",
+      "category": "dich-vu-doanh-nghiep",
+      "description": "Mẫu công ty kiểm toán độc lập tạm gọi Xác Tín, Tầng 12, 28 Lê Đại Hành, Hồng Bàng, Hải Phòng (dữ liệu mẫu); khách là doanh nghiệp FDI (sản xuất, logistics và cảng, dệt may, điện tử). Phong cách báo cáo thường niên: xám thép #2A3340, xanh cobalt #1B4FD1, cam cảnh báo #FF6A1A cho hành động; thanh trên cùng có điện thoại, email, nút ngôn ngữ; bìa là tiêu đề lớn + thẻ số liệu 'Năm 2025' (214 báo cáo, 96%, 38 khách FDI, 22 kiểm toán viên); thư của Tổng giám đốc chia hai cột; mục lục dịch vụ đánh số 01 – 04; biểu đồ cột một màu theo ngành có nhãn số và gợi ý khi rê chuột; thang phí theo doanh thu có thanh tỷ lệ; lịch Gantt tám tuần; bảng kẻ ngang; số trang ở cuối mỗi phần; góc vuông, không bóng; không ảnh máy tính cầm tay, đồng xu. Chữ Archivo (tiêu đề, số liệu) + Public Sans (nội dung), tự host; không Playfair. 5 trang: Trang chủ, Dịch vụ & phí (4 bậc doanh thu từ 45 triệu, 6 dịch vụ khác: IFRS, soát xét giữa niên độ, kiểm tra thuế, xác nhận vốn góp, due diligence, kiểm toán nội bộ), Quy trình kiểm toán (Gantt 5 giai đoạn trong 8 tuần + bảng chúng tôi làm / bạn chuẩn bị / bàn giao), Chuẩn mực & ngành (bảng VAS, IFRS, VSA/ISA, Luật Kiểm toán độc lập; 6 tab ngành, mỗi tab 3 điểm kiểm toán thường gặp), Liên hệ & đặt lịch. Hộp đặt lịch <dialog> dùng chung: tên công ty, doanh thu năm gần nhất, công ty mẹ ở nước nào, chuẩn mực báo cáo, hình thức (văn phòng / nhà máy / video). Song ngữ VI/EN (localStorage xactin-lang), kể cả gợi ý biểu đồ. Mobile: thanh nổi Gọi / WhatsApp / Đặt lịch tư vấn. Ảnh Unsplash.",
+      "author": "Duy Tân",
+      "previewUrl": "/theme-previews/dich-vu-doanh-nghiep-xac-tin-kiem-toan/index.html",
+      "thumbnailUrl": "/theme-previews/dich-vu-doanh-nghiep-xac-tin-kiem-toan/assets/img/thumb.jpg"
+    },
+    {
+      "slug": "giao-duc-dao-tao-bac-ielts",
+      "name": "Bậc",
+      "category": "giao-duc-dao-tao",
+      "description": "Giao diện trung tâm IELTS kiểu phiếu điểm in: lộ trình theo band có công cụ tính bậc, bảng sổ khoá học, lịch khai giảng có lọc và giữ chỗ, giáo viên và kết quả học viên. Dữ liệu mẫu.",
+      "author": "Duy Tân",
+      "previewUrl": "/theme-previews/giao-duc-dao-tao-bac-ielts/index.html",
+      "thumbnailUrl": "/theme-previews/giao-duc-dao-tao-bac-ielts/assets/img/thumb.jpg"
+    },
+    {
+      "slug": "giao-duc-dao-tao-brightpath",
+      "name": "BrightPath - Học viện Anh ngữ",
+      "category": "giao-duc-dao-tao",
+      "description": "Giao diện học viện Anh ngữ cho học sinh, sinh viên, người đi làm và người học định hướng IELTS: chọn mục tiêu, lọc khóa theo trình độ, xem chương trình theo học phần, lộ trình CEFR và form nhận tư vấn có validation.",
+      "author": "Chưa cập nhật",
+      "previewUrl": "/theme-previews/giao-duc-dao-tao-brightpath/index.html",
+      "thumbnailUrl": "/theme-previews/giao-duc-dao-tao-brightpath/assets/img/thumb.jpg"
+    },
+    {
+      "slug": "giao-duc-dao-tao-gian-bep-viet",
+      "name": "Trường dạy nghề bếp Gian Bếp Việt",
+      "category": "giao-duc-dao-tao",
+      "description": "Giao diện trường dạy nghề bếp theo khảo sát các trường dạy nấu ăn Việt Nam: nền trắng chủ đạo như các trang Việt Nam (tiêu đề đen có vạch xanh, một màu xanh cho nút và giá, một khối xanh cho form đăng ký, footer xám than), Roboto Slab + Roboto, 4 ô lối tắt, lộ trình nghề 3 bậc, thực đơn món theo từng bếp, lịch khai giảng dạng phiếu order treo trên thanh, form đăng ký chọn khoá → lớp, thanh tổng đài ghim cuối màn hình. Logo chữ (không vẽ biểu tượng). 9 trang. Dữ liệu mẫu.",
+      "author": "Duy Tân",
+      "previewUrl": "/theme-previews/giao-duc-dao-tao-gian-bep-viet/index.html",
+      "thumbnailUrl": "/theme-previews/giao-duc-dao-tao-gian-bep-viet/assets/img/thumb.jpg"
+    },
+    {
+      "slug": "giao-duc-dao-tao-hieu-khach",
+      "name": "Trung tâm đào tạo nghiệp vụ Nhà hàng – Khách sạn Hiếu Khách",
+      "category": "giao-duc-dao-tao",
+      "description": "Giao diện trung tâm đào tạo ngắn hạn ngành nhà hàng – khách sạn, dựng theo khảo sát 6 website đào tạo Việt Nam: xanh than + vàng đồng, Be Vietnam Pro + Fraunces, thanh thông báo – tổng đài, banner ảnh kèm hàng icon lối tắt khoá học, hai khối ngành, hành trình học tập, phòng thực hành mô phỏng, cơ hội nghề nghiệp có điều kiện, bảng thông báo khai giảng lọc theo ca cạnh form tư vấn, hỏi đáp, tin tức, nút Zalo/Gọi. 10 trang: trang chủ, khoá học, 6 trang chi tiết khoá, giới thiệu, liên hệ. Dữ liệu mẫu.",
+      "author": "Duy Tân",
+      "previewUrl": "/theme-previews/giao-duc-dao-tao-hieu-khach/index.html",
+      "thumbnailUrl": "/theme-previews/giao-duc-dao-tao-hieu-khach/assets/img/thumb.jpg"
+    },
+    {
+      "slug": "giao-duc-dao-tao-hoa-am",
+      "name": "Hoà Âm",
+      "category": "giao-duc-dao-tao",
+      "description": "Giao diện trung tâm âm nhạc ấm áp kiểu tạp chí: khoá học theo môn, giáo viên, lịch học & học phí có lọc, đăng ký học thử và tự kiểm tra trình độ. Dữ liệu mẫu.",
+      "author": "Duy Tân",
+      "previewUrl": "/theme-previews/giao-duc-dao-tao-hoa-am/index.html",
+      "thumbnailUrl": "/theme-previews/giao-duc-dao-tao-hoa-am/assets/img/thumb.jpg"
+    },
+    {
+      "slug": "giao-duc-dao-tao-khung-hinh",
+      "name": "Trung tâm đào tạo dựng phim Khung Hình",
+      "category": "giao-duc-dao-tao",
+      "description": "Giao diện trung tâm đào tạo theo khảo sát 7 website giáo dục Việt Nam: nền trắng, đỏ thương hiệu cho mọi nút đăng ký, Be Vietnam Pro + Roboto, thanh hotline, banner kèm form nhanh, khoá học có học phí, lịch khai giảng dạng lịch tháng + danh sách có tab, ưu điểm, sản phẩm cuối khoá (minh hoạ), cam kết, hỏi đáp, workshop, form đăng ký cuối trang, nút Zalo/Gọi nổi. 3 trang: Trang chủ, Giới thiệu (lộ trình, khoá học, lịch khai giảng), Liên hệ. Dữ liệu mẫu.",
+      "author": "Duy Tân",
+      "previewUrl": "/theme-previews/giao-duc-dao-tao-khung-hinh/index.html",
+      "thumbnailUrl": "/theme-previews/giao-duc-dao-tao-khung-hinh/assets/img/thumb.jpg"
+    },
+    {
+      "slug": "giao-duc-dao-tao-little-garden",
+      "name": "Little Garden - Mầm non Montessori",
+      "category": "giao-duc-dao-tao",
+      "description": "Giao diện trường mầm non định hướng Montessori dành cho phụ huynh Việt Nam: chọn độ tuổi của bé, chương trình theo nhóm lớp kèm thời khóa biểu minh họa, gallery hoạt động, hỏi đáp và form đăng ký tham quan có validation.",
+      "author": "Chưa cập nhật",
+      "previewUrl": "/theme-previews/giao-duc-dao-tao-little-garden/index.html",
+      "thumbnailUrl": "/theme-previews/giao-duc-dao-tao-little-garden/assets/img/thumb.jpg"
+    },
+    {
+      "slug": "giao-duc-dao-tao-tho-co-khi",
+      "name": "Trường nghề cơ khí Thợ",
+      "category": "giao-duc-dao-tao",
+      "description": "Giao diện trường nghề theo quy ước tuyển sinh Việt Nam: hotline, thông báo tuyển sinh kèm form tư vấn, ngành đào tạo, lịch khai giảng có lọc, học phí & chính sách hỗ trợ, hồ sơ, hỏi đáp phụ huynh, tin tức. Dữ liệu mẫu.",
+      "author": "Duy Tân",
+      "previewUrl": "/theme-previews/giao-duc-dao-tao-tho-co-khi/index.html",
+      "thumbnailUrl": "/theme-previews/giao-duc-dao-tao-tho-co-khi/assets/img/thumb.jpg"
+    },
+    {
+      "slug": "giao-duc-dao-tao-to-mo-stem",
+      "name": "Trung tâm STEM Tò Mò",
+      "category": "giao-duc-dao-tao",
+      "description": "Giao diện trung tâm STEM theo ngôn ngữ vở ô li – mực tím: thước tuổi chọn khoá, thời khoá biểu tuần, phiếu học thử kiểu nhãn vở, sổ liên lạc phụ huynh, hỏi – đáp, bảng tin; hotline/Zalo, lọc lớp và gợi ý khoá theo lớp. Dữ liệu mẫu.",
+      "author": "Duy Tân",
+      "previewUrl": "/theme-previews/giao-duc-dao-tao-to-mo-stem/index.html",
+      "thumbnailUrl": "/theme-previews/giao-duc-dao-tao-to-mo-stem/assets/img/thumb.jpg"
+    },
+    {
+      "slug": "giao-duc-dao-tao-vien-du",
+      "name": "Tư vấn du học Viễn Du",
+      "category": "giao-duc-dao-tao",
+      "description": "Giao diện trung tâm tư vấn du học theo ngôn ngữ hồ sơ du học: phiếu tư vấn kiểu thẻ lên máy bay, bảng điểm đến so sánh 5 nước, lộ trình 12 tháng dạng đường bay, công cụ ước tính chi phí, điều khoản cam kết minh bạch, vé hội thảo; trang từng nước có danh sách giấy tờ tự đánh dấu; đặt lịch tư vấn 1-1. Song ngữ VI | EN, dữ liệu mẫu.",
+      "author": "Duy Tân",
+      "previewUrl": "/theme-previews/giao-duc-dao-tao-vien-du/index.html",
+      "thumbnailUrl": "/theme-previews/giao-duc-dao-tao-vien-du/assets/img/thumb.jpg"
+    },
+    {
+      "slug": "khach-san-cham-dalat",
+      "name": "Chậm Đà Lạt — Design hotel sống chậm",
+      "category": "khach-san",
+      "description": "Mẫu design hotel 24 phòng 'sống chậm' cho người trẻ thành phố và digital nomad, ở 3–14 đêm. Phong cách tối giản Nhật / Scandinavian: giấy washi, gỗ sồi, xanh thông; khung giữa 1240px xen kẽ ảnh tràn mép trái/phải; hiệu ứng nhẹ, chậm vừa. Header giấy luôn đặc, logo chữ 'chậm.' trái, menu phải. Trang chủ: hero 2 cột — tiêu đề serif mảnh lớn, câu dẫn, dải 3 số liệu bên trái, khung ảnh dọc chuyển mờ 3 ảnh bên phải; 'ba điều' đánh số; ảnh tràn mép phải 'Buổi sáng'; danh sách 5 phòng đánh số, rê chuột/focus đổi ảnh dọc bên phải; khối xanh thông 'Bạn ở bao lâu?' với thanh kéo 1–21 đêm và chọn phòng → bậc giảm (1–2 gốc, 3–6 −15%, 7–13 −25%, 14+ −35%), giá mỗi đêm, tổng, tiết kiệm, quyền lợi theo bậc, nút đặt đúng số đêm; 'Một tuần ở Chậm' chọn T2–CN, mỗi ngày 3 hoạt động + ảnh; ảnh tràn mép trái 'Xông hơi'; 'Thông tin nhanh' 9 mục (kiểu At a Glance); một lời khách; hỏi nhanh; 'Bạn định ở mấy đêm?'; footer giấy. Form đặt phòng là drawer trượt từ cạnh phải: ngày, phòng, người lớn/trẻ em, mục đích (nghỉ / làm việc từ xa), họ tên, điện thoại, email, quốc tịch (khai báo tạm trú), ghi chú — tự tính số đêm, bậc, tiết kiệm, tổng. 5 trang: trang chủ, Phòng & giá (5 phòng ảnh dọc xen kẽ, 'Chi tiết phòng' gập mở, bảng giá 4 bậc mỗi phòng, quy định), Wellness & lịch tuần (lịch 7 ngày, bảng giá liệu trình, bữa sáng, xưởng gốm), Ở dài ngày & làm việc (4 bậc + quyền lợi, phòng đọc, việc thường ngày, form hỏi giá tháng), Liên hệ & đường đi. Washi #F6F4EF, gỗ sồi #B89A74, xanh thông #2F4A3E; Newsreader 300 + Nunito Sans tự host; góc vuông, không bóng. Song ngữ đầy đủ (localStorage cham-lang). Mobile: danh sách phòng có ảnh nhỏ, ảnh tràn mép thành ảnh đầy, thanh nổi Gọi / Zalo / Đặt phòng. 21 ảnh Unsplash. Dữ liệu mẫu.",
+      "author": "Duy Tân",
+      "previewUrl": "/theme-previews/khach-san-cham-dalat/index.html",
+      "thumbnailUrl": "/theme-previews/khach-san-cham-dalat/assets/img/thumb.jpg"
+    },
+    {
+      "slug": "khach-san-cua-song-phu-quoc",
+      "name": "Cửa Sông Phú Quốc — Khách sạn & du thuyền",
+      "category": "khach-san",
+      "description": "Mẫu khách sạn nhiệt đới biển khơi, sáng, cho Phú Quốc: 42 phòng, bungalow trên bến gỗ, villa hồ bơi riêng và hai du thuyền gỗ. Header logo trái, menu giữa, trong suốt trên ảnh rồi chuyển nền cát. Trang chủ: ảnh hoàng hôn tràn màn hình, câu dẫn + 2 nút; tên 'Cửa Sông' cỡ cực lớn vắt qua mép dưới ảnh (nửa trắng, nửa xanh biển); dải 'Hôm nay ở cửa sông' tự tính giờ hoàng hôn theo tháng, chuyến tàu kế tiếp theo giờ VN, mùa khô/mưa; giới thiệu serif lớn + ảnh thuyền cờ; 5 hạng phòng dạng dải ảnh dọc mở rộng khi rê chuột/focus; khối hải trình nền xanh biển với 4 tab (hoàng hôn, câu mực đêm, An Thới, du thuyền riêng) có lịch giờ từng chặng, giá, ngày chạy; ẩm thực & spa mosaic; 'Chỉ có ở Phú Quốc' 4 ảnh so le (vườn tiêu, lặn san hô, chợ cá, Bãi Trường); 3 lời khách; đường tới; hỏi nhanh; khối cam hoàng hôn với giờ hoàng hôn cỡ lớn + Đặt phòng; footer xanh biển. Thanh đặt phòng nổi ở đáy màn hình hiện sau ảnh đầu (desktop). Hộp đặt phòng: ngày, người lớn/trẻ em, hạng phòng, số phòng, thêm du thuyền hoàng hôn, đón sân bay, họ tên, điện thoại/WhatsApp, email, quốc gia, số hiệu chuyến bay, mã ưu đãi, yêu cầu — tự tính giá theo mùa của từng đêm (mùa khô tháng 11–4, mùa mưa 5–10) × số phòng + du thuyền. 5 trang: trang chủ, Phòng & giá (ảnh 21:9, thông số, hai giá theo mùa, so sánh, quy định), Du thuyền & hải trình (đội tàu, 4 hải trình chi tiết, an toàn), Ẩm thực & spa (thực đơn có giá, bar, bảng giá spa, hồ bơi), Liên hệ & đường đi (sơ đồ, máy bay/phà, form hỏi). Cát #F4EEE3, xanh biển sâu #0F3B47, cam hoàng hôn #D9774A; Fraunces + Plus Jakarta Sans tự host; góc vuông, không bóng. Song ngữ đầy đủ (localStorage cuasong-lang). Mobile: dải phòng xếp dọc, tab hải trình xếp dọc, thanh nổi Gọi / Zalo / Đặt phòng. 26 ảnh Unsplash. Dữ liệu mẫu.",
+      "author": "Duy Tân",
+      "previewUrl": "/theme-previews/khach-san-cua-song-phu-quoc/index.html",
+      "thumbnailUrl": "/theme-previews/khach-san-cua-song-phu-quoc/assets/img/thumb.jpg"
+    },
+    {
+      "slug": "khach-san-doi-suong-mang-den",
+      "name": "Đồi Sương Hotel Măng Đen — Khách sạn 4 sao giữa rừng thông",
+      "category": "khach-san",
+      "description": "Mẫu khách sạn 4 sao đúng nghĩa (Luật Du lịch 2017, TCVN 4391:2015): một tòa nhà 5 tầng, 72 buồng đều có phòng tắm riêng, lễ tân 24/7, nhà hàng, bar, hồ bơi nước ấm, spa, phòng họp, đưa đón sân bay Pleiku; ở thị trấn Măng Đen, Kon Tum; khách gia đình, cặp đôi, công tác, quốc tế. Dựng lại từ nền Mơ Măng Đen (ecolodge) thành khách sạn. Màu: kem đá #EFE9DE, đá #E3DBCC, nâu gỗ #5B3B25, xanh thông #1F3B2F, đồng #A8763E; góc vuông, không bóng, không chữ nhỏ trên tiêu đề. Chữ: Spectral 300 (tiêu đề) + Hanken Grotesk (nội dung), tự host subset vi/latin. Trang chủ: tiêu đề lớn + đoạn dẫn, ảnh rừng nhìn qua “khung kính” viền gỗ có 2 song dọc, thanh xem giá đè mép kính; “Chuẩn khách sạn 4 sao” ảnh sảnh lò sưởi + 6 dòng tiện ích; tab 5 hạng phòng (ARIA tablist, phím mũi tên) với ảnh lớn, thông số, giá từ; khảm 4 ảnh so le (hồ bơi, nhà hàng, bar, spa); ưu đãi đặt trực tiếp dạng dòng kẻ; vị trí + khoảng cách; điểm 9,1 + 2 lời khách; hỏi nhanh; CTA ảnh rừng sương. 4 trang: Trang chủ, Phòng & giá (5 hạng: ảnh lớn + ảnh nhỏ đè góc, thông số, bảng giá CN–T5 / T6–T7 / Tết, chính sách lưu trú), Nhà hàng & bar (buffet sáng, 3 món có giá, bar lò sưởi, form đặt bàn), Liên hệ & đường đi (lễ tân 24/7, 4 cách đến, sơ đồ minh hoạ, form hỏi). Form đặt phòng <dialog> dùng chung: hạng phòng, ngày, người lớn, trẻ dưới 6 tuổi miễn phí, giường phụ 450.000₫/đêm, đưa đón Pleiku 1.200.000₫/chiều, VAT công ty; tự tính đêm T6/T7 +20%, Tết 4–12/2/2027 +40%, cảnh báo vượt sức chứa. Song ngữ VI/EN (localStorage doisuong-lang). Mobile: thanh nổi Gọi / Zalo / Đặt phòng. Ảnh Unsplash. Dữ liệu mẫu.",
+      "author": "Duy Tân",
+      "previewUrl": "/theme-previews/khach-san-doi-suong-mang-den/index.html",
+      "thumbnailUrl": "/theme-previews/khach-san-doi-suong-mang-den/assets/img/thumb.jpg"
+    },
+    {
+      "slug": "khach-san-lam-hai-nha-trang",
+      "name": "Lam Hải Grand Nha Trang — Khách sạn 5 sao cao tầng mặt biển",
+      "category": "khach-san",
+      "description": "Mẫu khách sạn 5 sao đúng nghĩa (Luật Du lịch 2017, TCVN 4391:2015): một tòa tháp 30 tầng, 120 phòng và suite đều có phòng tắm riêng, lễ tân và quản gia 24/7, 3 nhà hàng + sky bar, hồ bơi vô cực, spa, gym, kids club, bãi biển riêng, ballroom và 4 phòng họp; 96 Trần Phú, Nha Trang; khách quốc tế, đoàn, cặp đôi trăng mật, gia đình, tiệc cưới & hội nghị. Màu (tông lạnh, tách khỏi các mẫu nền kem): trắng lạnh #F5F9FA, xanh sương #E2EDF0, navy đêm #0B2433, nhấn xanh ngọc #12868F; góc vuông, không bóng, không chữ nhỏ trên tiêu đề. Chữ: Source Serif 4 300 (tiêu đề) + Commissioner (nội dung), tự host subset vi/latin. Trang chủ: ảnh vịnh toàn cảnh tràn màn hình, tiêu đề trắng ở mép dưới; ngay dưới là dải “chân trời” xanh đại dương chứa ô đặt phòng; câu giới thiệu lớn + 6 tiện ích kẻ dòng + ảnh tòa tháp; danh sách 6 hạng phòng dạng ledger mở rộng (details/summary) với ảnh lớn, thông số, giá từ; dải ảnh hồ bơi vô cực với thẻ chữ; khối ẩm thực 1 lớn + 2 nhỏ; khối tiệc cưới nền xanh; gói đặt trực tiếp kẻ dòng; lời khách; hỏi nhanh; CTA ảnh đảo. 5 trang: Trang chủ, Phòng & giá (bảng so sánh 6 hạng, từng hạng ảnh lớn + ảnh nhỏ đè góc, bảng giá CN–T5 / T6–T7 / hè / Tết, chính sách), Ẩm thực & sky bar (Bến Cá, Lam Café, Sky Bar Tầng 30 có thực đơn giá, form đặt bàn), Spa & tiện ích (Lam Spa bảng giá liệu trình, khảm 4 tiện ích), Tiệc cưới & hội nghị (gói cưới, bảng sức chứa 4 phòng, form yêu cầu báo giá). Form đặt phòng <dialog> dùng chung: hạng phòng, ngày, người lớn, trẻ dưới 6 tuổi miễn phí, giường phụ 6–11 tuổi 800.000₫/đêm, Club Lounge 1.200.000₫/đêm (đã gồm với Ocean/Presidential Suite), trang trí trăng mật 1.500.000₫, đưa đón Cam Ranh 750.000₫/chiều (đã gồm với Presidential); tự tính T6/T7 +15%, hè 1/6–31/8 +25%, Tết 4–12/2/2027 +50%, cảnh báo vượt sức chứa. Song ngữ VI/EN (localStorage lamhai-lang). Mobile: thanh nổi Gọi / Zalo / Đặt phòng. Ảnh Unsplash. Dữ liệu mẫu.",
+      "author": "Duy Tân",
+      "previewUrl": "/theme-previews/khach-san-lam-hai-nha-trang/index.html",
+      "thumbnailUrl": "/theme-previews/khach-san-lam-hai-nha-trang/assets/img/thumb.jpg"
+    },
+    {
+      "slug": "khach-san-mo-mang-den",
+      "name": "Mơ Măng Đen — Ecolodge rừng thông",
+      "category": "khach-san",
+      "description": "Mẫu ecolodge 20 chỗ ở (5 hạng: Lều Sương, Lều Tre, Nhà Thông, Nhà Sàn, Chòi Mây) ở độ cao 1.400 m, Măng Đen, Kon Tum, cho cặp đôi và gia đình nhỏ muốn ngắt kết nối 2–5 đêm. Màu: xanh rừng #26382B, kem tre #F2EDDF, đất đỏ bazan #9C4A31, lá nhạt #8FA379; góc vuông, không bóng, không chữ nhỏ trên tiêu đề. Chữ: Bitter (tiêu đề slab) + Source Sans 3 (nội dung), subset vi+latin tự host. Trang chủ: hero ảnh rừng sương tràn màn hình, tiêu đề lệch phải, rail \"lối bộ\" 6 mốc giờ bên trái (ẩn ≤1100px); số liệu kẻ mảnh; 5 thẻ phòng treo dây trên thanh gỗ (hover đổi ảnh, cuộn ngang trên tablet/mobile); panel rừng \"Bếp lửa, mỗi tối\"; ảnh suối tràn viền; \"Một ngày ở Mơ\"; lời khách; hỏi nhanh; CTA đất đỏ \"Vào rừng.\". 5 trang: Trang chủ, Phòng & giá (5 hàng ảnh lớn + bảng giá đêm thường / T6–T7 / gói 3 đêm, quy định nhỏ), Trải nghiệm rừng, Nhà bếp & café (thực đơn có giá), Liên hệ & đường đi (form nhắn nhanh, quãng đường từ Pleiku, Kon Tum, TP.HCM). Form đặt phòng <dialog> dùng chung: lều, ngày, người lớn, trẻ dưới 7 tuổi, bữa tối bếp lửa 180.000₫/người lớn/đêm, đón sân bay Pleiku 600.000₫; tự tính đêm T6/T7 +15%, gói ≥3 đêm −10% trên phần đêm thường. Song ngữ VI/EN (localStorage mo-lang). Mobile: thanh nổi Gọi / Zalo / Đặt phòng. Ảnh Unsplash. Dữ liệu mẫu.",
+      "author": "Duy Tân",
+      "previewUrl": "/theme-previews/khach-san-mo-mang-den/index.html",
+      "thumbnailUrl": "/theme-previews/khach-san-mo-mang-den/assets/img/thumb.jpg"
+    },
+    {
+      "slug": "khach-san-nha-hien-saigon",
+      "name": "Nhà Hiên Saigon — Khách sạn boutique",
+      "category": "khach-san",
+      "description": "Mẫu khách sạn boutique di sản Đông Dương, bố cục tràn toàn màn hình. Thanh hotline xanh lục (hotline, Zalo, WhatsApp, nút EN) + header giấy có nút 'Đặt phòng'. Trang chủ: hero ảnh mặt tiền tràn màn hình, thanh đặt phòng đè mép dưới (ngày nhận/trả, người lớn, loại phòng); 'Ngôi nhà' chữ + 2 ảnh lệch + dải số liệu kẻ dòng; 5 thẻ 'chìa khoá phòng' có thẻ số đồng № và giá từ/đêm; dải 'Một ngày ở Nhà Hiên' 4 cột ảnh tràn mép (06:30 cà phê phin → 19:30 bar); ưu đãi dạng danh sách kẻ dòng có mã; điểm đánh giá + 2 trích dẫn; vị trí trên ảnh Nhà hát Thành phố tràn mép; hỏi nhanh 5 câu; dải CTA xanh viền gạch bông; footer mực. Form 'Sổ đăng ký' (dialog kẻ dòng): ngày nhận/trả, người lớn/trẻ em (+/−), loại phòng, ăn sáng, họ tên, điện thoại, email, mã ưu đãi, yêu cầu — tự tính số đêm và giá tạm tính (thứ Sáu, thứ Bảy +15%, ăn sáng +250.000₫/đêm), nút 'Áp dụng' ưu đãi điền sẵn mã. 5 trang: trang chủ, Phòng & giá (5 hạng phòng, ảnh đổi được, bảng giá ngày thường/cuối tuần/kèm ăn sáng, bảng so sánh, quy định), Ẩm thực & tiện ích, Ưu đãi, Liên hệ & đường đi. Xanh lục gạch bông #23473A, vàng vôi #C4923A, giấy #F5F0E6; Noto Serif Display + Be Vietnam Pro tự host; góc vuông, không bóng. Song ngữ đầy đủ (localStorage nhahien-lang). Mobile: thẻ phòng và dải 'một ngày' cuộn ngang, thanh nổi Gọi / Zalo / Đặt phòng. 22 ảnh Unsplash. Dữ liệu mẫu. Bảng màu cập nhật 2026-10-26 (\"Vàng biệt thự + xanh cửa chớp\"): nền trắng #FFFFFF, dải vàng tường biệt thự #EDCF7E, xanh cửa chớp #1E5446, nhấn đỏ gạch bông #B4472F (nút chữ trắng), viên gạch bông đổi màu theo.",
+      "author": "Duy Tân",
+      "previewUrl": "/theme-previews/khach-san-nha-hien-saigon/index.html",
+      "thumbnailUrl": "/theme-previews/khach-san-nha-hien-saigon/assets/img/thumb.jpg"
+    },
+    {
+      "slug": "khach-san-nha-lim-hanoi",
+      "name": "Nhà Lim — Khách sạn nhà ống phố cổ Hà Nội",
+      "category": "khach-san",
+      "description": "Mẫu khách sạn 18 phòng trong ba căn nhà ống 1920 thông nhau ở 54–58 Hàng Bạc, 3 phút ra Hồ Gươm, cho cặp đôi và gia đình. Phong cách sơn mài & gỗ lim: giấy dó kem #F4ECDD, đen sơn mài #1A1210, đỏ son #8E2416, vàng thếp #C49A4A; tấm sơn mài đen viền vàng hai lớp, khung ảnh như tranh sơn mài, góc vuông, không bóng; không dùng chữ nhỏ phía trên tiêu đề. Thanh đen sơn mài trên cùng (hotline, Zalo, WhatsApp, EN) + header giấy, logo chữ đỏ son. Trang chủ: tấm sơn mài chứa tiêu đề, nút đè lên ảnh mặt tiền nhà cổ dọc; thanh xem giá; 'Nhà cũ, nếp cũ' — khảm ảnh so le (cửa gỗ sơn son, tường vôi, cầu thang) kèm ca dao 36 phố phường; 'Năm kiểu phòng trong nhà cổ' — 5 phòng là 5 tấm sơn mài viền vàng có bản lề kép, sáng tối xen kẽ (cuộn ngang trên tablet/mobile); 'Hương vị phố cổ' — ảnh phở lớn + 2 ảnh nhỏ cà phê trứng, ấm chén men lam; Hồ Gươm trong sương ảnh tràn + tấm sơn mài; 2 lời khách; hỏi nhanh; khối CTA sơn mài; footer đen. Hộp đặt phòng sơn mài: ngày, phòng, người lớn/trẻ em, nhận phòng sớm từ 06:00 (+50% một đêm), trả phòng muộn đến 18:00 (+50%), đến bằng (chọn 'Tàu đêm' tự tick nhận sớm), họ tên, điện thoại/WhatsApp, email, yêu cầu — tự tính đêm Tết +25%. 5 trang: trang chủ, Phòng & giá (5 phòng xen kẽ khung ảnh, bảng giá đêm / nhận sớm / trả muộn / Tết, vài điều về nhà cổ), Ẩm thực Hà Nội (4 món nên thử, bữa sáng trên sân thượng, tour ẩm thực), Khám phá phố cổ (những con phố quanh nhà, 2 cột không đánh số, 4 tour), Liên hệ & đường đi (sân bay, ga tàu đêm, xe khách, sơ đồ). Chữ: Charm (tiêu đề viết tay, nét bút sắt) + Playfair Display (tiêu đề nhỏ: tên phòng, món ăn) + Crimson Pro (nội dung), tự host. Hoa văn cổ Việt Nam (SVG trong assets/img/hoa-van, sinh bằng docs/research/hoa-van-generator.py) đặt có chủ đích theo khối, mỗi trang một motif chủ: Trang chủ — trống đồng (vầng trống sau hero, nửa trống mọc lên sau bình phong phòng, sen sau câu ca dao); Phòng & giá — một bông sen mọc dưới ảnh mỗi phòng, đổi bên theo phòng; Ẩm thực — vân mây bay quanh món ăn như hơi nóng; Khám phá — dải vòng tròn tiếp tuyến như vỉa hè, trống đồng sau ảnh phố; Liên hệ — trống đồng vàng sau sơ đồ, mây lẻ, sen hai bên form. Dưới tiêu đề mục: dấu sao trống đồng + gạch mảnh; khối chữ có kẻ mảnh trên dưới (tham khảo Pilgrimage Village Huế). Ảnh lọc tông phim cũ. Song ngữ đầy đủ (localStorage nhalim-lang). Mobile: thanh nổi Gọi / Zalo / Đặt phòng. Ảnh Unsplash. Dữ liệu mẫu.",
+      "author": "Duy Tân",
+      "previewUrl": "/theme-previews/khach-san-nha-lim-hanoi/index.html",
+      "thumbnailUrl": "/theme-previews/khach-san-nha-lim-hanoi/assets/img/thumb.jpg"
+    },
+    {
+      "slug": "khach-san-nhip-hotel-hanoi",
+      "name": "Nhịp Hotel Hà Nội — Khách sạn bên Hồ Tây",
+      "category": "khach-san",
+      "description": "Mẫu khách sạn thành phố cao cấp phục vụ khách công tác (ngày thường) và gia đình, cặp đôi (cuối tuần). Header trong suốt đè lên ảnh, logo chữ ở giữa, menu trái (Phòng & giá, Hội họp, Cuối tuần) và phải (Liên hệ, EN, Đặt phòng), chuyển nền ngà khi cuộn; dải hotline/Zalo/WhatsApp phía trên. Trang chủ: hero ảnh toàn màn hình (zoom chậm), tiêu đề serif lớn ở giữa, 2 nút; thanh 'Kiểm tra phòng trống' (ngày nhận/trả, loại phòng, số phòng) ngay dưới hero; câu giới thiệu serif cỡ lớn + 3 số liệu; carousel 5 hạng phòng ảnh 16:10 có nút trước/sau và giá từ; hai khối ảnh dọc 'Tuần làm việc' / 'Cuối tuần'; 'Trải nghiệm' 5 ảnh xếp so le (sky bar, hồ bơi vô cực, nhà hàng, spa, kids club); khối hội nghị nền than; trích lời khách; vị trí (4 khoảng cách + ảnh cầu Long Biên); hỏi nhanh 5 câu; khối cuối ảnh Hồ Tây đêm + Đặt phòng; footer than, logo giữa. Hộp đặt phòng nền ngà: mục đích chuyến đi, ngày, người lớn/trẻ em, loại phòng, số phòng, bữa sáng, họ tên, điện thoại, email, xuất hoá đơn công ty (tên + MST), mã ưu đãi, giờ đến, yêu cầu — tự tính số đêm và giá tạm tính (đêm thứ Sáu, thứ Bảy theo giá cuối tuần, × số phòng). 5 trang: trang chủ, Phòng & giá (5 phòng xen kẽ ảnh lớn + ảnh phụ, thông số, bảng giá 2 nhịp × chỉ phòng/kèm bữa sáng, so sánh, chính sách), Hội họp & công tác (3 không gian, bảng sức chứa, 3 gói hội nghị, tài khoản công ty + form báo giá), Gia đình & cuối tuần (3 gói có mã, kids club T7/CN, phí trẻ em, dải ảnh), Liên hệ & đường đi. Ngà #F7F3EC, đá #ECE5D9, than #1D1C1A, đồng #A0794A; Cormorant Garamond + Manrope tự host; góc vuông, không bóng. Song ngữ đầy đủ (localStorage nhip-lang). Mobile: menu trượt, carousel vuốt, thanh nổi Gọi / Zalo / Đặt phòng. 24 ảnh Unsplash. Dữ liệu mẫu. Bảng màu cập nhật 2026-10-26 (\"Đêm Hồ Tây\"): than chì #15171A làm nền chủ đạo, khối phụ #1E2125, chữ ngà xám #ECE8E1, nhấn đồng sáng #C6995A; hộp đặt phòng, bảng so sánh phòng và bảng sức chứa giữ nền sáng #F2F2F0.",
+      "author": "Duy Tân",
+      "previewUrl": "/theme-previews/khach-san-nhip-hotel-hanoi/index.html",
+      "thumbnailUrl": "/theme-previews/khach-san-nhip-hotel-hanoi/assets/img/thumb.jpg"
+    },
+    {
+      "slug": "khach-san-tram-saigon",
+      "name": "Trạm Sài Gòn — khách sạn công tác flip-board",
+      "category": "khach-san",
+      "description": "Mẫu giả lập khách sạn công tác 108 phòng, thiên hướng đô thị & business tại 216 Phạm Ngũ Lão, Q.1 — cách ga Sài Gòn 6 phút đi bộ, metro Bến Thành 2 trạm. Concept flip-board: nền than #14171B làm nền chính, giấy #F4F3EF cho phần nội dung, đỏ #C64633 làm màu hành động, góc vuông không bo; IBM Plex Sans + Mono tự host. Trang chủ xếp hero ba cột: khối chữ 'Về thành phố, ngủ gần ga' với ba số liệu mono, ảnh nhìn lên toà tháp trắng, bảng đen 'bảng công tác' xếp theo tàu (SB 06:10 / T-24 09:00 / Met 13:00 / SE7 18:20 / T-29 21:45, cap 'HÔM NAY 26-T10 · cập nhật mỗi sáng'); dưới là ticker đỏ chạy ngang, rồi mục 'ở lẻ kiểu ga' giới thiệu 3 khung giờ 4 tiếng (sáng 08–12, chiều 13–17, tối 19–23). Phòng mã hoá T-08/T-19/T-24/T-26/T-29 với giá niêm yết công khai: 1.450.000 → 2.900.000₫/đêm hoặc 320.000 → 520.000₫/khung. 5 trang đều có board + ticker riêng: trang chủ; Phòng & giá (5 phòng kèm ảnh + 6 ô quy định nhà ga + note điều lệ); Trung chuyển (6 ô dịch vụ quầy giữ hành lý/in vé/bánh mì + khối 'quanh trạm' ảnh + lịch trình một ngày); Họp doanh nghiệp (6 phòng HR-01→HR-06 tối đa 40 khách, giá nửa/trọn ngày theo bậc, quy trình nửa giờ vào sớm); Liên hệ (form gửi nhanh + bảng trả lời Tel/Mail/QTr/MST + ba đường đi + FAQ). Đặt phòng là dialog.sheet nổi: đêm 1–14 hoặc một ca khung giờ, đơn giá theo phòng; 'đoàn công tác' tự dồn về T-26 kèm ghi chú; tổng tiền nhảy theo từng lựa chọn, kiểm tra trường bắt buộc, gửi → thông báo 'bản mẫu' thân thiện. Song ngữ VI/EN toàn chữ, title, alt ảnh (data-vi/data-en), lưu localStorage 'tram-lang'. Mobile có thanh dưới Gọi / Đặt phòng và drawer menu. Hình ảnh 19 ảnh Unsplash tải về nội bộ kèm 'Ghi nhận nguồn ảnh' ở footer.",
+      "author": "Duy Tân",
+      "previewUrl": "/theme-previews/khach-san-tram-saigon/index.html",
+      "thumbnailUrl": "/theme-previews/khach-san-tram-saigon/assets/img/thumb.jpg"
+    },
+    {
+      "slug": "khach-san-vom-my-khe",
+      "name": "Vòm Mỹ Khê — Khách sạn biển Địa Trung Hải",
+      "category": "khach-san",
+      "description": "Mẫu khách sạn 46 phòng cách bãi Mỹ Khê 80 m cho cặp đôi và gia đình, phong cách Địa Trung Hải / Santorini: nền trắng vôi #FBF9F4, phấn #F1EDE4, xanh coban #1F4E9C, xanh đêm #13233F, chấm hoa giấy #C23B76; khung ảnh hình mái vòm (chi tiết kiến trúc), nút và ô nhập góc vuông; đường lượn sóng phân cách. Thanh xanh coban trên cùng (ưu đãi, hotline, Zalo, WhatsApp, EN) + header trắng. Trang chủ: hero ba khung vòm (tiêu đề serif bên trái, vòm lớn mái vòm xanh ở giữa, vòm hồ bơi + cửa xanh bên phải) + thanh xem giá; 'Ngôi nhà' vòm hoa giấy + 3 số liệu; 'Hành lang năm cánh cửa' 5 phòng dạng cột vòm (cuộn ngang trên tablet/mobile); hồ bơi ảnh tràn với tấm tường trắng khoét vòm; 3 trải nghiệm khung vòm; dải ưu đãi đặt sớm; vị trí + vòm Mỹ Khê; 2 lời khách; hỏi nhanh; khối CTA hình cổng vòm xanh 'Mở cửa xanh, thấy biển.'; footer xanh đêm. Hộp đặt phòng 'cửa vòm' (đầu bo vòm): ngày, hạng phòng, người lớn/trẻ em, số phòng, đón sân bay, họ tên, điện thoại/WhatsApp, email, mã ưu đãi, yêu cầu — tự tính ưu đãi đặt sớm theo số ngày tới ngày nhận phòng (≥30 ngày −10%, ≥60 ngày −15%) và nhắc còn bao nhiêu ngày để được giảm. 5 trang: trang chủ, Phòng & giá (5 phòng vòm xen kẽ, bảng 3 mức giá theo thời điểm đặt, quy định), Ẩm thực & hồ bơi, Trải nghiệm & ưu đãi (6 trải nghiệm, 3 gói), Liên hệ & đường đi. EB Garamond + Mulish tự host. Song ngữ đầy đủ (localStorage vom-lang). Mobile: thanh nổi Gọi / Zalo / Đặt phòng. Ảnh Unsplash. Dữ liệu mẫu. Làm lại từ bản 'Lướt' (social hotel poster) theo yêu cầu đổi sang khách sạn biển Địa Trung Hải. Không dùng dòng chữ nhỏ phía trên tiêu đề; giờ mở và hướng phòng đặt ngay dưới tiêu đề.",
+      "author": "Duy Tân",
+      "previewUrl": "/theme-previews/khach-san-vom-my-khe/index.html",
+      "thumbnailUrl": "/theme-previews/khach-san-vom-my-khe/assets/img/thumb.jpg"
+    },
+    {
+      "slug": "lam-dep-my-pham-mat-lab",
+      "name": "mát. lab",
+      "category": "lam-dep-my-pham",
+      "description": "Layout demo mát. lab — chuyển sang cấu trúc v6.4 (web/, docs/, info.json); nội dung gốc giữ nguyên.",
+      "author": "Duy Tân",
+      "previewUrl": "/theme-previews/lam-dep-my-pham-mat-lab/index.html",
+      "thumbnailUrl": "/theme-previews/lam-dep-my-pham-mat-lab/assets/img/thumb.jpg"
+    },
+    {
+      "slug": "mam-non-cau-vong-song-ngu",
+      "name": "Cầu Vồng — Mầm non song ngữ 2 cơ sở",
+      "category": "mam-non",
+      "description": "Mẫu mầm non song ngữ tạm gọi Cầu Vồng (Rainbow Bilingual Preschool), TP.HCM (dữ liệu mẫu), 2 cơ sở: Cầu Vồng Bình Thạnh (54 Nguyễn Xí, mở 2018, 90 bé) và Cầu Vồng Nhà Bè (218 Nguyễn Hữu Thọ, mở 2025, 80 bé), nhà trẻ – mầm non 12 tháng – 5 tuổi, 4 lớp mang 4 màu cầu vồng: Lớp Đỏ 12–24 tháng (07:30–11:30 nửa ngày, tối đa 12 bé), Lớp Vàng 2–3 tuổi (07:30–14:30, 16 bé), Lớp Xanh 3–4 tuổi (07:30–17:30, 20 bé), Lớp Tím 4–5 tuổi (07:30–17:30, 22 bé). Điểm khác biệt so với các mẫu cùng bộ: đa cơ sở là trung tâm — toggle cơ sở đổi toàn bộ bảng học phí, trang 'Hai cơ sở' riêng so sánh cạnh nhau, form có select + preselect cơ sở theo nút bấm. Màu: nền trắng #FFFFFF, mực #17171F, đỏ #E23A2E (màu chính, nút CTA), vàng #FFC42E, xanh #2457D6, tím #7B3FB8, lục #2FA34F, cam #F77F2F, chàm #3F3FBF; divider 7 sắc cầu vồng (gradient hard stops) chạy ngang giữa các section. Phong cách phẳng màu nguyên sắc, viền mực 2px, bóng đổ cứng 4–8px, border-radius: 0 toàn site (yêu cầu của chủ trường: hạn chế bo tròn, không beige). Chữ: Grandstander (tiêu đề) + Sarabun (nội dung), subset vietnamese/latin/latin-ext, tự host, SIL OFL. Học phí theo năm học 2026–2027: 2 học kỳ 5 tháng + trại hè 8 tuần, mỗi cơ sở một bảng — Bình Thạnh: Đỏ 33.500.000₫, Vàng 35.900.000₫, Xanh 38.200.000₫, Tím 39.800.000₫/học kỳ, trại hè 13.900.000₫; Nhà Bè: 30.200.000₫, 32.300.000₫, 34.400.000₫, 35.800.000₫/học kỳ, trại hè 12.500.000₫ (ghi kèm ~x₫/tháng). Gói cộng theo học kỳ: ăn trưa + 2 phụ 5.500.000₫, xe đưa đón 2 chiều 7.200.000₫, đón muộn 17:30–18:30 3.800.000₫, sách & đồng phục 2.400.000₫ (1 lần/năm). Ba quy tắc: giữ chỗ 4.000.000₫ trừ hết vào học kỳ 1, anh chị em −10%, đóng trọn năm −4%. 4 trang: Trang chủ (hero ảnh full-bleed + dải 4 quick links + số liệu + 4 lớp + 2 cơ sở + năm học 3 khối + 2 quote phụ huynh + 4 FAQ), Chương trình & học phí (4 lớp chi tiết theo độ tuổi, toggle cơ sở + bảng phí đối chiếu, gói cộng, quy tắc, trại hè 'mỗi tuần một sắc'), Hai cơ sở (2 section ảnh + tiện ích riêng, bảng so sánh 7 tiêu chí), Liên hệ & tham quan (2 ô liên hệ, form inline 8 trường). Form Đăng ký tham quan: <dialog> dùng chung — tên phụ huynh/điện thoại/email (tùy chọn)/tên bé/năm sinh (2020–2025)/cơ sở muốn tham quan (preselect theo nút bấm qua data-campus)/buổi (sáng 09:00–10:30 hoặc chiều 15:00–16:30)/ngày; demo phản hồi ngay dưới (trang liên hệ dùng form inline, CTA cuộn tới form + focus ô tên). Song ngữ VI/EN (localStorage cau-vong-lang). Mobile: thanh nổi Gọi / Zalo / Đăng ký tham quan. Ảnh Unsplash (ghi nguồn trong ATTRIBUTIONS.txt).",
+      "author": "Duy Tân",
+      "previewUrl": "/theme-previews/mam-non-cau-vong-song-ngu/index.html",
+      "thumbnailUrl": "/theme-previews/mam-non-cau-vong-song-ngu/assets/img/thumb.jpg"
+    },
+    {
+      "slug": "mam-non-dong-co-steiner-waldorf",
+      "name": "Đồng Cỏ Steiner Waldorf — Mầm non song ngữ TP.HCM",
+      "category": "mam-non",
+      "description": "Mẫu mầm non song ngữ Việt – Anh theo hướng Steiner Waldorf, chuỗi 3 cơ sở ở TP.HCM (Thảo Điền, Phú Mỹ Hưng, Bình Thạnh), cho gia đình Việt và nước ngoài. Phong cách mộc, chậm, giấy thủ công, ít chữ. Màu: giấy kem #F6F0E6 / #EDE4D3, đất nung #A9502B, rêu #5F6B3A, mực nâu #33281E, cùng bảy “màu của ngày” trầm; góc vuông, không bóng, không chữ nhỏ trên tiêu đề. Chữ: Fraunces (tiêu đề) + Sarabun (nội dung), tự host subset vi/latin. Ý chủ đạo “ngày có màu, tuần có việc, năm có mùa”: dải bảy màu chạy dưới ảnh hero; tab bảy ngày đổi màu nền và mở sẵn đúng hôm nay; ba lớp đặt trên một trục tuổi 18 tháng – 6 tuổi; nhịp ngày “hít vào – thở ra” xen hai bên một đường giữa. Trang chủ: tiêu đề rộng + ảnh toàn cảnh, một tuần, ba lớp theo tuổi, bốn lễ so le, ba cơ sở (băng rêu, mỗi dòng có nút hẹn tham quan chọn sẵn cơ sở), lời phụ huynh, hỏi nhanh. 3 trang: Trang chủ, Chương trình & học phí (3 lớp so le, ma trận “học phí gồm gì”, khoản một lần và ưu đãi), Nhịp tuần & bốn mùa. Hộp đăng ký <dialog> dùng chung: buổi sáng / chiều, cơ sở, lớp, ngày, năm sinh của bé. Song ngữ VI/EN (localStorage dongco-lang), kể cả alt ảnh. Mobile: thanh nổi Gọi / Zalo / Đăng ký tham quan. Ảnh Unsplash. Dữ liệu mẫu.",
+      "author": "Duy Tân",
+      "previewUrl": "/theme-previews/mam-non-dong-co-steiner-waldorf/index.html",
+      "thumbnailUrl": "/theme-previews/mam-non-dong-co-steiner-waldorf/assets/img/thumb.jpg"
+    },
+    {
+      "slug": "mam-non-hat-nang-reggio-emilia",
+      "name": "Hạt Nắng Reggio Emilia Preschool",
+      "category": "mam-non",
+      "description": "Giao diện website trường mầm non song ngữ Reggio Emilia cao cấp thuộc ngành Giáo dục – khoá học: song ngữ Việt – Anh, bảng tính học phí thông minh theo độ tuổi và dịch vụ bán trú/xe đưa đón, khám phá xưởng nghệ thuật Atelier 100 ngôn ngữ của trẻ, lịch sinh hoạt ngày của bé, modal đăng ký tham quan trường có validation lịch sự.",
+      "author": "Duy Tân",
+      "previewUrl": "/theme-previews/mam-non-hat-nang-reggio-emilia/index.html",
+      "thumbnailUrl": "/theme-previews/mam-non-hat-nang-reggio-emilia/assets/img/thumb.jpg"
+    },
+    {
+      "slug": "mam-non-nang-la-nhat-ban",
+      "name": "Nắng Lá — Mầm non phong cách Nhật ở Đà Lạt",
+      "category": "mam-non",
+      "description": "Mẫu mầm non phong cách Nhật (hoikuen) tạm gọi Nắng Lá / Komorebi Preschool, Phường 10, Đà Lạt (dữ liệu mẫu), 1 cơ sở 2.400 m² trên đồi thông, 62 bé 1 – 6 tuổi, 4 lớp theo tuổi kiểu Nhật: Gà Con (Hiyoko) 1 – 2, Thỏ (Usagi) 2 – 3, Sóc (Risu) 3 – 4, Hươu (Kirin) 4 – 6; mỗi lớp một cô người Việt và một cô người Nhật hoặc nói tiếng Anh. Phong cách tối giản Nhật: khoảng trắng rộng, đường kẻ mảnh 1px, ảnh xếp theo lưới chiếu tatami (ô 2 : 1 và 1 : 1), tiêu đề có vạch đỏ son bên trái; không bóng, góc vuông, không chữ nhỏ trên tiêu đề, không hoạ tiết Nhật rập khuôn. Màu: trắng giấy #FAFAF7, xám sương #F1F3F4, mực #1F2430, đỏ son #C8442F, chàm #24365C, rêu matcha #6F8043. Chữ Noto Serif (tiêu đề) + Noto Sans (nội dung), tự host. 6 trang: Trang chủ (tiêu đề + lưới tatami 3 ảnh + 4 số liệu; ba việc bé tự làm; 4 lớp; khối chàm “một canh, ba món”; bốn mùa bốn lễ; lời phụ huynh; hỏi nhanh), Chương trình & học phí (4 lớp so le, học phí tháng 6,8 / 6,4 / 6,0 / 6,0 triệu đã gồm 3 bữa, khoản khác), Bữa ăn & nề nếp (shokuiku, thực đơn tuần một canh ba món, bếp trong trường, sáu việc bé tự làm), Một ngày & bốn mùa (nhịp ngày, Tết & ngày Trẻ em 5/5, Tanabata, Trung thu, lễ 7 – 5 – 3, mùa mưa Đà Lạt), Giáo viên, Liên hệ & tham quan. Hộp đăng ký <dialog> dùng chung: lớp, năm sinh, ngôn ngữ trao đổi (Việt / Anh / Nhật), buổi sáng / chiều, ngày. Song ngữ VI/EN (localStorage nangla-lang). Mobile: thanh nổi Gọi / Zalo / Đăng ký tham quan. Ảnh Unsplash.",
+      "author": "Duy Tân",
+      "previewUrl": "/theme-previews/mam-non-nang-la-nhat-ban/index.html",
+      "thumbnailUrl": "/theme-previews/mam-non-nang-la-nhat-ban/assets/img/thumb.jpg"
+    },
+    {
+      "slug": "mam-non-nha-go-montessori",
+      "name": "Nhà Gỗ Montessori — Mầm non Montessori song ngữ Tây Hồ",
+      "category": "mam-non",
+      "description": "Mẫu mầm non Montessori song ngữ Anh – Việt ở Tây Hồ, Hà Nội, 1 cơ sở ~180 bé, cho gia đình nước ngoài và ba mẹ đi làm cần giờ linh hoạt (mở 7:30 – 18:30, trại hè theo tuần). Màu: trắng, xanh trời #DCEEFF, xanh dương #1E5E99, gỗ sáng #F3E6D0, đỏ cà chua #D63A22; góc vuông, không bóng, không chữ nhỏ trên tiêu đề. Chữ: Petrona (tiêu đề) + Lexend (nội dung), tự host subset vi/latin. Ý chủ đạo “kệ gỗ”: năm góc Montessori (thực hành cuộc sống, giác quan, ngôn ngữ, toán, văn hoá) là năm ảnh đứng trên một thanh kệ gỗ liền, chữ dưới kệ. Trang chủ: tiêu đề rộng, ảnh lớn + cột chữ hẹp có nút tham quan và học thử; kệ gỗ; hai chương trình Toddler / Casa so le; khối đón muộn – trại hè; lời phụ huynh; hỏi nhanh. 5 trang: Trang chủ, Chương trình & học phí (Toddler, Casa, bảng tự tính: nửa ngày / cả ngày, 3 hoặc 5 ngày, đón muộn, xe, anh chị em −5%; bảng phí khác), Một ngày & giáo viên, Tuyển sinh & học thử, Liên hệ. Hộp đăng ký <dialog> dùng chung: tham quan 45 phút hoặc tham quan + học thử 1 ngày (500.000₫), tên và tuổi bé, ngày, khung giờ, ngôn ngữ trao đổi (VI/EN/FR/KO). Song ngữ VI/EN (localStorage nhago-lang). Mobile: thanh nổi Gọi / Zalo / Đăng ký tham quan. Ảnh Unsplash. Dữ liệu mẫu.",
+      "author": "Duy Tân",
+      "previewUrl": "/theme-previews/mam-non-nha-go-montessori/index.html",
+      "thumbnailUrl": "/theme-previews/mam-non-nha-go-montessori/assets/img/thumb.jpg"
+    },
+    {
+      "slug": "mam-non-san-xanh",
+      "name": "Sân Xanh — Mầm non vận động song ngữ Bãi Cháy",
+      "category": "mam-non",
+      "description": "Mẫu mầm non vận động & thể chất song ngữ Việt – Anh tạm gọi Sân Xanh, Bãi Cháy, Hạ Long, Quảng Ninh (dữ liệu mẫu), bé 18 tháng – 6 tuổi, 4 bậc: Bướm Xanh 18 – 36 tháng, Dê Nhún 3 – 4, Hổ Con 4 – 5, Nhà Vô Địch 5 – 6 tuổi (60 / 75 / 90 / 120 phút vận động mỗi ngày). Phong cách sân cỏ kẻ vạch phấn: trắng, xanh sân #1F8A4C / #237A45, mực xanh đen #16261A, vàng huy hiệu #F5B800, nền nhạt #EEF6F0; không màu be, góc vuông, không bóng, không chữ nhỏ trên tiêu đề. Chữ Plus Jakarta Sans (tiêu đề) + Nunito Sans (nội dung), tự host subset vi/latin. Trang chủ: hero ảnh tràn ngang (các bé chạy dọc bờ biển) với tiêu đề đặt chồng góc dưới + bảng tỉ số 4 số (1.800 m² sân, 90’ ngoài trời, 1 + 1 HLV và cô, 500 m tới biển); dải động từ chạy; 3 điều bé mang về (thể lực, bản lĩnh, não bộ) ảnh so le; 4 bậc là 4 làn chạy trên nền sân cỏ có vạch trắng; lịch tuần dạng bảng thi đấu, tự tô hàng ngày hôm nay; khối “sân thứ hai là bãi biển”; lời phụ huynh; hỏi nhanh. 4 trang: Trang chủ, Chương trình & học phí (học phí tháng 5,9 / 6,4 / 6,8 / 7,2 triệu đã gồm ăn và bảo hiểm; gói 10 buổi thể thao chiều: bơi, bóng đá nhí, thể dục dụng cụ, leo tường; phí khác và ưu đãi), Lộ trình & lịch tuần (3 mốc cuối năm mỗi bậc, lịch tuần, một ngày, an toàn trên sân), Liên hệ & tham quan. Hộp đăng ký <dialog> dùng chung (bậc lớp, năm sinh, buổi sáng giờ ra sân / chiều, ngày). Song ngữ VI/EN (localStorage sanxanh-lang). Mobile: thanh nổi Gọi / Zalo / Đăng ký tham quan. Ảnh Unsplash.",
+      "author": "Duy Tân",
+      "previewUrl": "/theme-previews/mam-non-san-xanh/index.html",
+      "thumbnailUrl": "/theme-previews/mam-non-san-xanh/assets/img/thumb.jpg"
+    },
+    {
+      "slug": "mam-non-sao-mai-international",
+      "name": "Sao Mai International — Mầm non quốc tế song ngữ Đà Nẵng",
+      "category": "mam-non",
+      "description": "Mẫu mầm non quốc tế song ngữ Anh – Việt ở Ngũ Hành Sơn, Đà Nẵng, 1 cơ sở 8.000 m² gần biển Mỹ Khê, cho gia đình nước ngoài và phụ huynh Việt thu nhập tốt. Phong cách học thuật hiện đại, rõ ràng, ít chữ. Màu tươi phẳng: tím chàm #4B2FD1, xanh ngọc #00B3A4, vàng chanh #FFD60A, san hô #FF6B5E trên nền trắng, mực #1A1446; góc vuông, không bóng, không chữ nhỏ trên tiêu đề. Chữ: Archivo (tiêu đề) + Alegreya Sans (nội dung), tự host subset vi/latin. Ý chủ đạo “khảm màu”: hero là lưới mảng màu ghép ảnh như thời khoá biểu, chứa số liệu 1 : 8, 8.000 m², 2 giáo viên/lớp; ba lớp Nursery / Pre-K / Kindergarten là ba cột màu cao dần theo tuổi. Trang chủ: hero khảm, ba cột lớp, học gì (ảnh so le có nhãn màu), dải khuôn viên với thẻ vàng, lời phụ huynh, hỏi nhanh. 5 trang: Trang chủ, Chương trình & học phí (3 lớp, bảng tự tính: lớp, đóng theo kỳ / cả năm −6%, xe, câu lạc bộ, anh chị em −5%), Khuôn viên & hoạt động (6 khu, 5 câu lạc bộ), Giáo viên, Liên hệ (sơ đồ minh hoạ). Hộp đăng ký <dialog> dùng chung: tham quan tại trường hoặc gọi video, lớp, ngày, khung giờ. Song ngữ VI/EN (localStorage saomai-lang). Mobile: thanh nổi Gọi / Zalo / Đăng ký tham quan. Ảnh Unsplash. Dữ liệu mẫu.",
+      "author": "Duy Tân",
+      "previewUrl": "/theme-previews/mam-non-sao-mai-international/index.html",
+      "thumbnailUrl": "/theme-previews/mam-non-sao-mai-international/assets/img/thumb.jpg"
+    },
+    {
+      "slug": "mam-non-song-nho-nha-trang",
+      "name": "Sóng Nhỏ — Mầm non song ngữ giá vừa ở Nha Trang",
+      "category": "mam-non",
+      "description": "Mẫu mầm non giá vừa, gần nhà tạm gọi Sóng Nhỏ / Little Waves Preschool, Lộc Thọ, Nha Trang (dữ liệu mẫu), bé 18 tháng – 6 tuổi theo chương trình Bộ GD&ĐT + tiếng Anh 30 phút mỗi ngày; 4 lớp Nhà trẻ, Mầm, Chồi, Lá. Phong cách thân thiện kiểu bảng thông tin khu phố: giá, giờ, xe hiện rõ ngay. Màu xanh biển #0B6E8F, cam san hô #FF7A45 (nút, chữ mực), cát nhạt #FFF4E2, xanh trời nhạt #DDF0F6, mực #10303C; phẳng, không bóng, bo góc nhẹ 6px, không chữ nhỏ trên tiêu đề. Chữ Montserrat + Mulish, tự host. Trang chủ: băng xanh biển với tiêu đề, 3 ảnh và đường sóng; 4 ô trả lời nhanh; bảng học phí có chấm dẫn; 3 lý do (bếp, giờ linh hoạt, y tá); một ngày của bé; lời phụ huynh; hỏi nhanh. 6 trang: Trang chủ, Chương trình & học phí (cả ngày 3,2 / 2,9 triệu, nửa ngày 2,3 / 2,1 triệu, khoản thêm), Giờ đón & xe (3 tuyến theo phường), Thực đơn & sức khoẻ, Tuyển sinh & hồ sơ (4 bước, giấy tờ, chỗ còn trống), Liên hệ & tham quan. Hộp đăng ký <dialog> dùng chung. Song ngữ VI/EN (localStorage songnho-lang). Mobile: thanh nổi Gọi / Zalo / Đăng ký tham quan. Ảnh Unsplash.",
+      "author": "Duy Tân",
+      "previewUrl": "/theme-previews/mam-non-song-nho-nha-trang/index.html",
+      "thumbnailUrl": "/theme-previews/mam-non-song-nho-nha-trang/assets/img/thumb.jpg"
+    },
+    {
+      "slug": "mam-non-tram-bong-kodaly-orff",
+      "name": "Trầm Bổng — Mầm non âm nhạc Kodály/Orff song ngữ",
+      "category": "mam-non",
+      "description": "Mẫu mầm non âm nhạc theo phương pháp Kodály/Orff tạm gọi Trầm Bổng, Quận 7, TP.HCM (dữ liệu mẫu), nhà trẻ – mầm non ~150 bé, 18 tháng – 6 tuổi, 4 lớp nốt: Nốt Đô 18–24 tháng (nửa ngày), Nốt Sol 2–3 tuổi (07:30–14:30), Nốt Mi 3–5 tuổi (07:30–17:30), Nốt La 5–6 tuổi (07:30–17:30). Màu: nền kem #FAF3EA, thẻ #FFFDF8, mực #35232E, hồng mận #C0456E, vàng nghệ #E8A93D, xanh lá #4E8D7C, nâu #8A6240; nút hồng mận, phái nốt có 4 màu Đô/Sol/Mi/La. Chữ: Baloo 2 (tiêu đề) + Nunito (nội dung), subset vietnamese/latin/latin-ext, tự host, SIL OFL. Huy hiệu riêng: hero thanh phím dọc 4 nốt (18–24 tháng / 2–3 / 3–5 / 5–6 tuổi) bấm nốt thì panel đặt cạnh đổi nội dung lớp: mô tả, nhạc cụ, 3 bài hát tuần; bảng .bang-ky học phí theo học kỳ (K1 tháng 9 – tháng 1, K2 tháng 2 – tháng 6, K1 & K2 giống nhau): Nốt Đô 9.800.000₫/kỳ, Sol 10.400.000₫/kỳ, Mi 10.900.000₫/kỳ, La 11.400.000₫/kỳ + gói cộng 1.750.000₫ ăn trưa, 2.100.000₫ xe, 1.100.000₫ CLB mỗi CLB (tối đa 2/be), 1.400.000₫ gói muộn 17:30–18:00; giữ chỗ 3.000.000₫ trừ hết vào kỳ đầu; anh chị em −10%, đóng trọn năm −5%. Nhịp ngày 07:30–17:30 (chào trên sân, điểm danh bằng nhịp, hát chào nắng, việc tay theo màu nốt, làm nhạc cùng tay, bữa trưa nóng + 30 giây gõ nhịp, trưa lặng, nghe chuyện, CLB 15:15–16:00, ra về), 8 bài hát theo mùa; 4 CLB nhỏ (Piano nhỏ, Trống Orff, Đồng dao & múa, Câu chuyện tiếng Anh). 4 trang: Trang chủ (hero phím, 3 sonata nhỏ, 4 lớp nốt, dàn Orff, phụ huynh kể, hỏi nhanh), Chương trình & học phí (4 lớp chi tiết, bảng phí, gói cộng, giảm & giữ chỗ), Nhịp ngày & CLB (timeline 10 nhịp, bài theo mùa, 4 CLB), Liên hệ & tham quan (đường đến, giờ, 3 cách, form inline). Form Đăng ký tham quan: <dialog> dùng chung — tên phụ huynh/điện thoại/email (tùy chọn)/tên bé/năm sinh/buổi (9:00–10:30 hoặc 15:00–16:30)/ngày; demo phản hồi ngay dưới (trang liên hệ dùng form inline, CTA cuộn tới form + focus ô tên). Song ngữ VI/EN (localStorage trambong-lang). Mobile: thanh nổi Gọi / Zalo / Đăng ký tham quan. Ảnh Unsplash. Dữ liệu mẫu.",
+      "author": "Duy Tân",
+      "previewUrl": "/theme-previews/mam-non-tram-bong-kodaly-orff/index.html",
+      "thumbnailUrl": "/theme-previews/mam-non-tram-bong-kodaly-orff/assets/img/thumb.jpg"
+    },
+    {
+      "slug": "mam-non-xuong-mam-steam",
+      "name": "Xưởng Mầm — Mầm non STEAM song ngữ",
+      "category": "mam-non",
+      "description": "Mẫu mầm non STEAM song ngữ Việt – Anh tạm gọi Xưởng Mầm (Sprout Works), TP. Thủ Đức (dữ liệu mẫu), ~120 bé 18 tháng – 6 tuổi, 4 lớp máy móc: Vít Vít 18 – 24 tháng (nửa ngày), Chong Chóng 2 – 3 tuổi, Cối Xay 3 – 5 tuổi, Động Cơ 5 – 6 tuổi; mỗi tháng cả trường làm một dự án qua 5 trụ cột S/T/E/A/M. Màu blueprint: nền xám lạnh #EEF1F4 và lưới mờ, mực navy #232946, cam cơ khí #F5A31C, mint #2EC4B6; góc vuông, không bóng, không chữ nhỏ trên tiêu đề. Chữ Space Grotesk + Be Vietnam Pro, tự host. Trang chủ: hero navy có lưới với “bàn làm việc” 3 ảnh dự án gắn nhãn tháng; 5 trụ cột như bảng thông số (chữ cái lớn + mô tả + ảnh); 3 dự án đang làm (1 lớn + 2 nhỏ); 4 lớp như dây chuyền bậc thang; lời phụ huynh trên băng navy; hỏi nhanh; CTA cam + ảnh. Chương trình & học phí: 4 lớp so le ảnh – chữ, bảng phí 4 khóa × 4 lớp (24,3 / 26,4 / 28,3 / 29,8 triệu mỗi khóa 12 tuần), 4 gói cộng, ưu đãi −8% anh chị em, −3% đóng cả năm, giữ chỗ 2,5 triệu. Nhịp ngày & CLB: 10 nhịp 07:30 – 16:00, lịch 8 dự án có ảnh, 4 CLB chiều. Liên hệ: 3 cách liên hệ, địa chỉ, form tham quan. Hộp đăng ký <dialog> dùng chung (lớp, năm sinh, buổi sáng/chiều, ngày). Song ngữ VI/EN (localStorage xuongmam-lang). Mobile: thanh nổi Gọi / Zalo / Đăng ký tham quan. Ảnh Unsplash.",
+      "author": "Duy Tân",
+      "previewUrl": "/theme-previews/mam-non-xuong-mam-steam/index.html",
+      "thumbnailUrl": "/theme-previews/mam-non-xuong-mam-steam/assets/img/thumb.jpg"
+    },
+    {
+      "slug": "nha-khoa-an-tam-medical",
+      "name": "An Tâm Medical - Phòng khám đa khoa",
+      "category": "nha-khoa",
+      "description": "Theme HTML song ngữ Việt - Anh dành cho phòng khám đa khoa, có chuyên khoa, đội ngũ bác sĩ và biểu mẫu đặt lịch khám.",
+      "author": "Chưa cập nhật",
+      "previewUrl": "/theme-previews/nha-khoa-an-tam-medical/index.html",
+      "thumbnailUrl": "/theme-previews/nha-khoa-an-tam-medical/assets/img/thumb.jpg"
+    },
+    {
+      "slug": "nha-khoa-coi-implant",
       "name": "Nha Khoa Cội — Implant Center",
-      "category": "11-nha-khoa",
+      "category": "nha-khoa",
       "description": "Giao diện nha khoa chuyên sâu Implant theo khảo sát 7 trang nha khoa (Nhân Tâm, Kim, Thúy Đức, Tâm Đức, Paris, Westcoast International, Starlight): nền trắng, tiêu đề gần đen, một màu đỏ rượu #8E1B2E cho nút/giá, dải hotline đỏ trên cùng, khối CTA đỏ cuối trang, footer than chì. Roboto + Roboto Mono cho giá và số liệu (phong cách y khoa kỹ thuật), góc 2px, không bóng đổ. Bố cục riêng: hero ảnh rộng với thẻ chữ trắng, thanh 'Tình trạng của bạn' 4 tab (mất 1 răng / nhiều răng / toàn hàm / răng hỏng) hiện giải pháp–giá–thời gian, 'Hai cách bắt đầu' (trong nước / nước ngoài), mô hình Implant đánh số 3 phần, lộ trình 4 mốc có ảnh, lưới dịch vụ 1 lớn + 4, gallery thiết bị. 6 trang: trang chủ, dịch vụ & bảng giá (chương có ảnh + bảng, thanh chip dính), Implant (so sánh trụ, All-on-4), khách quốc tế (lịch 2 chuyến, form gửi phim), bác sĩ, liên hệ. Nút 'Đặt lịch khám' ở header, cuối trang và thanh nổi mobile mở form trong <dialog>. Song ngữ đầy đủ (localStorage coi-lang). Logo chữ, favicon chữ C. Ảnh Unsplash, dữ liệu mẫu.",
       "author": "Duy Tân",
-      "previewUrl": "/theme-previews/11-nha-khoa-coi-implant/index.html",
-      "thumbnailUrl": "/theme-previews/11-nha-khoa-coi-implant/assets/img/thumb.jpg"
+      "previewUrl": "/theme-previews/nha-khoa-coi-implant/index.html",
+      "thumbnailUrl": "/theme-previews/nha-khoa-coi-implant/assets/img/thumb.jpg"
     },
     {
-      "slug": "11-nha-khoa-lumina-dental",
+      "slug": "nha-khoa-elitecare-international",
+      "name": "EliteCare International - Bệnh viện quốc tế",
+      "category": "nha-khoa",
+      "description": "Theme HTML bệnh viện quốc tế cao cấp, song ngữ Việt - Anh, tích hợp chuyên khoa, hướng dẫn bệnh nhân và biểu mẫu đặt lịch khám.",
+      "author": "Chưa cập nhật",
+      "previewUrl": "/theme-previews/nha-khoa-elitecare-international/index.html",
+      "thumbnailUrl": "/theme-previews/nha-khoa-elitecare-international/assets/img/thumb.jpg"
+    },
+    {
+      "slug": "nha-khoa-lumina-dental",
       "name": "Nha khoa Quốc tế Lumina Dental",
       "category": "nha-khoa",
       "description": "Giao diện website phòng khám nha khoa cao cấp chuẩn y khoa quốc tế, song ngữ Việt - Anh, tích hợp hệ thống dịch vụ & bảng giá minh bạch cùng form đặt lịch hẹn thông minh.",
       "author": "Antigravity AI",
-      "previewUrl": "/theme-previews/11-nha-khoa-lumina-dental/index.html",
-      "thumbnailUrl": "/theme-previews/11-nha-khoa-lumina-dental/assets/img/thumb.jpg"
+      "previewUrl": "/theme-previews/nha-khoa-lumina-dental/index.html",
+      "thumbnailUrl": "/theme-previews/nha-khoa-lumina-dental/assets/img/thumb.jpg"
     },
     {
-      "slug": "11-nha-khoa-mau-annhien-serene",
+      "slug": "nha-khoa-mau-annhien-serene",
       "name": "Nha Khoa An Nhiên",
       "category": "nha-khoa",
       "description": "Layout demo phòng khám nha khoa nhẹ nhàng — lavender + periwinkle + deep indigo, 4 trang (index, dịch vụ và bảng giá, đội ngũ, liên hệ), hero copy + ảnh, hotline số đậm trên topbar, menu dịch vụ dọc kèm thẻ giá, bảng so sánh 3 nhóm, review band khách hàng (nhận xét demo), đặt lịch demo, song ngữ VI/EN, bố cục flat tĩnh theo pattern site nha khoa VN. Ảnh demo có ghi công trong ATTRIBUTIONS.txt.",
       "author": "Duy Tân",
-      "previewUrl": "/theme-previews/11-nha-khoa-mau-annhien-serene/index.html",
-      "thumbnailUrl": "/theme-previews/11-nha-khoa-mau-annhien-serene/assets/img/thumb.jpg"
+      "previewUrl": "/theme-previews/nha-khoa-mau-annhien-serene/index.html",
+      "thumbnailUrl": "/theme-previews/nha-khoa-mau-annhien-serene/assets/img/thumb.jpg"
     },
     {
-      "slug": "11-nha-khoa-mau-aurelia-editorial",
+      "slug": "nha-khoa-mau-aurelia-editorial",
       "name": "Aurélia Dental Studio — Clinical Editorial Ivory",
       "category": "nha-khoa",
       "description": "Layout demo 5 trang nha khoa thẩm mỹ cao cấp song ngữ VI/EN (trang chủ, giới thiệu, dịch vụ & bảng giá tại pages/dich-vu-bang-gia.html, đội ngũ, liên hệ). Concept clinical editorial trên nền ngà (#F6F1E7): display serif Fraunces + Be Vietnam Pro, ink/forest/clay, hero bất đối xứng với ledger số tin cậy, header 2 tầng, bảng giá ledger theo nhóm. Booking modal duy nhất (header/footer/float mobile), validation demo, ESC + focus trap, localStorage hyphen-free. Khác biệt composition + color + typography + nav + pricing presentation so với 6 template nha-khoa sẵn có (diversity contract §4 ≥ 4/6 chiều). Ảnh placeholder tự vẽ, ghi stamp rõ ràng.",
       "author": "UNKNOWN",
-      "previewUrl": "/theme-previews/11-nha-khoa-mau-aurelia-editorial/index.html",
-      "thumbnailUrl": "/theme-previews/11-nha-khoa-mau-aurelia-editorial/assets/img/thumb.jpg"
+      "previewUrl": "/theme-previews/nha-khoa-mau-aurelia-editorial/index.html",
+      "thumbnailUrl": "/theme-previews/nha-khoa-mau-aurelia-editorial/assets/img/thumb.jpg"
     },
     {
-      "slug": "11-nha-khoa-mau-binhminh-fresh",
+      "slug": "nha-khoa-mau-binhminh-fresh",
       "name": "Nha Khoa Bình Minh",
       "category": "nha-khoa",
       "description": "Layout demo phòng khám nha khoa gia đình — chuẩn fresh editorial với leaf + pine, 4 trang (index, dịch vụ và bảng giá, đội ngũ, liên hệ), đặt lịch demo, song ngữ VI/EN. Ảnh demo có ghi công trong ATTRIBUTIONS.txt.",
       "author": "Duy Tân",
-      "previewUrl": "/theme-previews/11-nha-khoa-mau-binhminh-fresh/index.html",
-      "thumbnailUrl": "/theme-previews/11-nha-khoa-mau-binhminh-fresh/assets/img/thumb.jpg"
+      "previewUrl": "/theme-previews/nha-khoa-mau-binhminh-fresh/index.html",
+      "thumbnailUrl": "/theme-previews/nha-khoa-mau-binhminh-fresh/assets/img/thumb.jpg"
     },
     {
-      "slug": "11-nha-khoa-mau-indam-press",
+      "slug": "nha-khoa-mau-indam-press",
       "name": "Nha Khoa In Đậm — Phiếu Báo Giá",
       "category": "nha-khoa",
       "description": "Layout phòng khám nha khoa theo khảo sát thị trường VN: nền trắng, xanh y tế #0A4F8F cho nút/giá, nền nhạt #EEF5FB, footer navy #0D2B45, không dùng be/kem. Be Vietnam Pro, góc 3px, không bóng đổ. 4 trang: trang chủ (dải hotline, hero chữ + form đặt lịch xanh, ảnh rộng + 4 số liệu, cam kết cạnh 'phiếu báo giá' mẫu có ô ký, dịch vụ dạng danh sách–chi tiết, timeline 4 bước, nhận xét mẫu, 5 hỏi đáp), bảng giá (tab nhóm dọc dính + bảng), đội ngũ (bảng bác sĩ), liên hệ (thông tin + bản đồ minh hoạ + form). Song ngữ VI/EN, form demo không backend có checkbox đồng ý, thanh gọi/đặt lịch cố định trên mobile. Giá, số liệu, nhận xét là minh hoạ.",
       "author": "Duy Tân",
-      "previewUrl": "/theme-previews/11-nha-khoa-mau-indam-press/index.html",
-      "thumbnailUrl": "/theme-previews/11-nha-khoa-mau-indam-press/assets/img/thumb.jpg"
+      "previewUrl": "/theme-previews/nha-khoa-mau-indam-press/index.html",
+      "thumbnailUrl": "/theme-previews/nha-khoa-mau-indam-press/assets/img/thumb.jpg"
     },
     {
-      "slug": "11-nha-khoa-mau-lumen-digital",
+      "slug": "nha-khoa-mau-lumen-digital",
       "name": "Lumen Dental — Digital-first Light (teal)",
       "category": "nha-khoa",
       "description": "Giao diện demo phòng khám nha khoa digital-first trên nền trắng: canvas #FFFFFF, chữ tối, accent teal #2DD4BF dạng sự kiện (fill chip/badge/CTA — chip giữ chữ tối #0B2A26, CTA dùng #0F766E), typography Space Grotesk + Inter, hero bento, service grid cards, timeline ngang, FAQ accordion, pricing chip group switcher, mobile bottom action bar. Zero-motion: không animation/transition. Song ngữ VI/EN đầy đủ, form đặt lịch demo, ảnh Wikimedia thật (grayscale, square crop) kèm attribution.",
       "author": "UNKNOWN",
-      "previewUrl": "/theme-previews/11-nha-khoa-mau-lumen-digital/index.html",
-      "thumbnailUrl": "/theme-previews/11-nha-khoa-mau-lumen-digital/assets/img/thumb.jpg"
+      "previewUrl": "/theme-previews/nha-khoa-mau-lumen-digital/index.html",
+      "thumbnailUrl": "/theme-previews/nha-khoa-mau-lumen-digital/assets/img/thumb.jpg"
     },
     {
-      "slug": "11-nha-khoa-mau-shizuka-karte",
+      "slug": "nha-khoa-mau-shizuka-karte",
       "name": "Nha khoa Shizuka — Phiếu khám chuẩn Nhật",
       "category": "nha-khoa",
       "description": "Layout demo phòng khám nha khoa chuẩn Nhật cho khách 16–35 tuổi (VN + expat), chỉnh theo khảo sát site nha khoa Việt. Concept 'phiếu khám' (karte) trên nền trắng: đỏ chu #C8102E là màu thương hiệu duy nhất, giấy washi #F7F3EA cho tờ phiếu và form, footer mực sumi; Be Vietnam Pro toàn bộ, góc vuông, đường kẻ mảnh, không bóng đổ. 4 trang (trang chủ, dịch vụ & bảng giá, bác sĩ & phòng khám, liên hệ). Trang chủ: hotline đỏ + Zalo trên dải đầu, hero tờ phiếu với form 'Gọi lại cho tôi' và 3 lợi ích, hàng lối tắt 6 ô, dải ưu đãi tháng + trả góp 0%, sơ đồ 32 răng FDI bấm được, thanh kéo trước/sau (mô phỏng trên mẫu hàm), bác sĩ có ảnh + số CCHN, checklist vô trùng + thước 60 phút lần khám đầu, kiến thức nha khoa có ngày, FAQ, footer có công ty/MST/giấy phép. Bảng giá: 5 tờ phiếu A–E, mục lục dính. Song ngữ VI/EN đầy đủ; một form đặt lịch <dialog> (SĐT VN, ô đồng ý dữ liệu) mở từ header, các khối, footer và thanh đáy mobile Gọi | Zalo | Đặt lịch. Giá, tên, ảnh bác sĩ và nhận xét là minh hoạ.",
       "author": "Duy Tân",
-      "previewUrl": "/theme-previews/11-nha-khoa-mau-shizuka-karte/index.html",
-      "thumbnailUrl": "/theme-previews/11-nha-khoa-mau-shizuka-karte/assets/img/thumb.jpg"
+      "previewUrl": "/theme-previews/nha-khoa-mau-shizuka-karte/index.html",
+      "thumbnailUrl": "/theme-previews/nha-khoa-mau-shizuka-karte/assets/img/thumb.jpg"
     },
     {
-      "slug": "11-nha-khoa-mau-vertex-tech",
+      "slug": "nha-khoa-mau-vertex-tech",
       "name": "Vertex Dental — Bold Tech Console",
       "category": "nha-khoa",
       "description": "Layout demo phòng khám nha khoa công nghệ hiện đại: hero console chia đôi với scan overlay, treatment index hover-swap, spec sheet thiết bị, bảng giá dạng biên lai, case log số liệu — theme sáng ấm (paper/bone + coral), ảnh Wikimedia màu tự nhiên. Song ngữ VI/EN đầy đủ với switch + localStorage, booking demo (header/footer/floating mobile), trang Dịch vụ + bảng giá riêng. Giá minh hoạ rõ ràng.",
       "author": "UNKNOWN",
-      "previewUrl": "/theme-previews/11-nha-khoa-mau-vertex-tech/index.html",
-      "thumbnailUrl": "/theme-previews/11-nha-khoa-mau-vertex-tech/assets/img/thumb.jpg"
+      "previewUrl": "/theme-previews/nha-khoa-mau-vertex-tech/index.html",
+      "thumbnailUrl": "/theme-previews/nha-khoa-mau-vertex-tech/assets/img/thumb.jpg"
     },
     {
-      "slug": "11-nha-khoa-mau-warm-premium",
+      "slug": "nha-khoa-mau-warm-premium",
       "name": "Aurora Dental — Warm Premium Studio",
       "category": "nha-khoa",
       "description": "Giao diện demo phòng khám nha khoa gia đình theo hướng warm premium studio: nền kem editorial, typography Playfair Display + Be Vietnam Pro, service list đánh số kiểu tạp chí, crop ảnh vòm, một băng espresso đặc trưng. Song ngữ VI/EN đầy đủ, biểu mẫu đặt lịch demo (header/footer/floating mobile), trang Dịch vụ & bảng giá với giá minh hoạ.",
       "author": "UNKNOWN",
-      "previewUrl": "/theme-previews/11-nha-khoa-mau-warm-premium/index.html",
-      "thumbnailUrl": "/theme-previews/11-nha-khoa-mau-warm-premium/assets/img/thumb.jpg"
+      "previewUrl": "/theme-previews/nha-khoa-mau-warm-premium/index.html",
+      "thumbnailUrl": "/theme-previews/nha-khoa-mau-warm-premium/assets/img/thumb.jpg"
     },
     {
-      "slug": "12-an-uong-bao-com-hue",
-      "name": "Nhà O — Quán cơm Huế",
-      "category": "12-an-uong",
-      "description": "Giao diện quán cơm Huế với hướng sắp xếp trang báo: header gọn + măng-sét (tên quán cỡ lớn, ngày ra số tự cập nhật theo ngôn ngữ, kẻ đôi), trang nhất chia cột bằng đường kẻ mực — tin chính bún bò có ảnh lớn và chú thích nghiêng, cột phải 'Giá hôm nay' + 'Suất văn phòng', hàng ba cột (món của tuần, từ bếp, giao hàng), ảnh trong số, chuyện món với chữ cái đầu bài lớn + mục 'Bạn đọc hỏi'. Hướng báo xưa Việt Nam (kiểu Tiếng Dân, Huế): giấy dó ngà, tai báo hai bên măng-sét (giá bán / toà soạn), ngày âm lịch can chi tự tính, dòng 'Chủ nhiệm', dải hồi văn vàng đồng, nhãn mục đỏ gạch, ca dao Huế dưới ảnh trong số, 'Hộp thư bạn đọc'. Đỏ gạch #A63A24 cho nút, chữ cái đầu, nhãn mục và khối CTA. Lora + Be Vietnam Pro tự host; góc vuông, không bóng. 5 trang: trang nhất, thực đơn & suất văn phòng (bảng giá chảy 2 cột báo có kẻ cột, nhãn cay, ghi chú dị ứng, bảng suất), chuyện món Huế (3 bài ngắn, trích dẫn lớn, dải ảnh Huế), giao hàng & giờ mở, liên hệ (thư gửi quán). Đặt món qua 'phiếu đặt món' viền nét đứt (giao / đến lấy, độ cay, tăng giảm món). Song ngữ đầy đủ (localStorage nhao-lang). Mobile: cột xếp dọc, đường kẻ dọc thành kẻ ngang, thanh nổi Gọi / Thực đơn / Đặt món. 28 ảnh Unsplash. Dữ liệu mẫu.",
+      "slug": "phu-kien-xe-garage-phuot",
+      "name": "garage-phuot",
+      "category": "phu-kien-xe",
+      "description": "",
+      "author": "",
+      "previewUrl": "/theme-previews/phu-kien-xe-garage-phuot/index.html",
+      "thumbnailUrl": "/theme-previews/phu-kien-xe-garage-phuot/assets/img/thumb.jpg"
+    },
+    {
+      "slug": "thu-cung-dich-vu-lua-pet-spa",
+      "name": "Lụa Pet Spa & Shop",
+      "category": "thu-cung-dich-vu",
+      "description": "Layout demo Lụa Pet Spa & Shop — chuyển sang cấu trúc v6.4 (web/, docs/, info.json); nội dung gốc giữ nguyên.",
       "author": "Duy Tân",
-      "previewUrl": "/theme-previews/12-an-uong-bao-com-hue/index.html",
-      "thumbnailUrl": "/theme-previews/12-an-uong-bao-com-hue/assets/img/thumb.jpg"
-    },
-    {
-      "slug": "12-an-uong-bep-khuya",
-      "name": "Bếp Khuya — Quán nướng đêm, giao đêm, suất tăng ca",
-      "category": "12-an-uong",
-      "description": "Giao diện quán ăn đêm theo ẩn dụ bảng món treo tường: nền than ấm #15110E, chữ phấn kem, một màu nhấn đỏ đèn lồng #E2492C cho nút. Tiêu đề Barlow Condensed + nội dung Be Vietnam Pro (tự host), góc vuông, đường kẻ mảnh, không bóng đổ. Hero ảnh nền xiên nướng toàn khổ, header trong suốt đặc màu khi lăn; tiêu đề bên trái, bảng “Tối nay” (tên món, chấm dẫn, giá, nút +) bên phải với trạng thái mở/đóng theo giờ thật. Bảng món theo tab có ảnh nhỏ từng món, khối giờ chốt 16:30 cỡ lớn kèm bảng 3 kiểu suất tăng ca, dòng thời gian một đêm của bếp kèm cụm ảnh, bảng khu vực giao, FAQ. Đầu mỗi trang con có ảnh nền riêng. 5 trang: trang chủ, thực đơn & suất văn phòng (4 nhóm món, thực đơn tuần), khu vực giao (ô tra khu → phí + giờ chốt), về bếp (quy chuẩn dạng danh sách kẻ), liên hệ. Song ngữ VI–EN, giỏ món trong <dialog>, nút đặt món ở header, footer và thanh nổi mobile. 21 ảnh Wikimedia Commons (CC BY / CC BY-SA / CC0). Dữ liệu mẫu.",
-      "author": "Duy Tân",
-      "previewUrl": "/theme-previews/12-an-uong-bep-khuya/index.html",
-      "thumbnailUrl": "/theme-previews/12-an-uong-bep-khuya/assets/img/thumb.jpg"
-    },
-    {
-      "slug": "12-an-uong-bep-trua-37",
-      "name": "Bếp Trưa 37 — Cơm văn phòng giao tận nơi",
-      "category": "12-an-uong",
-      "description": "Giao diện bếp cơm văn phòng + giao tận nơi theo khảo sát 7 trang đặt đồ ăn (Jollibee, KFC, Lotteria, PITO, ShopeeFood, GrabFood, Pizza Hut): nền trắng, một màu cam đất #C2551F cho nút/giá, dải đen trên cùng báo giờ chốt đơn, khối CTA cam đậm cuối trang, footer than. Inter tự host, góc 2px, không bóng đổ. Bố cục kiểu app: hero có dòng “Hôm nay + còn bao lâu tới 10:30”, ô chọn khu vực + giờ nhận hiện phí giao, tab Thứ Hai–Thứ Sáu (tự mở đúng thứ hôm nay), món dạng danh sách có ảnh, nhãn Chay/Cay/Hải sản/Đậu phộng và nút “+ Thêm”, đơn hàng trong <dialog> (giao tận nơi / đến lấy, tăng giảm số lượng, tạm tính), bảng suất văn phòng 3 cột. 5 trang: trang chủ, thực đơn & suất văn phòng (bảng cả tuần, đồ uống, thẻ 20 suất), khu vực & phí giao (bảng phí, sơ đồ vòng giao, khung giờ), về bếp (dòng thời gian 6:00–11:00 có ảnh, ăn tại quán), liên hệ (form báo giá văn phòng). Song ngữ đầy đủ (localStorage bt37-lang), tên món tiếng Việt kèm tên + mô tả tiếng Anh. Nút “Đặt món / giao hàng” ở header, cuối trang, thanh nổi mobile. 34 ảnh Unsplash. Dữ liệu mẫu.",
-      "author": "Duy Tân",
-      "previewUrl": "/theme-previews/12-an-uong-bep-trua-37/index.html",
-      "thumbnailUrl": "/theme-previews/12-an-uong-bep-trua-37/assets/img/thumb.jpg"
-    },
-    {
-      "slug": "12-an-uong-bep-xanh-catering",
-      "name": "Bếp Xanh Catering — Suất ăn công ty, cơm văn phòng",
-      "category": "12-an-uong",
-      "description": "Giao diện suất ăn công ty B2B theo khảo sát nhà cung cấp suất ăn (NK Food, Khang Võ, PITO, Sodexo): nền trắng, hotline + email báo giá ở đầu trang, một màu nút, nội dung kiểu hồ sơ năng lực, footer tối. Màu riêng: xanh lá đậm #2E6B3A, một khối xanh đậm cho phần an toàn thực phẩm, footer xanh gần đen. Open Sans tự host, góc 2px, không bóng đổ, motion tối thiểu. Bố cục riêng: hero có máy tính chi phí (số suất/ngày, loại suất, số ngày → giá mỗi suất có chiết khấu và ước tính tháng, chuyển số liệu sang form báo giá), ảnh nhà ăn rộng với thanh số liệu nổi, bảng so sánh 3 hình thức có ảnh ở đầu cột, khay chuẩn 5 ngăn với định lượng gram/kcal, quy trình 5 bước tới bữa đầu tiên, CTA dạng khung viền 'ăn thử miễn phí'. 5 trang: trang chủ, thực đơn & suất văn phòng (bảng 3 loại suất, tuần mẫu có ảnh món, khẩu phần riêng), giải pháp doanh nghiệp (văn phòng, nhà máy/KCN, hội nghị; bảng chiết khấu theo số suất), bếp & ATTP (dòng thời gian 4:00–10:30, bảng kiểm soát, giấy tờ mẫu), liên hệ/báo giá. Nút 'Đặt món / giao hàng' ở header, CTA cuối trang, thanh nổi mobile mở hộp thoại 2 bước (đặt suất lẻ có tạm tính / báo giá hợp đồng). Song ngữ đầy đủ (localStorage bepxanh-lang). 41 ảnh Unsplash. Dữ liệu và chứng nhận là mẫu.",
-      "author": "Duy Tân",
-      "previewUrl": "/theme-previews/12-an-uong-bep-xanh-catering/index.html",
-      "thumbnailUrl": "/theme-previews/12-an-uong-bep-xanh-catering/assets/img/thumb.jpg"
-    },
-    {
-      "slug": "12-an-uong-com-chung",
-      "name": "Khay Chuẩn — Nhà máy suất ăn văn phòng",
-      "category": "12-an-uong",
-      "description": "Giao diện nhà máy suất ăn văn phòng theo dây chuyền một chiều, bảo đảm an toàn vệ sinh thực phẩm. Trắng + xanh an toàn #1F7A4D + xám thép, IBM Plex Sans + IBM Plex Mono (số liệu, mã trạm, mã lô) tự host có tiếng Việt. Góc 2px, không bóng, một khối màu là CTA cuối trang. 5 trang: trang chủ (dây chuyền 6 trạm), thực đơn & suất ăn văn phòng (thực đơn tuần tô hôm nay, 4 loại suất có kcal, quy tắc đặt), dây chuyền & ATVSTP (sơ đồ mặt bằng khu bẩn → nóng → sạch, bảng điểm kiểm soát giới hạn / hành động khắc phục, kiểm thực ba bước, con người, đặt lịch tham quan), giao hàng & hợp đồng (lịch xe theo tuyến, dùng thử / hợp đồng tháng / toà nhà, 4 bước bắt đầu), liên hệ (form yêu cầu báo giá). Form 'Đặt suất ăn / giao hàng': hình thức, loại suất, số suất (≥20), tạm tính mỗi ngày, công ty, ngày bắt đầu, địa chỉ. Số liệu, giấy tờ là mẫu.",
-      "author": "Duy Tân",
-      "previewUrl": "/theme-previews/12-an-uong-com-chung/index.html",
-      "thumbnailUrl": "/theme-previews/12-an-uong-com-chung/assets/img/thumb.jpg"
-    },
-    {
-      "slug": "12-an-uong-com-nha-song",
-      "name": "Cơm Nhà Sông — Quán cơm trưa văn phòng, hộp giao tận phòng",
-      "category": "12-an-uong",
-      "description": "Giao diện quán cơm trưa văn phòng (mẫu #05 nhóm Ăn uống) theo khảo sát nhà hàng/cơm văn phòng KV Nam. Nền giấy kem #F7F1E4, chữ serif Lora cho tiêu đề, Quicksand cho nội dung, một màu nút xanh cổ vịt #0E5C50, đường kẻ hairline, góc 3px, không bóng đổ. Bố cục riêng: hero kiểu bài báo với ảnh xếp lệch và bảng giờ dạng thời khoá biểu, thực đơn 'thực đơn in' hai cột leader chấm, bốn hộp hôm nay dạng thẻ, combo tuần bảng lịch T2–T6 có tab thường/chay, footer sáng khi các mẫu khác footer tối. 5 trang: trang chủ, thực đơn & suất văn phòng, khu vực giao & giờ, quán & người nấu, liên hệ. Nút 'Đặt món / giao hàng' ở header, CTA cuối trang, thanh nổi mobile mở hộp thoại 2 bước với tạm tính (hộp 55.000₫, hộp cá 65.000₫, combo tuần 250.000₫ + cước khu 10–15k). Song ngữ đầy đủ (localStorage cnhs-lang). 14 ảnh tái dùng từ bộ Bếp Xanh Catering. Dữ liệu, giá và giấy tờ là mẫu.",
-      "author": "Duy Tân",
-      "previewUrl": "/theme-previews/12-an-uong-com-nha-song/index.html",
-      "thumbnailUrl": "/theme-previews/12-an-uong-com-nha-song/assets/img/thumb.jpg"
-    },
-    {
-      "slug": "12-an-uong-com-phan-36",
-      "name": "Cơm Phần 36 — Quán cơm phần tự chọn",
-      "category": "12-an-uong",
-      "description": "Giao diện quán cơm bình dân / cơm phần tự chọn với hướng sắp xếp mới: trang chủ là bộ ghép suất theo bước thay cho các khối giới thiệu xếp chồng. Header gọn quen thuộc (nút đơn hàng hiện số suất + tổng tiền, nút Đặt món luôn ở góc phải). Bộ ghép: thanh 5 bước (Cơm → Món mặn chọn 1–2 → Rau → Canh → Nước, mỗi bước hiện món đã chọn), ô món có ảnh, tên tiếng Anh, giá cộng thêm, dấu ✓ khi chọn; bên cạnh là “khay” chia ngăn tự điền tên món, số suất, giá; thêm nhiều suất vào một đơn. Dưới là suất làm sẵn một chạm, quầy 36 món, hỏi đáp. Màu trắng + đỏ cà chua #D63B2F (nút đặt, giá) + xanh lá #2F7A34 (đã chọn, bước tiếp); Nunito Sans tự host; góc 4px, không bóng đổ; motion tối thiểu. 5 trang: ghép suất (trang chủ), thực đơn & suất văn phòng (giá từng món theo bước, link 'Ghép với món này' mở bộ ghép đã chọn sẵn món, suất làm sẵn, quy định văn phòng), đặt nhóm văn phòng (bảng mỗi dòng một người, tự giảm 10% từ 10 suất), về quán, liên hệ. Thanh nổi mobile Gọi / Ghép suất / Đặt món; trên điện thoại nút Lùi / Tiếp + giá suất dính cuối màn hình. Song ngữ đầy đủ (localStorage comphan-lang). 27 ảnh Unsplash. Dữ liệu mẫu.",
-      "author": "Duy Tân",
-      "previewUrl": "/theme-previews/12-an-uong-com-phan-36/index.html",
-      "thumbnailUrl": "/theme-previews/12-an-uong-com-phan-36/assets/img/thumb.jpg"
-    },
-    {
-      "slug": "12-an-uong-com-tam-gach",
-      "name": "Cơm Tấm Nhà Gạch — Quán cơm tấm gia đình",
-      "category": "12-an-uong",
-      "description": "Giao diện quán cơm tấm gia đình theo phong cách bảng thực đơn quán Việt. Nền trắng, một màu đỏ gạch #A63A2B cho nút và giá, nền phụ xám trung tính (không be/kem), footer nâu than. Noto Serif cho tên món và tiêu đề + Noto Sans, tự host; góc 2px, không bóng đổ, motion tối thiểu. Bố cục riêng: tên quán canh giữa như bảng hiệu với menu ngang bên dưới, hero là bảng món viền đôi có chấm dẫn tới giá và nút “+” cạnh cụm 3 ảnh, hàng số liệu chia ô, 'Ăn kiểu nào cũng được' (tại quán / giao / suất trưa), dải 3 ảnh 'một buổi ở bếp than' có mốc giờ, hộp giá suất văn phòng viền đôi, giờ mở cửa + hỏi đáp, CTA viền nét đứt như phiếu. 5 trang: trang chủ, thực đơn & suất văn phòng (2 cột thực đơn in + cột ảnh, bảng 3 loại suất), đặt bàn (sơ đồ quán 3 khu bấm chọn, đồng bộ với form giữ bàn), câu chuyện quán (mốc 1989–2024), liên hệ & chỉ đường (bản đồ minh hoạ, giờ, cách đi). Nút “Đặt món / giao hàng” ở header, CTA cuối trang, thanh nổi mobile mở “phiếu gọi món” kẻ dòng (giao / mang đi, tăng giảm món, cộng tiền). Song ngữ đầy đủ (localStorage nhagach-lang). 36 ảnh Unsplash. Dữ liệu mẫu.",
-      "author": "Duy Tân",
-      "previewUrl": "/theme-previews/12-an-uong-com-tam-gach/index.html",
-      "thumbnailUrl": "/theme-previews/12-an-uong-com-tam-gach/assets/img/thumb.jpg"
-    },
-    {
-      "slug": "12-an-uong-lo-vang",
-      "name": "Lò Vàng — Chuỗi bánh mì, cà phê, đồ ăn sáng",
-      "category": "12-an-uong",
-      "description": "Giao diện chuỗi bánh mì – cà phê theo khảo sát 6 chuỗi F&B Việt (Highlands, Phúc Long, The Coffee House, Katinat, Cộng, Bánh mì 362): nền trắng, ảnh món lớn, một màu thương hiệu, cửa hàng trên menu chính, footer tối. Màu riêng: vàng nghệ #E3A21A cho khối hero và CTA cuối, nút đen #141414, footer đen. Montserrat (tiêu đề) + Roboto, tự host. Góc 2px, không bóng đổ; chuyển động vừa phải: hiện dần khi cuộn, đếm số, panel trượt từ phải. Bố cục riêng: hero dải vàng có ảnh tràn xuống hàng số liệu, 3 món ký hiệu dạng hàng xen kẽ ảnh lớn – chữ, hàng danh mục 1 ô rộng + 3, khối 'Mỗi cửa hàng là một lò bánh' nền ảnh tối với mốc giờ 3:30–6:00, ảnh ghép chồng cho bữa sáng văn phòng, danh sách khu vực có số cửa hàng. 6 trang: trang chủ, thực đơn & suất văn phòng (menu dọc dính, lưới món có ô nổi bật, bảng ưu đãi theo số phần), cửa hàng (lọc theo khu vực, danh sách + sơ đồ đánh số, nút 'Đặt từ đây' chọn sẵn cửa hàng), doanh nghiệp (bảng 3 hình thức, form báo giá có VAT), câu chuyện (mốc 2014–2026), liên hệ. Đơn hàng trong panel bên phải: giao tận nơi / lấy tại cửa hàng, tăng giảm món, tạm tính. Song ngữ đầy đủ (localStorage lovang-lang). Nút 'Đặt món / giao hàng' ở header, CTA cuối trang, thanh nổi mobile. 35 ảnh Unsplash. Dữ liệu mẫu.",
-      "author": "Duy Tân",
-      "previewUrl": "/theme-previews/12-an-uong-lo-vang/index.html",
-      "thumbnailUrl": "/theme-previews/12-an-uong-lo-vang/assets/img/thumb.jpg"
-    },
-    {
-      "slug": "12-an-uong-ma-xanh",
-      "name": "Mạ Xanh — Cơm chay có số liệu dinh dưỡng",
-      "category": "12-an-uong",
-      "description": "Giao diện quán cơm chay / healthy bố cục lưới bento (thay bản chia đôi màn hình theo góp ý). Header gọn: menu, nút giỏ món hiện số món + tổng kcal, nút Đặt món luôn ở góc phải. Trang chủ là lưới 12 cột nhiều kích thước ô: giới thiệu + nút đặt, ảnh bowl lớn, ô đen giờ mở cửa (tự hiện Đang mở / Đã đóng theo giờ thật), ô xanh số liệu đạm, ô món có ảnh + kcal/đạm/xơ + nút thêm, ô suất văn phòng 3 mức, ô nguyên liệu, ô đặt bàn, ô hỏi đáp, ô CTA. Màu trắng + xanh lá mạ #7FA650 (nền ô, chữ đen) + đen #111, nền trang xám rất nhạt. Lexend tự host; góc 4px, không bóng đổ. 5 trang: trang chủ, thực đơn & suất văn phòng (lọc <450 kcal / ≥20 g đạm / không hành tỏi, sắp xếp calo/đạm, bảng 3 mức suất), đặt bàn (ô form + ô số chỗ), nguyên liệu (nhà cung cấp, cách tính số liệu), liên hệ (các ô thông tin + bản đồ minh hoạ). Form đặt món hai cột: giỏ món (cộng tiền + kcal) | thông tin giao. Thanh nổi mobile Gọi / Đặt bàn / Đặt món; trên điện thoại ô món chuyển thành ảnh nhỏ bên trái. Song ngữ đầy đủ. 34 ảnh Unsplash chỉ món chay. Số liệu là ước tính mẫu.",
-      "author": "Duy Tân",
-      "previewUrl": "/theme-previews/12-an-uong-ma-xanh/index.html",
-      "thumbnailUrl": "/theme-previews/12-an-uong-ma-xanh/assets/img/thumb.jpg"
-    },
-    {
-      "slug": "13-khach-san-cham-dalat",
-      "name": "Chậm Đà Lạt — Design hotel sống chậm",
-      "category": "13-khach-san",
-      "description": "Mẫu design hotel 24 phòng 'sống chậm' cho người trẻ thành phố và digital nomad, ở 3–14 đêm. Phong cách tối giản Nhật / Scandinavian: giấy washi, gỗ sồi, xanh thông; khung giữa 1240px xen kẽ ảnh tràn mép trái/phải; hiệu ứng nhẹ, chậm vừa. Header giấy luôn đặc, logo chữ 'chậm.' trái, menu phải. Trang chủ: hero 2 cột — tiêu đề serif mảnh lớn, câu dẫn, dải 3 số liệu bên trái, khung ảnh dọc chuyển mờ 3 ảnh bên phải; 'ba điều' đánh số; ảnh tràn mép phải 'Buổi sáng'; danh sách 5 phòng đánh số, rê chuột/focus đổi ảnh dọc bên phải; khối xanh thông 'Bạn ở bao lâu?' với thanh kéo 1–21 đêm và chọn phòng → bậc giảm (1–2 gốc, 3–6 −15%, 7–13 −25%, 14+ −35%), giá mỗi đêm, tổng, tiết kiệm, quyền lợi theo bậc, nút đặt đúng số đêm; 'Một tuần ở Chậm' chọn T2–CN, mỗi ngày 3 hoạt động + ảnh; ảnh tràn mép trái 'Xông hơi'; 'Thông tin nhanh' 9 mục (kiểu At a Glance); một lời khách; hỏi nhanh; 'Bạn định ở mấy đêm?'; footer giấy. Form đặt phòng là drawer trượt từ cạnh phải: ngày, phòng, người lớn/trẻ em, mục đích (nghỉ / làm việc từ xa), họ tên, điện thoại, email, quốc tịch (khai báo tạm trú), ghi chú — tự tính số đêm, bậc, tiết kiệm, tổng. 5 trang: trang chủ, Phòng & giá (5 phòng ảnh dọc xen kẽ, 'Chi tiết phòng' gập mở, bảng giá 4 bậc mỗi phòng, quy định), Wellness & lịch tuần (lịch 7 ngày, bảng giá liệu trình, bữa sáng, xưởng gốm), Ở dài ngày & làm việc (4 bậc + quyền lợi, phòng đọc, việc thường ngày, form hỏi giá tháng), Liên hệ & đường đi. Washi #F6F4EF, gỗ sồi #B89A74, xanh thông #2F4A3E; Newsreader 300 + Nunito Sans tự host; góc vuông, không bóng. Song ngữ đầy đủ (localStorage cham-lang). Mobile: danh sách phòng có ảnh nhỏ, ảnh tràn mép thành ảnh đầy, thanh nổi Gọi / Zalo / Đặt phòng. 21 ảnh Unsplash. Dữ liệu mẫu.",
-      "author": "Duy Tân",
-      "previewUrl": "/theme-previews/13-khach-san-cham-dalat/index.html",
-      "thumbnailUrl": "/theme-previews/13-khach-san-cham-dalat/assets/img/thumb.jpg"
-    },
-    {
-      "slug": "13-khach-san-cua-song-phu-quoc",
-      "name": "Cửa Sông Phú Quốc — Khách sạn & du thuyền",
-      "category": "13-khach-san",
-      "description": "Mẫu khách sạn nhiệt đới biển khơi, sáng, cho Phú Quốc: 42 phòng, bungalow trên bến gỗ, villa hồ bơi riêng và hai du thuyền gỗ. Header logo trái, menu giữa, trong suốt trên ảnh rồi chuyển nền cát. Trang chủ: ảnh hoàng hôn tràn màn hình, câu dẫn + 2 nút; tên 'Cửa Sông' cỡ cực lớn vắt qua mép dưới ảnh (nửa trắng, nửa xanh biển); dải 'Hôm nay ở cửa sông' tự tính giờ hoàng hôn theo tháng, chuyến tàu kế tiếp theo giờ VN, mùa khô/mưa; giới thiệu serif lớn + ảnh thuyền cờ; 5 hạng phòng dạng dải ảnh dọc mở rộng khi rê chuột/focus; khối hải trình nền xanh biển với 4 tab (hoàng hôn, câu mực đêm, An Thới, du thuyền riêng) có lịch giờ từng chặng, giá, ngày chạy; ẩm thực & spa mosaic; 'Chỉ có ở Phú Quốc' 4 ảnh so le (vườn tiêu, lặn san hô, chợ cá, Bãi Trường); 3 lời khách; đường tới; hỏi nhanh; khối cam hoàng hôn với giờ hoàng hôn cỡ lớn + Đặt phòng; footer xanh biển. Thanh đặt phòng nổi ở đáy màn hình hiện sau ảnh đầu (desktop). Hộp đặt phòng: ngày, người lớn/trẻ em, hạng phòng, số phòng, thêm du thuyền hoàng hôn, đón sân bay, họ tên, điện thoại/WhatsApp, email, quốc gia, số hiệu chuyến bay, mã ưu đãi, yêu cầu — tự tính giá theo mùa của từng đêm (mùa khô tháng 11–4, mùa mưa 5–10) × số phòng + du thuyền. 5 trang: trang chủ, Phòng & giá (ảnh 21:9, thông số, hai giá theo mùa, so sánh, quy định), Du thuyền & hải trình (đội tàu, 4 hải trình chi tiết, an toàn), Ẩm thực & spa (thực đơn có giá, bar, bảng giá spa, hồ bơi), Liên hệ & đường đi (sơ đồ, máy bay/phà, form hỏi). Cát #F4EEE3, xanh biển sâu #0F3B47, cam hoàng hôn #D9774A; Fraunces + Plus Jakarta Sans tự host; góc vuông, không bóng. Song ngữ đầy đủ (localStorage cuasong-lang). Mobile: dải phòng xếp dọc, tab hải trình xếp dọc, thanh nổi Gọi / Zalo / Đặt phòng. 26 ảnh Unsplash. Dữ liệu mẫu.",
-      "author": "Duy Tân",
-      "previewUrl": "/theme-previews/13-khach-san-cua-song-phu-quoc/index.html",
-      "thumbnailUrl": "/theme-previews/13-khach-san-cua-song-phu-quoc/assets/img/thumb.jpg"
-    },
-    {
-      "slug": "13-khach-san-doi-suong-mang-den",
-      "name": "Đồi Sương Hotel Măng Đen — Khách sạn 4 sao giữa rừng thông",
-      "category": "13-khach-san",
-      "description": "Mẫu khách sạn 4 sao đúng nghĩa (Luật Du lịch 2017, TCVN 4391:2015): một tòa nhà 5 tầng, 72 buồng đều có phòng tắm riêng, lễ tân 24/7, nhà hàng, bar, hồ bơi nước ấm, spa, phòng họp, đưa đón sân bay Pleiku; ở thị trấn Măng Đen, Kon Tum; khách gia đình, cặp đôi, công tác, quốc tế. Dựng lại từ nền Mơ Măng Đen (ecolodge) thành khách sạn. Màu: kem đá #EFE9DE, đá #E3DBCC, nâu gỗ #5B3B25, xanh thông #1F3B2F, đồng #A8763E; góc vuông, không bóng, không chữ nhỏ trên tiêu đề. Chữ: Spectral 300 (tiêu đề) + Hanken Grotesk (nội dung), tự host subset vi/latin. Trang chủ: tiêu đề lớn + đoạn dẫn, ảnh rừng nhìn qua “khung kính” viền gỗ có 2 song dọc, thanh xem giá đè mép kính; “Chuẩn khách sạn 4 sao” ảnh sảnh lò sưởi + 6 dòng tiện ích; tab 5 hạng phòng (ARIA tablist, phím mũi tên) với ảnh lớn, thông số, giá từ; khảm 4 ảnh so le (hồ bơi, nhà hàng, bar, spa); ưu đãi đặt trực tiếp dạng dòng kẻ; vị trí + khoảng cách; điểm 9,1 + 2 lời khách; hỏi nhanh; CTA ảnh rừng sương. 4 trang: Trang chủ, Phòng & giá (5 hạng: ảnh lớn + ảnh nhỏ đè góc, thông số, bảng giá CN–T5 / T6–T7 / Tết, chính sách lưu trú), Nhà hàng & bar (buffet sáng, 3 món có giá, bar lò sưởi, form đặt bàn), Liên hệ & đường đi (lễ tân 24/7, 4 cách đến, sơ đồ minh hoạ, form hỏi). Form đặt phòng <dialog> dùng chung: hạng phòng, ngày, người lớn, trẻ dưới 6 tuổi miễn phí, giường phụ 450.000₫/đêm, đưa đón Pleiku 1.200.000₫/chiều, VAT công ty; tự tính đêm T6/T7 +20%, Tết 4–12/2/2027 +40%, cảnh báo vượt sức chứa. Song ngữ VI/EN (localStorage doisuong-lang). Mobile: thanh nổi Gọi / Zalo / Đặt phòng. Ảnh Unsplash. Dữ liệu mẫu.",
-      "author": "Duy Tân",
-      "previewUrl": "/theme-previews/13-khach-san-doi-suong-mang-den/index.html",
-      "thumbnailUrl": "/theme-previews/13-khach-san-doi-suong-mang-den/assets/img/thumb.jpg"
-    },
-    {
-      "slug": "13-khach-san-lam-hai-nha-trang",
-      "name": "Lam Hải Grand Nha Trang — Khách sạn 5 sao cao tầng mặt biển",
-      "category": "13-khach-san",
-      "description": "Mẫu khách sạn 5 sao đúng nghĩa (Luật Du lịch 2017, TCVN 4391:2015): một tòa tháp 30 tầng, 120 phòng và suite đều có phòng tắm riêng, lễ tân và quản gia 24/7, 3 nhà hàng + sky bar, hồ bơi vô cực, spa, gym, kids club, bãi biển riêng, ballroom và 4 phòng họp; 96 Trần Phú, Nha Trang; khách quốc tế, đoàn, cặp đôi trăng mật, gia đình, tiệc cưới & hội nghị. Màu (tông lạnh, tách khỏi các mẫu nền kem): trắng lạnh #F5F9FA, xanh sương #E2EDF0, navy đêm #0B2433, nhấn xanh ngọc #12868F; góc vuông, không bóng, không chữ nhỏ trên tiêu đề. Chữ: Source Serif 4 300 (tiêu đề) + Commissioner (nội dung), tự host subset vi/latin. Trang chủ: ảnh vịnh toàn cảnh tràn màn hình, tiêu đề trắng ở mép dưới; ngay dưới là dải “chân trời” xanh đại dương chứa ô đặt phòng; câu giới thiệu lớn + 6 tiện ích kẻ dòng + ảnh tòa tháp; danh sách 6 hạng phòng dạng ledger mở rộng (details/summary) với ảnh lớn, thông số, giá từ; dải ảnh hồ bơi vô cực với thẻ chữ; khối ẩm thực 1 lớn + 2 nhỏ; khối tiệc cưới nền xanh; gói đặt trực tiếp kẻ dòng; lời khách; hỏi nhanh; CTA ảnh đảo. 5 trang: Trang chủ, Phòng & giá (bảng so sánh 6 hạng, từng hạng ảnh lớn + ảnh nhỏ đè góc, bảng giá CN–T5 / T6–T7 / hè / Tết, chính sách), Ẩm thực & sky bar (Bến Cá, Lam Café, Sky Bar Tầng 30 có thực đơn giá, form đặt bàn), Spa & tiện ích (Lam Spa bảng giá liệu trình, khảm 4 tiện ích), Tiệc cưới & hội nghị (gói cưới, bảng sức chứa 4 phòng, form yêu cầu báo giá). Form đặt phòng <dialog> dùng chung: hạng phòng, ngày, người lớn, trẻ dưới 6 tuổi miễn phí, giường phụ 6–11 tuổi 800.000₫/đêm, Club Lounge 1.200.000₫/đêm (đã gồm với Ocean/Presidential Suite), trang trí trăng mật 1.500.000₫, đưa đón Cam Ranh 750.000₫/chiều (đã gồm với Presidential); tự tính T6/T7 +15%, hè 1/6–31/8 +25%, Tết 4–12/2/2027 +50%, cảnh báo vượt sức chứa. Song ngữ VI/EN (localStorage lamhai-lang). Mobile: thanh nổi Gọi / Zalo / Đặt phòng. Ảnh Unsplash. Dữ liệu mẫu.",
-      "author": "Duy Tân",
-      "previewUrl": "/theme-previews/13-khach-san-lam-hai-nha-trang/index.html",
-      "thumbnailUrl": "/theme-previews/13-khach-san-lam-hai-nha-trang/assets/img/thumb.jpg"
-    },
-    {
-      "slug": "13-khach-san-mo-mang-den",
-      "name": "Mơ Măng Đen — Ecolodge rừng thông",
-      "category": "13-khach-san",
-      "description": "Mẫu ecolodge 20 chỗ ở (5 hạng: Lều Sương, Lều Tre, Nhà Thông, Nhà Sàn, Chòi Mây) ở độ cao 1.400 m, Măng Đen, Kon Tum, cho cặp đôi và gia đình nhỏ muốn ngắt kết nối 2–5 đêm. Màu: xanh rừng #26382B, kem tre #F2EDDF, đất đỏ bazan #9C4A31, lá nhạt #8FA379; góc vuông, không bóng, không chữ nhỏ trên tiêu đề. Chữ: Bitter (tiêu đề slab) + Source Sans 3 (nội dung), subset vi+latin tự host. Trang chủ: hero ảnh rừng sương tràn màn hình, tiêu đề lệch phải, rail \"lối bộ\" 6 mốc giờ bên trái (ẩn ≤1100px); số liệu kẻ mảnh; 5 thẻ phòng treo dây trên thanh gỗ (hover đổi ảnh, cuộn ngang trên tablet/mobile); panel rừng \"Bếp lửa, mỗi tối\"; ảnh suối tràn viền; \"Một ngày ở Mơ\"; lời khách; hỏi nhanh; CTA đất đỏ \"Vào rừng.\". 5 trang: Trang chủ, Phòng & giá (5 hàng ảnh lớn + bảng giá đêm thường / T6–T7 / gói 3 đêm, quy định nhỏ), Trải nghiệm rừng, Nhà bếp & café (thực đơn có giá), Liên hệ & đường đi (form nhắn nhanh, quãng đường từ Pleiku, Kon Tum, TP.HCM). Form đặt phòng <dialog> dùng chung: lều, ngày, người lớn, trẻ dưới 7 tuổi, bữa tối bếp lửa 180.000₫/người lớn/đêm, đón sân bay Pleiku 600.000₫; tự tính đêm T6/T7 +15%, gói ≥3 đêm −10% trên phần đêm thường. Song ngữ VI/EN (localStorage mo-lang). Mobile: thanh nổi Gọi / Zalo / Đặt phòng. Ảnh Unsplash. Dữ liệu mẫu.",
-      "author": "Duy Tân",
-      "previewUrl": "/theme-previews/13-khach-san-mo-mang-den/index.html",
-      "thumbnailUrl": "/theme-previews/13-khach-san-mo-mang-den/assets/img/thumb.jpg"
-    },
-    {
-      "slug": "13-khach-san-nha-hien-saigon",
-      "name": "Nhà Hiên Saigon — Khách sạn boutique",
-      "category": "13-khach-san",
-      "description": "Mẫu khách sạn boutique di sản Đông Dương, bố cục tràn toàn màn hình. Thanh hotline xanh lục (hotline, Zalo, WhatsApp, nút EN) + header giấy có nút 'Đặt phòng'. Trang chủ: hero ảnh mặt tiền tràn màn hình, thanh đặt phòng đè mép dưới (ngày nhận/trả, người lớn, loại phòng); 'Ngôi nhà' chữ + 2 ảnh lệch + dải số liệu kẻ dòng; 5 thẻ 'chìa khoá phòng' có thẻ số đồng № và giá từ/đêm; dải 'Một ngày ở Nhà Hiên' 4 cột ảnh tràn mép (06:30 cà phê phin → 19:30 bar); ưu đãi dạng danh sách kẻ dòng có mã; điểm đánh giá + 2 trích dẫn; vị trí trên ảnh Nhà hát Thành phố tràn mép; hỏi nhanh 5 câu; dải CTA xanh viền gạch bông; footer mực. Form 'Sổ đăng ký' (dialog kẻ dòng): ngày nhận/trả, người lớn/trẻ em (+/−), loại phòng, ăn sáng, họ tên, điện thoại, email, mã ưu đãi, yêu cầu — tự tính số đêm và giá tạm tính (thứ Sáu, thứ Bảy +15%, ăn sáng +250.000₫/đêm), nút 'Áp dụng' ưu đãi điền sẵn mã. 5 trang: trang chủ, Phòng & giá (5 hạng phòng, ảnh đổi được, bảng giá ngày thường/cuối tuần/kèm ăn sáng, bảng so sánh, quy định), Ẩm thực & tiện ích, Ưu đãi, Liên hệ & đường đi. Xanh lục gạch bông #23473A, vàng vôi #C4923A, giấy #F5F0E6; Noto Serif Display + Be Vietnam Pro tự host; góc vuông, không bóng. Song ngữ đầy đủ (localStorage nhahien-lang). Mobile: thẻ phòng và dải 'một ngày' cuộn ngang, thanh nổi Gọi / Zalo / Đặt phòng. 22 ảnh Unsplash. Dữ liệu mẫu. Bảng màu cập nhật 2026-10-26 (\"Vàng biệt thự + xanh cửa chớp\"): nền trắng #FFFFFF, dải vàng tường biệt thự #EDCF7E, xanh cửa chớp #1E5446, nhấn đỏ gạch bông #B4472F (nút chữ trắng), viên gạch bông đổi màu theo.",
-      "author": "Duy Tân",
-      "previewUrl": "/theme-previews/13-khach-san-nha-hien-saigon/index.html",
-      "thumbnailUrl": "/theme-previews/13-khach-san-nha-hien-saigon/assets/img/thumb.jpg"
-    },
-    {
-      "slug": "13-khach-san-nha-lim-hanoi",
-      "name": "Nhà Lim — Khách sạn nhà ống phố cổ Hà Nội",
-      "category": "13-khach-san",
-      "description": "Mẫu khách sạn 18 phòng trong ba căn nhà ống 1920 thông nhau ở 54–58 Hàng Bạc, 3 phút ra Hồ Gươm, cho cặp đôi và gia đình. Phong cách sơn mài & gỗ lim: giấy dó kem #F4ECDD, đen sơn mài #1A1210, đỏ son #8E2416, vàng thếp #C49A4A; tấm sơn mài đen viền vàng hai lớp, khung ảnh như tranh sơn mài, góc vuông, không bóng; không dùng chữ nhỏ phía trên tiêu đề. Thanh đen sơn mài trên cùng (hotline, Zalo, WhatsApp, EN) + header giấy, logo chữ đỏ son. Trang chủ: tấm sơn mài chứa tiêu đề, nút đè lên ảnh mặt tiền nhà cổ dọc; thanh xem giá; 'Nhà cũ, nếp cũ' — khảm ảnh so le (cửa gỗ sơn son, tường vôi, cầu thang) kèm ca dao 36 phố phường; 'Năm kiểu phòng trong nhà cổ' — 5 phòng là 5 tấm sơn mài viền vàng có bản lề kép, sáng tối xen kẽ (cuộn ngang trên tablet/mobile); 'Hương vị phố cổ' — ảnh phở lớn + 2 ảnh nhỏ cà phê trứng, ấm chén men lam; Hồ Gươm trong sương ảnh tràn + tấm sơn mài; 2 lời khách; hỏi nhanh; khối CTA sơn mài; footer đen. Hộp đặt phòng sơn mài: ngày, phòng, người lớn/trẻ em, nhận phòng sớm từ 06:00 (+50% một đêm), trả phòng muộn đến 18:00 (+50%), đến bằng (chọn 'Tàu đêm' tự tick nhận sớm), họ tên, điện thoại/WhatsApp, email, yêu cầu — tự tính đêm Tết +25%. 5 trang: trang chủ, Phòng & giá (5 phòng xen kẽ khung ảnh, bảng giá đêm / nhận sớm / trả muộn / Tết, vài điều về nhà cổ), Ẩm thực Hà Nội (4 món nên thử, bữa sáng trên sân thượng, tour ẩm thực), Khám phá phố cổ (những con phố quanh nhà, 2 cột không đánh số, 4 tour), Liên hệ & đường đi (sân bay, ga tàu đêm, xe khách, sơ đồ). Chữ: Charm (tiêu đề viết tay, nét bút sắt) + Playfair Display (tiêu đề nhỏ: tên phòng, món ăn) + Crimson Pro (nội dung), tự host. Hoa văn cổ Việt Nam (SVG trong assets/img/hoa-van, sinh bằng docs/research/hoa-van-generator.py) đặt có chủ đích theo khối, mỗi trang một motif chủ: Trang chủ — trống đồng (vầng trống sau hero, nửa trống mọc lên sau bình phong phòng, sen sau câu ca dao); Phòng & giá — một bông sen mọc dưới ảnh mỗi phòng, đổi bên theo phòng; Ẩm thực — vân mây bay quanh món ăn như hơi nóng; Khám phá — dải vòng tròn tiếp tuyến như vỉa hè, trống đồng sau ảnh phố; Liên hệ — trống đồng vàng sau sơ đồ, mây lẻ, sen hai bên form. Dưới tiêu đề mục: dấu sao trống đồng + gạch mảnh; khối chữ có kẻ mảnh trên dưới (tham khảo Pilgrimage Village Huế). Ảnh lọc tông phim cũ. Song ngữ đầy đủ (localStorage nhalim-lang). Mobile: thanh nổi Gọi / Zalo / Đặt phòng. Ảnh Unsplash. Dữ liệu mẫu.",
-      "author": "Duy Tân",
-      "previewUrl": "/theme-previews/13-khach-san-nha-lim-hanoi/index.html",
-      "thumbnailUrl": "/theme-previews/13-khach-san-nha-lim-hanoi/assets/img/thumb.jpg"
-    },
-    {
-      "slug": "13-khach-san-nhip-hotel-hanoi",
-      "name": "Nhịp Hotel Hà Nội — Khách sạn bên Hồ Tây",
-      "category": "13-khach-san",
-      "description": "Mẫu khách sạn thành phố cao cấp phục vụ khách công tác (ngày thường) và gia đình, cặp đôi (cuối tuần). Header trong suốt đè lên ảnh, logo chữ ở giữa, menu trái (Phòng & giá, Hội họp, Cuối tuần) và phải (Liên hệ, EN, Đặt phòng), chuyển nền ngà khi cuộn; dải hotline/Zalo/WhatsApp phía trên. Trang chủ: hero ảnh toàn màn hình (zoom chậm), tiêu đề serif lớn ở giữa, 2 nút; thanh 'Kiểm tra phòng trống' (ngày nhận/trả, loại phòng, số phòng) ngay dưới hero; câu giới thiệu serif cỡ lớn + 3 số liệu; carousel 5 hạng phòng ảnh 16:10 có nút trước/sau và giá từ; hai khối ảnh dọc 'Tuần làm việc' / 'Cuối tuần'; 'Trải nghiệm' 5 ảnh xếp so le (sky bar, hồ bơi vô cực, nhà hàng, spa, kids club); khối hội nghị nền than; trích lời khách; vị trí (4 khoảng cách + ảnh cầu Long Biên); hỏi nhanh 5 câu; khối cuối ảnh Hồ Tây đêm + Đặt phòng; footer than, logo giữa. Hộp đặt phòng nền ngà: mục đích chuyến đi, ngày, người lớn/trẻ em, loại phòng, số phòng, bữa sáng, họ tên, điện thoại, email, xuất hoá đơn công ty (tên + MST), mã ưu đãi, giờ đến, yêu cầu — tự tính số đêm và giá tạm tính (đêm thứ Sáu, thứ Bảy theo giá cuối tuần, × số phòng). 5 trang: trang chủ, Phòng & giá (5 phòng xen kẽ ảnh lớn + ảnh phụ, thông số, bảng giá 2 nhịp × chỉ phòng/kèm bữa sáng, so sánh, chính sách), Hội họp & công tác (3 không gian, bảng sức chứa, 3 gói hội nghị, tài khoản công ty + form báo giá), Gia đình & cuối tuần (3 gói có mã, kids club T7/CN, phí trẻ em, dải ảnh), Liên hệ & đường đi. Ngà #F7F3EC, đá #ECE5D9, than #1D1C1A, đồng #A0794A; Cormorant Garamond + Manrope tự host; góc vuông, không bóng. Song ngữ đầy đủ (localStorage nhip-lang). Mobile: menu trượt, carousel vuốt, thanh nổi Gọi / Zalo / Đặt phòng. 24 ảnh Unsplash. Dữ liệu mẫu. Bảng màu cập nhật 2026-10-26 (\"Đêm Hồ Tây\"): than chì #15171A làm nền chủ đạo, khối phụ #1E2125, chữ ngà xám #ECE8E1, nhấn đồng sáng #C6995A; hộp đặt phòng, bảng so sánh phòng và bảng sức chứa giữ nền sáng #F2F2F0.",
-      "author": "Duy Tân",
-      "previewUrl": "/theme-previews/13-khach-san-nhip-hotel-hanoi/index.html",
-      "thumbnailUrl": "/theme-previews/13-khach-san-nhip-hotel-hanoi/assets/img/thumb.jpg"
-    },
-    {
-      "slug": "13-khach-san-tram-saigon",
-      "name": "Trạm Sài Gòn — khách sạn công tác flip-board",
-      "category": "13-khach-san",
-      "description": "Mẫu giả lập khách sạn công tác 108 phòng, thiên hướng đô thị & business tại 216 Phạm Ngũ Lão, Q.1 — cách ga Sài Gòn 6 phút đi bộ, metro Bến Thành 2 trạm. Concept flip-board: nền than #14171B làm nền chính, giấy #F4F3EF cho phần nội dung, đỏ #C64633 làm màu hành động, góc vuông không bo; IBM Plex Sans + Mono tự host. Trang chủ xếp hero ba cột: khối chữ 'Về thành phố, ngủ gần ga' với ba số liệu mono, ảnh nhìn lên toà tháp trắng, bảng đen 'bảng công tác' xếp theo tàu (SB 06:10 / T-24 09:00 / Met 13:00 / SE7 18:20 / T-29 21:45, cap 'HÔM NAY 26-T10 · cập nhật mỗi sáng'); dưới là ticker đỏ chạy ngang, rồi mục 'ở lẻ kiểu ga' giới thiệu 3 khung giờ 4 tiếng (sáng 08–12, chiều 13–17, tối 19–23). Phòng mã hoá T-08/T-19/T-24/T-26/T-29 với giá niêm yết công khai: 1.450.000 → 2.900.000₫/đêm hoặc 320.000 → 520.000₫/khung. 5 trang đều có board + ticker riêng: trang chủ; Phòng & giá (5 phòng kèm ảnh + 6 ô quy định nhà ga + note điều lệ); Trung chuyển (6 ô dịch vụ quầy giữ hành lý/in vé/bánh mì + khối 'quanh trạm' ảnh + lịch trình một ngày); Họp doanh nghiệp (6 phòng HR-01→HR-06 tối đa 40 khách, giá nửa/trọn ngày theo bậc, quy trình nửa giờ vào sớm); Liên hệ (form gửi nhanh + bảng trả lời Tel/Mail/QTr/MST + ba đường đi + FAQ). Đặt phòng là dialog.sheet nổi: đêm 1–14 hoặc một ca khung giờ, đơn giá theo phòng; 'đoàn công tác' tự dồn về T-26 kèm ghi chú; tổng tiền nhảy theo từng lựa chọn, kiểm tra trường bắt buộc, gửi → thông báo 'bản mẫu' thân thiện. Song ngữ VI/EN toàn chữ, title, alt ảnh (data-vi/data-en), lưu localStorage 'tram-lang'. Mobile có thanh dưới Gọi / Đặt phòng và drawer menu. Hình ảnh 19 ảnh Unsplash tải về nội bộ kèm 'Ghi nhận nguồn ảnh' ở footer.",
-      "author": "Duy Tân",
-      "previewUrl": "/theme-previews/13-khach-san-tram-saigon/index.html",
-      "thumbnailUrl": "/theme-previews/13-khach-san-tram-saigon/assets/img/thumb.jpg"
-    },
-    {
-      "slug": "13-khach-san-vom-my-khe",
-      "name": "Vòm Mỹ Khê — Khách sạn biển Địa Trung Hải",
-      "category": "13-khach-san",
-      "description": "Mẫu khách sạn 46 phòng cách bãi Mỹ Khê 80 m cho cặp đôi và gia đình, phong cách Địa Trung Hải / Santorini: nền trắng vôi #FBF9F4, phấn #F1EDE4, xanh coban #1F4E9C, xanh đêm #13233F, chấm hoa giấy #C23B76; khung ảnh hình mái vòm (chi tiết kiến trúc), nút và ô nhập góc vuông; đường lượn sóng phân cách. Thanh xanh coban trên cùng (ưu đãi, hotline, Zalo, WhatsApp, EN) + header trắng. Trang chủ: hero ba khung vòm (tiêu đề serif bên trái, vòm lớn mái vòm xanh ở giữa, vòm hồ bơi + cửa xanh bên phải) + thanh xem giá; 'Ngôi nhà' vòm hoa giấy + 3 số liệu; 'Hành lang năm cánh cửa' 5 phòng dạng cột vòm (cuộn ngang trên tablet/mobile); hồ bơi ảnh tràn với tấm tường trắng khoét vòm; 3 trải nghiệm khung vòm; dải ưu đãi đặt sớm; vị trí + vòm Mỹ Khê; 2 lời khách; hỏi nhanh; khối CTA hình cổng vòm xanh 'Mở cửa xanh, thấy biển.'; footer xanh đêm. Hộp đặt phòng 'cửa vòm' (đầu bo vòm): ngày, hạng phòng, người lớn/trẻ em, số phòng, đón sân bay, họ tên, điện thoại/WhatsApp, email, mã ưu đãi, yêu cầu — tự tính ưu đãi đặt sớm theo số ngày tới ngày nhận phòng (≥30 ngày −10%, ≥60 ngày −15%) và nhắc còn bao nhiêu ngày để được giảm. 5 trang: trang chủ, Phòng & giá (5 phòng vòm xen kẽ, bảng 3 mức giá theo thời điểm đặt, quy định), Ẩm thực & hồ bơi, Trải nghiệm & ưu đãi (6 trải nghiệm, 3 gói), Liên hệ & đường đi. EB Garamond + Mulish tự host. Song ngữ đầy đủ (localStorage vom-lang). Mobile: thanh nổi Gọi / Zalo / Đặt phòng. Ảnh Unsplash. Dữ liệu mẫu. Làm lại từ bản 'Lướt' (social hotel poster) theo yêu cầu đổi sang khách sạn biển Địa Trung Hải. Không dùng dòng chữ nhỏ phía trên tiêu đề; giờ mở và hướng phòng đặt ngay dưới tiêu đề.",
-      "author": "Duy Tân",
-      "previewUrl": "/theme-previews/13-khach-san-vom-my-khe/index.html",
-      "thumbnailUrl": "/theme-previews/13-khach-san-vom-my-khe/assets/img/thumb.jpg"
-    },
-    {
-      "slug": "14-mam-non-cau-vong-song-ngu",
-      "name": "Cầu Vồng — Mầm non song ngữ 2 cơ sở",
-      "category": "14-mam-non",
-      "description": "Mẫu mầm non song ngữ tạm gọi Cầu Vồng (Rainbow Bilingual Preschool), TP.HCM (dữ liệu mẫu), 2 cơ sở: Cầu Vồng Bình Thạnh (54 Nguyễn Xí, mở 2018, 90 bé) và Cầu Vồng Nhà Bè (218 Nguyễn Hữu Thọ, mở 2025, 80 bé), nhà trẻ – mầm non 12 tháng – 5 tuổi, 4 lớp mang 4 màu cầu vồng: Lớp Đỏ 12–24 tháng (07:30–11:30 nửa ngày, tối đa 12 bé), Lớp Vàng 2–3 tuổi (07:30–14:30, 16 bé), Lớp Xanh 3–4 tuổi (07:30–17:30, 20 bé), Lớp Tím 4–5 tuổi (07:30–17:30, 22 bé). Điểm khác biệt so với các mẫu cùng bộ: đa cơ sở là trung tâm — toggle cơ sở đổi toàn bộ bảng học phí, trang 'Hai cơ sở' riêng so sánh cạnh nhau, form có select + preselect cơ sở theo nút bấm. Màu: nền trắng #FFFFFF, mực #17171F, đỏ #E23A2E (màu chính, nút CTA), vàng #FFC42E, xanh #2457D6, tím #7B3FB8, lục #2FA34F, cam #F77F2F, chàm #3F3FBF; divider 7 sắc cầu vồng (gradient hard stops) chạy ngang giữa các section. Phong cách phẳng màu nguyên sắc, viền mực 2px, bóng đổ cứng 4–8px, border-radius: 0 toàn site (yêu cầu của chủ trường: hạn chế bo tròn, không beige). Chữ: Grandstander (tiêu đề) + Sarabun (nội dung), subset vietnamese/latin/latin-ext, tự host, SIL OFL. Học phí theo năm học 2026–2027: 2 học kỳ 5 tháng + trại hè 8 tuần, mỗi cơ sở một bảng — Bình Thạnh: Đỏ 33.500.000₫, Vàng 35.900.000₫, Xanh 38.200.000₫, Tím 39.800.000₫/học kỳ, trại hè 13.900.000₫; Nhà Bè: 30.200.000₫, 32.300.000₫, 34.400.000₫, 35.800.000₫/học kỳ, trại hè 12.500.000₫ (ghi kèm ~x₫/tháng). Gói cộng theo học kỳ: ăn trưa + 2 phụ 5.500.000₫, xe đưa đón 2 chiều 7.200.000₫, đón muộn 17:30–18:30 3.800.000₫, sách & đồng phục 2.400.000₫ (1 lần/năm). Ba quy tắc: giữ chỗ 4.000.000₫ trừ hết vào học kỳ 1, anh chị em −10%, đóng trọn năm −4%. 4 trang: Trang chủ (hero ảnh full-bleed + dải 4 quick links + số liệu + 4 lớp + 2 cơ sở + năm học 3 khối + 2 quote phụ huynh + 4 FAQ), Chương trình & học phí (4 lớp chi tiết theo độ tuổi, toggle cơ sở + bảng phí đối chiếu, gói cộng, quy tắc, trại hè 'mỗi tuần một sắc'), Hai cơ sở (2 section ảnh + tiện ích riêng, bảng so sánh 7 tiêu chí), Liên hệ & tham quan (2 ô liên hệ, form inline 8 trường). Form Đăng ký tham quan: <dialog> dùng chung — tên phụ huynh/điện thoại/email (tùy chọn)/tên bé/năm sinh (2020–2025)/cơ sở muốn tham quan (preselect theo nút bấm qua data-campus)/buổi (sáng 09:00–10:30 hoặc chiều 15:00–16:30)/ngày; demo phản hồi ngay dưới (trang liên hệ dùng form inline, CTA cuộn tới form + focus ô tên). Song ngữ VI/EN (localStorage cau-vong-lang). Mobile: thanh nổi Gọi / Zalo / Đăng ký tham quan. Ảnh Unsplash (ghi nguồn trong ATTRIBUTIONS.txt).",
-      "author": "Duy Tân",
-      "previewUrl": "/theme-previews/14-mam-non-cau-vong-song-ngu/index.html",
-      "thumbnailUrl": "/theme-previews/14-mam-non-cau-vong-song-ngu/assets/img/thumb.jpg"
-    },
-    {
-      "slug": "14-mam-non-dong-co-steiner-waldorf",
-      "name": "Đồng Cỏ Steiner Waldorf — Mầm non song ngữ TP.HCM",
-      "category": "14-mam-non",
-      "description": "Mẫu mầm non song ngữ Việt – Anh theo hướng Steiner Waldorf, chuỗi 3 cơ sở ở TP.HCM (Thảo Điền, Phú Mỹ Hưng, Bình Thạnh), cho gia đình Việt và nước ngoài. Phong cách mộc, chậm, giấy thủ công, ít chữ. Màu: giấy kem #F6F0E6 / #EDE4D3, đất nung #A9502B, rêu #5F6B3A, mực nâu #33281E, cùng bảy “màu của ngày” trầm; góc vuông, không bóng, không chữ nhỏ trên tiêu đề. Chữ: Fraunces (tiêu đề) + Sarabun (nội dung), tự host subset vi/latin. Ý chủ đạo “ngày có màu, tuần có việc, năm có mùa”: dải bảy màu chạy dưới ảnh hero; tab bảy ngày đổi màu nền và mở sẵn đúng hôm nay; ba lớp đặt trên một trục tuổi 18 tháng – 6 tuổi; nhịp ngày “hít vào – thở ra” xen hai bên một đường giữa. Trang chủ: tiêu đề rộng + ảnh toàn cảnh, một tuần, ba lớp theo tuổi, bốn lễ so le, ba cơ sở (băng rêu, mỗi dòng có nút hẹn tham quan chọn sẵn cơ sở), lời phụ huynh, hỏi nhanh. 3 trang: Trang chủ, Chương trình & học phí (3 lớp so le, ma trận “học phí gồm gì”, khoản một lần và ưu đãi), Nhịp tuần & bốn mùa. Hộp đăng ký <dialog> dùng chung: buổi sáng / chiều, cơ sở, lớp, ngày, năm sinh của bé. Song ngữ VI/EN (localStorage dongco-lang), kể cả alt ảnh. Mobile: thanh nổi Gọi / Zalo / Đăng ký tham quan. Ảnh Unsplash. Dữ liệu mẫu.",
-      "author": "Duy Tân",
-      "previewUrl": "/theme-previews/14-mam-non-dong-co-steiner-waldorf/index.html",
-      "thumbnailUrl": "/theme-previews/14-mam-non-dong-co-steiner-waldorf/assets/img/thumb.jpg"
-    },
-    {
-      "slug": "14-mam-non-hat-nang-reggio-emilia",
-      "name": "Hạt Nắng Reggio Emilia Preschool",
-      "category": "14-mam-non",
-      "description": "Giao diện website trường mầm non song ngữ Reggio Emilia cao cấp thuộc ngành Giáo dục – khoá học: song ngữ Việt – Anh, bảng tính học phí thông minh theo độ tuổi và dịch vụ bán trú/xe đưa đón, khám phá xưởng nghệ thuật Atelier 100 ngôn ngữ của trẻ, lịch sinh hoạt ngày của bé, modal đăng ký tham quan trường có validation lịch sự.",
-      "author": "Duy Tân",
-      "previewUrl": "/theme-previews/14-mam-non-hat-nang-reggio-emilia/index.html",
-      "thumbnailUrl": "/theme-previews/14-mam-non-hat-nang-reggio-emilia/assets/img/thumb.jpg"
-    },
-    {
-      "slug": "14-mam-non-nang-la-nhat-ban",
-      "name": "Nắng Lá — Mầm non phong cách Nhật ở Đà Lạt",
-      "category": "14-mam-non",
-      "description": "Mẫu mầm non phong cách Nhật (hoikuen) tạm gọi Nắng Lá / Komorebi Preschool, Phường 10, Đà Lạt (dữ liệu mẫu), 1 cơ sở 2.400 m² trên đồi thông, 62 bé 1 – 6 tuổi, 4 lớp theo tuổi kiểu Nhật: Gà Con (Hiyoko) 1 – 2, Thỏ (Usagi) 2 – 3, Sóc (Risu) 3 – 4, Hươu (Kirin) 4 – 6; mỗi lớp một cô người Việt và một cô người Nhật hoặc nói tiếng Anh. Phong cách tối giản Nhật: khoảng trắng rộng, đường kẻ mảnh 1px, ảnh xếp theo lưới chiếu tatami (ô 2 : 1 và 1 : 1), tiêu đề có vạch đỏ son bên trái; không bóng, góc vuông, không chữ nhỏ trên tiêu đề, không hoạ tiết Nhật rập khuôn. Màu: trắng giấy #FAFAF7, xám sương #F1F3F4, mực #1F2430, đỏ son #C8442F, chàm #24365C, rêu matcha #6F8043. Chữ Noto Serif (tiêu đề) + Noto Sans (nội dung), tự host. 6 trang: Trang chủ (tiêu đề + lưới tatami 3 ảnh + 4 số liệu; ba việc bé tự làm; 4 lớp; khối chàm “một canh, ba món”; bốn mùa bốn lễ; lời phụ huynh; hỏi nhanh), Chương trình & học phí (4 lớp so le, học phí tháng 6,8 / 6,4 / 6,0 / 6,0 triệu đã gồm 3 bữa, khoản khác), Bữa ăn & nề nếp (shokuiku, thực đơn tuần một canh ba món, bếp trong trường, sáu việc bé tự làm), Một ngày & bốn mùa (nhịp ngày, Tết & ngày Trẻ em 5/5, Tanabata, Trung thu, lễ 7 – 5 – 3, mùa mưa Đà Lạt), Giáo viên, Liên hệ & tham quan. Hộp đăng ký <dialog> dùng chung: lớp, năm sinh, ngôn ngữ trao đổi (Việt / Anh / Nhật), buổi sáng / chiều, ngày. Song ngữ VI/EN (localStorage nangla-lang). Mobile: thanh nổi Gọi / Zalo / Đăng ký tham quan. Ảnh Unsplash.",
-      "author": "Duy Tân",
-      "previewUrl": "/theme-previews/14-mam-non-nang-la-nhat-ban/index.html",
-      "thumbnailUrl": "/theme-previews/14-mam-non-nang-la-nhat-ban/assets/img/thumb.jpg"
-    },
-    {
-      "slug": "14-mam-non-nha-go-montessori",
-      "name": "Nhà Gỗ Montessori — Mầm non Montessori song ngữ Tây Hồ",
-      "category": "14-mam-non",
-      "description": "Mẫu mầm non Montessori song ngữ Anh – Việt ở Tây Hồ, Hà Nội, 1 cơ sở ~180 bé, cho gia đình nước ngoài và ba mẹ đi làm cần giờ linh hoạt (mở 7:30 – 18:30, trại hè theo tuần). Màu: trắng, xanh trời #DCEEFF, xanh dương #1E5E99, gỗ sáng #F3E6D0, đỏ cà chua #D63A22; góc vuông, không bóng, không chữ nhỏ trên tiêu đề. Chữ: Petrona (tiêu đề) + Lexend (nội dung), tự host subset vi/latin. Ý chủ đạo “kệ gỗ”: năm góc Montessori (thực hành cuộc sống, giác quan, ngôn ngữ, toán, văn hoá) là năm ảnh đứng trên một thanh kệ gỗ liền, chữ dưới kệ. Trang chủ: tiêu đề rộng, ảnh lớn + cột chữ hẹp có nút tham quan và học thử; kệ gỗ; hai chương trình Toddler / Casa so le; khối đón muộn – trại hè; lời phụ huynh; hỏi nhanh. 5 trang: Trang chủ, Chương trình & học phí (Toddler, Casa, bảng tự tính: nửa ngày / cả ngày, 3 hoặc 5 ngày, đón muộn, xe, anh chị em −5%; bảng phí khác), Một ngày & giáo viên, Tuyển sinh & học thử, Liên hệ. Hộp đăng ký <dialog> dùng chung: tham quan 45 phút hoặc tham quan + học thử 1 ngày (500.000₫), tên và tuổi bé, ngày, khung giờ, ngôn ngữ trao đổi (VI/EN/FR/KO). Song ngữ VI/EN (localStorage nhago-lang). Mobile: thanh nổi Gọi / Zalo / Đăng ký tham quan. Ảnh Unsplash. Dữ liệu mẫu.",
-      "author": "Duy Tân",
-      "previewUrl": "/theme-previews/14-mam-non-nha-go-montessori/index.html",
-      "thumbnailUrl": "/theme-previews/14-mam-non-nha-go-montessori/assets/img/thumb.jpg"
-    },
-    {
-      "slug": "14-mam-non-san-xanh",
-      "name": "Sân Xanh — Mầm non vận động song ngữ Bãi Cháy",
-      "category": "14-mam-non",
-      "description": "Mẫu mầm non vận động & thể chất song ngữ Việt – Anh tạm gọi Sân Xanh, Bãi Cháy, Hạ Long, Quảng Ninh (dữ liệu mẫu), bé 18 tháng – 6 tuổi, 4 bậc: Bướm Xanh 18 – 36 tháng, Dê Nhún 3 – 4, Hổ Con 4 – 5, Nhà Vô Địch 5 – 6 tuổi (60 / 75 / 90 / 120 phút vận động mỗi ngày). Phong cách sân cỏ kẻ vạch phấn: trắng, xanh sân #1F8A4C / #237A45, mực xanh đen #16261A, vàng huy hiệu #F5B800, nền nhạt #EEF6F0; không màu be, góc vuông, không bóng, không chữ nhỏ trên tiêu đề. Chữ Plus Jakarta Sans (tiêu đề) + Nunito Sans (nội dung), tự host subset vi/latin. Trang chủ: hero ảnh tràn ngang (các bé chạy dọc bờ biển) với tiêu đề đặt chồng góc dưới + bảng tỉ số 4 số (1.800 m² sân, 90’ ngoài trời, 1 + 1 HLV và cô, 500 m tới biển); dải động từ chạy; 3 điều bé mang về (thể lực, bản lĩnh, não bộ) ảnh so le; 4 bậc là 4 làn chạy trên nền sân cỏ có vạch trắng; lịch tuần dạng bảng thi đấu, tự tô hàng ngày hôm nay; khối “sân thứ hai là bãi biển”; lời phụ huynh; hỏi nhanh. 4 trang: Trang chủ, Chương trình & học phí (học phí tháng 5,9 / 6,4 / 6,8 / 7,2 triệu đã gồm ăn và bảo hiểm; gói 10 buổi thể thao chiều: bơi, bóng đá nhí, thể dục dụng cụ, leo tường; phí khác và ưu đãi), Lộ trình & lịch tuần (3 mốc cuối năm mỗi bậc, lịch tuần, một ngày, an toàn trên sân), Liên hệ & tham quan. Hộp đăng ký <dialog> dùng chung (bậc lớp, năm sinh, buổi sáng giờ ra sân / chiều, ngày). Song ngữ VI/EN (localStorage sanxanh-lang). Mobile: thanh nổi Gọi / Zalo / Đăng ký tham quan. Ảnh Unsplash.",
-      "author": "Duy Tân",
-      "previewUrl": "/theme-previews/14-mam-non-san-xanh/index.html",
-      "thumbnailUrl": "/theme-previews/14-mam-non-san-xanh/assets/img/thumb.jpg"
-    },
-    {
-      "slug": "14-mam-non-sao-mai-international",
-      "name": "Sao Mai International — Mầm non quốc tế song ngữ Đà Nẵng",
-      "category": "14-mam-non",
-      "description": "Mẫu mầm non quốc tế song ngữ Anh – Việt ở Ngũ Hành Sơn, Đà Nẵng, 1 cơ sở 8.000 m² gần biển Mỹ Khê, cho gia đình nước ngoài và phụ huynh Việt thu nhập tốt. Phong cách học thuật hiện đại, rõ ràng, ít chữ. Màu tươi phẳng: tím chàm #4B2FD1, xanh ngọc #00B3A4, vàng chanh #FFD60A, san hô #FF6B5E trên nền trắng, mực #1A1446; góc vuông, không bóng, không chữ nhỏ trên tiêu đề. Chữ: Archivo (tiêu đề) + Alegreya Sans (nội dung), tự host subset vi/latin. Ý chủ đạo “khảm màu”: hero là lưới mảng màu ghép ảnh như thời khoá biểu, chứa số liệu 1 : 8, 8.000 m², 2 giáo viên/lớp; ba lớp Nursery / Pre-K / Kindergarten là ba cột màu cao dần theo tuổi. Trang chủ: hero khảm, ba cột lớp, học gì (ảnh so le có nhãn màu), dải khuôn viên với thẻ vàng, lời phụ huynh, hỏi nhanh. 5 trang: Trang chủ, Chương trình & học phí (3 lớp, bảng tự tính: lớp, đóng theo kỳ / cả năm −6%, xe, câu lạc bộ, anh chị em −5%), Khuôn viên & hoạt động (6 khu, 5 câu lạc bộ), Giáo viên, Liên hệ (sơ đồ minh hoạ). Hộp đăng ký <dialog> dùng chung: tham quan tại trường hoặc gọi video, lớp, ngày, khung giờ. Song ngữ VI/EN (localStorage saomai-lang). Mobile: thanh nổi Gọi / Zalo / Đăng ký tham quan. Ảnh Unsplash. Dữ liệu mẫu.",
-      "author": "Duy Tân",
-      "previewUrl": "/theme-previews/14-mam-non-sao-mai-international/index.html",
-      "thumbnailUrl": "/theme-previews/14-mam-non-sao-mai-international/assets/img/thumb.jpg"
-    },
-    {
-      "slug": "14-mam-non-song-nho-nha-trang",
-      "name": "Sóng Nhỏ — Mầm non song ngữ giá vừa ở Nha Trang",
-      "category": "14-mam-non",
-      "description": "Mẫu mầm non giá vừa, gần nhà tạm gọi Sóng Nhỏ / Little Waves Preschool, Lộc Thọ, Nha Trang (dữ liệu mẫu), bé 18 tháng – 6 tuổi theo chương trình Bộ GD&ĐT + tiếng Anh 30 phút mỗi ngày; 4 lớp Nhà trẻ, Mầm, Chồi, Lá. Phong cách thân thiện kiểu bảng thông tin khu phố: giá, giờ, xe hiện rõ ngay. Màu xanh biển #0B6E8F, cam san hô #FF7A45 (nút, chữ mực), cát nhạt #FFF4E2, xanh trời nhạt #DDF0F6, mực #10303C; phẳng, không bóng, bo góc nhẹ 6px, không chữ nhỏ trên tiêu đề. Chữ Montserrat + Mulish, tự host. Trang chủ: băng xanh biển với tiêu đề, 3 ảnh và đường sóng; 4 ô trả lời nhanh; bảng học phí có chấm dẫn; 3 lý do (bếp, giờ linh hoạt, y tá); một ngày của bé; lời phụ huynh; hỏi nhanh. 6 trang: Trang chủ, Chương trình & học phí (cả ngày 3,2 / 2,9 triệu, nửa ngày 2,3 / 2,1 triệu, khoản thêm), Giờ đón & xe (3 tuyến theo phường), Thực đơn & sức khoẻ, Tuyển sinh & hồ sơ (4 bước, giấy tờ, chỗ còn trống), Liên hệ & tham quan. Hộp đăng ký <dialog> dùng chung. Song ngữ VI/EN (localStorage songnho-lang). Mobile: thanh nổi Gọi / Zalo / Đăng ký tham quan. Ảnh Unsplash.",
-      "author": "Duy Tân",
-      "previewUrl": "/theme-previews/14-mam-non-song-nho-nha-trang/index.html",
-      "thumbnailUrl": "/theme-previews/14-mam-non-song-nho-nha-trang/assets/img/thumb.jpg"
-    },
-    {
-      "slug": "14-mam-non-tram-bong-kodaly-orff",
-      "name": "Trầm Bổng — Mầm non âm nhạc Kodály/Orff song ngữ",
-      "category": "14-mam-non",
-      "description": "Mẫu mầm non âm nhạc theo phương pháp Kodály/Orff tạm gọi Trầm Bổng, Quận 7, TP.HCM (dữ liệu mẫu), nhà trẻ – mầm non ~150 bé, 18 tháng – 6 tuổi, 4 lớp nốt: Nốt Đô 18–24 tháng (nửa ngày), Nốt Sol 2–3 tuổi (07:30–14:30), Nốt Mi 3–5 tuổi (07:30–17:30), Nốt La 5–6 tuổi (07:30–17:30). Màu: nền kem #FAF3EA, thẻ #FFFDF8, mực #35232E, hồng mận #C0456E, vàng nghệ #E8A93D, xanh lá #4E8D7C, nâu #8A6240; nút hồng mận, phái nốt có 4 màu Đô/Sol/Mi/La. Chữ: Baloo 2 (tiêu đề) + Nunito (nội dung), subset vietnamese/latin/latin-ext, tự host, SIL OFL. Huy hiệu riêng: hero thanh phím dọc 4 nốt (18–24 tháng / 2–3 / 3–5 / 5–6 tuổi) bấm nốt thì panel đặt cạnh đổi nội dung lớp: mô tả, nhạc cụ, 3 bài hát tuần; bảng .bang-ky học phí theo học kỳ (K1 tháng 9 – tháng 1, K2 tháng 2 – tháng 6, K1 & K2 giống nhau): Nốt Đô 9.800.000₫/kỳ, Sol 10.400.000₫/kỳ, Mi 10.900.000₫/kỳ, La 11.400.000₫/kỳ + gói cộng 1.750.000₫ ăn trưa, 2.100.000₫ xe, 1.100.000₫ CLB mỗi CLB (tối đa 2/be), 1.400.000₫ gói muộn 17:30–18:00; giữ chỗ 3.000.000₫ trừ hết vào kỳ đầu; anh chị em −10%, đóng trọn năm −5%. Nhịp ngày 07:30–17:30 (chào trên sân, điểm danh bằng nhịp, hát chào nắng, việc tay theo màu nốt, làm nhạc cùng tay, bữa trưa nóng + 30 giây gõ nhịp, trưa lặng, nghe chuyện, CLB 15:15–16:00, ra về), 8 bài hát theo mùa; 4 CLB nhỏ (Piano nhỏ, Trống Orff, Đồng dao & múa, Câu chuyện tiếng Anh). 4 trang: Trang chủ (hero phím, 3 sonata nhỏ, 4 lớp nốt, dàn Orff, phụ huynh kể, hỏi nhanh), Chương trình & học phí (4 lớp chi tiết, bảng phí, gói cộng, giảm & giữ chỗ), Nhịp ngày & CLB (timeline 10 nhịp, bài theo mùa, 4 CLB), Liên hệ & tham quan (đường đến, giờ, 3 cách, form inline). Form Đăng ký tham quan: <dialog> dùng chung — tên phụ huynh/điện thoại/email (tùy chọn)/tên bé/năm sinh/buổi (9:00–10:30 hoặc 15:00–16:30)/ngày; demo phản hồi ngay dưới (trang liên hệ dùng form inline, CTA cuộn tới form + focus ô tên). Song ngữ VI/EN (localStorage trambong-lang). Mobile: thanh nổi Gọi / Zalo / Đăng ký tham quan. Ảnh Unsplash. Dữ liệu mẫu.",
-      "author": "Duy Tân",
-      "previewUrl": "/theme-previews/14-mam-non-tram-bong-kodaly-orff/index.html",
-      "thumbnailUrl": "/theme-previews/14-mam-non-tram-bong-kodaly-orff/assets/img/thumb.jpg"
-    },
-    {
-      "slug": "14-mam-non-xuong-mam-steam",
-      "name": "Xưởng Mầm — Mầm non STEAM song ngữ",
-      "category": "14-mam-non",
-      "description": "Mẫu mầm non STEAM song ngữ Việt – Anh tạm gọi Xưởng Mầm (Sprout Works), TP. Thủ Đức (dữ liệu mẫu), ~120 bé 18 tháng – 6 tuổi, 4 lớp máy móc: Vít Vít 18 – 24 tháng (nửa ngày), Chong Chóng 2 – 3 tuổi, Cối Xay 3 – 5 tuổi, Động Cơ 5 – 6 tuổi; mỗi tháng cả trường làm một dự án qua 5 trụ cột S/T/E/A/M. Màu blueprint: nền xám lạnh #EEF1F4 và lưới mờ, mực navy #232946, cam cơ khí #F5A31C, mint #2EC4B6; góc vuông, không bóng, không chữ nhỏ trên tiêu đề. Chữ Space Grotesk + Be Vietnam Pro, tự host. Trang chủ: hero navy có lưới với “bàn làm việc” 3 ảnh dự án gắn nhãn tháng; 5 trụ cột như bảng thông số (chữ cái lớn + mô tả + ảnh); 3 dự án đang làm (1 lớn + 2 nhỏ); 4 lớp như dây chuyền bậc thang; lời phụ huynh trên băng navy; hỏi nhanh; CTA cam + ảnh. Chương trình & học phí: 4 lớp so le ảnh – chữ, bảng phí 4 khóa × 4 lớp (24,3 / 26,4 / 28,3 / 29,8 triệu mỗi khóa 12 tuần), 4 gói cộng, ưu đãi −8% anh chị em, −3% đóng cả năm, giữ chỗ 2,5 triệu. Nhịp ngày & CLB: 10 nhịp 07:30 – 16:00, lịch 8 dự án có ảnh, 4 CLB chiều. Liên hệ: 3 cách liên hệ, địa chỉ, form tham quan. Hộp đăng ký <dialog> dùng chung (lớp, năm sinh, buổi sáng/chiều, ngày). Song ngữ VI/EN (localStorage xuongmam-lang). Mobile: thanh nổi Gọi / Zalo / Đăng ký tham quan. Ảnh Unsplash.",
-      "author": "Duy Tân",
-      "previewUrl": "/theme-previews/14-mam-non-xuong-mam-steam/index.html",
-      "thumbnailUrl": "/theme-previews/14-mam-non-xuong-mam-steam/assets/img/thumb.jpg"
-    },
-    {
-      "slug": "15-dich-vu-doanh-nghiep-an-lap-law",
-      "name": "An Lập Law — Công ty luật doanh nghiệp, Quận 1 TP.HCM",
-      "category": "15-dich-vu-doanh-nghiep",
-      "description": "Mẫu công ty luật doanh nghiệp tạm gọi An Lập Law, Tầng 9, 65 Lê Lợi, Quận 1, TP.HCM (dữ liệu mẫu), khách là nhà đầu tư nước ngoài và doanh nghiệp vừa và nhỏ. Phong cách biên tập hiện đại: lưới cột, đường kẻ mảnh, số thứ tự lớn kiểu mục lục, sổ số liệu; ảnh thành phố, văn phòng, chân dung, không dùng cán cân hay búa. Màu trắng, xanh mực #16233F, đỏ rượu #8E2A2A, xám đá #F3F2EF; góc vuông, không bóng, không chữ nhỏ trên tiêu đề. Chữ Source Serif 4 (tiêu đề) + IBM Plex Sans (nội dung), tự host; không dùng Playfair. Trang chủ: tiêu đề rộng + ảnh quận 1 toàn bề ngang + sổ 4 số liệu; mục lục 6 lĩnh vực kèm phí; băng mực hướng dẫn đầu tư; 3 việc gần đây; 4 luật sư; câu hỏi thường gặp; CTA đỏ rượu. 5 trang: Trang chủ, Lĩnh vực dịch vụ & phí (6 lĩnh vực: đầu tư nước ngoài trọn gói 38 triệu, doanh nghiệp từ 4,5 triệu, hợp đồng từ 6 triệu, giấy phép lao động 12 triệu / người, nhãn hiệu từ 3,5 triệu / nhóm, tranh chấp theo vụ việc; phí giờ 3,6 / 2,2 / 1,2 triệu; pháp chế thuê ngoài 15 / 28 / 45 triệu / tháng), Đầu tư vào Việt Nam (6 bước IRC – ERC – con dấu – tài khoản vốn – góp vốn – thuế, giấy tờ, vốn điều lệ), Luật sư & đội ngũ (6 hồ sơ, ngôn ngữ VI / EN / JA / KO), Liên hệ & đặt lịch. Hộp đặt lịch <dialog> dùng chung: lĩnh vực, hình thức (văn phòng / video / điện thoại), ngôn ngữ, ngày. Song ngữ VI/EN (localStorage anlap-lang). Mobile: thanh nổi Gọi / Zalo / Đặt lịch tư vấn. Ảnh Unsplash.",
-      "author": "Duy Tân",
-      "previewUrl": "/theme-previews/15-dich-vu-doanh-nghiep-an-lap-law/index.html",
-      "thumbnailUrl": "/theme-previews/15-dich-vu-doanh-nghiep-an-lap-law/assets/img/thumb.jpg"
-    },
-    {
-      "slug": "15-dich-vu-doanh-nghiep-can-tin-ke-toan",
-      "name": "Cẩn Tín — Dịch vụ kế toán – thuế trọn gói, Hà Nội",
-      "category": "15-dich-vu-doanh-nghiep",
-      "description": "Mẫu dịch vụ kế toán – thuế tạm gọi Cẩn Tín, Tầng 6, 75 Trần Thái Tông, Cầu Giấy, Hà Nội (dữ liệu mẫu), khách là startup và doanh nghiệp vừa và nhỏ. Phong cách nghiêm túc, truyền thống kiểu trang sổ cái: giấy kem kẻ dòng, xanh sổ cái #0F5B3F, vàng bút dạ quang #F2D54A đánh dấu ý chính, dòng tổng gạch đôi kiểu kế toán, đường kẻ đôi; header hai tầng logo giữa; góc vuông, không bóng, không chữ nhỏ trên tiêu đề; không dùng ảnh máy tính cầm tay, đồng xu. Chữ Spectral (tiêu đề) + Source Sans 3 (nội dung), tự host; không Playfair. Trang chủ: băng xanh kẻ dòng với tiêu đề tô vàng + phiếu báo giá mẫu có dòng cộng gạch đôi; 3 gói theo số hoá đơn (1,2 / 2,2 / 3,8 triệu / tháng); hạn nộp sắp tới; 4 số liệu gạch đôi; 3 kế toán; lời khách; hỏi đáp. 5 trang: Trang chủ, Dịch vụ & phí (3 gói, 6 dịch vụ lẻ có chấm dẫn, cam kết hợp đồng), Lịch thuế & hạn nộp (6 mốc theo tháng / quý / năm, chi phí chậm nộp), Đội ngũ kế toán (5 hồ sơ, quy trình bốn mắt), Liên hệ & đặt lịch. Hộp đặt lịch <dialog> dùng chung: loại hình, số hoá đơn / tháng, dịch vụ, hình thức (tại văn phòng / kế toán đến công ty / video), ngày. Song ngữ VI/EN (localStorage cantin-lang). Mobile: thanh nổi Gọi / Zalo / Đặt lịch tư vấn. Ảnh Unsplash.",
-      "author": "Duy Tân",
-      "previewUrl": "/theme-previews/15-dich-vu-doanh-nghiep-can-tin-ke-toan/index.html",
-      "thumbnailUrl": "/theme-previews/15-dich-vu-doanh-nghiep-can-tin-ke-toan/assets/img/thumb.jpg"
-    },
-    {
-      "slug": "15-dich-vu-doanh-nghiep-dau-an-ip",
-      "name": "Dấu Ấn IP — Sở hữu trí tuệ & nhãn hiệu, Hà Nội + TP.HCM",
-      "category": "15-dich-vu-doanh-nghiep",
-      "description": "Mẫu công ty luật – tổ chức đại diện sở hữu công nghiệp tạm gọi Dấu Ấn IP, văn phòng 22 Tràng Tiền (Hà Nội) và 120 Võ Văn Tần (TP.HCM) (dữ liệu mẫu); khách là doanh nghiệp Việt (đăng ký trong nước, Madrid ra nước ngoài) và doanh nghiệp nước ngoài (bảo hộ tại Việt Nam, chống hàng giả). Phong cách tối giản Thụy Sĩ kiểu công ty luật: lưới 12 cột, tiêu đề serif lớn, cột số thứ tự 01 / 02 / 03 bên trái mỗi khối, đen than #141414 trên trắng, tím đậm #3B1F8C và đỏ son #C8361E (màu con dấu) làm điểm nhấn, logo chữ có dấu ®; ảnh con dấu, văn bản, ký kết, chân dung đen trắng; không cán cân, búa; góc vuông, không bóng, không chữ nhỏ trên tiêu đề. Chữ Newsreader (tiêu đề) + Inter (nội dung), tự host; không Playfair. Trang chủ: tiêu đề cực lớn; 3 cột: giới thiệu + nút, ô tra cứu nhanh (bản mẫu: tên nhãn hiệu + ngành → nhóm Nice gợi ý và phí dự kiến = 1,5 triệu tra cứu + 3,2 triệu mỗi nhóm), ảnh; dòng chứng nhận hành nghề; 4 số liệu; dịch vụ chính; quy trình 5 bước theo luật (nộp đơn, thẩm định hình thức 1 tháng, công bố 2 tháng, thẩm định nội dung 9 tháng, văn bằng 10 năm); văn bằng bảo hộ mẫu có dấu 'Bản mẫu' (nền đen); sổ hồ sơ có số hồ sơ. 5 trang: Trang chủ, Dịch vụ & phí (7 thủ tục có phí, thời gian, nhóm khách; lưu ý phí; căn cứ pháp lý: Luật SHTT, NĐ 65/2023, TT 23/2023, TT 263/2016, Madrid), Vụ việc & khách hàng (4 vụ: số hồ sơ, vấn đề, cơ quan xử lý, kết quả, thời gian), Đội ngũ (4 hồ sơ có đoàn luật sư / chứng chỉ hành nghề, ngôn ngữ VI / EN / 中文 / 한국어), Liên hệ (2 văn phòng cạnh nhau, form). Hộp đặt lịch <dialog> dùng chung: văn phòng (Hà Nội / TP.HCM / video), dịch vụ, tên nhãn hiệu, ngày. Song ngữ VI/EN (localStorage dauan-lang), cả placeholder. Mobile: thanh nổi HN / HCM / Đặt lịch tư vấn. Ảnh Unsplash.",
-      "author": "Duy Tân",
-      "previewUrl": "/theme-previews/15-dich-vu-doanh-nghiep-dau-an-ip/index.html",
-      "thumbnailUrl": "/theme-previews/15-dich-vu-doanh-nghiep-dau-an-ip/assets/img/thumb.jpg"
-    },
-    {
-      "slug": "15-dich-vu-doanh-nghiep-dung-han-thue-hai-quan",
-      "name": "Đúng Hạn — Thuế và hải quan cho doanh nghiệp, Biên Hòa",
-      "category": "15-dich-vu-doanh-nghiep",
-      "description": "Mẫu công ty dịch vụ thuế và hải quan tạm gọi Đúng Hạn, Tầng 3, 118 Phạm Văn Thuận, Biên Hòa, Đồng Nai (dữ liệu mẫu); khách là doanh nghiệp vừa và nhỏ trong nước. Phong cách lịch hạn nộp: xanh biển #17476A, xanh da trời nhạt #EAF3FA, trắng, cam container #F26B1D (ngày hạn, nút), đỏ #B3261E cho hạn gấp và hải quan; góc vuông, nét kẻ, số ngày to. Trang chủ: bìa có tờ lịch tháng hiện tại do JS dựng từ ngày thật (đánh dấu ngày hạn và ngày hôm nay, chọn khai theo tháng hoặc quý, 3 hạn sắp tới có đếm ngược, hạn rơi cuối tuần dời sang ngày làm việc), sổ ba dòng dịch vụ kèm phí, dải 12 ô số hạn mỗi tháng (một màu xanh biển đậm dần, nhãn số trực tiếp), khối hải quan nền xanh với 5 bước và ba luồng xanh / vàng / đỏ, ba người nhắc hạn, 3 câu hỏi nhanh. 5 trang: Trang chủ, Dịch vụ & phí (ba gói Gọn / Đều / Vững xếp bậc thang theo số hoá đơn, thanh kéo ước tính phí hằng tháng quy ra USD, bảng phí 14 việc có đường chấm nối giá), Lịch thuế (12 khối tháng, lọc theo kỳ khai và loại thuế, hạn sắp tới theo bộ lọc, in lịch, 4 mốc theo lô hàng: 15 ngày, 30 ngày, 60 ngày, 5 năm), Hỏi đáp (12 câu trong 3 nhóm, nút mở / đóng tất cả, công cụ tính tiền chậm nộp 0,03% mỗi ngày), Liên hệ & đặt lịch. Hộp đặt lịch <dialog> dùng chung: tên công ty, bạn cần gì, kỳ kê khai, số hoá đơn mỗi tháng, hình thức. Song ngữ VI/EN (localStorage dunghan-lang), kể cả lịch và công cụ. Mobile: thanh nổi Gọi / Zalo / Đặt lịch tư vấn. Chữ Fraunces (tiêu đề, số ngày) + Source Sans 3 (nội dung) + Space Mono (nhãn), tự host; không Playfair. Ảnh Unsplash (cảng, container, lịch để bàn, bàn làm việc, chân dung); không ảnh cán cân, búa.",
-      "author": "Duy Tân",
-      "previewUrl": "/theme-previews/15-dich-vu-doanh-nghiep-dung-han-thue-hai-quan/index.html",
-      "thumbnailUrl": "/theme-previews/15-dich-vu-doanh-nghiep-dung-han-thue-hai-quan/assets/img/thumb.jpg"
-    },
-    {
-      "slug": "15-dich-vu-doanh-nghiep-ho-chieu-visa-law",
-      "name": "Hải Vân Visa — Visa & giấy phép lao động cho người nước ngoài, Đà Nẵng",
-      "category": "15-dich-vu-doanh-nghiep",
-      "description": "Mẫu dịch vụ visa và giấy phép lao động tạm gọi Hải Vân Visa, Tầng 5, 58 Bạch Đằng, Hải Châu, Đà Nẵng (dữ liệu mẫu); khách là cá nhân người nước ngoài (chuyên gia, người làm việc từ xa, gia đình) sống ở Đà Nẵng và Hội An. Phong cách cảm hứng hộ chiếu: bìa xanh hộ chiếu #14264C + vàng ánh kim #C9A24A, nền giấy kem #F6F0E1 có hoa văn bảo an kẻ chéo; hero là cuốn sổ mở hai trang (ảnh trang thị thực | ước tính nhanh), thẻ dịch vụ như tem thị thực cắt góc có mã VS-01, TRC-02…, bốn con dấu mộc đánh số, ảnh ghép như ảnh dán trong sổ, thẻ đội ngũ như trang dữ liệu có dòng mã máy đọc, chân trang có dòng mã; không cờ, quốc huy; góc vuông, không bóng, không chữ nhỏ trên tiêu đề. Chữ Lora (tiêu đề) + Nunito Sans (nội dung) + JetBrains Mono (dòng mã), tự host; không Playfair. Trang chủ: ước tính nhanh (giấy tờ × số người, từ người thứ hai giảm 10%); 4 số liệu; 6 tem dịch vụ; bốn con dấu; dải ảnh cầu Rồng; hỏi đáp 4 câu. 6 trang: Trang chủ, Dịch vụ & phí (9 dịch vụ chia 3 nhóm, có mã, phí, thời gian; lưu ý phí gồm phụ phí hồ sơ gấp), Hồ sơ cần chuẩn bị (4 tab, checklist tick được kèm thanh tiến độ, nhãn Bản gốc / Bản sao / Dịch công chứng / Chúng tôi lo), Tra tiến độ (bản mẫu 3 mã HV-2026-0142 / 0150 / 0163, dòng 5 bước, hỗ trợ ?code=), Đội ngũ (4 thẻ, ngôn ngữ VI EN RU DE 中文), Liên hệ & đặt lịch. Hộp đặt lịch <dialog> dùng chung: quốc tịch, dịch vụ, ngày hết hạn visa, hình thức (văn phòng / video / tới khách sạn). Song ngữ VI/EN (localStorage haivan-lang). Mobile: thanh nổi Gọi / WhatsApp / Đặt lịch tư vấn. Ảnh Unsplash.",
-      "author": "Duy Tân",
-      "previewUrl": "/theme-previews/15-dich-vu-doanh-nghiep-ho-chieu-visa-law/index.html",
-      "thumbnailUrl": "/theme-previews/15-dich-vu-doanh-nghiep-ho-chieu-visa-law/assets/img/thumb.jpg"
-    },
-    {
-      "slug": "15-dich-vu-doanh-nghiep-hoa-thuan-lao-dong",
-      "name": "Hòa Thuận — Tư vấn luật lao động và nhân sự, Huế",
-      "category": "15-dich-vu-doanh-nghiep",
-      "description": "Mẫu công ty tư vấn luật lao động và nhân sự tạm gọi Hòa Thuận, Tầng 2, 36 Lê Lợi, Huế (dữ liệu mẫu); khách là doanh nghiệp vừa và nhỏ trong nước (xưởng may, khách sạn, cửa hàng). Phong cách sổ tay nội quy: tím Huế #4B2A73, kem #F8F2E4, vàng nhạt #E6D08A và #F4EAC4 cho ghi chú lề; đầu trang kem viền đôi; bìa là cuốn sổ tím có khung vàng và ruy băng đánh dấu. Trang chủ: mục lục dính bên trái (đánh dấu chương đang đọc khi cuộn), 5 chương gồm 15 điều đánh số liên tục (Điều 1 – 15) kèm ghi chú lề (hợp đồng, lương – làm thêm – bảo hiểm, kỷ luật – chấm dứt, nội quy, người nước ngoài), phụ lục A / B / C dạng bảng, 3 người biên soạn, 3 câu hỏi nhanh. 5 trang: Trang chủ, Dịch vụ & phí (3 tab gói đồng hành theo quy mô: dưới 20 / 20 – 50 / 50 – 150 người từ 1,8 đến 6,5 triệu mỗi tháng; bảng phí 12 việc theo 4 phụ lục A – D, xếp dọc trên điện thoại), Tình huống (báo trước bao nhiêu ngày theo loại hợp đồng, tính trợ cấp thôi việc nửa tháng lương mỗi năm, 6 tình huống mỗi chuyện 3 việc nên làm), Người nước ngoài (5 bước xin giấy phép lao động kèm số ngày, hồ sơ từ người lao động và từ công ty, 3 trường hợp được miễn), Liên hệ & đặt lịch. Hộp đặt lịch <dialog> dùng chung: tên công ty, bạn cần gì, quy mô nhân sự, hình thức. Song ngữ VI/EN (localStorage hoathuan-lang), kể cả kết quả hai phép tính. Mobile: thanh nổi Gọi / Zalo / Đặt lịch tư vấn. Chữ Newsreader (tiêu đề, số chương) + Lexend (nội dung), tự host; không Playfair. Ảnh Unsplash (nhà xưởng, phỏng vấn, ký giấy tờ, cổng thành Huế, chân dung); không ảnh cán cân, búa.",
-      "author": "Duy Tân",
-      "previewUrl": "/theme-previews/15-dich-vu-doanh-nghiep-hoa-thuan-lao-dong/index.html",
-      "thumbnailUrl": "/theme-previews/15-dich-vu-doanh-nghiep-hoa-thuan-lao-dong/assets/img/thumb.jpg"
-    },
-    {
-      "slug": "15-dich-vu-doanh-nghiep-kien-dinh-law",
-      "name": "Kiên Định & Cộng sự — Luật sư tranh tụng, TP.HCM",
-      "category": "15-dich-vu-doanh-nghiep",
-      "description": "Mẫu văn phòng luật sư tranh tụng tạm gọi Kiên Định & Cộng sự, Tầng 9, 76 Lê Lai, Quận 1, TP.HCM (dữ liệu mẫu); khách là cá nhân (ly hôn, đất đai, hình sự, lao động) và doanh nghiệp (đòi nợ, trọng tài, lao động, thi hành án). Phong cách tối, vững chãi: nền đen than #111, chữ kem, đỏ thẫm #A3161F cho nút và thanh trực 24/7, đỏ sáng #E86A6A cho chữ nhấn trên nền tối; một khối sáng màu giấy cho bảng phí và hỏi đáp; chân dung luật sư đen trắng; góc vuông, không bóng, không chữ nhỏ trên tiêu đề; không cán cân, búa. Chữ Roboto Slab (tiêu đề) + Be Vietnam Pro (nội dung), tự host; không Playfair. Trang chủ: thanh đỏ 'Người thân bị tạm giữ? Luật sư trực 24/7'; hero ảnh hồ sơ tràn nền tối với tiêu đề 'Khi phải ra toà, bạn cần người đứng cùng.', hai nút (đặt lịch, gọi 24/7), 3 số liệu; tab 'Bạn đang gặp chuyện gì?' 6 tình huống, mỗi tình huống 3 việc nên làm ngay, thời gian thường gặp, phí từ; bốn giai đoạn đánh số La Mã; 4 luật sư; 3 vụ án; hỏi đáp 4 câu. 5 trang: Trang chủ, Lĩnh vực dịch vụ & phí (5 dịch vụ cá nhân, 5 doanh nghiệp, ba cách tính phí, lưu ý án phí, không thù lao theo kết quả trong vụ hình sự, trợ giúp pháp lý), Vụ án tiêu biểu (6 vụ, lọc cá nhân / doanh nghiệp), Luật sư (4 hồ sơ xen kẽ ảnh – chữ, thẻ luật sư mẫu, cam kết), Liên hệ & đặt lịch. Hộp đặt lịch <dialog> dùng chung: bạn là, vấn đề, giai đoạn hiện tại, hình thức, ngày, tóm tắt. Song ngữ VI/EN (localStorage kiendinh-lang), cả placeholder. Mobile: thanh nổi Gọi 24/7 / Zalo / Đặt lịch tư vấn. Ảnh Unsplash.",
-      "author": "Duy Tân",
-      "previewUrl": "/theme-previews/15-dich-vu-doanh-nghiep-kien-dinh-law/index.html",
-      "thumbnailUrl": "/theme-previews/15-dich-vu-doanh-nghiep-kien-dinh-law/assets/img/thumb.jpg"
-    },
-    {
-      "slug": "15-dich-vu-doanh-nghiep-mo-loi-thanh-lap",
-      "name": "Mở Lối — Thành lập doanh nghiệp & tư vấn đầu tư, Hà Nội",
-      "category": "15-dich-vu-doanh-nghiep",
-      "description": "Mẫu dịch vụ thành lập doanh nghiệp tạm gọi Mở Lối, Tầng 7, 66 Nguyễn Du, Hai Bà Trưng, Hà Nội (dữ liệu mẫu); khách là SME và doanh nghiệp gia đình. Phong cách startup kiểu bảng lộ trình: nền trắng, xanh ngọc #0B7A68 làm màu chính, cam đất #F2692B cho hành động, mint #E3F3EE cho khối phụ; hero ảnh ghép lệch với khối màu phẳng và nhãn 'Mã số thuế sau 3 ngày'; dải lộ trình 5 trạm nằm ngang (chấm tròn nối nét đứt); ba gói giá (gói giữa tô xanh); dải ảnh + số 3 / 0 / 7; đội 3 người; hỏi đáp 4 câu. Phẳng, không bóng, không chữ nhỏ trên tiêu đề. Chữ Space Grotesk (tiêu đề) + Manrope (nội dung), tự host; không Playfair. 4 trang: Trang chủ, Dịch vụ & phí (3 gói đầy đủ 10 mục có gạch mục không gồm, 8 dịch vụ lẻ, lưu ý phí), Lộ trình thành lập (6 bước dọc, mỗi bước có 'Bạn đưa' / 'Chúng tôi làm', bảng so sánh hộ kinh doanh – TNHH – cổ phần, chuyển thành thẻ xếp dọc trên điện thoại), Liên hệ & đặt lịch. Hộp đặt lịch <dialog> dùng chung: nút 'Chọn gói' mở hộp với gói đã chọn sẵn; có giai đoạn hiện tại, ngành nghề dự định. Song ngữ VI/EN (localStorage moloi-lang). Mobile: thanh nổi Gọi / Zalo / Đặt lịch tư vấn. Ảnh Unsplash.",
-      "author": "Duy Tân",
-      "previewUrl": "/theme-previews/15-dich-vu-doanh-nghiep-mo-loi-thanh-lap/index.html",
-      "thumbnailUrl": "/theme-previews/15-dich-vu-doanh-nghiep-mo-loi-thanh-lap/assets/img/thumb.jpg"
-    },
-    {
-      "slug": "15-dich-vu-doanh-nghiep-phu-sa-dat-dai",
-      "name": "Phù Sa — Luật sư đất đai & nhà ở, Cần Thơ",
-      "category": "15-dich-vu-doanh-nghiep",
-      "description": "Mẫu văn phòng luật đất đai tạm gọi Phù Sa, Tầng 3, 22 Hoà Bình, Ninh Kiều, Cần Thơ (dữ liệu mẫu); khách là cá nhân và gia đình (mua bán, sang tên, thừa kế, tranh chấp ranh giới). Phong cách bản đồ địa chính: nền kem kẻ ô như giấy bản đồ, đường ranh nâu đất #6B4A2B, thửa đất tô theo nhóm việc (xanh rêu nhạt, vàng đất, đất nung), header viền đôi như lề bản đồ, khung bản đồ có toạ độ 10°02′B 105°47′Đ, tờ bản đồ số 07, tỷ lệ 1 : 2.000 và thước tỷ lệ; chú giải làm menu nhanh; nút đất nung #B5532E; đầu trang con xanh rêu; chân trang nâu đất. Phẳng, không bóng, không cán cân, búa; không chữ nhỏ trên tiêu đề. Chữ Bitter (tiêu đề) + Mulish (nội dung) + IBM Plex Mono (nhãn thửa), tự host; không Playfair. Trang chủ: tiêu đề 'Giấy tờ đất rõ ràng, nhà mới yên tâm.', ảnh ruộng nhìn từ trên cao như tờ bản đồ kèm chú giải; 6 ô dịch vụ kích thước lệch nhau; dải 'Đặt cọc rồi mới biết đất dính quy hoạch thì đã muộn' dẫn tới trang kiểm tra; khu vực phục vụ 8 địa bàn có thời gian có mặt; 3 luật sư; hỏi đáp 4 câu. 5 trang: Trang chủ, Dịch vụ & phí (11 dịch vụ chia 3 nhóm, mỗi dịch vụ là một ô thửa có số thửa, phí, thời gian; lưu ý phí), Kiểm tra giấy tờ đất trước khi mua (8 mục tick được chia 4 lớp bản đồ; bảng đèn tín hiệu đỏ / vàng / xanh đổi theo số mục, có thanh tiến độ), Luật sư (4 phiếu thông tin xen màu thửa), Liên hệ & đặt lịch. Hộp đặt lịch <dialog> dùng chung: việc cần giúp, vị trí thửa đất, giấy tờ đất hiện có, hình thức (văn phòng / ra thửa đất / video / điện thoại). Song ngữ VI/EN (localStorage phusa-lang), cả chữ gợi ý. Mobile: thanh nổi Gọi / Zalo / Đặt lịch tư vấn. Ảnh Unsplash.",
-      "author": "Duy Tân",
-      "previewUrl": "/theme-previews/15-dich-vu-doanh-nghiep-phu-sa-dat-dai/index.html",
-      "thumbnailUrl": "/theme-previews/15-dich-vu-doanh-nghiep-phu-sa-dat-dai/assets/img/thumb.jpg"
-    },
-    {
-      "slug": "15-dich-vu-doanh-nghiep-xac-tin-kiem-toan",
-      "name": "Xác Tín — Kiểm toán độc lập cho doanh nghiệp FDI, Hải Phòng",
-      "category": "15-dich-vu-doanh-nghiep",
-      "description": "Mẫu công ty kiểm toán độc lập tạm gọi Xác Tín, Tầng 12, 28 Lê Đại Hành, Hồng Bàng, Hải Phòng (dữ liệu mẫu); khách là doanh nghiệp FDI (sản xuất, logistics và cảng, dệt may, điện tử). Phong cách báo cáo thường niên: xám thép #2A3340, xanh cobalt #1B4FD1, cam cảnh báo #FF6A1A cho hành động; thanh trên cùng có điện thoại, email, nút ngôn ngữ; bìa là tiêu đề lớn + thẻ số liệu 'Năm 2025' (214 báo cáo, 96%, 38 khách FDI, 22 kiểm toán viên); thư của Tổng giám đốc chia hai cột; mục lục dịch vụ đánh số 01 – 04; biểu đồ cột một màu theo ngành có nhãn số và gợi ý khi rê chuột; thang phí theo doanh thu có thanh tỷ lệ; lịch Gantt tám tuần; bảng kẻ ngang; số trang ở cuối mỗi phần; góc vuông, không bóng; không ảnh máy tính cầm tay, đồng xu. Chữ Archivo (tiêu đề, số liệu) + Public Sans (nội dung), tự host; không Playfair. 5 trang: Trang chủ, Dịch vụ & phí (4 bậc doanh thu từ 45 triệu, 6 dịch vụ khác: IFRS, soát xét giữa niên độ, kiểm tra thuế, xác nhận vốn góp, due diligence, kiểm toán nội bộ), Quy trình kiểm toán (Gantt 5 giai đoạn trong 8 tuần + bảng chúng tôi làm / bạn chuẩn bị / bàn giao), Chuẩn mực & ngành (bảng VAS, IFRS, VSA/ISA, Luật Kiểm toán độc lập; 6 tab ngành, mỗi tab 3 điểm kiểm toán thường gặp), Liên hệ & đặt lịch. Hộp đặt lịch <dialog> dùng chung: tên công ty, doanh thu năm gần nhất, công ty mẹ ở nước nào, chuẩn mực báo cáo, hình thức (văn phòng / nhà máy / video). Song ngữ VI/EN (localStorage xactin-lang), kể cả gợi ý biểu đồ. Mobile: thanh nổi Gọi / WhatsApp / Đặt lịch tư vấn. Ảnh Unsplash.",
-      "author": "Duy Tân",
-      "previewUrl": "/theme-previews/15-dich-vu-doanh-nghiep-xac-tin-kiem-toan/index.html",
-      "thumbnailUrl": "/theme-previews/15-dich-vu-doanh-nghiep-xac-tin-kiem-toan/assets/img/thumb.jpg"
-    },
-    {
-      "slug": "phong-kham-benh-vien-an-tam-medical",
-      "name": "An Tâm Medical - Phòng khám đa khoa",
-      "category": "phong-kham-benh-vien",
-      "description": "Theme HTML song ngữ Việt - Anh dành cho phòng khám đa khoa, có chuyên khoa, đội ngũ bác sĩ và biểu mẫu đặt lịch khám.",
-      "author": "Chưa cập nhật",
-      "previewUrl": "/theme-previews/phong-kham-benh-vien-an-tam-medical/index.html",
-      "thumbnailUrl": "/theme-previews/phong-kham-benh-vien-an-tam-medical/assets/img/thumb.jpg"
-    },
-    {
-      "slug": "phong-kham-benh-vien-elitecare-international",
-      "name": "EliteCare International - Bệnh viện quốc tế",
-      "category": "phong-kham-benh-vien",
-      "description": "Theme HTML bệnh viện quốc tế cao cấp, song ngữ Việt - Anh, tích hợp chuyên khoa, hướng dẫn bệnh nhân và biểu mẫu đặt lịch khám.",
-      "author": "Chưa cập nhật",
-      "previewUrl": "/theme-previews/phong-kham-benh-vien-elitecare-international/index.html",
-      "thumbnailUrl": "/theme-previews/phong-kham-benh-vien-elitecare-international/assets/img/thumb.jpg"
+      "previewUrl": "/theme-previews/thu-cung-dich-vu-lua-pet-spa/index.html",
+      "thumbnailUrl": "/theme-previews/thu-cung-dich-vu-lua-pet-spa/assets/img/thumb.jpg"
     }
   ]
 }

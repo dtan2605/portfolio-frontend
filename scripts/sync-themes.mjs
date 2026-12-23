@@ -33,6 +33,7 @@ async function collectThemes() {
 
   for (const categoryEntry of categories.filter(isDirectory).sort((a, b) => a.name.localeCompare(b.name))) {
     const categoryId = categoryEntry.name;
+    const categorySlug = categoryId.replace(/^\d+-/, "");
     const categoryRoot = path.join(repositoryRoot, categoryId);
     const themeEntries = await readdir(categoryRoot, { withFileTypes: true });
 
@@ -43,14 +44,14 @@ async function collectThemes() {
 
       try {
         const info = await readJson(infoPath).catch(() => ({}));
-        const outputSlug = slugify(`${categoryId}-${themeEntry.name}`);
+        const outputSlug = slugify(`${categorySlug}-${themeEntry.name}`);
         const destination = path.join(outputRoot, outputSlug);
         await cp(webRoot, destination, { recursive: true });
 
         themes.push({
           slug: outputSlug,
           name: info.name ?? themeEntry.name,
-          category: info.category ?? categoryId,
+          category: categorySlug,
           description: info.description ?? info.tagline ?? "",
           author: info.author ?? "",
           previewUrl: `/theme-previews/${outputSlug}/index.html`,
