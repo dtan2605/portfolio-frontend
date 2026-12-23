@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 
 type Theme = {
   slug: string;
@@ -14,8 +14,10 @@ type Theme = {
 };
 
 export function ThemesExplorer({ themes }: { themes: Theme[] }) {
+  const pageSize = 20;
   const [query, setQuery] = useState("");
   const [category, setCategory] = useState("all");
+  const [page, setPage] = useState(1);
   const categories = useMemo(
     () => [...new Set(themes.map((theme) => theme.category))].sort((a, b) => a.localeCompare(b)),
     [themes],
@@ -30,6 +32,16 @@ export function ThemesExplorer({ themes }: { themes: Theme[] }) {
       return matchesCategory && matchesQuery;
     });
   }, [category, query, themes]);
+  const pageCount = Math.max(1, Math.ceil(filteredThemes.length / pageSize));
+  const visibleThemes = filteredThemes.slice((page - 1) * pageSize, page * pageSize);
+
+  useEffect(() => {
+    setPage(1);
+  }, [category, query]);
+
+  useEffect(() => {
+    if (page > pageCount) setPage(pageCount);
+  }, [page, pageCount]);
 
   return (
     <>
@@ -54,11 +66,13 @@ export function ThemesExplorer({ themes }: { themes: Theme[] }) {
             ))}
           </select>
         </label>
-        <p className="theme-result-count">Hiển thị {filteredThemes.length} / {themes.length}</p>
+        <p className="theme-result-count">
+          Hiển thị {filteredThemes.length ? (page - 1) * pageSize + 1 : 0}–{Math.min(page * pageSize, filteredThemes.length)} / {filteredThemes.length}
+        </p>
       </div>
 
       <section className="theme-grid" aria-label="Danh sách theme">
-        {filteredThemes.map((theme, index) => (
+        {visibleThemes.map((theme, index) => (
           <article className="theme-card" key={theme.slug}>
             <Link className="theme-card__preview" href={`/themes/${theme.slug}`}>
               <img src={theme.thumbnailUrl} alt={`Preview ${theme.name}`} loading={index < 4 ? "eager" : "lazy"} />
@@ -73,6 +87,29 @@ export function ThemesExplorer({ themes }: { themes: Theme[] }) {
         ))}
       </section>
       {filteredThemes.length === 0 && <p className="theme-empty">Không tìm thấy theme phù hợp.</p>}
+      {filteredThemes.length > 0 && pageCount > 1 && (
+        <nav className="theme-pagination" aria-label="Phân trang theme">
+          <button type="button" onClick={() => setPage((value) => value - 1)} disabled={page === 1}>
+            ← Trước
+          </button>
+          <div className="theme-pagination__pages">
+            {Array.from({ length: pageCount }, (_, index) => index + 1).map((pageNumber) => (
+              <button
+                type="button"
+                key={pageNumber}
+                className={pageNumber === page ? "is-active" : undefined}
+                aria-current={pageNumber === page ? "page" : undefined}
+                onClick={() => setPage(pageNumber)}
+              >
+                {String(pageNumber).padStart(2, "0")}
+              </button>
+            ))}
+          </div>
+          <button type="button" onClick={() => setPage((value) => value + 1)} disabled={page === pageCount}>
+            Sau →
+          </button>
+        </nav>
+      )}
     </>
   );
 }
